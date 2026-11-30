@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-11-30",
-  "last_bar_end": 1796067000,
+  "last_bar_end": 1796067300,
   "position": null,
   "pending": null,
   "orders": [
@@ -1074,8 +1074,8 @@
    }
   ],
   "entries": 3,
-  "skips": 24,
-  "triggers_seen": 92,
+  "skips": 26,
+  "triggers_seen": 94,
   "missed": [
    "CCL",
    "CHWY",
@@ -1211,7 +1211,9 @@
    "PYPL",
    "TMUS",
    "BKNG",
-   "DIS"
+   "DIS",
+   "AFRM",
+   "MELI"
   ],
   "hits": [
    {
@@ -1949,6 +1951,22 @@
     "or_high": 128.02,
     "or_low": 126.72,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "AFRM",
+    "at": "14:35",
+    "price": 63.28,
+    "or_high": 63.18,
+    "or_low": 61.69,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "MELI",
+    "at": "14:35",
+    "price": 1543.09,
+    "or_high": 1542.8,
+    "or_low": 1520.28,
+    "pct_over": 0.02
    }
   ]
  },
@@ -1956,8 +1974,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 733.47998046875,
-  "last_ts": 1796067000
+  "last": 733.780029296875,
+  "last_ts": 1796067300
  },
  "seen_trades": 0,
  "daily": [

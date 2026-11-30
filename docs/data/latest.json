@@ -1,6 +1,6 @@
 {
- "updated": 1796067307,
- "updated_et": "2026-11-30 14:35 ET",
+ "updated": 1796067620,
+ "updated_et": "2026-11-30 14:40 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,32 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9653.8,
-  "return": -0.034620000000000095,
+  "value": 9657.75,
+  "return": -0.03422499999999995,
   "start_price": 759.47998046875,
-  "last": 733.47998046875
+  "last": 733.780029296875
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
-   {
-    "symbol": "BMY",
-    "at": "10:10",
-    "price": 61.51,
-    "or_high": 61.45,
-    "or_low": 60.65,
-    "pct_over": 0.1
-   },
-   {
-    "symbol": "KKR",
-    "at": "10:10",
-    "price": 97.27,
-    "or_high": 97.26,
-    "or_low": 95.85,
-    "pct_over": 0.01
-   },
    {
     "symbol": "MRK",
     "at": "10:10",
@@ -501,9 +485,25 @@
     "or_high": 128.02,
     "or_low": 126.72,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "AFRM",
+    "at": "14:35",
+    "price": 63.28,
+    "or_high": 63.18,
+    "or_low": 61.69,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "MELI",
+    "at": "14:35",
+    "price": 1543.09,
+    "or_high": 1542.8,
+    "or_low": 1520.28,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 92,
+  "n_hits": 94,
   "entries": 3,
   "max_trades": 3
  },
@@ -1529,6 +1529,30 @@
  ],
  "decisions": [
   {
+   "ts": 1796067300,
+   "et": "2026-11-30 14:35",
+   "kind": "skip",
+   "text": "AFRM triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $95.20 for this one = $334.50, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "AFRM",
+   "why": {
+    "scanner": "AFRM: the 14:30 bar closed at $63.28, above the 15-min opening range high $63.18 (range 61.69-63.18)",
+    "exit": "plan: entry $63.28, stop $62.43 (opening-range midpoint), target $64.13 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AFRM: 112 shares, bound by your position cap (112 x 0.85 = $95.20 at the stop) (limits: max loss 117; position cap 112; max order 126; cash 134)"
+   }
+  },
+  {
+   "ts": 1796067300,
+   "et": "2026-11-30 14:35",
+   "kind": "skip",
+   "text": "MELI triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "MELI",
+   "why": {
+    "scanner": "MELI: the 14:30 bar closed at $1543.09, above the 15-min opening range high $1542.80 (range 1520.28-1542.80)",
+    "exit": "plan: entry $1543.09, stop $1531.54 (opening-range midpoint), target $1554.64 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MELI: 4 shares, bound by your position cap (4 x 11.55 = $46.20 at the stop) (limits: max loss 8; position cap 4; max order 5; cash 5)"
+   }
+  },
+  {
    "ts": 1796066400,
    "et": "2026-11-30 14:20",
    "kind": "skip",
@@ -2459,29 +2483,6 @@
    "text": "1 more breakout (DOCU) not taken: already in AMZN (one trade at a time)",
    "symbols": [
     "DOCU"
-   ]
-  },
-  {
-   "ts": 1795630800,
-   "et": "2026-11-25 13:20",
-   "kind": "busy",
-   "text": "6 more breakouts (AAPL, DAL, ORCL, PSX, TM, VRTX) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "AAPL",
-    "DAL",
-    "ORCL",
-    "PSX",
-    "TM",
-    "VRTX"
-   ]
-  },
-  {
-   "ts": 1795630500,
-   "et": "2026-11-25 13:15",
-   "kind": "busy",
-   "text": "1 more breakout (SCHW) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "SCHW"
    ]
   }
  ],
@@ -9110,6 +9111,11 @@
    "ts": 1796067307,
    "equity": 9456.66,
    "spy": 9653.8
+  },
+  {
+   "ts": 1796067620,
+   "equity": 9456.66,
+   "spy": 9657.75
   }
  ],
  "daily": [
@@ -9229,6 +9235,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796067620,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 14.2,
+   "errors": [],
+   "run_id": "46497745282",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796067307,
    "phase": "open",
@@ -9618,25 +9634,15 @@
    "errors": [],
    "run_id": "46459757058",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796055023,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 13.8,
-   "errors": [],
-   "run_id": "46458726814",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796067307,
+  "tick_at": 1796067620,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796067318,
-  "candidates": 39,
-  "charts_fetched": 40,
+  "yahoo_time": 1796067633,
+  "candidates": 38,
+  "charts_fetched": 39,
   "ok": true,
   "errors": [],
   "stale_data": false,
