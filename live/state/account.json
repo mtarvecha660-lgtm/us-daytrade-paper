@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-11-30",
-  "last_bar_end": 1796057400,
+  "last_bar_end": 1796057700,
   "position": null,
   "pending": null,
   "orders": [
@@ -1074,8 +1074,8 @@
    }
   ],
   "entries": 3,
-  "skips": 5,
-  "triggers_seen": 73,
+  "skips": 8,
+  "triggers_seen": 76,
   "missed": [
    "CCL",
    "CHWY",
@@ -1192,7 +1192,10 @@
    "MU",
    "FSLR",
    "INTC",
-   "RIVN"
+   "RIVN",
+   "DAL",
+   "NVDA",
+   "SOFI"
   ],
   "hits": [
    {
@@ -1778,6 +1781,30 @@
     "or_high": 12.25,
     "or_low": 12.08,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "DAL",
+    "at": "11:55",
+    "price": 84.71,
+    "or_high": 84.63,
+    "or_low": 84.1,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "NVDA",
+    "at": "11:55",
+    "price": 150.74,
+    "or_high": 150.34,
+    "or_low": 146.88,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "SOFI",
+    "at": "11:55",
+    "price": 13.44,
+    "or_high": 13.44,
+    "or_low": 13.24,
+    "pct_over": 0.07
    }
   ]
  },
@@ -1785,8 +1812,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 730.6500244140625,
-  "last_ts": 1796057400
+  "last": 731.5399780273438,
+  "last_ts": 1796057700
  },
  "seen_trades": 0,
  "daily": [

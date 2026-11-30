@@ -1,6 +1,6 @@
 {
- "updated": 1796057545,
- "updated_et": "2026-11-30 11:52 ET",
+ "updated": 1796057860,
+ "updated_et": "2026-11-30 11:57 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,40 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9616.55,
-  "return": -0.038345000000000073,
+  "value": 9628.26,
+  "return": -0.03717399999999993,
   "start_price": 759.47998046875,
-  "last": 730.6500244140625
+  "last": 731.5399780273438
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
-   {
-    "symbol": "SNPS",
-    "at": "09:50",
-    "price": 427.17,
-    "or_high": 427.0,
-    "or_low": 421.34,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "TER",
-    "at": "09:50",
-    "price": 235.8,
-    "or_high": 233.42,
-    "or_low": 228.42,
-    "pct_over": 1.02
-   },
-   {
-    "symbol": "TSM",
-    "at": "09:50",
-    "price": 369.32,
-    "or_high": 368.74,
-    "or_low": 362.8,
-    "pct_over": 0.16
-   },
    {
     "symbol": "U",
     "at": "09:50",
@@ -501,9 +477,33 @@
     "or_high": 12.25,
     "or_low": 12.08,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "DAL",
+    "at": "11:55",
+    "price": 84.71,
+    "or_high": 84.63,
+    "or_low": 84.1,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "NVDA",
+    "at": "11:55",
+    "price": 150.74,
+    "or_high": 150.34,
+    "or_low": 146.88,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "SOFI",
+    "at": "11:55",
+    "price": 13.44,
+    "or_high": 13.44,
+    "or_low": 13.24,
+    "pct_over": 0.07
    }
   ],
-  "n_hits": 73,
+  "n_hits": 76,
   "entries": 3,
   "max_trades": 3
  },
@@ -1529,6 +1529,42 @@
  ],
  "decisions": [
   {
+   "ts": 1796057700,
+   "et": "2026-11-30 11:55",
+   "kind": "skip",
+   "text": "DAL triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "DAL",
+   "why": {
+    "scanner": "DAL: the 11:50 bar closed at $84.71, above the 15-min opening range high $84.63 (range 84.10-84.63)",
+    "exit": "plan: entry $84.71, stop $84.36 (opening-range midpoint), target $85.06 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on DAL: 83 shares, bound by your position cap (83 x 0.35 = $29.05 at the stop) (limits: max loss 285; position cap 83; max order 94; cash 100)"
+   }
+  },
+  {
+   "ts": 1796057700,
+   "et": "2026-11-30 11:55",
+   "kind": "skip",
+   "text": "SOFI triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "SOFI",
+   "why": {
+    "scanner": "SOFI: the 11:50 bar closed at $13.44, above the 15-min opening range high $13.44 (range 13.24-13.44)",
+    "exit": "plan: entry $13.44, stop $13.34 (opening-range midpoint), target $13.54 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on SOFI: 527 shares, bound by your position cap (527 x 0.10 = $52.70 at the stop) (limits: max loss 1000; position cap 527; max order 595; cash 633)"
+   }
+  },
+  {
+   "ts": 1796057700,
+   "et": "2026-11-30 11:55",
+   "kind": "skip",
+   "text": "NVDA triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $97.98 for this one = $337.28, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "NVDA",
+   "why": {
+    "scanner": "NVDA: the 11:50 bar closed at $150.74, above the 15-min opening range high $150.34 (range 146.88-150.34)",
+    "exit": "plan: entry $150.74, stop $148.61 (opening-range midpoint), target $152.87 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on NVDA: 46 shares, bound by your $100 max loss per trade (46 x 2.13 = $97.98 at the stop) (limits: max loss 46; position cap 47; max order 53; cash 56)"
+   }
+  },
+  {
    "ts": 1796055900,
    "et": "2026-11-30 11:25",
    "kind": "skip",
@@ -2455,39 +2491,6 @@
     "BABA",
     "GM",
     "IONQ"
-   ]
-  },
-  {
-   "ts": 1795623900,
-   "et": "2026-11-25 11:25",
-   "kind": "busy",
-   "text": "7 more breakouts (CI, CMG, CVNA, NKE, RKT, UPST, V) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "CI",
-    "CMG",
-    "CVNA",
-    "NKE",
-    "RKT",
-    "UPST",
-    "V"
-   ]
-  },
-  {
-   "ts": 1795623600,
-   "et": "2026-11-25 11:20",
-   "kind": "busy",
-   "text": "1 more breakout (Z) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "Z"
-   ]
-  },
-  {
-   "ts": 1795622700,
-   "et": "2026-11-25 11:05",
-   "kind": "busy",
-   "text": "1 more breakout (LYFT) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "LYFT"
    ]
   }
  ],
@@ -8961,6 +8964,11 @@
    "ts": 1796057545,
    "equity": 9456.66,
    "spy": 9616.55
+  },
+  {
+   "ts": 1796057860,
+   "equity": 9456.66,
+   "spy": 9628.26
   }
  ],
  "daily": [
@@ -9080,6 +9088,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796057860,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 17.2,
+   "errors": [],
+   "run_id": "46467806064",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796057545,
    "phase": "open",
@@ -9469,29 +9487,19 @@
    "errors": [],
    "run_id": "46136686121",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1795842940,
-   "phase": "closed",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "46103469714",
-   "event": "schedule"
   }
  ],
  "health": {
-  "tick_at": 1796057545,
+  "tick_at": 1796057860,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796057554,
-  "candidates": 33,
-  "charts_fetched": 34,
+  "yahoo_time": 1796057874,
+  "candidates": 38,
+  "charts_fetched": 39,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
