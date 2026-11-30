@@ -921,7 +921,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-11-30",
-  "last_bar_end": 1796050800,
+  "last_bar_end": 1796051100,
   "position": {
    "symbol": "TSM",
    "qty": 18,
@@ -972,7 +972,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 30,
+  "triggers_seen": 32,
   "missed": [
    "CCL",
    "CHWY",
@@ -986,7 +986,9 @@
    "NXPI",
    "RUN",
    "T",
-   "VLO"
+   "VLO",
+   "NFLX",
+   "SEDG"
   ],
   "triggered": [
    "ASML",
@@ -1018,7 +1020,9 @@
    "NXPI",
    "RUN",
    "T",
-   "VLO"
+   "VLO",
+   "NFLX",
+   "SEDG"
   ],
   "hits": [
    {
@@ -1260,6 +1264,22 @@
     "or_high": 336.97,
     "or_low": 332.0,
     "pct_over": 0.11
+   },
+   {
+    "symbol": "NFLX",
+    "at": "10:05",
+    "price": 60.79,
+    "or_high": 60.63,
+    "or_low": 59.87,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "SEDG",
+    "at": "10:05",
+    "price": 21.4,
+    "or_high": 21.31,
+    "or_low": 20.58,
+    "pct_over": 0.42
    }
   ]
  },
@@ -1267,8 +1287,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 730.7899780273438,
-  "last_ts": 1796050800
+  "last": 730.6500244140625,
+  "last_ts": 1796051100
  },
  "seen_trades": 0,
  "daily": [
