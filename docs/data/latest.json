@@ -1,49 +1,39 @@
 {
- "updated": 1796050288,
- "updated_et": "2026-11-30 09:51 ET",
+ "updated": 1796050607,
+ "updated_et": "2026-11-30 09:56 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9352.2,
-  "equity": 9352.2,
-  "return": -0.06477999999999995,
+  "cash": 2702.3,
+  "equity": 9351.7,
+  "return": -0.06482999999999994,
   "started": 1793559735
  },
  "spy": {
-  "value": 9639.39,
-  "return": -0.03606100000000001,
+  "value": 9639.98,
+  "return": -0.03600200000000009,
   "start_price": 759.47998046875,
-  "last": 732.385009765625
+  "last": 732.4299926757812
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "TSM",
   "qty": 18,
-  "plan": {
-   "symbol": "TSM",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-11-30",
-   "entry_time": "9:50 AM",
-   "entry": 369.32,
-   "stop": 365.77,
-   "target": 372.87,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 369.4389,
+  "entry_et": "09:50",
+  "stop": 365.77,
+  "target": 372.87,
+  "last": null,
   "why": {
    "scanner": "TSM: the 09:45 bar closed at $369.32, above the 15-min opening range high $368.74 (range 362.80-368.74)",
    "exit": "plan: entry $369.32, stop $365.77 (opening-range midpoint), target $372.87 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on TSM: 18 shares, bound by your position cap (18 x 3.55 = $63.90 at the stop) (limits: max loss 28; position cap 18; max order 21; cash 22)",
    "risk": "trader-risk PASS: entry 369.32 (the latest price), stop 365.77, target 372.87: risk 3.55 a share; max loss $63.90 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1796050200,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
@@ -182,13 +172,69 @@
     "or_high": 51.0,
     "or_low": 50.15,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "CCL",
+    "at": "09:55",
+    "price": 28.37,
+    "or_high": 28.3,
+    "or_low": 28.08,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "CHWY",
+    "at": "09:55",
+    "price": 20.49,
+    "or_high": 20.48,
+    "or_low": 20.11,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "DVN",
+    "at": "09:55",
+    "price": 43.53,
+    "or_high": 43.53,
+    "or_low": 43.24,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "ENPH",
+    "at": "09:55",
+    "price": 22.01,
+    "or_high": 21.9,
+    "or_low": 21.49,
+    "pct_over": 0.53
+   },
+   {
+    "symbol": "HAL",
+    "at": "09:55",
+    "price": 32.99,
+    "or_high": 32.94,
+    "or_low": 32.72,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "OKTA",
+    "at": "09:55",
+    "price": 216.05,
+    "or_high": 215.49,
+    "or_low": 210.76,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "OXY",
+    "at": "09:55",
+    "price": 55.18,
+    "or_high": 55.05,
+    "or_low": 54.67,
+    "pct_over": 0.24
    }
   ],
-  "n_hits": 17,
+  "n_hits": 24,
   "entries": 1,
   "max_trades": 3
  },
- "next_move": "Buying 18 TSM at the next bar's open (signal at 09:50 ET). Then: stop $365.77, target $372.87.",
+ "next_move": "Holding 18 TSM bought at $369.44. It sells at the stop $365.77, the target $372.87, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 38,
   "wins": 17,
@@ -1137,6 +1183,28 @@
   }
  ],
  "decisions": [
+  {
+   "ts": 1796050500,
+   "et": "2026-11-30 09:55",
+   "kind": "busy",
+   "text": "7 more breakouts (CCL, CHWY, DVN, ENPH, HAL, OKTA, OXY) not taken: already in TSM (one trade at a time)",
+   "symbols": [
+    "CCL",
+    "CHWY",
+    "DVN",
+    "ENPH",
+    "HAL",
+    "OKTA",
+    "OXY"
+   ]
+  },
+  {
+   "ts": 1796050200,
+   "et": "2026-11-30 09:50",
+   "kind": "fill",
+   "text": "BUY 18 TSM filled at $369.44 (next bar's open $369.36 + slippage). Stop $365.77, target $372.87",
+   "symbol": "TSM"
+  },
   {
    "ts": 1796050200,
    "et": "2026-11-30 09:50",
@@ -2120,26 +2188,6 @@
    "text": "1 more breakout (BBY) not taken: already in AAPL (one trade at a time)",
    "symbols": [
     "BBY"
-   ]
-  },
-  {
-   "ts": 1795542000,
-   "et": "2026-11-24 12:40",
-   "kind": "busy",
-   "text": "2 more breakouts (ENPH, NCLH) not taken: already in AAPL (one trade at a time)",
-   "symbols": [
-    "ENPH",
-    "NCLH"
-   ]
-  },
-  {
-   "ts": 1795541700,
-   "et": "2026-11-24 12:35",
-   "kind": "busy",
-   "text": "2 more breakouts (MDB, QCOM) not taken: already in AAPL (one trade at a time)",
-   "symbols": [
-    "MDB",
-    "QCOM"
    ]
   }
  ],
@@ -8498,6 +8546,11 @@
    "ts": 1796050288,
    "equity": 9352.2,
    "spy": 9639.39
+  },
+  {
+   "ts": 1796050607,
+   "equity": 9351.7,
+   "spy": 9639.98
   }
  ],
  "daily": [
@@ -8617,6 +8670,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796050607,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 21.0,
+   "errors": [],
+   "run_id": "46444544942",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796050288,
    "phase": "open",
@@ -9006,25 +9069,15 @@
    "errors": [],
    "run_id": "46034188937",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1795796724,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 13.4,
-   "errors": [],
-   "run_id": "46033453689",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796050288,
+  "tick_at": 1796050607,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796050304,
-  "candidates": 66,
-  "charts_fetched": 67,
+  "yahoo_time": 1796050626,
+  "candidates": 70,
+  "charts_fetched": 72,
   "ok": true,
   "errors": [],
   "stale_data": false,
