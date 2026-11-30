@@ -1,100 +1,42 @@
 {
- "updated": 1796054078,
- "updated_et": "2026-11-30 10:54 ET",
+ "updated": 1796054392,
+ "updated_et": "2026-11-30 10:59 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9374.4,
-  "equity": 9374.4,
-  "return": -0.06256000000000006,
+  "cash": 2661.06,
+  "equity": 9394.11,
+  "return": -0.06058899999999989,
   "started": 1793559735
  },
  "spy": {
-  "value": 9632.48,
-  "return": -0.03675200000000001,
+  "value": 9634.71,
+  "return": -0.036529000000000034,
   "start_price": 759.47998046875,
-  "last": 731.8599853515625
+  "last": 732.030029296875
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "AMAT",
   "qty": 20,
-  "plan": {
-   "symbol": "AMAT",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-11-30",
-   "entry_time": "10:50 AM",
-   "entry": 335.64,
-   "stop": 331.5,
-   "target": 339.78,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 335.6671,
+  "entry_et": "10:50",
+  "stop": 331.5,
+  "target": 339.78,
+  "last": null,
   "why": {
    "scanner": "AMAT: the 10:45 bar closed at $335.64, above the 15-min opening range high $335.50 (range 327.50-335.50)",
    "exit": "plan: entry $335.64, stop $331.50 (opening-range midpoint), target $339.78 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on AMAT: 20 shares, bound by your position cap (20 x 4.14 = $82.80 at the stop) (limits: max loss 24; position cap 20; max order 23; cash 25)",
    "risk": "trader-risk PASS: entry 335.64 (the latest price), stop 331.50, target 339.78: risk 4.14 a share; max loss $82.80 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $156.50 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1796053800,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
-   {
-    "symbol": "BB",
-    "at": "09:50",
-    "price": 9.22,
-    "or_high": 9.2,
-    "or_low": 9.01,
-    "pct_over": 0.16
-   },
-   {
-    "symbol": "CAT",
-    "at": "09:50",
-    "price": 580.07,
-    "or_high": 580.0,
-    "or_low": 569.5,
-    "pct_over": 0.01
-   },
-   {
-    "symbol": "DELL",
-    "at": "09:50",
-    "price": 336.45,
-    "or_high": 335.1,
-    "or_low": 325.0,
-    "pct_over": 0.4
-   },
-   {
-    "symbol": "LMT",
-    "at": "09:50",
-    "price": 609.41,
-    "or_high": 608.89,
-    "or_low": 604.09,
-    "pct_over": 0.09
-   },
-   {
-    "symbol": "LRCX",
-    "at": "09:50",
-    "price": 198.5,
-    "or_high": 198.15,
-    "or_low": 195.36,
-    "pct_over": 0.18
-   },
-   {
-    "symbol": "NOC",
-    "at": "09:50",
-    "price": 560.14,
-    "or_high": 559.89,
-    "or_low": 556.9,
-    "pct_over": 0.04
-   },
    {
     "symbol": "ON",
     "at": "09:50",
@@ -526,13 +468,61 @@
     "or_high": 88.07,
     "or_low": 86.39,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "BA",
+    "at": "10:55",
+    "price": 168.9,
+    "or_high": 168.51,
+    "or_low": 166.43,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "DDOG",
+    "at": "10:55",
+    "price": 169.2,
+    "or_high": 168.94,
+    "or_low": 165.27,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "QBTS",
+    "at": "10:55",
+    "price": 8.06,
+    "or_high": 7.95,
+    "or_low": 7.58,
+    "pct_over": 1.45
+   },
+   {
+    "symbol": "RGTI",
+    "at": "10:55",
+    "price": 8.86,
+    "or_high": 8.82,
+    "or_low": 8.48,
+    "pct_over": 0.5
+   },
+   {
+    "symbol": "SPOT",
+    "at": "10:55",
+    "price": 620.16,
+    "or_high": 619.99,
+    "or_low": 606.71,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "TWLO",
+    "at": "10:55",
+    "price": 189.1,
+    "or_high": 188.52,
+    "or_low": 183.0,
+    "pct_over": 0.31
    }
   ],
-  "n_hits": 61,
+  "n_hits": 67,
   "entries": 3,
   "max_trades": 3
  },
- "next_move": "Buying 20 AMAT at the next bar's open (signal at 10:50 ET). Then: stop $331.50, target $339.78.",
+ "next_move": "Holding 20 AMAT bought at $335.67. It sells at the stop $331.50, the target $339.78, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 40,
   "wins": 18,
@@ -1530,6 +1520,27 @@
  ],
  "decisions": [
   {
+   "ts": 1796054100,
+   "et": "2026-11-30 10:55",
+   "kind": "busy",
+   "text": "6 more breakouts (BA, DDOG, QBTS, RGTI, SPOT, TWLO) not taken: already in AMAT (one trade at a time)",
+   "symbols": [
+    "BA",
+    "DDOG",
+    "QBTS",
+    "RGTI",
+    "SPOT",
+    "TWLO"
+   ]
+  },
+  {
+   "ts": 1796053800,
+   "et": "2026-11-30 10:50",
+   "kind": "fill",
+   "text": "BUY 20 AMAT filled at $335.67 (next bar's open $335.60 + slippage). Stop $331.50, target $339.78",
+   "symbol": "AMAT"
+  },
+  {
    "ts": 1796053800,
    "et": "2026-11-30 10:50",
    "kind": "order",
@@ -2469,41 +2480,6 @@
     "APP",
     "CHWY",
     "T"
-   ]
-  },
-  {
-   "ts": 1795619400,
-   "et": "2026-11-25 10:10",
-   "kind": "busy",
-   "text": "4 more breakouts (CVS, PEP, SO, ZTS) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "CVS",
-    "PEP",
-    "SO",
-    "ZTS"
-   ]
-  },
-  {
-   "ts": 1795619100,
-   "et": "2026-11-25 10:05",
-   "kind": "busy",
-   "text": "15 more breakouts (ADBE, AVGO, BB, DASH, ELV, HOOD, HUM, NET ...) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "ADBE",
-    "AVGO",
-    "BB",
-    "DASH",
-    "ELV",
-    "HOOD",
-    "HUM",
-    "NET",
-    "NU",
-    "RTX",
-    "SOFI",
-    "TWLO",
-    "U",
-    "UNH",
-    "ZM"
    ]
   }
  ],
@@ -8922,6 +8898,11 @@
    "ts": 1796054078,
    "equity": 9374.4,
    "spy": 9632.48
+  },
+  {
+   "ts": 1796054392,
+   "equity": 9394.11,
+   "spy": 9634.71
   }
  ],
  "daily": [
@@ -9041,6 +9022,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796054392,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 17.6,
+   "errors": [],
+   "run_id": "46456671900",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796054078,
    "phase": "open",
@@ -9430,25 +9421,15 @@
    "errors": [],
    "run_id": "46042756545",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1795800501,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 14.2,
-   "errors": [],
-   "run_id": "46042059079",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796054078,
+  "tick_at": 1796054392,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796054091,
-  "candidates": 43,
-  "charts_fetched": 45,
+  "yahoo_time": 1796054407,
+  "candidates": 38,
+  "charts_fetched": 40,
   "ok": true,
   "errors": [],
   "stale_data": false,
