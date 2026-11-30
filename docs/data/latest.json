@@ -1,6 +1,6 @@
 {
- "updated": 1796058183,
- "updated_et": "2026-11-30 12:03 ET",
+ "updated": 1796058492,
+ "updated_et": "2026-11-30 12:08 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9632.86,
-  "return": -0.03671399999999991,
+  "value": 9632.21,
+  "return": -0.03677900000000012,
   "start_price": 759.47998046875,
-  "last": 731.889404296875
+  "last": 731.8400268554688
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
-   {
-    "symbol": "CHWY",
-    "at": "09:55",
-    "price": 20.49,
-    "or_high": 20.48,
-    "or_low": 20.11,
-    "pct_over": 0.05
-   },
    {
     "symbol": "DVN",
     "at": "09:55",
@@ -501,9 +493,17 @@
     "or_high": 107.69,
     "or_low": 106.14,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "AI",
+    "at": "12:05",
+    "price": 10.43,
+    "or_high": 10.38,
+    "or_low": 10.2,
+    "pct_over": 0.43
    }
   ],
-  "n_hits": 78,
+  "n_hits": 79,
   "entries": 3,
   "max_trades": 3
  },
@@ -1529,6 +1529,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796058300,
+   "et": "2026-11-30 12:05",
+   "kind": "skip",
+   "text": "AI triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $95.20 for this one = $334.50, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "AI",
+   "why": {
+    "scanner": "AI: the 12:00 bar closed at $10.43, above the 15-min opening range high $10.38 (range 10.20-10.38)",
+    "exit": "plan: entry $10.43, stop $10.29 (opening-range midpoint), target $10.57 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AI: 680 shares, bound by your position cap (680 x 0.14 = $95.20 at the stop) (limits: max loss 714; position cap 680; max order 767; cash 816)"
+   }
+  },
+  {
    "ts": 1796058000,
    "et": "2026-11-30 12:00",
    "kind": "skip",
@@ -2474,22 +2486,6 @@
     "JD",
     "JPM",
     "RBLX"
-   ]
-  },
-  {
-   "ts": 1795626000,
-   "et": "2026-11-25 12:00",
-   "kind": "busy",
-   "text": "8 more breakouts (CHPT, EXPE, HMC, KKR, MELI, OKTA, SYK, UBER) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "CHPT",
-    "EXPE",
-    "HMC",
-    "KKR",
-    "MELI",
-    "OKTA",
-    "SYK",
-    "UBER"
    ]
   }
  ],
@@ -8973,6 +8969,11 @@
    "ts": 1796058183,
    "equity": 9456.66,
    "spy": 9632.86
+  },
+  {
+   "ts": 1796058492,
+   "equity": 9456.66,
+   "spy": 9632.21
   }
  ],
  "daily": [
@@ -9092,6 +9093,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796058492,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.6,
+   "errors": [],
+   "run_id": "46469823656",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796058183,
    "phase": "open",
@@ -9481,25 +9492,15 @@
    "errors": [],
    "run_id": "46193268343",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1795882571,
-   "phase": "closed",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "46164217183",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796058183,
+  "tick_at": 1796058492,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796058193,
-  "candidates": 38,
-  "charts_fetched": 39,
+  "yahoo_time": 1796058506,
+  "candidates": 37,
+  "charts_fetched": 38,
   "ok": true,
   "errors": [],
   "stale_data": false,

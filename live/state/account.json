@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-11-30",
-  "last_bar_end": 1796058000,
+  "last_bar_end": 1796058300,
   "position": null,
   "pending": null,
   "orders": [
@@ -1074,8 +1074,8 @@
    }
   ],
   "entries": 3,
-  "skips": 10,
-  "triggers_seen": 78,
+  "skips": 11,
+  "triggers_seen": 79,
   "missed": [
    "CCL",
    "CHWY",
@@ -1197,7 +1197,8 @@
    "NVDA",
    "SOFI",
    "APO",
-   "UAL"
+   "UAL",
+   "AI"
   ],
   "hits": [
    {
@@ -1823,6 +1824,14 @@
     "or_high": 107.69,
     "or_low": 106.14,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "AI",
+    "at": "12:05",
+    "price": 10.43,
+    "or_high": 10.38,
+    "or_low": 10.2,
+    "pct_over": 0.43
    }
   ]
  },
@@ -1830,8 +1839,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 731.889404296875,
-  "last_ts": 1796058000
+  "last": 731.8400268554688,
+  "last_ts": 1796058300
  },
  "seen_trades": 0,
  "daily": [
