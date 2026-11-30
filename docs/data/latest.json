@@ -1,6 +1,6 @@
 {
- "updated": 1796069812,
- "updated_et": "2026-11-30 15:16 ET",
+ "updated": 1796070124,
+ "updated_et": "2026-11-30 15:22 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9649.19,
-  "return": -0.03508099999999992,
+  "value": 9652.48,
+  "return": -0.034752000000000005,
   "start_price": 759.47998046875,
-  "last": 733.1300048828125
+  "last": 733.3800048828125
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
-   {
-    "symbol": "RCL",
-    "at": "10:10",
-    "price": 318.48,
-    "or_high": 318.27,
-    "or_low": 314.81,
-    "pct_over": 0.07
-   },
    {
     "symbol": "TMO",
     "at": "10:10",
@@ -501,9 +493,17 @@
     "or_high": 664.28,
     "or_low": 655.32,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "UPS",
+    "at": "15:20",
+    "price": 113.69,
+    "or_high": 113.67,
+    "or_low": 112.04,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 95,
+  "n_hits": 96,
   "entries": 3,
   "max_trades": 3
  },
@@ -1529,6 +1529,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796070000,
+   "et": "2026-11-30 15:20",
+   "kind": "skip",
+   "text": "UPS triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "UPS",
+   "why": {
+    "scanner": "UPS: the 15:15 bar closed at $113.69, above the 15-min opening range high $113.67 (range 112.04-113.67)",
+    "exit": "plan: entry $113.69, stop $112.85 (opening-range midpoint), target $114.53 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on UPS: 62 shares, bound by your position cap (62 x 0.84 = $52.08 at the stop) (limits: max loss 119; position cap 62; max order 70; cash 74)"
+   }
+  },
+  {
    "ts": 1796069100,
    "et": "2026-11-30 15:05",
    "kind": "skip",
@@ -2477,15 +2489,6 @@
    "symbols": [
     "CRWD",
     "ZS"
-   ]
-  },
-  {
-   "ts": 1795632300,
-   "et": "2026-11-25 13:45",
-   "kind": "busy",
-   "text": "1 more breakout (DXCM) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "DXCM"
    ]
   }
  ],
@@ -9154,6 +9157,11 @@
    "ts": 1796069812,
    "equity": 9456.66,
    "spy": 9649.19
+  },
+  {
+   "ts": 1796070124,
+   "equity": 9456.66,
+   "spy": 9652.48
   }
  ],
  "daily": [
@@ -9273,6 +9281,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796070124,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 17.0,
+   "errors": [],
+   "run_id": "46505294257",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796069812,
    "phase": "open",
@@ -9662,25 +9680,15 @@
    "errors": [],
    "run_id": "46467806064",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796057545,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.8,
-   "errors": [],
-   "run_id": "46466817821",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796069812,
+  "tick_at": 1796070124,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796069825,
-  "candidates": 42,
-  "charts_fetched": 43,
+  "yahoo_time": 1796070137,
+  "candidates": 43,
+  "charts_fetched": 44,
   "ok": true,
   "errors": [],
   "stale_data": false,
