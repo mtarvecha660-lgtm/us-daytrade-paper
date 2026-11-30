@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-11-30",
-  "last_bar_end": 1796055300,
+  "last_bar_end": 1796055900,
   "position": null,
   "pending": null,
   "orders": [
@@ -1074,8 +1074,8 @@
    }
   ],
   "entries": 3,
-  "skips": 2,
-  "triggers_seen": 70,
+  "skips": 5,
+  "triggers_seen": 73,
   "missed": [
    "CCL",
    "CHWY",
@@ -1189,7 +1189,10 @@
    "TWLO",
    "AAL",
    "BX",
-   "MU"
+   "MU",
+   "FSLR",
+   "INTC",
+   "RIVN"
   ],
   "hits": [
    {
@@ -1751,6 +1754,30 @@
     "or_high": 691.76,
     "or_low": 669.84,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "FSLR",
+    "at": "11:20",
+    "price": 150.11,
+    "or_high": 149.4,
+    "or_low": 146.29,
+    "pct_over": 0.48
+   },
+   {
+    "symbol": "INTC",
+    "at": "11:20",
+    "price": 59.04,
+    "or_high": 58.94,
+    "or_low": 57.52,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "RIVN",
+    "at": "11:25",
+    "price": 12.26,
+    "or_high": 12.25,
+    "or_low": 12.08,
+    "pct_over": 0.04
    }
   ]
  },
@@ -1758,8 +1785,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 732.6500244140625,
-  "last_ts": 1796055300
+  "last": 732.0599975585938,
+  "last_ts": 1796055900
  },
  "seen_trades": 0,
  "daily": [

@@ -1,6 +1,6 @@
 {
- "updated": 1796055648,
- "updated_et": "2026-11-30 11:20 ET",
+ "updated": 1796055967,
+ "updated_et": "2026-11-30 11:26 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,40 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9642.87,
-  "return": -0.035712999999999884,
+  "value": 9635.11,
+  "return": -0.036488999999999994,
   "start_price": 759.47998046875,
-  "last": 732.6500244140625
+  "last": 732.0599975585938
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
-   {
-    "symbol": "RIOT",
-    "at": "09:50",
-    "price": 18.51,
-    "or_high": 18.32,
-    "or_low": 17.58,
-    "pct_over": 1.04
-   },
-   {
-    "symbol": "SBUX",
-    "at": "09:50",
-    "price": 108.82,
-    "or_high": 108.68,
-    "or_low": 107.98,
-    "pct_over": 0.13
-   },
-   {
-    "symbol": "SNAP",
-    "at": "09:50",
-    "price": 5.28,
-    "or_high": 5.23,
-    "or_low": 5.16,
-    "pct_over": 0.86
-   },
    {
     "symbol": "SNPS",
     "at": "09:50",
@@ -501,9 +477,33 @@
     "or_high": 691.76,
     "or_low": 669.84,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "FSLR",
+    "at": "11:20",
+    "price": 150.11,
+    "or_high": 149.4,
+    "or_low": 146.29,
+    "pct_over": 0.48
+   },
+   {
+    "symbol": "INTC",
+    "at": "11:20",
+    "price": 59.04,
+    "or_high": 58.94,
+    "or_low": 57.52,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "RIVN",
+    "at": "11:25",
+    "price": 12.26,
+    "or_high": 12.25,
+    "or_low": 12.08,
+    "pct_over": 0.04
    }
   ],
-  "n_hits": 70,
+  "n_hits": 73,
   "entries": 3,
   "max_trades": 3
  },
@@ -1529,6 +1529,42 @@
  ],
  "decisions": [
   {
+   "ts": 1796055900,
+   "et": "2026-11-30 11:25",
+   "kind": "skip",
+   "text": "RIVN triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "RIVN",
+   "why": {
+    "scanner": "RIVN: the 11:20 bar closed at $12.26, above the 15-min opening range high $12.25 (range 12.08-12.25)",
+    "exit": "plan: entry $12.26, stop $12.16 (opening-range midpoint), target $12.36 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on RIVN: 578 shares, bound by your position cap (578 x 0.10 = $57.80 at the stop) (limits: max loss 1000; position cap 578; max order 652; cash 694)"
+   }
+  },
+  {
+   "ts": 1796055600,
+   "et": "2026-11-30 11:20",
+   "kind": "skip",
+   "text": "FSLR triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $99.88 for this one = $339.18, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "FSLR",
+   "why": {
+    "scanner": "FSLR: the 11:15 bar closed at $150.11, above the 15-min opening range high $149.40 (range 146.29-149.40)",
+    "exit": "plan: entry $150.11, stop $147.84 (opening-range midpoint), target $152.38 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on FSLR: 44 shares, bound by your $100 max loss per trade (44 x 2.27 = $99.88 at the stop) (limits: max loss 44; position cap 47; max order 53; cash 56)"
+   }
+  },
+  {
+   "ts": 1796055600,
+   "et": "2026-11-30 11:20",
+   "kind": "skip",
+   "text": "INTC triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $97.20 for this one = $336.50, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "INTC",
+   "why": {
+    "scanner": "INTC: the 11:15 bar closed at $59.04, above the 15-min opening range high $58.94 (range 57.52-58.94)",
+    "exit": "plan: entry $59.04, stop $58.23 (opening-range midpoint), target $59.85 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on INTC: 120 shares, bound by your position cap (120 x 0.81 = $97.20 at the stop) (limits: max loss 123; position cap 120; max order 135; cash 144)"
+   }
+  },
+  {
    "ts": 1796055300,
    "et": "2026-11-30 11:15",
    "kind": "skip",
@@ -2452,37 +2488,6 @@
    "text": "1 more breakout (LYFT) not taken: already in ADI (one trade at a time)",
    "symbols": [
     "LYFT"
-   ]
-  },
-  {
-   "ts": 1795622400,
-   "et": "2026-11-25 11:00",
-   "kind": "busy",
-   "text": "1 more breakout (WFC) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "WFC"
-   ]
-  },
-  {
-   "ts": 1795622100,
-   "et": "2026-11-25 10:55",
-   "kind": "busy",
-   "text": "3 more breakouts (LOW, UPS, VZ) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "LOW",
-    "UPS",
-    "VZ"
-   ]
-  },
-  {
-   "ts": 1795621800,
-   "et": "2026-11-25 10:50",
-   "kind": "busy",
-   "text": "3 more breakouts (DPZ, MA, SE) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "DPZ",
-    "MA",
-    "SE"
    ]
   }
  ],
@@ -8926,6 +8931,11 @@
    "ts": 1796055648,
    "equity": 9456.66,
    "spy": 9642.87
+  },
+  {
+   "ts": 1796055967,
+   "equity": 9456.66,
+   "spy": 9635.11
   }
  ],
  "daily": [
@@ -9045,6 +9055,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796055967,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 19.6,
+   "errors": [],
+   "run_id": "46461783499",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796055648,
    "phase": "open",
@@ -9434,29 +9454,19 @@
    "errors": [],
    "run_id": "46046019594",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1795802061,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 13.0,
-   "errors": [],
-   "run_id": "46045396386",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796055648,
+  "tick_at": 1796055967,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796055662,
-  "candidates": 45,
-  "charts_fetched": 47,
+  "yahoo_time": 1796055983,
+  "candidates": 47,
+  "charts_fetched": 48,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
