@@ -1,21 +1,21 @@
 {
- "updated": 1796053129,
- "updated_et": "2026-11-30 10:38 ET",
+ "updated": 1796053443,
+ "updated_et": "2026-11-30 10:44 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 5332.6,
-  "equity": 9326.9,
-  "return": -0.06730999999999998,
+  "equity": 9345.69,
+  "return": -0.0654309999999999,
   "started": 1793559735
  },
  "spy": {
-  "value": 9605.43,
-  "return": -0.039456999999999964,
+  "value": 9624.32,
+  "return": -0.037568000000000046,
   "start_price": 759.47998046875,
-  "last": 729.8049926757812
+  "last": 731.239990234375
  },
  "position": {
   "symbol": "PANW",
@@ -420,9 +420,65 @@
     "or_high": 250.55,
     "or_low": 244.51,
     "pct_over": 0.44
+   },
+   {
+    "symbol": "AMZN",
+    "at": "10:40",
+    "price": 258.27,
+    "or_high": 258.03,
+    "or_low": 255.67,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "APP",
+    "at": "10:40",
+    "price": 407.93,
+    "or_high": 407.68,
+    "or_low": 396.82,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "LI",
+    "at": "10:40",
+    "price": 12.44,
+    "or_high": 12.44,
+    "or_low": 12.18,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "MDB",
+    "at": "10:40",
+    "price": 332.32,
+    "or_high": 330.95,
+    "or_low": 321.6,
+    "pct_over": 0.41
+   },
+   {
+    "symbol": "MSFT",
+    "at": "10:40",
+    "price": 495.5,
+    "or_high": 495.1,
+    "or_low": 490.35,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "NCLH",
+    "at": "10:40",
+    "price": 17.04,
+    "or_high": 17.03,
+    "or_low": 16.82,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "ZM",
+    "at": "10:40",
+    "price": 89.84,
+    "or_high": 89.72,
+    "or_low": 88.0,
+    "pct_over": 0.13
    }
   ],
-  "n_hits": 48,
+  "n_hits": 55,
   "entries": 2,
   "max_trades": 3
  },
@@ -1399,6 +1455,21 @@
   }
  ],
  "decisions": [
+  {
+   "ts": 1796053200,
+   "et": "2026-11-30 10:40",
+   "kind": "busy",
+   "text": "7 more breakouts (AMZN, APP, LI, MDB, MSFT, NCLH, ZM) not taken: already in PANW (one trade at a time)",
+   "symbols": [
+    "AMZN",
+    "APP",
+    "LI",
+    "MDB",
+    "MSFT",
+    "NCLH",
+    "ZM"
+   ]
+  },
   {
    "ts": 1796052300,
    "et": "2026-11-30 10:25",
@@ -2398,36 +2469,6 @@
    "kind": "fill",
    "text": "BUY 13 ADI filled at $313.82 (next bar's open $313.76 + slippage). Stop $306.79, target $321.25",
    "symbol": "ADI"
-  },
-  {
-   "ts": 1795618200,
-   "et": "2026-11-25 09:50",
-   "kind": "order",
-   "text": "BUY 13 ADI at market (decided on the 09:50 close). opening-range breakout on ADI: 13 shares, bound by your $100 max loss per trade (13 x 7.23 = $93.99 at the stop) (limits: max loss 13; position cap 21; max order 25; cash 26)",
-   "symbol": "ADI",
-   "why": {
-    "scanner": "ADI: the 09:45 bar closed at $314.02, above the 15-min opening range high $313.33 (range 300.25-313.33)",
-    "exit": "plan: entry $314.02, stop $306.79 (opening-range midpoint), target $321.25 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on ADI: 13 shares, bound by your $100 max loss per trade (13 x 7.23 = $93.99 at the stop) (limits: max loss 13; position cap 21; max order 25; cash 26)",
-    "risk": "trader-risk PASS: entry 314.02 (the latest price), stop 306.79, target 321.25: risk 7.23 a share; max loss $93.99 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": [
-    "XOM",
-    "CVX",
-    "ABT",
-    "VLO",
-    "OXY",
-    "COP",
-    "DVN",
-    "EOG",
-    "GD",
-    "PINS",
-    "FANG",
-    "HAL",
-    "ENPH",
-    "SEDG"
-   ]
   }
  ],
  "equity": [
@@ -8830,6 +8871,11 @@
    "ts": 1796053129,
    "equity": 9326.9,
    "spy": 9605.43
+  },
+  {
+   "ts": 1796053443,
+   "equity": 9345.69,
+   "spy": 9624.32
   }
  ],
  "daily": [
@@ -8949,6 +8995,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796053443,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.3,
+   "errors": [],
+   "run_id": "46453667704",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796053129,
    "phase": "open",
@@ -9338,29 +9394,19 @@
    "errors": [],
    "run_id": "46040656504",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1795799551,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 13.9,
-   "errors": [],
-   "run_id": "46039952796",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796053129,
+  "tick_at": 1796053443,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796053136,
-  "candidates": 21,
-  "charts_fetched": 23,
+  "yahoo_time": 1796053456,
+  "candidates": 41,
+  "charts_fetched": 43,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
