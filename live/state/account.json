@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-11-30",
-  "last_bar_end": 1796062500,
+  "last_bar_end": 1796062800,
   "position": null,
   "pending": null,
   "orders": [
@@ -1074,8 +1074,8 @@
    }
   ],
   "entries": 3,
-  "skips": 19,
-  "triggers_seen": 87,
+  "skips": 22,
+  "triggers_seen": 90,
   "missed": [
    "CCL",
    "CHWY",
@@ -1206,7 +1206,10 @@
    "HOOD",
    "WDC",
    "ADI",
-   "EXPE"
+   "EXPE",
+   "F",
+   "PYPL",
+   "TMUS"
   ],
   "hits": [
    {
@@ -1904,6 +1907,30 @@
     "or_high": 247.26,
     "or_low": 240.08,
     "pct_over": 0.4
+   },
+   {
+    "symbol": "F",
+    "at": "13:20",
+    "price": 12.33,
+    "or_high": 12.31,
+    "or_low": 12.1,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "PYPL",
+    "at": "13:20",
+    "price": 59.04,
+    "or_high": 59.0,
+    "or_low": 58.14,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "TMUS",
+    "at": "13:20",
+    "price": 170.21,
+    "or_high": 170.02,
+    "or_low": 167.07,
+    "pct_over": 0.11
    }
   ]
  },
@@ -1911,8 +1938,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 733.7700805664062,
-  "last_ts": 1796062500
+  "last": 735.0999755859375,
+  "last_ts": 1796062800
  },
  "seen_trades": 0,
  "daily": [
