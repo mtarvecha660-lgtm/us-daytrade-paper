@@ -1,49 +1,39 @@
 {
- "updated": 1796052181,
- "updated_et": "2026-11-30 10:23 ET",
+ "updated": 1796052495,
+ "updated_et": "2026-11-30 10:28 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9284.84,
-  "equity": 9284.84,
-  "return": -0.07151600000000002,
+  "cash": 5332.6,
+  "equity": 9287.41,
+  "return": -0.07125899999999996,
   "started": 1793559735
  },
  "spy": {
-  "value": 9621.95,
-  "return": -0.03780499999999998,
+  "value": 9617.73,
+  "return": -0.03822700000000001,
   "start_price": 759.47998046875,
-  "last": 731.0599975585938
+  "last": 730.739990234375
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "PANW",
   "qty": 10,
-  "plan": {
-   "symbol": "PANW",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-11-30",
-   "entry_time": "10:20 AM",
-   "entry": 394.92,
-   "stop": 385.66,
-   "target": 404.18,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 395.224,
+  "entry_et": "10:20",
+  "stop": 385.66,
+  "target": 404.18,
+  "last": null,
   "why": {
    "scanner": "PANW: the 10:15 bar closed at $394.92, above the 15-min opening range high $393.31 (range 378.01-393.31)",
    "exit": "plan: entry $394.92, stop $385.66 (opening-range midpoint), target $404.18 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on PANW: 10 shares, bound by your $100 max loss per trade (10 x 9.26 = $92.60 at the stop) (limits: max loss 10; position cap 17; max order 20; cash 21)",
    "risk": "trader-risk PASS: entry 394.92 (the plan's entry), stop 385.66, target 404.18: risk 9.26 a share; max loss $92.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $63.90 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1796052000,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
@@ -390,13 +380,53 @@
     "or_high": 14.8,
     "or_low": 14.28,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "CRWD",
+    "at": "10:25",
+    "price": 227.38,
+    "or_high": 226.68,
+    "or_low": 221.34,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "ISRG",
+    "at": "10:25",
+    "price": 430.53,
+    "or_high": 430.44,
+    "or_low": 426.82,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "NET",
+    "at": "10:25",
+    "price": 314.5,
+    "or_high": 313.53,
+    "or_low": 303.99,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "SNOW",
+    "at": "10:25",
+    "price": 287.12,
+    "or_high": 286.67,
+    "or_low": 280.82,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "ZS",
+    "at": "10:25",
+    "price": 251.65,
+    "or_high": 250.55,
+    "or_low": 244.51,
+    "pct_over": 0.44
    }
   ],
-  "n_hits": 43,
+  "n_hits": 48,
   "entries": 2,
   "max_trades": 3
  },
- "next_move": "Buying 10 PANW at the next bar's open (signal at 10:20 ET). Then: stop $385.66, target $404.18.",
+ "next_move": "Holding 10 PANW bought at $395.22. It sells at the stop $385.66, the target $404.18, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 39,
   "wins": 17,
@@ -1369,6 +1399,26 @@
   }
  ],
  "decisions": [
+  {
+   "ts": 1796052300,
+   "et": "2026-11-30 10:25",
+   "kind": "busy",
+   "text": "5 more breakouts (CRWD, ISRG, NET, SNOW, ZS) not taken: already in PANW (one trade at a time)",
+   "symbols": [
+    "CRWD",
+    "ISRG",
+    "NET",
+    "SNOW",
+    "ZS"
+   ]
+  },
+  {
+   "ts": 1796052000,
+   "et": "2026-11-30 10:20",
+   "kind": "fill",
+   "text": "BUY 10 PANW filled at $395.22 (next bar's open $395.14 + slippage). Stop $385.66, target $404.18",
+   "symbol": "PANW"
+  },
   {
    "ts": 1796052000,
    "et": "2026-11-30 10:20",
@@ -2377,22 +2427,6 @@
     "HAL",
     "ENPH",
     "SEDG"
-   ]
-  },
-  {
-   "ts": 1795553700,
-   "et": "2026-11-24 15:55",
-   "kind": "exit",
-   "text": "SELL 19 AAPL at $353.48: flat by 15:55 ET (the skill's flat-by rule). P&L $+9.95 (+0.14R)",
-   "symbol": "AAPL"
-  },
-  {
-   "ts": 1795551000,
-   "et": "2026-11-24 15:10",
-   "kind": "busy",
-   "text": "1 more breakout (MARA) not taken: already in AAPL (one trade at a time)",
-   "symbols": [
-    "MARA"
    ]
   }
  ],
@@ -8781,6 +8815,11 @@
    "ts": 1796052181,
    "equity": 9284.84,
    "spy": 9621.95
+  },
+  {
+   "ts": 1796052495,
+   "equity": 9287.41,
+   "spy": 9617.73
   }
  ],
  "daily": [
@@ -8900,6 +8939,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796052495,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 18.4,
+   "errors": [],
+   "run_id": "46450641803",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796052181,
    "phase": "open",
@@ -9289,29 +9338,19 @@
    "errors": [],
    "run_id": "46038505592",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1795798612,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 19.6,
-   "errors": [],
-   "run_id": "46037796444",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796052181,
+  "tick_at": 1796052495,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796052193,
-  "candidates": 42,
-  "charts_fetched": 44,
+  "yahoo_time": 1796052512,
+  "candidates": 38,
+  "charts_fetched": 40,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

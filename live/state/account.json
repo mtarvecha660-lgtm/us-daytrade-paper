@@ -1,5 +1,5 @@
 {
- "cash": 9284.8416,
+ "cash": 5332.6016,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -945,11 +945,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-11-30",
-  "last_bar_end": 1796052000,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1796052300,
+  "position": {
    "symbol": "PANW",
    "qty": 10,
+   "entry_fill": 395.224,
+   "entry_ts": 1796052000,
    "plan": {
     "symbol": "PANW",
     "side": "buy",
@@ -961,7 +962,8 @@
     "target": 404.18,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 395.1449890136719
    },
    "why": {
     "scanner": "PANW: the 10:15 bar closed at $394.92, above the 15-min opening range high $393.31 (range 378.01-393.31)",
@@ -970,9 +972,9 @@
     "risk": "trader-risk PASS: entry 394.92 (the plan's entry), stop 385.66, target 404.18: risk 9.26 a share; max loss $92.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $63.90 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1796052000,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1007,11 +1009,19 @@
     "kind": "entry",
     "max_loss": 92.6,
     "at": "2026-11-30T10:20:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-11-30",
+    "symbol": "PANW",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 10
    }
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 43,
+  "triggers_seen": 48,
   "missed": [
    "CCL",
    "CHWY",
@@ -1033,7 +1043,12 @@
    "MRK",
    "RCL",
    "TMO",
-   "GOOGL"
+   "GOOGL",
+   "CRWD",
+   "ISRG",
+   "NET",
+   "SNOW",
+   "ZS"
   ],
   "triggered": [
    "ASML",
@@ -1078,7 +1093,12 @@
    "BSX",
    "PANW",
    "PINS",
-   "TTD"
+   "TTD",
+   "CRWD",
+   "ISRG",
+   "NET",
+   "SNOW",
+   "ZS"
   ],
   "hits": [
    {
@@ -1424,6 +1444,46 @@
     "or_high": 14.8,
     "or_low": 14.28,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "CRWD",
+    "at": "10:25",
+    "price": 227.38,
+    "or_high": 226.68,
+    "or_low": 221.34,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "ISRG",
+    "at": "10:25",
+    "price": 430.53,
+    "or_high": 430.44,
+    "or_low": 426.82,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "NET",
+    "at": "10:25",
+    "price": 314.5,
+    "or_high": 313.53,
+    "or_low": 303.99,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "SNOW",
+    "at": "10:25",
+    "price": 287.12,
+    "or_high": 286.67,
+    "or_low": 280.82,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "ZS",
+    "at": "10:25",
+    "price": 251.65,
+    "or_high": 250.55,
+    "or_low": 244.51,
+    "pct_over": 0.44
    }
   ]
  },
@@ -1431,8 +1491,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 731.0599975585938,
-  "last_ts": 1796052000
+  "last": 730.739990234375,
+  "last_ts": 1796052300
  },
  "seen_trades": 0,
  "daily": [
