@@ -1,6 +1,6 @@
 {
- "updated": 1796058804,
- "updated_et": "2026-11-30 12:13 ET",
+ "updated": 1796059117,
+ "updated_et": "2026-11-30 12:18 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,48 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9640.9,
-  "return": -0.03591,
+  "value": 9648.4,
+  "return": -0.03516000000000008,
   "start_price": 759.47998046875,
-  "last": 732.4998779296875
+  "last": 733.0700073242188
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
-   {
-    "symbol": "DVN",
-    "at": "09:55",
-    "price": 43.53,
-    "or_high": 43.53,
-    "or_low": 43.24,
-    "pct_over": 0.01
-   },
-   {
-    "symbol": "ENPH",
-    "at": "09:55",
-    "price": 22.01,
-    "or_high": 21.9,
-    "or_low": 21.49,
-    "pct_over": 0.53
-   },
-   {
-    "symbol": "HAL",
-    "at": "09:55",
-    "price": 32.99,
-    "or_high": 32.94,
-    "or_low": 32.72,
-    "pct_over": 0.17
-   },
-   {
-    "symbol": "OKTA",
-    "at": "09:55",
-    "price": 216.05,
-    "or_high": 215.49,
-    "or_low": 210.76,
-    "pct_over": 0.26
-   },
    {
     "symbol": "OXY",
     "at": "09:55",
@@ -501,9 +469,41 @@
     "or_high": 10.38,
     "or_low": 10.2,
     "pct_over": 0.43
+   },
+   {
+    "symbol": "AVGO",
+    "at": "12:15",
+    "price": 328.14,
+    "or_high": 328.0,
+    "or_low": 318.84,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "C",
+    "at": "12:15",
+    "price": 117.21,
+    "or_high": 117.05,
+    "or_low": 115.93,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "GE",
+    "at": "12:15",
+    "price": 330.04,
+    "or_high": 329.5,
+    "or_low": 326.0,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "TXN",
+    "at": "12:15",
+    "price": 288.16,
+    "or_high": 288.0,
+    "or_low": 284.55,
+    "pct_over": 0.06
    }
   ],
-  "n_hits": 79,
+  "n_hits": 83,
   "entries": 3,
   "max_trades": 3
  },
@@ -1529,6 +1529,54 @@
  ],
  "decisions": [
   {
+   "ts": 1796058900,
+   "et": "2026-11-30 12:15",
+   "kind": "skip",
+   "text": "GE triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "GE",
+   "why": {
+    "scanner": "GE: the 12:10 bar closed at $330.04, above the 15-min opening range high $329.50 (range 326.00-329.50)",
+    "exit": "plan: entry $330.04, stop $327.75 (opening-range midpoint), target $332.33 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on GE: 21 shares, bound by your position cap (21 x 2.29 = $48.09 at the stop) (limits: max loss 43; position cap 21; max order 24; cash 25)"
+   }
+  },
+  {
+   "ts": 1796058900,
+   "et": "2026-11-30 12:15",
+   "kind": "skip",
+   "text": "TXN triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "TXN",
+   "why": {
+    "scanner": "TXN: the 12:10 bar closed at $288.16, above the 15-min opening range high $288.00 (range 284.55-288.00)",
+    "exit": "plan: entry $288.16, stop $286.27 (opening-range midpoint), target $290.05 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on TXN: 24 shares, bound by your position cap (24 x 1.89 = $45.36 at the stop) (limits: max loss 52; position cap 24; max order 27; cash 29)"
+   }
+  },
+  {
+   "ts": 1796058900,
+   "et": "2026-11-30 12:15",
+   "kind": "skip",
+   "text": "C triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "C",
+   "why": {
+    "scanner": "C: the 12:10 bar closed at $117.21, above the 15-min opening range high $117.05 (range 115.93-117.05)",
+    "exit": "plan: entry $117.21, stop $116.49 (opening-range midpoint), target $117.93 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on C: 60 shares, bound by your position cap (60 x 0.72 = $43.20 at the stop) (limits: max loss 138; position cap 60; max order 68; cash 72)"
+   }
+  },
+  {
+   "ts": 1796058900,
+   "et": "2026-11-30 12:15",
+   "kind": "skip",
+   "text": "AVGO triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $99.12 for this one = $338.42, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "AVGO",
+   "why": {
+    "scanner": "AVGO: the 12:10 bar closed at $328.14, above the 15-min opening range high $328.00 (range 318.84-328.00)",
+    "exit": "plan: entry $328.14, stop $323.42 (opening-range midpoint), target $332.86 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AVGO: 21 shares, bound by your $100 max loss per trade (21 x 4.72 = $99.12 at the stop) (limits: max loss 21; position cap 21; max order 24; cash 25)"
+   }
+  },
+  {
    "ts": 1796058300,
    "et": "2026-11-30 12:05",
    "kind": "skip",
@@ -2425,67 +2473,6 @@
     "MAR",
     "CCL",
     "RCL"
-   ]
-  },
-  {
-   "ts": 1795627200,
-   "et": "2026-11-25 12:20",
-   "kind": "exit",
-   "text": "SELL 13 ADI at $321.25: target $321.25 hit (1R). P&L $+96.55 (+1.03R)",
-   "symbol": "ADI"
-  },
-  {
-   "ts": 1795626900,
-   "et": "2026-11-25 12:15",
-   "kind": "busy",
-   "text": "2 more breakouts (DHR, YUM) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "DHR",
-    "YUM"
-   ]
-  },
-  {
-   "ts": 1795626600,
-   "et": "2026-11-25 12:10",
-   "kind": "busy",
-   "text": "21 more breakouts (AAL, ABNB, BBY, BIDU, BX, CDNS, COIN, EBAY ...) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "AAL",
-    "ABNB",
-    "BBY",
-    "BIDU",
-    "BX",
-    "CDNS",
-    "COIN",
-    "EBAY",
-    "F",
-    "HLT",
-    "LI",
-    "LULU",
-    "LUV",
-    "NCLH",
-    "NFLX",
-    "PDD",
-    "QBTS",
-    "QCOM",
-    "RDDT",
-    "SBUX",
-    "SONY"
-   ]
-  },
-  {
-   "ts": 1795626300,
-   "et": "2026-11-25 12:05",
-   "kind": "busy",
-   "text": "7 more breakouts (AXP, BKNG, BSX, COF, JD, JPM, RBLX) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "AXP",
-    "BKNG",
-    "BSX",
-    "COF",
-    "JD",
-    "JPM",
-    "RBLX"
    ]
   }
  ],
@@ -8979,6 +8966,11 @@
    "ts": 1796058804,
    "equity": 9456.66,
    "spy": 9640.9
+  },
+  {
+   "ts": 1796059117,
+   "equity": 9456.66,
+   "spy": 9648.4
   }
  ],
  "daily": [
@@ -9098,6 +9090,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796059117,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 14.3,
+   "errors": [],
+   "run_id": "46471820190",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796058804,
    "phase": "open",
@@ -9487,25 +9489,15 @@
    "errors": [],
    "run_id": "46244204136",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1795922199,
-   "phase": "closed",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "46219601307",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796058804,
+  "tick_at": 1796059117,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796058816,
-  "candidates": 37,
-  "charts_fetched": 38,
+  "yahoo_time": 1796059128,
+  "candidates": 39,
+  "charts_fetched": 40,
   "ok": true,
   "errors": [],
   "stale_data": false,

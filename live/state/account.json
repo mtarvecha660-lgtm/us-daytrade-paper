@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-11-30",
-  "last_bar_end": 1796058600,
+  "last_bar_end": 1796058900,
   "position": null,
   "pending": null,
   "orders": [
@@ -1074,8 +1074,8 @@
    }
   ],
   "entries": 3,
-  "skips": 11,
-  "triggers_seen": 79,
+  "skips": 15,
+  "triggers_seen": 83,
   "missed": [
    "CCL",
    "CHWY",
@@ -1198,7 +1198,11 @@
    "SOFI",
    "APO",
    "UAL",
-   "AI"
+   "AI",
+   "AVGO",
+   "C",
+   "GE",
+   "TXN"
   ],
   "hits": [
    {
@@ -1832,6 +1836,38 @@
     "or_high": 10.38,
     "or_low": 10.2,
     "pct_over": 0.43
+   },
+   {
+    "symbol": "AVGO",
+    "at": "12:15",
+    "price": 328.14,
+    "or_high": 328.0,
+    "or_low": 318.84,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "C",
+    "at": "12:15",
+    "price": 117.21,
+    "or_high": 117.05,
+    "or_low": 115.93,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "GE",
+    "at": "12:15",
+    "price": 330.04,
+    "or_high": 329.5,
+    "or_low": 326.0,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "TXN",
+    "at": "12:15",
+    "price": 288.16,
+    "or_high": 288.0,
+    "or_low": 284.55,
+    "pct_over": 0.06
    }
   ]
  },
@@ -1839,8 +1875,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 732.4998779296875,
-  "last_ts": 1796058600
+  "last": 733.0700073242188,
+  "last_ts": 1796058900
  },
  "seen_trades": 0,
  "daily": [
