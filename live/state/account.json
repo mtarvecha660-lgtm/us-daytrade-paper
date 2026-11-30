@@ -921,7 +921,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-11-30",
-  "last_bar_end": 1796051100,
+  "last_bar_end": 1796051400,
   "position": {
    "symbol": "TSM",
    "qty": 18,
@@ -972,7 +972,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 32,
+  "triggers_seen": 37,
   "missed": [
    "CCL",
    "CHWY",
@@ -988,7 +988,12 @@
    "T",
    "VLO",
    "NFLX",
-   "SEDG"
+   "SEDG",
+   "BMY",
+   "KKR",
+   "MRK",
+   "RCL",
+   "TMO"
   ],
   "triggered": [
    "ASML",
@@ -1022,7 +1027,12 @@
    "T",
    "VLO",
    "NFLX",
-   "SEDG"
+   "SEDG",
+   "BMY",
+   "KKR",
+   "MRK",
+   "RCL",
+   "TMO"
   ],
   "hits": [
    {
@@ -1280,6 +1290,46 @@
     "or_high": 21.31,
     "or_low": 20.58,
     "pct_over": 0.42
+   },
+   {
+    "symbol": "BMY",
+    "at": "10:10",
+    "price": 61.51,
+    "or_high": 61.45,
+    "or_low": 60.65,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "KKR",
+    "at": "10:10",
+    "price": 97.27,
+    "or_high": 97.26,
+    "or_low": 95.85,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "MRK",
+    "at": "10:10",
+    "price": 142.09,
+    "or_high": 141.81,
+    "or_low": 139.32,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "RCL",
+    "at": "10:10",
+    "price": 318.48,
+    "or_high": 318.27,
+    "or_low": 314.81,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "TMO",
+    "at": "10:10",
+    "price": 692.31,
+    "or_high": 691.65,
+    "or_low": 686.61,
+    "pct_over": 0.1
    }
   ]
  },
@@ -1287,8 +1337,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 730.6500244140625,
-  "last_ts": 1796051100
+  "last": 730.8400268554688,
+  "last_ts": 1796051400
  },
  "seen_trades": 0,
  "daily": [
