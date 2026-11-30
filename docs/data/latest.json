@@ -1,7 +1,7 @@
 {
- "updated": 1796072323,
- "updated_et": "2026-11-30 15:58 ET",
- "phase": "open",
+ "updated": 1796072637,
+ "updated_et": "2026-11-30 16:03 ET",
+ "phase": "after-close",
  "paper": true,
  "version": "orb-v1",
  "account": {
@@ -12,10 +12,10 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9673.28,
-  "return": -0.03267199999999992,
+  "value": 9635.04,
+  "return": -0.03649599999999986,
   "start_price": 759.47998046875,
-  "last": 734.9600219726562
+  "last": 732.0549926757812
  },
  "position": null,
  "pending": null,
@@ -507,7 +507,7 @@
   "entries": 3,
   "max_trades": 3
  },
- "next_move": "Done for today: 3 of 3 trades used (the skill's daily limit). Flat until tomorrow.",
+ "next_move": "Market closed. Next open: Tue Dec 1, 9:30 AM ET (8:00 PM IST). At 9:45 AM ET each of the 234 stocks has its 15-minute opening range; from 9:50 the bot buys the first one whose 5-minute bar CLOSES above its range high (most traded first), stop at the range middle, target 1R, sold by 3:55 PM ET at the latest.",
  "stats": {
   "trades": 41,
   "wins": 19,
@@ -9201,6 +9201,11 @@
    "ts": 1796072323,
    "equity": 9456.66,
    "spy": 9673.28
+  },
+  {
+   "ts": 1796072637,
+   "equity": 9456.66,
+   "spy": 9635.04
   }
  ],
  "daily": [
@@ -9320,6 +9325,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796072637,
+   "phase": "after-close",
+   "status": "ok",
+   "bars": 1,
+   "secs": 17.6,
+   "errors": [],
+   "run_id": "46512689497",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796072323,
    "phase": "open",
@@ -9709,29 +9724,19 @@
    "errors": [],
    "run_id": "46475749774",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796060072,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.8,
-   "errors": [],
-   "run_id": "46474770710",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796072323,
+  "tick_at": 1796072637,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796072322,
-  "candidates": 43,
-  "charts_fetched": 44,
+  "yahoo_time": 1796072401,
+  "candidates": 33,
+  "charts_fetched": 34,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": 0.0,
+  "yahoo_lag_min": null,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
