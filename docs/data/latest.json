@@ -1,6 +1,6 @@
 {
- "updated": 1796062897,
- "updated_et": "2026-11-30 13:21 ET",
+ "updated": 1796063212,
+ "updated_et": "2026-11-30 13:26 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9675.12,
-  "return": -0.03248799999999996,
+  "value": 9667.62,
+  "return": -0.03323799999999988,
   "start_price": 759.47998046875,
-  "last": 735.0999755859375
+  "last": 734.530029296875
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
-   {
-    "symbol": "NFLX",
-    "at": "10:05",
-    "price": 60.79,
-    "or_high": 60.63,
-    "or_low": 59.87,
-    "pct_over": 0.27
-   },
    {
     "symbol": "SEDG",
     "at": "10:05",
@@ -501,9 +493,17 @@
     "or_high": 170.02,
     "or_low": 167.07,
     "pct_over": 0.11
+   },
+   {
+    "symbol": "BKNG",
+    "at": "13:25",
+    "price": 149.69,
+    "or_high": 149.68,
+    "or_low": 147.01,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 90,
+  "n_hits": 91,
   "entries": 3,
   "max_trades": 3
  },
@@ -1529,6 +1529,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796063100,
+   "et": "2026-11-30 13:25",
+   "kind": "skip",
+   "text": "BKNG triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $63.45 for this one = $302.75, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "BKNG",
+   "why": {
+    "scanner": "BKNG: the 13:20 bar closed at $149.69, above the 15-min opening range high $149.68 (range 147.01-149.68)",
+    "exit": "plan: entry $149.69, stop $148.34 (opening-range midpoint), target $151.04 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on BKNG: 47 shares, bound by your position cap (47 x 1.35 = $63.45 at the stop) (limits: max loss 74; position cap 47; max order 53; cash 56)"
+   }
+  },
+  {
    "ts": 1796062800,
    "et": "2026-11-30 13:20",
    "kind": "skip",
@@ -2467,15 +2479,6 @@
    "text": "1 more breakout (MRNA) not taken: already in AMZN (one trade at a time)",
    "symbols": [
     "MRNA"
-   ]
-  },
-  {
-   "ts": 1795629900,
-   "et": "2026-11-25 13:05",
-   "kind": "busy",
-   "text": "1 more breakout (TOST) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "TOST"
    ]
   }
  ],
@@ -9034,6 +9037,11 @@
    "ts": 1796062897,
    "equity": 9456.66,
    "spy": 9675.12
+  },
+  {
+   "ts": 1796063212,
+   "equity": 9456.66,
+   "spy": 9667.62
   }
  ],
  "daily": [
@@ -9153,6 +9161,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796063212,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.5,
+   "errors": [],
+   "run_id": "46484345590",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796062897,
    "phase": "open",
@@ -9542,25 +9560,15 @@
    "errors": [],
    "run_id": "46445541072",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796050607,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 21.0,
-   "errors": [],
-   "run_id": "46444544942",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796062897,
+  "tick_at": 1796063212,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796062911,
-  "candidates": 50,
-  "charts_fetched": 51,
+  "yahoo_time": 1796063227,
+  "candidates": 48,
+  "charts_fetched": 49,
   "ok": true,
   "errors": [],
   "stale_data": false,
