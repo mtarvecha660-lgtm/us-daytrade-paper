@@ -1,50 +1,52 @@
 {
- "updated": 1796053764,
- "updated_et": "2026-11-30 10:49 ET",
+ "updated": 1796054078,
+ "updated_et": "2026-11-30 10:54 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 5332.6,
-  "equity": 9354.1,
-  "return": -0.06458999999999993,
+  "cash": 9374.4,
+  "equity": 9374.4,
+  "return": -0.06256000000000006,
   "started": 1793559735
  },
  "spy": {
-  "value": 9624.38,
-  "return": -0.037562000000000095,
+  "value": 9632.48,
+  "return": -0.03675200000000001,
   "start_price": 759.47998046875,
-  "last": 731.2449951171875
+  "last": 731.8599853515625
  },
- "position": {
-  "symbol": "PANW",
-  "qty": 10,
-  "entry": 395.224,
-  "entry_et": "10:20",
-  "stop": 385.66,
-  "target": 404.18,
-  "last": null,
+ "position": null,
+ "pending": {
+  "symbol": "AMAT",
+  "qty": 20,
+  "plan": {
+   "symbol": "AMAT",
+   "side": "buy",
+   "setup": "orb",
+   "date": "2026-11-30",
+   "entry_time": "10:50 AM",
+   "entry": 335.64,
+   "stop": 331.5,
+   "target": 339.78,
+   "stop_label": "opening-range midpoint",
+   "target_label": "1R (one times the risk)",
+   "flat_by": "15:55"
+  },
   "why": {
-   "scanner": "PANW: the 10:15 bar closed at $394.92, above the 15-min opening range high $393.31 (range 378.01-393.31)",
-   "exit": "plan: entry $394.92, stop $385.66 (opening-range midpoint), target $404.18 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on PANW: 10 shares, bound by your $100 max loss per trade (10 x 9.26 = $92.60 at the stop) (limits: max loss 10; position cap 17; max order 20; cash 21)",
-   "risk": "trader-risk PASS: entry 394.92 (the plan's entry), stop 385.66, target 404.18: risk 9.26 a share; max loss $92.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $63.90 of $300 daily loss",
+   "scanner": "AMAT: the 10:45 bar closed at $335.64, above the 15-min opening range high $335.50 (range 327.50-335.50)",
+   "exit": "plan: entry $335.64, stop $331.50 (opening-range midpoint), target $339.78 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on AMAT: 20 shares, bound by your position cap (20 x 4.14 = $82.80 at the stop) (limits: max loss 24; position cap 20; max order 23; cash 25)",
+   "risk": "trader-risk PASS: entry 335.64 (the latest price), stop 331.50, target 339.78: risk 4.14 a share; max loss $82.80 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $156.50 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
+  },
+  "decided_ts": 1796053800,
+  "late": false
  },
- "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
-   {
-    "symbol": "ASML",
-    "at": "09:50",
-    "price": 1340.16,
-    "or_high": 1339.21,
-    "or_low": 1330.0,
-    "pct_over": 0.07
-   },
    {
     "symbol": "BB",
     "at": "09:50",
@@ -484,28 +486,68 @@
     "or_high": 16.38,
     "or_low": 16.21,
     "pct_over": 0.12
+   },
+   {
+    "symbol": "AMAT",
+    "at": "10:50",
+    "price": 335.64,
+    "or_high": 335.5,
+    "or_low": 327.5,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "CDNS",
+    "at": "10:50",
+    "price": 308.15,
+    "or_high": 307.85,
+    "or_low": 303.91,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "CVNA",
+    "at": "10:50",
+    "price": 71.32,
+    "or_high": 71.14,
+    "or_low": 70.12,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "KLAC",
+    "at": "10:50",
+    "price": 146.66,
+    "or_high": 146.64,
+    "or_low": 143.77,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "SWKS",
+    "at": "10:50",
+    "price": 88.19,
+    "or_high": 88.07,
+    "or_low": 86.39,
+    "pct_over": 0.13
    }
   ],
-  "n_hits": 56,
-  "entries": 2,
+  "n_hits": 61,
+  "entries": 3,
   "max_trades": 3
  },
- "next_move": "Holding 10 PANW bought at $395.22. It sells at the stop $385.66, the target $404.18, or at 15:55 ET, whichever comes first.",
+ "next_move": "Buying 20 AMAT at the next bar's open (signal at 10:50 ET). Then: stop $331.50, target $339.78.",
  "stats": {
-  "trades": 39,
-  "wins": 17,
-  "win_rate": 0.4358974358974359,
-  "avg_r": -0.173948717948718,
-  "t_stat_r": -1.252014632445793,
-  "net_pnl": -715.19,
-  "profit_factor": 0.516727594618519,
-  "expectancy_usd": -18.34,
-  "avg_win": 44.98,
+  "trades": 40,
+  "wins": 18,
+  "win_rate": 0.45,
+  "avg_r": -0.14542500000000005,
+  "t_stat_r": -1.050845253493143,
+  "net_pnl": -625.63,
+  "profit_factor": 0.5772456060923448,
+  "expectancy_usd": -15.64,
+  "avg_win": 47.46,
   "avg_loss": -67.27,
-  "costs_usd": 85.24,
+  "costs_usd": 86.03,
   "exits": {
    "stop": 17,
-   "target": 10,
+   "target": 11,
    "flat-by": 12
   }
  },
@@ -525,6 +567,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-11-30",
+   "symbol": "PANW",
+   "qty": 10,
+   "entry_et": "10:20",
+   "entry_fill": 395.224,
+   "exit_et": "10:50",
+   "exit_fill": 404.18,
+   "exit_reason": "target $404.18 hit (1R)",
+   "stop": 385.66,
+   "target": 404.18,
+   "pnl": 89.56,
+   "r": 0.967,
+   "risk_usd": 92.6,
+   "cost_usd": 0.79,
+   "why": {
+    "scanner": "PANW: the 10:15 bar closed at $394.92, above the 15-min opening range high $393.31 (range 378.01-393.31)",
+    "exit": "plan: entry $394.92, stop $385.66 (opening-range midpoint), target $404.18 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on PANW: 10 shares, bound by your $100 max loss per trade (10 x 9.26 = $92.60 at the stop) (limits: max loss 10; position cap 17; max order 20; cash 21)",
+    "risk": "trader-risk PASS: entry 394.92 (the plan's entry), stop 385.66, target 404.18: risk 9.26 a share; max loss $92.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $63.90 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-11-30",
    "symbol": "TSM",
@@ -1463,6 +1529,33 @@
   }
  ],
  "decisions": [
+  {
+   "ts": 1796053800,
+   "et": "2026-11-30 10:50",
+   "kind": "order",
+   "text": "BUY 20 AMAT at market (decided on the 10:50 close). opening-range breakout on AMAT: 20 shares, bound by your position cap (20 x 4.14 = $82.80 at the stop) (limits: max loss 24; position cap 20; max order 23; cash 25)",
+   "symbol": "AMAT",
+   "why": {
+    "scanner": "AMAT: the 10:45 bar closed at $335.64, above the 15-min opening range high $335.50 (range 327.50-335.50)",
+    "exit": "plan: entry $335.64, stop $331.50 (opening-range midpoint), target $339.78 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AMAT: 20 shares, bound by your position cap (20 x 4.14 = $82.80 at the stop) (limits: max loss 24; position cap 20; max order 23; cash 25)",
+    "risk": "trader-risk PASS: entry 335.64 (the latest price), stop 331.50, target 339.78: risk 4.14 a share; max loss $82.80 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $156.50 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": [
+    "KLAC",
+    "CDNS",
+    "CVNA",
+    "SWKS"
+   ]
+  },
+  {
+   "ts": 1796053800,
+   "et": "2026-11-30 10:50",
+   "kind": "exit",
+   "text": "SELL 10 PANW at $404.18: target $404.18 hit (1R). P&L $+89.56 (+0.97R)",
+   "symbol": "PANW"
+  },
   {
    "ts": 1796053500,
    "et": "2026-11-30 10:45",
@@ -2411,73 +2504,6 @@
     "U",
     "UNH",
     "ZM"
-   ]
-  },
-  {
-   "ts": 1795618800,
-   "et": "2026-11-25 10:00",
-   "kind": "busy",
-   "text": "42 more breakouts (AMAT, AMD, ANET, ARM, BA, BAC, C, CAT ...) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "AMAT",
-    "AMD",
-    "ANET",
-    "ARM",
-    "BA",
-    "BAC",
-    "C",
-    "CAT",
-    "CLSK",
-    "CRM",
-    "DE",
-    "DELL",
-    "DUOL",
-    "FSLR",
-    "KLAC",
-    "MARA",
-    "MCHP",
-    "MDB",
-    "META",
-    "MPC",
-    "MRVL",
-    "MS",
-    "MU",
-    "NVDA",
-    "PANW",
-    "PATH",
-    "PLTR",
-    "PNC",
-    "PYPL",
-    "RIOT",
-    "SHOP",
-    "SMCI",
-    "SNPS",
-    "SPOT",
-    "STX",
-    "SWKS",
-    "TER",
-    "TMO",
-    "TSM",
-    "TTD",
-    "USB",
-    "WDC"
-   ]
-  },
-  {
-   "ts": 1795618500,
-   "et": "2026-11-25 09:55",
-   "kind": "busy",
-   "text": "9 more breakouts (CHTR, CSCO, GOOGL, GS, IBM, LMT, RUN, SLB ...) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "CHTR",
-    "CSCO",
-    "GOOGL",
-    "GS",
-    "IBM",
-    "LMT",
-    "RUN",
-    "SLB",
-    "TXN"
    ]
   }
  ],
@@ -8891,6 +8917,11 @@
    "ts": 1796053764,
    "equity": 9354.1,
    "spy": 9624.38
+  },
+  {
+   "ts": 1796054078,
+   "equity": 9374.4,
+   "spy": 9632.48
   }
  ],
  "daily": [
@@ -9010,6 +9041,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796054078,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 17.0,
+   "errors": [],
+   "run_id": "46455680981",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796053764,
    "phase": "open",
@@ -9399,29 +9440,19 @@
    "errors": [],
    "run_id": "46042059079",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1795800183,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 13.3,
-   "errors": [],
-   "run_id": "46041368875",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796053764,
+  "tick_at": 1796054078,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796053773,
-  "candidates": 32,
-  "charts_fetched": 34,
+  "yahoo_time": 1796054091,
+  "candidates": 43,
+  "charts_fetched": 45,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
