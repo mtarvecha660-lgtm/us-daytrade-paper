@@ -1,39 +1,49 @@
 {
- "updated": 1796051861,
- "updated_et": "2026-11-30 10:17 ET",
+ "updated": 1796052181,
+ "updated_et": "2026-11-30 10:23 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2702.3,
-  "equity": 9285.02,
-  "return": -0.07149799999999995,
+  "cash": 9284.84,
+  "equity": 9284.84,
+  "return": -0.07151600000000002,
   "started": 1793559735
  },
  "spy": {
-  "value": 9607.34,
-  "return": -0.03926600000000002,
+  "value": 9621.95,
+  "return": -0.03780499999999998,
   "start_price": 759.47998046875,
-  "last": 729.9500122070312
+  "last": 731.0599975585938
  },
- "position": {
-  "symbol": "TSM",
-  "qty": 18,
-  "entry": 369.4389,
-  "entry_et": "09:50",
-  "stop": 365.77,
-  "target": 372.87,
-  "last": null,
+ "position": null,
+ "pending": {
+  "symbol": "PANW",
+  "qty": 10,
+  "plan": {
+   "symbol": "PANW",
+   "side": "buy",
+   "setup": "orb",
+   "date": "2026-11-30",
+   "entry_time": "10:20 AM",
+   "entry": 394.92,
+   "stop": 385.66,
+   "target": 404.18,
+   "stop_label": "opening-range midpoint",
+   "target_label": "1R (one times the risk)",
+   "flat_by": "15:55"
+  },
   "why": {
-   "scanner": "TSM: the 09:45 bar closed at $369.32, above the 15-min opening range high $368.74 (range 362.80-368.74)",
-   "exit": "plan: entry $369.32, stop $365.77 (opening-range midpoint), target $372.87 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on TSM: 18 shares, bound by your position cap (18 x 3.55 = $63.90 at the stop) (limits: max loss 28; position cap 18; max order 21; cash 22)",
-   "risk": "trader-risk PASS: entry 369.32 (the latest price), stop 365.77, target 372.87: risk 3.55 a share; max loss $63.90 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+   "scanner": "PANW: the 10:15 bar closed at $394.92, above the 15-min opening range high $393.31 (range 378.01-393.31)",
+   "exit": "plan: entry $394.92, stop $385.66 (opening-range midpoint), target $404.18 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on PANW: 10 shares, bound by your $100 max loss per trade (10 x 9.26 = $92.60 at the stop) (limits: max loss 10; position cap 17; max order 20; cash 21)",
+   "risk": "trader-risk PASS: entry 394.92 (the plan's entry), stop 385.66, target 404.18: risk 9.26 a share; max loss $92.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $63.90 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
+  },
+  "decided_ts": 1796052000,
+  "late": false
  },
- "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
@@ -340,27 +350,67 @@
     "or_high": 283.72,
     "or_low": 278.4,
     "pct_over": 0.18
+   },
+   {
+    "symbol": "BIDU",
+    "at": "10:20",
+    "price": 64.4,
+    "or_high": 64.39,
+    "or_low": 63.64,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "BSX",
+    "at": "10:20",
+    "price": 45.33,
+    "or_high": 45.07,
+    "or_low": 44.65,
+    "pct_over": 0.59
+   },
+   {
+    "symbol": "PANW",
+    "at": "10:20",
+    "price": 394.92,
+    "or_high": 393.31,
+    "or_low": 378.01,
+    "pct_over": 0.41
+   },
+   {
+    "symbol": "PINS",
+    "at": "10:20",
+    "price": 20.26,
+    "or_high": 20.19,
+    "or_low": 19.86,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "TTD",
+    "at": "10:20",
+    "price": 14.81,
+    "or_high": 14.8,
+    "or_low": 14.28,
+    "pct_over": 0.1
    }
   ],
-  "n_hits": 38,
-  "entries": 1,
+  "n_hits": 43,
+  "entries": 2,
   "max_trades": 3
  },
- "next_move": "Holding 18 TSM bought at $369.44. It sells at the stop $365.77, the target $372.87, or at 15:55 ET, whichever comes first.",
+ "next_move": "Buying 10 PANW at the next bar's open (signal at 10:20 ET). Then: stop $385.66, target $404.18.",
  "stats": {
-  "trades": 38,
+  "trades": 39,
   "wins": 17,
-  "win_rate": 0.4473684210526316,
-  "avg_r": -0.15078947368421056,
-  "t_stat_r": -1.0721284181921291,
-  "net_pnl": -647.83,
-  "profit_factor": 0.5413690328700984,
-  "expectancy_usd": -17.05,
+  "win_rate": 0.4358974358974359,
+  "avg_r": -0.173948717948718,
+  "t_stat_r": -1.252014632445793,
+  "net_pnl": -715.19,
+  "profit_factor": 0.516727594618519,
+  "expectancy_usd": -18.34,
   "avg_win": 44.98,
-  "avg_loss": -67.26,
-  "costs_usd": 82.59,
+  "avg_loss": -67.27,
+  "costs_usd": 85.24,
   "exits": {
-   "stop": 16,
+   "stop": 17,
    "target": 10,
    "flat-by": 12
   }
@@ -381,6 +431,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-11-30",
+   "symbol": "TSM",
+   "qty": 18,
+   "entry_et": "09:50",
+   "entry_fill": 369.4389,
+   "exit_et": "10:20",
+   "exit_fill": 365.6968,
+   "exit_reason": "stop $365.77 hit",
+   "stop": 365.77,
+   "target": 372.87,
+   "pnl": -67.36,
+   "r": -1.054,
+   "risk_usd": 63.9,
+   "cost_usd": 2.65,
+   "why": {
+    "scanner": "TSM: the 09:45 bar closed at $369.32, above the 15-min opening range high $368.74 (range 362.80-368.74)",
+    "exit": "plan: entry $369.32, stop $365.77 (opening-range midpoint), target $372.87 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on TSM: 18 shares, bound by your position cap (18 x 3.55 = $63.90 at the stop) (limits: max loss 28; position cap 18; max order 21; cash 22)",
+    "risk": "trader-risk PASS: entry 369.32 (the latest price), stop 365.77, target 372.87: risk 3.55 a share; max loss $63.90 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-11-27",
    "symbol": "COST",
@@ -1295,6 +1369,33 @@
   }
  ],
  "decisions": [
+  {
+   "ts": 1796052000,
+   "et": "2026-11-30 10:20",
+   "kind": "order",
+   "text": "BUY 10 PANW at market (decided on the 10:20 close). opening-range breakout on PANW: 10 shares, bound by your $100 max loss per trade (10 x 9.26 = $92.60 at the stop) (limits: max loss 10; position cap 17; max order 20; cash 21)",
+   "symbol": "PANW",
+   "why": {
+    "scanner": "PANW: the 10:15 bar closed at $394.92, above the 15-min opening range high $393.31 (range 378.01-393.31)",
+    "exit": "plan: entry $394.92, stop $385.66 (opening-range midpoint), target $404.18 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on PANW: 10 shares, bound by your $100 max loss per trade (10 x 9.26 = $92.60 at the stop) (limits: max loss 10; position cap 17; max order 20; cash 21)",
+    "risk": "trader-risk PASS: entry 394.92 (the plan's entry), stop 385.66, target 404.18: risk 9.26 a share; max loss $92.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $63.90 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": [
+    "BSX",
+    "TTD",
+    "BIDU",
+    "PINS"
+   ]
+  },
+  {
+   "ts": 1796052000,
+   "et": "2026-11-30 10:20",
+   "kind": "exit",
+   "text": "SELL 18 TSM at $365.70: stop $365.77 hit. P&L $-67.36 (-1.05R)",
+   "symbol": "TSM"
+  },
   {
    "ts": 1796051700,
    "et": "2026-11-30 10:15",
@@ -2292,24 +2393,6 @@
    "text": "1 more breakout (MARA) not taken: already in AAPL (one trade at a time)",
    "symbols": [
     "MARA"
-   ]
-  },
-  {
-   "ts": 1795549500,
-   "et": "2026-11-24 14:45",
-   "kind": "busy",
-   "text": "1 more breakout (XPEV) not taken: already in AAPL (one trade at a time)",
-   "symbols": [
-    "XPEV"
-   ]
-  },
-  {
-   "ts": 1795548300,
-   "et": "2026-11-24 14:25",
-   "kind": "busy",
-   "text": "1 more breakout (AAL) not taken: already in AAPL (one trade at a time)",
-   "symbols": [
-    "AAL"
    ]
   }
  ],
@@ -8693,6 +8776,11 @@
    "ts": 1796051861,
    "equity": 9285.02,
    "spy": 9607.34
+  },
+  {
+   "ts": 1796052181,
+   "equity": 9284.84,
+   "spy": 9621.95
   }
  ],
  "daily": [
@@ -8812,6 +8900,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796052181,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 13.8,
+   "errors": [],
+   "run_id": "46449610748",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796051861,
    "phase": "open",
@@ -9201,25 +9299,15 @@
    "errors": [],
    "run_id": "46037796444",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1795798293,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 17.2,
-   "errors": [],
-   "run_id": "46037091513",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796051861,
+  "tick_at": 1796052181,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796051876,
-  "candidates": 27,
-  "charts_fetched": 29,
+  "yahoo_time": 1796052193,
+  "candidates": 42,
+  "charts_fetched": 44,
   "ok": true,
   "errors": [],
   "stale_data": false,

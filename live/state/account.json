@@ -1,5 +1,5 @@
 {
- "cash": 2702.2992,
+ "cash": 9284.8416,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -915,32 +915,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-11-30",
-  "last_bar_end": 1796051700,
-  "position": {
+  },
+  {
+   "date": "2026-11-30",
    "symbol": "TSM",
    "qty": 18,
+   "entry_et": "09:50",
    "entry_fill": 369.4389,
-   "entry_ts": 1796050200,
-   "plan": {
-    "symbol": "TSM",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-11-30",
-    "entry_time": "9:50 AM",
-    "entry": 369.32,
-    "stop": 365.77,
-    "target": 372.87,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 369.364990234375
-   },
+   "exit_et": "10:20",
+   "exit_fill": 365.6968,
+   "exit_reason": "stop $365.77 hit",
+   "stop": 365.77,
+   "target": 372.87,
+   "pnl": -67.36,
+   "r": -1.054,
+   "risk_usd": 63.9,
+   "cost_usd": 2.65,
    "why": {
     "scanner": "TSM: the 09:45 bar closed at $369.32, above the 15-min opening range high $368.74 (range 362.80-368.74)",
     "exit": "plan: entry $369.32, stop $365.77 (opening-range midpoint), target $372.87 (1R (one times the risk)), flat by 15:55 ET",
@@ -949,8 +939,40 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-11-30",
+  "last_bar_end": 1796052000,
+  "position": null,
+  "pending": {
+   "symbol": "PANW",
+   "qty": 10,
+   "plan": {
+    "symbol": "PANW",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-11-30",
+    "entry_time": "10:20 AM",
+    "entry": 394.92,
+    "stop": 385.66,
+    "target": 404.18,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "PANW: the 10:15 bar closed at $394.92, above the 15-min opening range high $393.31 (range 378.01-393.31)",
+    "exit": "plan: entry $394.92, stop $385.66 (opening-range midpoint), target $404.18 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on PANW: 10 shares, bound by your $100 max loss per trade (10 x 9.26 = $92.60 at the stop) (limits: max loss 10; position cap 17; max order 20; cash 21)",
+    "risk": "trader-risk PASS: entry 394.92 (the plan's entry), stop 385.66, target 404.18: risk 9.26 a share; max loss $92.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $63.90 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1796052000,
+   "late": false
   },
-  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -968,11 +990,28 @@
     "side": "buy",
     "kind": "entry",
     "qty": 18
+   },
+   {
+    "status": "filled",
+    "date": "2026-11-30",
+    "symbol": "TSM",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 18
+   },
+   {
+    "status": "placed",
+    "date": "2026-11-30",
+    "symbol": "PANW",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 92.6,
+    "at": "2026-11-30T10:20:00"
    }
   ],
-  "entries": 1,
+  "entries": 2,
   "skips": 0,
-  "triggers_seen": 38,
+  "triggers_seen": 43,
   "missed": [
    "CCL",
    "CHWY",
@@ -1034,7 +1073,12 @@
    "MRK",
    "RCL",
    "TMO",
-   "GOOGL"
+   "GOOGL",
+   "BIDU",
+   "BSX",
+   "PANW",
+   "PINS",
+   "TTD"
   ],
   "hits": [
    {
@@ -1340,6 +1384,46 @@
     "or_high": 283.72,
     "or_low": 278.4,
     "pct_over": 0.18
+   },
+   {
+    "symbol": "BIDU",
+    "at": "10:20",
+    "price": 64.4,
+    "or_high": 64.39,
+    "or_low": 63.64,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "BSX",
+    "at": "10:20",
+    "price": 45.33,
+    "or_high": 45.07,
+    "or_low": 44.65,
+    "pct_over": 0.59
+   },
+   {
+    "symbol": "PANW",
+    "at": "10:20",
+    "price": 394.92,
+    "or_high": 393.31,
+    "or_low": 378.01,
+    "pct_over": 0.41
+   },
+   {
+    "symbol": "PINS",
+    "at": "10:20",
+    "price": 20.26,
+    "or_high": 20.19,
+    "or_low": 19.86,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "TTD",
+    "at": "10:20",
+    "price": 14.81,
+    "or_high": 14.8,
+    "or_low": 14.28,
+    "pct_over": 0.1
    }
   ]
  },
@@ -1347,8 +1431,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 729.9500122070312,
-  "last_ts": 1796051700
+  "last": 731.0599975585938,
+  "last_ts": 1796052000
  },
  "seen_trades": 0,
  "daily": [
