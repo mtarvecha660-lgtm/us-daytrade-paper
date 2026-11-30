@@ -921,7 +921,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-11-30",
-  "last_bar_end": 1796051400,
+  "last_bar_end": 1796051700,
   "position": {
    "symbol": "TSM",
    "qty": 18,
@@ -972,7 +972,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 37,
+  "triggers_seen": 38,
   "missed": [
    "CCL",
    "CHWY",
@@ -993,7 +993,8 @@
    "KKR",
    "MRK",
    "RCL",
-   "TMO"
+   "TMO",
+   "GOOGL"
   ],
   "triggered": [
    "ASML",
@@ -1032,7 +1033,8 @@
    "KKR",
    "MRK",
    "RCL",
-   "TMO"
+   "TMO",
+   "GOOGL"
   ],
   "hits": [
    {
@@ -1330,6 +1332,14 @@
     "or_high": 691.65,
     "or_low": 686.61,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "GOOGL",
+    "at": "10:15",
+    "price": 284.23,
+    "or_high": 283.72,
+    "or_low": 278.4,
+    "pct_over": 0.18
    }
   ]
  },
@@ -1337,8 +1347,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 730.8400268554688,
-  "last_ts": 1796051400
+  "last": 729.9500122070312,
+  "last_ts": 1796051700
  },
  "seen_trades": 0,
  "daily": [
