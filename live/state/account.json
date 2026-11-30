@@ -1,5 +1,5 @@
 {
- "cash": 2661.0596,
+ "cash": 9456.6596,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -963,32 +963,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-11-30",
-  "last_bar_end": 1796055000,
-  "position": {
+  },
+  {
+   "date": "2026-11-30",
    "symbol": "AMAT",
    "qty": 20,
+   "entry_et": "10:50",
    "entry_fill": 335.6671,
-   "entry_ts": 1796053800,
-   "plan": {
-    "symbol": "AMAT",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-11-30",
-    "entry_time": "10:50 AM",
-    "entry": 335.64,
-    "stop": 331.5,
-    "target": 339.78,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 335.6000061035156
-   },
+   "exit_et": "11:15",
+   "exit_fill": 339.78,
+   "exit_reason": "target $339.78 hit (1R)",
+   "stop": 331.5,
+   "target": 339.78,
+   "pnl": 82.26,
+   "r": 0.993,
+   "risk_usd": 82.8,
+   "cost_usd": 1.34,
    "why": {
     "scanner": "AMAT: the 10:45 bar closed at $335.64, above the 15-min opening range high $335.50 (range 327.50-335.50)",
     "exit": "plan: entry $335.64, stop $331.50 (opening-range midpoint), target $339.78 (1R (one times the risk)), flat by 15:55 ET",
@@ -997,7 +987,14 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  },
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-11-30",
+  "last_bar_end": 1796055300,
+  "position": null,
   "pending": null,
   "orders": [
    {
@@ -1066,11 +1063,19 @@
     "side": "buy",
     "kind": "entry",
     "qty": 20
+   },
+   {
+    "status": "filled",
+    "date": "2026-11-30",
+    "symbol": "AMAT",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 20
    }
   ],
   "entries": 3,
-  "skips": 0,
-  "triggers_seen": 68,
+  "skips": 2,
+  "triggers_seen": 70,
   "missed": [
    "CCL",
    "CHWY",
@@ -1182,7 +1187,9 @@
    "RGTI",
    "SPOT",
    "TWLO",
-   "AAL"
+   "AAL",
+   "BX",
+   "MU"
   ],
   "hits": [
    {
@@ -1728,6 +1735,22 @@
     "or_high": 12.76,
     "or_low": 12.65,
     "pct_over": 0.24
+   },
+   {
+    "symbol": "BX",
+    "at": "11:15",
+    "price": 123.04,
+    "or_high": 123.02,
+    "or_low": 121.57,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "MU",
+    "at": "11:15",
+    "price": 692.1,
+    "or_high": 691.76,
+    "or_low": 669.84,
+    "pct_over": 0.05
    }
   ]
  },
@@ -1735,8 +1758,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 731.4000244140625,
-  "last_ts": 1796055000
+  "last": 732.6500244140625,
+  "last_ts": 1796055300
  },
  "seen_trades": 0,
  "daily": [

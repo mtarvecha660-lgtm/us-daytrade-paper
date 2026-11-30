@@ -1,58 +1,27 @@
 {
- "updated": 1796055336,
- "updated_et": "2026-11-30 11:15 ET",
+ "updated": 1796055648,
+ "updated_et": "2026-11-30 11:20 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2661.06,
-  "equity": 9419.12,
-  "return": -0.05808799999999992,
+  "cash": 9456.66,
+  "equity": 9456.66,
+  "return": -0.05433399999999999,
   "started": 1793559735
  },
  "spy": {
-  "value": 9626.42,
-  "return": -0.037358,
+  "value": 9642.87,
+  "return": -0.035712999999999884,
   "start_price": 759.47998046875,
-  "last": 731.4000244140625
+  "last": 732.6500244140625
  },
- "position": {
-  "symbol": "AMAT",
-  "qty": 20,
-  "entry": 335.6671,
-  "entry_et": "10:50",
-  "stop": 331.5,
-  "target": 339.78,
-  "last": null,
-  "why": {
-   "scanner": "AMAT: the 10:45 bar closed at $335.64, above the 15-min opening range high $335.50 (range 327.50-335.50)",
-   "exit": "plan: entry $335.64, stop $331.50 (opening-range midpoint), target $339.78 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on AMAT: 20 shares, bound by your position cap (20 x 4.14 = $82.80 at the stop) (limits: max loss 24; position cap 20; max order 23; cash 25)",
-   "risk": "trader-risk PASS: entry 335.64 (the latest price), stop 331.50, target 339.78: risk 4.14 a share; max loss $82.80 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $156.50 of $300 daily loss",
-   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
- },
+ "position": null,
  "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
-   {
-    "symbol": "ORCL",
-    "at": "09:50",
-    "price": 111.04,
-    "or_high": 110.9,
-    "or_low": 108.12,
-    "pct_over": 0.13
-   },
-   {
-    "symbol": "RDDT",
-    "at": "09:50",
-    "price": 94.24,
-    "or_high": 94.0,
-    "or_low": 92.75,
-    "pct_over": 0.26
-   },
    {
     "symbol": "RIOT",
     "at": "09:50",
@@ -516,28 +485,44 @@
     "or_high": 12.76,
     "or_low": 12.65,
     "pct_over": 0.24
+   },
+   {
+    "symbol": "BX",
+    "at": "11:15",
+    "price": 123.04,
+    "or_high": 123.02,
+    "or_low": 121.57,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "MU",
+    "at": "11:15",
+    "price": 692.1,
+    "or_high": 691.76,
+    "or_low": 669.84,
+    "pct_over": 0.05
    }
   ],
-  "n_hits": 68,
+  "n_hits": 70,
   "entries": 3,
   "max_trades": 3
  },
- "next_move": "Holding 20 AMAT bought at $335.67. It sells at the stop $331.50, the target $339.78, or at 15:55 ET, whichever comes first.",
+ "next_move": "Done for today: 3 of 3 trades used (the skill's daily limit). Flat until tomorrow.",
  "stats": {
-  "trades": 40,
-  "wins": 18,
-  "win_rate": 0.45,
-  "avg_r": -0.14542500000000005,
-  "t_stat_r": -1.050845253493143,
-  "net_pnl": -625.63,
-  "profit_factor": 0.5772456060923448,
-  "expectancy_usd": -15.64,
-  "avg_win": 47.46,
+  "trades": 41,
+  "wins": 19,
+  "win_rate": 0.4634146341463415,
+  "avg_r": -0.11765853658536589,
+  "t_stat_r": -0.8538507016416869,
+  "net_pnl": -543.37,
+  "profit_factor": 0.6328308185067809,
+  "expectancy_usd": -13.25,
+  "avg_win": 49.29,
   "avg_loss": -67.27,
-  "costs_usd": 86.03,
+  "costs_usd": 87.37,
   "exits": {
    "stop": 17,
-   "target": 11,
+   "target": 12,
    "flat-by": 12
   }
  },
@@ -557,6 +542,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-11-30",
+   "symbol": "AMAT",
+   "qty": 20,
+   "entry_et": "10:50",
+   "entry_fill": 335.6671,
+   "exit_et": "11:15",
+   "exit_fill": 339.78,
+   "exit_reason": "target $339.78 hit (1R)",
+   "stop": 331.5,
+   "target": 339.78,
+   "pnl": 82.26,
+   "r": 0.993,
+   "risk_usd": 82.8,
+   "cost_usd": 1.34,
+   "why": {
+    "scanner": "AMAT: the 10:45 bar closed at $335.64, above the 15-min opening range high $335.50 (range 327.50-335.50)",
+    "exit": "plan: entry $335.64, stop $331.50 (opening-range midpoint), target $339.78 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AMAT: 20 shares, bound by your position cap (20 x 4.14 = $82.80 at the stop) (limits: max loss 24; position cap 20; max order 23; cash 25)",
+    "risk": "trader-risk PASS: entry 335.64 (the latest price), stop 331.50, target 339.78: risk 4.14 a share; max loss $82.80 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $156.50 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-11-30",
    "symbol": "PANW",
@@ -1520,6 +1529,37 @@
  ],
  "decisions": [
   {
+   "ts": 1796055300,
+   "et": "2026-11-30 11:15",
+   "kind": "skip",
+   "text": "BX triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "BX",
+   "why": {
+    "scanner": "BX: the 11:10 bar closed at $123.04, above the 15-min opening range high $123.02 (range 121.57-123.02)",
+    "exit": "plan: entry $123.04, stop $122.29 (opening-range midpoint), target $123.79 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on BX: 57 shares, bound by your position cap (57 x 0.75 = $42.75 at the stop) (limits: max loss 133; position cap 57; max order 65; cash 69)"
+   }
+  },
+  {
+   "ts": 1796055300,
+   "et": "2026-11-30 11:15",
+   "kind": "skip",
+   "text": "MU triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $90.40 for this one = $329.70, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "MU",
+   "why": {
+    "scanner": "MU: the 11:10 bar closed at $692.10, above the 15-min opening range high $691.76 (range 669.84-691.76)",
+    "exit": "plan: entry $692.10, stop $680.80 (opening-range midpoint), target $703.40 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MU: 8 shares, bound by your $100 max loss per trade (8 x 11.30 = $90.40 at the stop) (limits: max loss 8; position cap 10; max order 11; cash 12)"
+   }
+  },
+  {
+   "ts": 1796055300,
+   "et": "2026-11-30 11:15",
+   "kind": "exit",
+   "text": "SELL 20 AMAT at $339.78: target $339.78 hit (1R). P&L $+82.26 (+0.99R)",
+   "symbol": "AMAT"
+  },
+  {
    "ts": 1796055000,
    "et": "2026-11-30 11:10",
    "kind": "busy",
@@ -2443,41 +2483,6 @@
     "DPZ",
     "MA",
     "SE"
-   ]
-  },
-  {
-   "ts": 1795621500,
-   "et": "2026-11-25 10:45",
-   "kind": "busy",
-   "text": "1 more breakout (CMCSA) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "CMCSA"
-   ]
-  },
-  {
-   "ts": 1795620900,
-   "et": "2026-11-25 10:35",
-   "kind": "busy",
-   "text": "9 more breakouts (GE, HD, HON, IDXX, MCD, MMM, NEE, NOC ...) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "GE",
-    "HD",
-    "HON",
-    "IDXX",
-    "MCD",
-    "MMM",
-    "NEE",
-    "NOC",
-    "PG"
-   ]
-  },
-  {
-   "ts": 1795620600,
-   "et": "2026-11-25 10:30",
-   "kind": "busy",
-   "text": "1 more breakout (D) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "D"
    ]
   }
  ],
@@ -8916,6 +8921,11 @@
    "ts": 1796055336,
    "equity": 9419.12,
    "spy": 9626.42
+  },
+  {
+   "ts": 1796055648,
+   "equity": 9456.66,
+   "spy": 9642.87
   }
  ],
  "daily": [
@@ -9035,6 +9045,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796055648,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.0,
+   "errors": [],
+   "run_id": "46460781939",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796055336,
    "phase": "open",
@@ -9424,25 +9444,15 @@
    "errors": [],
    "run_id": "46045396386",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1795801752,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.6,
-   "errors": [],
-   "run_id": "46044750198",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796055336,
+  "tick_at": 1796055648,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796055346,
-  "candidates": 32,
-  "charts_fetched": 34,
+  "yahoo_time": 1796055662,
+  "candidates": 45,
+  "charts_fetched": 47,
   "ok": true,
   "errors": [],
   "stale_data": false,
