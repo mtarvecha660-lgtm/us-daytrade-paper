@@ -1,6 +1,6 @@
 {
- "updated": 1796059117,
- "updated_et": "2026-11-30 12:18 ET",
+ "updated": 1796059430,
+ "updated_et": "2026-11-30 12:23 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,32 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9648.4,
-  "return": -0.03516000000000008,
+  "value": 9645.11,
+  "return": -0.03548899999999999,
   "start_price": 759.47998046875,
-  "last": 733.0700073242188
+  "last": 732.8200073242188
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
-   {
-    "symbol": "OXY",
-    "at": "09:55",
-    "price": 55.18,
-    "or_high": 55.05,
-    "or_low": 54.67,
-    "pct_over": 0.24
-   },
-   {
-    "symbol": "COP",
-    "at": "10:00",
-    "price": 139.79,
-    "or_high": 139.77,
-    "or_low": 138.22,
-    "pct_over": 0.01
-   },
    {
     "symbol": "EOG",
     "at": "10:00",
@@ -501,9 +485,25 @@
     "or_high": 288.0,
     "or_low": 284.55,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "HOOD",
+    "at": "12:20",
+    "price": 68.96,
+    "or_high": 68.94,
+    "or_low": 67.54,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "WDC",
+    "at": "12:20",
+    "price": 322.07,
+    "or_high": 321.83,
+    "or_low": 308.0,
+    "pct_over": 0.07
    }
   ],
-  "n_hits": 83,
+  "n_hits": 85,
   "entries": 3,
   "max_trades": 3
  },
@@ -1529,6 +1529,30 @@
  ],
  "decisions": [
   {
+   "ts": 1796059200,
+   "et": "2026-11-30 12:20",
+   "kind": "skip",
+   "text": "HOOD triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $73.44 for this one = $312.74, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "HOOD",
+   "why": {
+    "scanner": "HOOD: the 12:15 bar closed at $68.96, above the 15-min opening range high $68.94 (range 67.54-68.94)",
+    "exit": "plan: entry $68.96, stop $68.24 (opening-range midpoint), target $69.68 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on HOOD: 102 shares, bound by your position cap (102 x 0.72 = $73.44 at the stop) (limits: max loss 138; position cap 102; max order 116; cash 123)"
+   }
+  },
+  {
+   "ts": 1796059200,
+   "et": "2026-11-30 12:20",
+   "kind": "skip",
+   "text": "WDC triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $93.08 for this one = $332.38, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "WDC",
+   "why": {
+    "scanner": "WDC: the 12:15 bar closed at $322.07, above the 15-min opening range high $321.83 (range 308.00-321.83)",
+    "exit": "plan: entry $322.07, stop $314.91 (opening-range midpoint), target $329.23 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on WDC: 13 shares, bound by your $100 max loss per trade (13 x 7.16 = $93.08 at the stop) (limits: max loss 13; position cap 22; max order 24; cash 26)"
+   }
+  },
+  {
    "ts": 1796058900,
    "et": "2026-11-30 12:15",
    "kind": "skip",
@@ -2445,34 +2469,6 @@
     "DUK",
     "KO",
     "MSTR"
-   ]
-  },
-  {
-   "ts": 1795627200,
-   "et": "2026-11-25 12:20",
-   "kind": "fill",
-   "text": "BUY 28 AMZN filled at $243.68 (next bar's open $243.63 + slippage). Stop $240.42, target $247.00",
-   "symbol": "AMZN"
-  },
-  {
-   "ts": 1795627200,
-   "et": "2026-11-25 12:20",
-   "kind": "order",
-   "text": "BUY 28 AMZN at market (decided on the 12:20 close). opening-range breakout on AMZN: 28 shares, bound by your position cap (28 x 3.29 = $92.12 at the stop) (limits: max loss 30; position cap 28; max order 32; cash 34)",
-   "symbol": "AMZN",
-   "why": {
-    "scanner": "AMZN: the 12:15 bar closed at $243.71, above the 15-min opening range high $243.23 (range 237.61-243.23)",
-    "exit": "plan: entry $243.71, stop $240.42 (opening-range midpoint), target $247.00 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on AMZN: 28 shares, bound by your position cap (28 x 3.29 = $92.12 at the stop) (limits: max loss 30; position cap 28; max order 32; cash 34)",
-    "risk": "trader-risk PASS: entry 243.71 (the latest price), stop 240.42, target 247.00: risk 3.29 a share; max loss $92.12 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $93.99 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": [
-    "NXPI",
-    "BLK",
-    "MAR",
-    "CCL",
-    "RCL"
    ]
   }
  ],
@@ -8971,6 +8967,11 @@
    "ts": 1796059117,
    "equity": 9456.66,
    "spy": 9648.4
+  },
+  {
+   "ts": 1796059430,
+   "equity": 9456.66,
+   "spy": 9645.11
   }
  ],
  "daily": [
@@ -9090,6 +9091,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796059430,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.2,
+   "errors": [],
+   "run_id": "46472807308",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796059117,
    "phase": "open",
@@ -9479,25 +9490,15 @@
    "errors": [],
    "run_id": "46271957832",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1795942016,
-   "phase": "closed",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "46244204136",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796059117,
+  "tick_at": 1796059430,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796059128,
-  "candidates": 39,
-  "charts_fetched": 40,
+  "yahoo_time": 1796059443,
+  "candidates": 35,
+  "charts_fetched": 36,
   "ok": true,
   "errors": [],
   "stale_data": false,
