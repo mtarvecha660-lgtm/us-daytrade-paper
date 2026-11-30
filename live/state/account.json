@@ -921,7 +921,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-11-30",
-  "last_bar_end": 1796050500,
+  "last_bar_end": 1796050800,
   "position": {
    "symbol": "TSM",
    "qty": 18,
@@ -972,7 +972,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 24,
+  "triggers_seen": 30,
   "missed": [
    "CCL",
    "CHWY",
@@ -980,7 +980,13 @@
    "ENPH",
    "HAL",
    "OKTA",
-   "OXY"
+   "OXY",
+   "COP",
+   "EOG",
+   "NXPI",
+   "RUN",
+   "T",
+   "VLO"
   ],
   "triggered": [
    "ASML",
@@ -1006,7 +1012,13 @@
    "ENPH",
    "HAL",
    "OKTA",
-   "OXY"
+   "OXY",
+   "COP",
+   "EOG",
+   "NXPI",
+   "RUN",
+   "T",
+   "VLO"
   ],
   "hits": [
    {
@@ -1200,6 +1212,54 @@
     "or_high": 55.05,
     "or_low": 54.67,
     "pct_over": 0.24
+   },
+   {
+    "symbol": "COP",
+    "at": "10:00",
+    "price": 139.79,
+    "or_high": 139.77,
+    "or_low": 138.22,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "EOG",
+    "at": "10:00",
+    "price": 152.01,
+    "or_high": 151.8,
+    "or_low": 150.68,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "NXPI",
+    "at": "10:00",
+    "price": 256.93,
+    "or_high": 256.49,
+    "or_low": 251.38,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "RUN",
+    "at": "10:00",
+    "price": 6.95,
+    "or_high": 6.94,
+    "or_low": 6.84,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "T",
+    "at": "10:00",
+    "price": 23.03,
+    "or_high": 23.03,
+    "or_low": 22.75,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "VLO",
+    "at": "10:00",
+    "price": 337.33,
+    "or_high": 336.97,
+    "or_low": 332.0,
+    "pct_over": 0.11
    }
   ]
  },
@@ -1207,8 +1267,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 732.4299926757812,
-  "last_ts": 1796050500
+  "last": 730.7899780273438,
+  "last_ts": 1796050800
  },
  "seen_trades": 0,
  "daily": [

@@ -1,21 +1,21 @@
 {
- "updated": 1796050607,
- "updated_et": "2026-11-30 09:56 ET",
+ "updated": 1796050917,
+ "updated_et": "2026-11-30 10:01 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2702.3,
-  "equity": 9351.7,
-  "return": -0.06482999999999994,
+  "equity": 9324.43,
+  "return": -0.06755699999999998,
   "started": 1793559735
  },
  "spy": {
-  "value": 9639.98,
-  "return": -0.03600200000000009,
+  "value": 9618.39,
+  "return": -0.03816100000000011,
   "start_price": 759.47998046875,
-  "last": 732.4299926757812
+  "last": 730.7899780273438
  },
  "position": {
   "symbol": "TSM",
@@ -228,9 +228,57 @@
     "or_high": 55.05,
     "or_low": 54.67,
     "pct_over": 0.24
+   },
+   {
+    "symbol": "COP",
+    "at": "10:00",
+    "price": 139.79,
+    "or_high": 139.77,
+    "or_low": 138.22,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "EOG",
+    "at": "10:00",
+    "price": 152.01,
+    "or_high": 151.8,
+    "or_low": 150.68,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "NXPI",
+    "at": "10:00",
+    "price": 256.93,
+    "or_high": 256.49,
+    "or_low": 251.38,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "RUN",
+    "at": "10:00",
+    "price": 6.95,
+    "or_high": 6.94,
+    "or_low": 6.84,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "T",
+    "at": "10:00",
+    "price": 23.03,
+    "or_high": 23.03,
+    "or_low": 22.75,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "VLO",
+    "at": "10:00",
+    "price": 337.33,
+    "or_high": 336.97,
+    "or_low": 332.0,
+    "pct_over": 0.11
    }
   ],
-  "n_hits": 24,
+  "n_hits": 30,
   "entries": 1,
   "max_trades": 3
  },
@@ -1183,6 +1231,20 @@
   }
  ],
  "decisions": [
+  {
+   "ts": 1796050800,
+   "et": "2026-11-30 10:00",
+   "kind": "busy",
+   "text": "6 more breakouts (COP, EOG, NXPI, RUN, T, VLO) not taken: already in TSM (one trade at a time)",
+   "symbols": [
+    "COP",
+    "EOG",
+    "NXPI",
+    "RUN",
+    "T",
+    "VLO"
+   ]
+  },
   {
    "ts": 1796050500,
    "et": "2026-11-30 09:55",
@@ -2179,15 +2241,6 @@
    "text": "1 more breakout (PDD) not taken: already in AAPL (one trade at a time)",
    "symbols": [
     "PDD"
-   ]
-  },
-  {
-   "ts": 1795542600,
-   "et": "2026-11-24 12:50",
-   "kind": "busy",
-   "text": "1 more breakout (BBY) not taken: already in AAPL (one trade at a time)",
-   "symbols": [
-    "BBY"
    ]
   }
  ],
@@ -8551,6 +8604,11 @@
    "ts": 1796050607,
    "equity": 9351.7,
    "spy": 9639.98
+  },
+  {
+   "ts": 1796050917,
+   "equity": 9324.43,
+   "spy": 9618.39
   }
  ],
  "daily": [
@@ -8670,6 +8728,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796050917,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.1,
+   "errors": [],
+   "run_id": "46445541072",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796050607,
    "phase": "open",
@@ -9059,29 +9127,19 @@
    "errors": [],
    "run_id": "46034932964",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1795797040,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 14.0,
-   "errors": [],
-   "run_id": "46034188937",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796050607,
+  "tick_at": 1796050917,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796050626,
-  "candidates": 70,
-  "charts_fetched": 72,
+  "yahoo_time": 1796050930,
+  "candidates": 43,
+  "charts_fetched": 45,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.3,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
