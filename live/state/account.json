@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-11-30",
-  "last_bar_end": 1796066100,
+  "last_bar_end": 1796066400,
   "position": null,
   "pending": null,
   "orders": [
@@ -1074,8 +1074,8 @@
    }
   ],
   "entries": 3,
-  "skips": 23,
-  "triggers_seen": 91,
+  "skips": 24,
+  "triggers_seen": 92,
   "missed": [
    "CCL",
    "CHWY",
@@ -1210,7 +1210,8 @@
    "F",
    "PYPL",
    "TMUS",
-   "BKNG"
+   "BKNG",
+   "DIS"
   ],
   "hits": [
    {
@@ -1940,6 +1941,14 @@
     "or_high": 149.68,
     "or_low": 147.01,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "DIS",
+    "at": "14:20",
+    "price": 128.04,
+    "or_high": 128.02,
+    "or_low": 126.72,
+    "pct_over": 0.01
    }
   ]
  },
@@ -1947,8 +1956,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 733.5800170898438,
-  "last_ts": 1796066100
+  "last": 733.3499755859375,
+  "last_ts": 1796066400
  },
  "seen_trades": 0,
  "daily": [

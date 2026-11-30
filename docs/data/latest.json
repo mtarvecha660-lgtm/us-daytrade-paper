@@ -1,6 +1,6 @@
 {
- "updated": 1796066364,
- "updated_et": "2026-11-30 14:19 ET",
+ "updated": 1796066684,
+ "updated_et": "2026-11-30 14:24 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9655.11,
-  "return": -0.03448899999999999,
+  "value": 9652.09,
+  "return": -0.034791000000000016,
   "start_price": 759.47998046875,
-  "last": 733.5800170898438
+  "last": 733.3499755859375
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-11-30",
   "hits": [
-   {
-    "symbol": "SEDG",
-    "at": "10:05",
-    "price": 21.4,
-    "or_high": 21.31,
-    "or_low": 20.58,
-    "pct_over": 0.42
-   },
    {
     "symbol": "BMY",
     "at": "10:10",
@@ -501,9 +493,17 @@
     "or_high": 149.68,
     "or_low": 147.01,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "DIS",
+    "at": "14:20",
+    "price": 128.04,
+    "or_high": 128.02,
+    "or_low": 126.72,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 91,
+  "n_hits": 92,
   "entries": 3,
   "max_trades": 3
  },
@@ -1529,6 +1529,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796066400,
+   "et": "2026-11-30 14:20",
+   "kind": "skip",
+   "text": "DIS triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "DIS",
+   "why": {
+    "scanner": "DIS: the 14:15 bar closed at $128.04, above the 15-min opening range high $128.02 (range 126.72-128.02)",
+    "exit": "plan: entry $128.04, stop $127.37 (opening-range midpoint), target $128.71 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on DIS: 55 shares, bound by your position cap (55 x 0.67 = $36.85 at the stop) (limits: max loss 149; position cap 55; max order 62; cash 66)"
+   }
+  },
+  {
    "ts": 1796063100,
    "et": "2026-11-30 13:25",
    "kind": "skip",
@@ -2470,15 +2482,6 @@
    "text": "1 more breakout (SCHW) not taken: already in AMZN (one trade at a time)",
    "symbols": [
     "SCHW"
-   ]
-  },
-  {
-   "ts": 1795630200,
-   "et": "2026-11-25 13:10",
-   "kind": "busy",
-   "text": "1 more breakout (MRNA) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "MRNA"
    ]
   }
  ],
@@ -9092,6 +9095,11 @@
    "ts": 1796066364,
    "equity": 9456.66,
    "spy": 9655.11
+  },
+  {
+   "ts": 1796066684,
+   "equity": 9456.66,
+   "spy": 9652.09
   }
  ],
  "daily": [
@@ -9211,6 +9219,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796066684,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 14.8,
+   "errors": [],
+   "run_id": "46494859248",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796066364,
    "phase": "open",
@@ -9600,25 +9618,15 @@
    "errors": [],
    "run_id": "46456671900",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796054078,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 17.0,
-   "errors": [],
-   "run_id": "46455680981",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796066364,
+  "tick_at": 1796066684,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796066377,
-  "candidates": 42,
-  "charts_fetched": 43,
+  "yahoo_time": 1796066696,
+  "candidates": 45,
+  "charts_fetched": 46,
   "ok": true,
   "errors": [],
   "stale_data": false,
