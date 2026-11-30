@@ -1,6 +1,6 @@
 {
- "updated": 1796072957,
- "updated_et": "2026-11-30 16:09 ET",
+ "updated": 1796073272,
+ "updated_et": "2026-11-30 16:14 ET",
  "phase": "after-close",
  "paper": true,
  "version": "orb-v1",
@@ -12,10 +12,10 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9636.69,
-  "return": -0.036331,
+  "value": 9635.04,
+  "return": -0.03649599999999986,
   "start_price": 759.47998046875,
-  "last": 732.1799926757812
+  "last": 732.0549926757812
  },
  "position": null,
  "pending": null,
@@ -527,18 +527,18 @@
   }
  },
  "curve": {
-  "return": -0.06477999999999995,
+  "return": -0.05433399999999999,
   "max_drawdown": -0.08149699999999993,
-  "sharpe": -4.748364062307314,
-  "sortino": -5.373583448910165,
-  "days": 20
+  "sharpe": -3.6929877899367747,
+  "sortino": -4.34640538873744,
+  "days": 21
  },
  "spy_curve": {
-  "return": -0.04087199999999991,
+  "return": -0.03649599999999986,
   "max_drawdown": -0.09889858346834723,
-  "sharpe": -1.5605382092974511,
-  "sortino": -2.144775252762816,
-  "days": 20
+  "sharpe": -1.3364181120813152,
+  "sortino": -1.839238723770417,
+  "days": 21
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
@@ -9322,9 +9322,25 @@
    "equity": 9352.2,
    "spy": 9591.28,
    "trades": 1
+  },
+  {
+   "date": "2026-11-30",
+   "equity": 9456.66,
+   "spy": 9635.04,
+   "trades": 3
   }
  ],
  "runs": [
+  {
+   "ts": 1796073272,
+   "phase": "after-close",
+   "status": "ok",
+   "bars": 0,
+   "secs": 7.0,
+   "errors": [],
+   "run_id": "46514583195",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796072957,
    "phase": "after-close",
@@ -9714,20 +9730,10 @@
    "errors": [],
    "run_id": "46477646835",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796060692,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.8,
-   "errors": [],
-   "run_id": "46476701183",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796072957,
+  "tick_at": 1796073272,
   "data_ok": 233,
   "data_failed": 1,
   "yahoo_time": 1796072400,
