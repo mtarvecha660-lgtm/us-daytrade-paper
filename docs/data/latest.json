@@ -1,21 +1,21 @@
 {
- "updated": 1796055023,
- "updated_et": "2026-11-30 11:10 ET",
+ "updated": 1796055336,
+ "updated_et": "2026-11-30 11:15 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2661.06,
-  "equity": 9408.11,
-  "return": -0.059188999999999936,
+  "equity": 9419.12,
+  "return": -0.05808799999999992,
   "started": 1793559735
  },
  "spy": {
-  "value": 9622.21,
-  "return": -0.03777900000000012,
+  "value": 9626.42,
+  "return": -0.037358,
   "start_price": 759.47998046875,
-  "last": 731.0800170898438
+  "last": 731.4000244140625
  },
  "position": {
   "symbol": "AMAT",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-11-30",
   "hits": [
-   {
-    "symbol": "ON",
-    "at": "09:50",
-    "price": 68.29,
-    "or_high": 68.23,
-    "or_low": 67.1,
-    "pct_over": 0.09
-   },
    {
     "symbol": "ORCL",
     "at": "09:50",
@@ -516,9 +508,17 @@
     "or_high": 188.52,
     "or_low": 183.0,
     "pct_over": 0.31
+   },
+   {
+    "symbol": "AAL",
+    "at": "11:10",
+    "price": 12.79,
+    "or_high": 12.76,
+    "or_low": 12.65,
+    "pct_over": 0.24
    }
   ],
-  "n_hits": 67,
+  "n_hits": 68,
   "entries": 3,
   "max_trades": 3
  },
@@ -1520,6 +1520,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796055000,
+   "et": "2026-11-30 11:10",
+   "kind": "busy",
+   "text": "1 more breakout (AAL) not taken: already in AMAT (one trade at a time)",
+   "symbols": [
+    "AAL"
+   ]
+  },
+  {
    "ts": 1796054100,
    "et": "2026-11-30 10:55",
    "kind": "busy",
@@ -2469,17 +2478,6 @@
    "text": "1 more breakout (D) not taken: already in ADI (one trade at a time)",
    "symbols": [
     "D"
-   ]
-  },
-  {
-   "ts": 1795619700,
-   "et": "2026-11-25 10:15",
-   "kind": "busy",
-   "text": "3 more breakouts (APP, CHWY, T) not taken: already in ADI (one trade at a time)",
-   "symbols": [
-    "APP",
-    "CHWY",
-    "T"
    ]
   }
  ],
@@ -8913,6 +8911,11 @@
    "ts": 1796055023,
    "equity": 9408.11,
    "spy": 9622.21
+  },
+  {
+   "ts": 1796055336,
+   "equity": 9419.12,
+   "spy": 9626.42
   }
  ],
  "daily": [
@@ -9032,6 +9035,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796055336,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.3,
+   "errors": [],
+   "run_id": "46459757058",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796055023,
    "phase": "open",
@@ -9421,25 +9434,15 @@
    "errors": [],
    "run_id": "46044750198",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1795801437,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.7,
-   "errors": [],
-   "run_id": "46044093493",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796055023,
+  "tick_at": 1796055336,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796055033,
-  "candidates": 28,
-  "charts_fetched": 30,
+  "yahoo_time": 1796055346,
+  "candidates": 32,
+  "charts_fetched": 34,
   "ok": true,
   "errors": [],
   "stale_data": false,
