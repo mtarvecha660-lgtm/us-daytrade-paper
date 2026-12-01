@@ -1,21 +1,21 @@
 {
- "updated": 1796150989,
- "updated_et": "2026-12-01 13:49 ET",
+ "updated": 1796151299,
+ "updated_et": "2026-12-01 13:54 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 5452.21,
-  "equity": 9560.11,
-  "return": -0.043988999999999945,
+  "equity": 9555.28,
+  "return": -0.044471999999999956,
   "started": 1793559735
  },
  "spy": {
-  "value": 9722.9,
-  "return": -0.027710000000000012,
+  "value": 9725.53,
+  "return": -0.027446999999999888,
   "start_price": 759.47998046875,
-  "last": 738.72998046875
+  "last": 738.9299926757812
  },
  "position": {
   "symbol": "STX",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "UAL",
-    "at": "10:00",
-    "price": 106.82,
-    "or_high": 106.56,
-    "or_low": 104.07,
-    "pct_over": 0.24
-   },
    {
     "symbol": "MAR",
     "at": "10:05",
@@ -516,9 +508,17 @@
     "or_high": 325.88,
     "or_low": 323.95,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "CHPT",
+    "at": "13:50",
+    "price": 9.33,
+    "or_high": 9.24,
+    "or_low": 8.91,
+    "pct_over": 0.98
    }
   ],
-  "n_hits": 136,
+  "n_hits": 137,
   "entries": 2,
   "max_trades": 3
  },
@@ -1568,6 +1568,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796151000,
+   "et": "2026-12-01 13:50",
+   "kind": "busy",
+   "text": "1 more breakout (CHPT) not taken: already in STX (one trade at a time)",
+   "symbols": [
+    "CHPT"
+   ]
+  },
+  {
    "ts": 1796150700,
    "et": "2026-12-01 13:45",
    "kind": "busy",
@@ -2503,19 +2512,6 @@
    "text": "1 more breakout (GOOGL) not taken: already in TSM (one trade at a time)",
    "symbols": [
     "GOOGL"
-   ]
-  },
-  {
-   "ts": 1796051400,
-   "et": "2026-11-30 10:10",
-   "kind": "busy",
-   "text": "5 more breakouts (BMY, KKR, MRK, RCL, TMO) not taken: already in TSM (one trade at a time)",
-   "symbols": [
-    "BMY",
-    "KKR",
-    "MRK",
-    "RCL",
-    "TMO"
    ]
   }
  ],
@@ -9479,6 +9475,11 @@
    "ts": 1796150989,
    "equity": 9560.11,
    "spy": 9722.9
+  },
+  {
+   "ts": 1796151299,
+   "equity": 9555.28,
+   "spy": 9725.53
   }
  ],
  "daily": [
@@ -9604,6 +9605,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796151299,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.7,
+   "errors": [],
+   "run_id": "46720240436",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796150989,
    "phase": "open",
@@ -9993,25 +10004,15 @@
    "errors": [],
    "run_id": "46679504177",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796138612,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.8,
-   "errors": [],
-   "run_id": "46678453076",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796150989,
+  "tick_at": 1796151299,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796150997,
-  "candidates": 19,
-  "charts_fetched": 21,
+  "yahoo_time": 1796151307,
+  "candidates": 21,
+  "charts_fetched": 23,
   "ok": true,
   "errors": [],
   "stale_data": false,

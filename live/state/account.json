@@ -1017,7 +1017,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796150700,
+  "last_bar_end": 1796151000,
   "position": {
    "symbol": "STX",
    "qty": 7,
@@ -1093,7 +1093,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 136,
+  "triggers_seen": 137,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1180,7 +1180,8 @@
    "SEDG",
    "DE",
    "SBUX",
-   "JPM"
+   "JPM",
+   "CHPT"
   ],
   "triggered": [
    "AFRM",
@@ -1318,7 +1319,8 @@
    "SEDG",
    "DE",
    "SBUX",
-   "JPM"
+   "JPM",
+   "CHPT"
   ],
   "hits": [
    {
@@ -2408,6 +2410,14 @@
     "or_high": 325.88,
     "or_low": 323.95,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "CHPT",
+    "at": "13:50",
+    "price": 9.33,
+    "or_high": 9.24,
+    "or_low": 8.91,
+    "pct_over": 0.98
    }
   ]
  },
@@ -2415,8 +2425,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.72998046875,
-  "last_ts": 1796150700
+  "last": 738.9299926757812,
+  "last_ts": 1796151000
  },
  "seen_trades": 0,
  "daily": [
