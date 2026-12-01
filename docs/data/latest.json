@@ -1,21 +1,21 @@
 {
- "updated": 1796139246,
- "updated_et": "2026-12-01 10:34 ET",
+ "updated": 1796139567,
+ "updated_et": "2026-12-01 10:39 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2525.05,
-  "equity": 9424.87,
-  "return": -0.057512999999999925,
+  "equity": 9438.64,
+  "return": -0.056136000000000075,
   "started": 1793559735
  },
  "spy": {
-  "value": 9678.54,
-  "return": -0.0321459999999999,
+  "value": 9693.28,
+  "return": -0.03067199999999992,
   "start_price": 759.47998046875,
-  "last": 735.3599853515625
+  "last": 736.47998046875
  },
  "position": {
   "symbol": "AMZN",
@@ -37,62 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "ON",
-    "at": "09:50",
-    "price": 70.74,
-    "or_high": 70.42,
-    "or_low": 69.39,
-    "pct_over": 0.45
-   },
-   {
-    "symbol": "PANW",
-    "at": "09:50",
-    "price": 398.7,
-    "or_high": 397.8,
-    "or_low": 386.45,
-    "pct_over": 0.23
-   },
-   {
-    "symbol": "PINS",
-    "at": "09:50",
-    "price": 20.31,
-    "or_high": 20.15,
-    "or_low": 19.8,
-    "pct_over": 0.79
-   },
-   {
-    "symbol": "PLTR",
-    "at": "09:50",
-    "price": 176.17,
-    "or_high": 176.15,
-    "or_low": 170.76,
-    "pct_over": 0.01
-   },
-   {
-    "symbol": "QBTS",
-    "at": "09:50",
-    "price": 8.71,
-    "or_high": 8.51,
-    "or_low": 8.14,
-    "pct_over": 2.37
-   },
-   {
-    "symbol": "RDDT",
-    "at": "09:50",
-    "price": 97.12,
-    "or_high": 96.64,
-    "or_low": 94.47,
-    "pct_over": 0.51
-   },
-   {
-    "symbol": "RGTI",
-    "at": "09:50",
-    "price": 9.53,
-    "or_high": 9.35,
-    "or_low": 9.03,
-    "pct_over": 1.93
-   },
    {
     "symbol": "RIOT",
     "at": "09:50",
@@ -516,9 +460,65 @@
     "or_high": 247.32,
     "or_low": 238.56,
     "pct_over": 0.75
+   },
+   {
+    "symbol": "ADI",
+    "at": "10:35",
+    "price": 361.65,
+    "or_high": 360.25,
+    "or_low": 356.02,
+    "pct_over": 0.39
+   },
+   {
+    "symbol": "ANET",
+    "at": "10:35",
+    "price": 189.23,
+    "or_high": 188.04,
+    "or_low": 184.66,
+    "pct_over": 0.64
+   },
+   {
+    "symbol": "CMCSA",
+    "at": "10:35",
+    "price": 25.6,
+    "or_high": 25.53,
+    "or_low": 25.33,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "CSCO",
+    "at": "10:35",
+    "price": 100.19,
+    "or_high": 99.85,
+    "or_low": 98.75,
+    "pct_over": 0.34
+   },
+   {
+    "symbol": "HPQ",
+    "at": "10:35",
+    "price": 31.17,
+    "or_high": 30.94,
+    "or_low": 30.47,
+    "pct_over": 0.74
+   },
+   {
+    "symbol": "PATH",
+    "at": "10:35",
+    "price": 12.11,
+    "or_high": 12.1,
+    "or_low": 11.86,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "RTX",
+    "at": "10:35",
+    "price": 200.08,
+    "or_high": 200.04,
+    "or_low": 198.89,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 87,
+  "n_hits": 94,
   "entries": 1,
   "max_trades": 3
  },
@@ -1544,6 +1544,21 @@
  ],
  "decisions": [
   {
+   "ts": 1796139300,
+   "et": "2026-12-01 10:35",
+   "kind": "busy",
+   "text": "7 more breakouts (ADI, ANET, CMCSA, CSCO, HPQ, PATH, RTX) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "ADI",
+    "ANET",
+    "CMCSA",
+    "CSCO",
+    "HPQ",
+    "PATH",
+    "RTX"
+   ]
+  },
+  {
    "ts": 1796139000,
    "et": "2026-12-01 10:30",
    "kind": "busy",
@@ -2523,19 +2538,6 @@
     "JNJ",
     "LUV",
     "RDDT"
-   ]
-  },
-  {
-   "ts": 1795793100,
-   "et": "2026-11-27 10:25",
-   "kind": "busy",
-   "text": "5 more breakouts (ABNB, DAL, F, TSLA, UAL) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "ABNB",
-    "DAL",
-    "F",
-    "TSLA",
-    "UAL"
    ]
   }
  ],
@@ -9314,6 +9316,11 @@
    "ts": 1796139246,
    "equity": 9424.87,
    "spy": 9678.54
+  },
+  {
+   "ts": 1796139567,
+   "equity": 9438.64,
+   "spy": 9693.28
   }
  ],
  "daily": [
@@ -9439,6 +9446,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796139567,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.6,
+   "errors": [],
+   "run_id": "46681640132",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796139246,
    "phase": "open",
@@ -9828,25 +9845,15 @@
    "errors": [],
    "run_id": "46495808325",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796066684,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 14.8,
-   "errors": [],
-   "run_id": "46494859248",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796139246,
+  "tick_at": 1796139567,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796139256,
-  "candidates": 29,
-  "charts_fetched": 31,
+  "yahoo_time": 1796139578,
+  "candidates": 31,
+  "charts_fetched": 33,
   "ok": true,
   "errors": [],
   "stale_data": false,

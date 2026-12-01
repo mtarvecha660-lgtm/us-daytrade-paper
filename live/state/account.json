@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796139000,
+  "last_bar_end": 1796139300,
   "position": {
    "symbol": "AMZN",
    "qty": 27,
@@ -1044,7 +1044,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 87,
+  "triggers_seen": 94,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1083,7 +1083,14 @@
    "IBM",
    "HD",
    "LYFT",
-   "MRNA"
+   "MRNA",
+   "ADI",
+   "ANET",
+   "CMCSA",
+   "CSCO",
+   "HPQ",
+   "PATH",
+   "RTX"
   ],
   "triggered": [
    "AFRM",
@@ -1172,7 +1179,14 @@
    "IBM",
    "HD",
    "LYFT",
-   "MRNA"
+   "MRNA",
+   "ADI",
+   "ANET",
+   "CMCSA",
+   "CSCO",
+   "HPQ",
+   "PATH",
+   "RTX"
   ],
   "hits": [
    {
@@ -1870,6 +1884,62 @@
     "or_high": 247.32,
     "or_low": 238.56,
     "pct_over": 0.75
+   },
+   {
+    "symbol": "ADI",
+    "at": "10:35",
+    "price": 361.65,
+    "or_high": 360.25,
+    "or_low": 356.02,
+    "pct_over": 0.39
+   },
+   {
+    "symbol": "ANET",
+    "at": "10:35",
+    "price": 189.23,
+    "or_high": 188.04,
+    "or_low": 184.66,
+    "pct_over": 0.64
+   },
+   {
+    "symbol": "CMCSA",
+    "at": "10:35",
+    "price": 25.6,
+    "or_high": 25.53,
+    "or_low": 25.33,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "CSCO",
+    "at": "10:35",
+    "price": 100.19,
+    "or_high": 99.85,
+    "or_low": 98.75,
+    "pct_over": 0.34
+   },
+   {
+    "symbol": "HPQ",
+    "at": "10:35",
+    "price": 31.17,
+    "or_high": 30.94,
+    "or_low": 30.47,
+    "pct_over": 0.74
+   },
+   {
+    "symbol": "PATH",
+    "at": "10:35",
+    "price": 12.11,
+    "or_high": 12.1,
+    "or_low": 11.86,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "RTX",
+    "at": "10:35",
+    "price": 200.08,
+    "or_high": 200.04,
+    "or_low": 198.89,
+    "pct_over": 0.02
    }
   ]
  },
@@ -1877,8 +1947,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 735.3599853515625,
-  "last_ts": 1796139000
+  "last": 736.47998046875,
+  "last_ts": 1796139300
  },
  "seen_trades": 0,
  "daily": [
