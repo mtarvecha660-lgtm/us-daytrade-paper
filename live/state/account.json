@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796143800,
+  "last_bar_end": 1796144100,
   "position": {
    "symbol": "AMZN",
    "qty": 27,
@@ -1044,7 +1044,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 124,
+  "triggers_seen": 125,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1120,7 +1120,8 @@
    "REGN",
    "IDXX",
    "DVN",
-   "ARM"
+   "ARM",
+   "KLAC"
   ],
   "triggered": [
    "AFRM",
@@ -1246,7 +1247,8 @@
    "REGN",
    "IDXX",
    "DVN",
-   "ARM"
+   "ARM",
+   "KLAC"
   ],
   "hits": [
    {
@@ -2240,6 +2242,14 @@
     "or_high": 177.77,
     "or_low": 172.64,
     "pct_over": 0.17
+   },
+   {
+    "symbol": "KLAC",
+    "at": "11:55",
+    "price": 150.19,
+    "or_high": 150.13,
+    "or_low": 145.67,
+    "pct_over": 0.04
    }
   ]
  },
@@ -2247,8 +2257,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.8599853515625,
-  "last_ts": 1796143800
+  "last": 739.260498046875,
+  "last_ts": 1796144100
  },
  "seen_trades": 0,
  "daily": [
