@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796136900,
+  "last_bar_end": 1796137200,
   "position": {
    "symbol": "AMZN",
    "qty": 27,
@@ -1044,7 +1044,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 66,
+  "triggers_seen": 77,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1062,7 +1062,18 @@
    "TSLA",
    "W",
    "WFC",
-   "XPEV"
+   "XPEV",
+   "AMAT",
+   "CDNS",
+   "CRM",
+   "DDOG",
+   "DPZ",
+   "LRCX",
+   "MU",
+   "NVDA",
+   "SPOT",
+   "TWLO",
+   "UAL"
   ],
   "triggered": [
    "AFRM",
@@ -1130,7 +1141,18 @@
    "TSLA",
    "W",
    "WFC",
-   "XPEV"
+   "XPEV",
+   "AMAT",
+   "CDNS",
+   "CRM",
+   "DDOG",
+   "DPZ",
+   "LRCX",
+   "MU",
+   "NVDA",
+   "SPOT",
+   "TWLO",
+   "UAL"
   ],
   "hits": [
    {
@@ -1660,6 +1682,94 @@
     "or_high": 8.77,
     "or_low": 8.69,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "AMAT",
+    "at": "10:00",
+    "price": 340.7,
+    "or_high": 340.08,
+    "or_low": 332.63,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "CDNS",
+    "at": "10:00",
+    "price": 311.43,
+    "or_high": 311.32,
+    "or_low": 306.38,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "CRM",
+    "at": "10:00",
+    "price": 194.21,
+    "or_high": 193.95,
+    "or_low": 190.32,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "DDOG",
+    "at": "10:00",
+    "price": 174.05,
+    "or_high": 173.82,
+    "or_low": 170.65,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "DPZ",
+    "at": "10:00",
+    "price": 351.9,
+    "or_high": 351.62,
+    "or_low": 347.89,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "LRCX",
+    "at": "10:00",
+    "price": 203.99,
+    "or_high": 203.49,
+    "or_low": 198.85,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "MU",
+    "at": "10:00",
+    "price": 711.3,
+    "or_high": 707.92,
+    "or_low": 691.2,
+    "pct_over": 0.48
+   },
+   {
+    "symbol": "NVDA",
+    "at": "10:00",
+    "price": 159.8,
+    "or_high": 158.72,
+    "or_low": 155.83,
+    "pct_over": 0.68
+   },
+   {
+    "symbol": "SPOT",
+    "at": "10:00",
+    "price": 625.26,
+    "or_high": 624.91,
+    "or_low": 610.0,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "TWLO",
+    "at": "10:00",
+    "price": 190.36,
+    "or_high": 189.85,
+    "or_low": 186.5,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "UAL",
+    "at": "10:00",
+    "price": 106.82,
+    "or_high": 106.56,
+    "or_low": 104.07,
+    "pct_over": 0.24
    }
   ]
  },
@@ -1667,8 +1777,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 737.8300170898438,
-  "last_ts": 1796136900
+  "last": 738.1400146484375,
+  "last_ts": 1796137200
  },
  "seen_trades": 0,
  "daily": [

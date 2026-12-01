@@ -1,21 +1,21 @@
 {
- "updated": 1796137027,
- "updated_et": "2026-12-01 09:57 ET",
+ "updated": 1796137344,
+ "updated_et": "2026-12-01 10:02 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2525.05,
-  "equity": 9448.22,
-  "return": -0.05517800000000006,
+  "equity": 9473.19,
+  "return": -0.05268099999999998,
   "started": 1793559735
  },
  "spy": {
-  "value": 9711.05,
-  "return": -0.028895000000000115,
+  "value": 9715.13,
+  "return": -0.02848700000000004,
   "start_price": 759.47998046875,
-  "last": 737.8300170898438
+  "last": 738.1400146484375
  },
  "position": {
   "symbol": "AMZN",
@@ -37,94 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "BABA",
-    "at": "09:50",
-    "price": 88.78,
-    "or_high": 88.66,
-    "or_low": 88.11,
-    "pct_over": 0.14
-   },
-   {
-    "symbol": "C",
-    "at": "09:50",
-    "price": 120.01,
-    "or_high": 119.8,
-    "or_low": 118.71,
-    "pct_over": 0.18
-   },
-   {
-    "symbol": "CLSK",
-    "at": "09:50",
-    "price": 5.59,
-    "or_high": 5.49,
-    "or_low": 5.25,
-    "pct_over": 1.64
-   },
-   {
-    "symbol": "CMG",
-    "at": "09:50",
-    "price": 37.6,
-    "or_high": 37.42,
-    "or_low": 37.12,
-    "pct_over": 0.49
-   },
-   {
-    "symbol": "CPNG",
-    "at": "09:50",
-    "price": 16.3,
-    "or_high": 16.29,
-    "or_low": 16.1,
-    "pct_over": 0.03
-   },
-   {
-    "symbol": "CVNA",
-    "at": "09:50",
-    "price": 72.5,
-    "or_high": 72.34,
-    "or_low": 70.49,
-    "pct_over": 0.22
-   },
-   {
-    "symbol": "DUOL",
-    "at": "09:50",
-    "price": 152.23,
-    "or_high": 151.99,
-    "or_low": 149.13,
-    "pct_over": 0.15
-   },
-   {
-    "symbol": "GOOGL",
-    "at": "09:50",
-    "price": 298.04,
-    "or_high": 297.36,
-    "or_low": 294.55,
-    "pct_over": 0.23
-   },
-   {
-    "symbol": "HOOD",
-    "at": "09:50",
-    "price": 74.38,
-    "or_high": 74.23,
-    "or_low": 72.0,
-    "pct_over": 0.2
-   },
-   {
-    "symbol": "INTC",
-    "at": "09:50",
-    "price": 60.82,
-    "or_high": 60.57,
-    "or_low": 59.64,
-    "pct_over": 0.41
-   },
-   {
-    "symbol": "IONQ",
-    "at": "09:50",
-    "price": 27.62,
-    "or_high": 27.06,
-    "or_low": 26.26,
-    "pct_over": 2.07
-   },
    {
     "symbol": "MARA",
     "at": "09:50",
@@ -516,9 +428,97 @@
     "or_high": 8.77,
     "or_low": 8.69,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "AMAT",
+    "at": "10:00",
+    "price": 340.7,
+    "or_high": 340.08,
+    "or_low": 332.63,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "CDNS",
+    "at": "10:00",
+    "price": 311.43,
+    "or_high": 311.32,
+    "or_low": 306.38,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "CRM",
+    "at": "10:00",
+    "price": 194.21,
+    "or_high": 193.95,
+    "or_low": 190.32,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "DDOG",
+    "at": "10:00",
+    "price": 174.05,
+    "or_high": 173.82,
+    "or_low": 170.65,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "DPZ",
+    "at": "10:00",
+    "price": 351.9,
+    "or_high": 351.62,
+    "or_low": 347.89,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "LRCX",
+    "at": "10:00",
+    "price": 203.99,
+    "or_high": 203.49,
+    "or_low": 198.85,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "MU",
+    "at": "10:00",
+    "price": 711.3,
+    "or_high": 707.92,
+    "or_low": 691.2,
+    "pct_over": 0.48
+   },
+   {
+    "symbol": "NVDA",
+    "at": "10:00",
+    "price": 159.8,
+    "or_high": 158.72,
+    "or_low": 155.83,
+    "pct_over": 0.68
+   },
+   {
+    "symbol": "SPOT",
+    "at": "10:00",
+    "price": 625.26,
+    "or_high": 624.91,
+    "or_low": 610.0,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "TWLO",
+    "at": "10:00",
+    "price": 190.36,
+    "or_high": 189.85,
+    "or_low": 186.5,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "UAL",
+    "at": "10:00",
+    "price": 106.82,
+    "or_high": 106.56,
+    "or_low": 104.07,
+    "pct_over": 0.24
    }
   ],
-  "n_hits": 66,
+  "n_hits": 77,
   "entries": 1,
   "max_trades": 3
  },
@@ -1544,6 +1544,25 @@
  ],
  "decisions": [
   {
+   "ts": 1796137200,
+   "et": "2026-12-01 10:00",
+   "kind": "busy",
+   "text": "11 more breakouts (AMAT, CDNS, CRM, DDOG, DPZ, LRCX, MU, NVDA ...) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "AMAT",
+    "CDNS",
+    "CRM",
+    "DDOG",
+    "DPZ",
+    "LRCX",
+    "MU",
+    "NVDA",
+    "SPOT",
+    "TWLO",
+    "UAL"
+   ]
+  },
+  {
    "ts": 1796136900,
    "et": "2026-12-01 09:55",
    "kind": "busy",
@@ -2555,13 +2574,6 @@
     "ZM",
     "ZS"
    ]
-  },
-  {
-   "ts": 1795791000,
-   "et": "2026-11-27 09:50",
-   "kind": "fill",
-   "text": "BUY 6 COST filled at $1094.74 (next bar's open $1094.52 + slippage). Stop $1090.25, target $1099.43",
-   "symbol": "COST"
   }
  ],
  "equity": [
@@ -9304,6 +9316,11 @@
    "ts": 1796137027,
    "equity": 9448.22,
    "spy": 9711.05
+  },
+  {
+   "ts": 1796137344,
+   "equity": 9473.19,
+   "spy": 9715.13
   }
  ],
  "daily": [
@@ -9429,6 +9446,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796137344,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 17.7,
+   "errors": [],
+   "run_id": "46674283208",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796137027,
    "phase": "open",
@@ -9818,29 +9845,19 @@
    "errors": [],
    "run_id": "46489143629",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796064478,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 16.9,
-   "errors": [],
-   "run_id": "46488198139",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796137027,
+  "tick_at": 1796137344,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796137051,
-  "candidates": 80,
-  "charts_fetched": 82,
+  "yahoo_time": 1796137361,
+  "candidates": 59,
+  "charts_fetched": 61,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.4,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
