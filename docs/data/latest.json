@@ -1,21 +1,21 @@
 {
- "updated": 1796141475,
- "updated_et": "2026-12-01 11:11 ET",
+ "updated": 1796141794,
+ "updated_et": "2026-12-01 11:16 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2525.05,
-  "equity": 9472.51,
-  "return": -0.052748999999999935,
+  "equity": 9463.34,
+  "return": -0.05366599999999999,
   "started": 1793559735
  },
  "spy": {
-  "value": 9725.92,
-  "return": -0.027407999999999988,
+  "value": 9722.5,
+  "return": -0.027750000000000052,
   "start_price": 759.47998046875,
-  "last": 738.9600219726562
+  "last": 738.7000122070312
  },
  "position": {
   "symbol": "AMZN",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "LULU",
-    "at": "09:55",
-    "price": 101.6,
-    "or_high": 101.6,
-    "or_low": 100.12,
-    "pct_over": 0.0
-   },
-   {
-    "symbol": "MELI",
-    "at": "09:55",
-    "price": 1539.91,
-    "or_high": 1538.0,
-    "or_low": 1525.56,
-    "pct_over": 0.12
-   },
    {
     "symbol": "MS",
     "at": "09:55",
@@ -516,9 +500,25 @@
     "or_high": 292.97,
     "or_low": 289.6,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "CRWD",
+    "at": "11:15",
+    "price": 237.41,
+    "or_high": 237.0,
+    "or_low": 230.02,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "ZS",
+    "at": "11:15",
+    "price": 262.99,
+    "or_high": 262.58,
+    "or_low": 253.32,
+    "pct_over": 0.16
    }
   ],
-  "n_hits": 116,
+  "n_hits": 118,
   "entries": 1,
   "max_trades": 3
  },
@@ -1544,6 +1544,16 @@
  ],
  "decisions": [
   {
+   "ts": 1796141700,
+   "et": "2026-12-01 11:15",
+   "kind": "busy",
+   "text": "2 more breakouts (CRWD, ZS) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "CRWD",
+    "ZS"
+   ]
+  },
+  {
    "ts": 1796141400,
    "et": "2026-12-01 11:10",
    "kind": "busy",
@@ -2525,16 +2535,6 @@
    "text": "1 more breakout (NET) not taken: already in COST (one trade at a time)",
    "symbols": [
     "NET"
-   ]
-  },
-  {
-   "ts": 1795795500,
-   "et": "2026-11-27 11:05",
-   "kind": "busy",
-   "text": "2 more breakouts (AAL, RIOT) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "AAL",
-    "RIOT"
    ]
   }
  ],
@@ -9348,6 +9348,11 @@
    "ts": 1796141475,
    "equity": 9472.51,
    "spy": 9725.92
+  },
+  {
+   "ts": 1796141794,
+   "equity": 9463.34,
+   "spy": 9722.5
   }
  ],
  "daily": [
@@ -9473,6 +9478,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796141794,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.4,
+   "errors": [],
+   "run_id": "46689130731",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796141475,
    "phase": "open",
@@ -9862,29 +9877,19 @@
    "errors": [],
    "run_id": "46502455547",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796068873,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.6,
-   "errors": [],
-   "run_id": "46501495401",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796141475,
+  "tick_at": 1796141794,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796141489,
-  "candidates": 34,
-  "charts_fetched": 36,
+  "yahoo_time": 1796141803,
+  "candidates": 30,
+  "charts_fetched": 32,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
