@@ -1,21 +1,21 @@
 {
- "updated": 1796138612,
- "updated_et": "2026-12-01 10:23 ET",
+ "updated": 1796138927,
+ "updated_et": "2026-12-01 10:28 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2525.05,
-  "equity": 9411.1,
-  "return": -0.05889,
+  "equity": 9404.89,
+  "return": -0.05951100000000009,
   "started": 1793559735
  },
  "spy": {
-  "value": 9670.51,
-  "return": -0.032949000000000006,
+  "value": 9670.12,
+  "return": -0.032987999999999906,
   "start_price": 759.47998046875,
-  "last": 734.75
+  "last": 734.719970703125
  },
  "position": {
   "symbol": "AMZN",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "NCLH",
-    "at": "09:50",
-    "price": 18.26,
-    "or_high": 18.24,
-    "or_low": 17.58,
-    "pct_over": 0.13
-   },
    {
     "symbol": "NET",
     "at": "09:50",
@@ -516,9 +508,17 @@
     "or_high": 341.28,
     "or_low": 333.5,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "IBM",
+    "at": "10:25",
+    "price": 246.23,
+    "or_high": 246.22,
+    "or_low": 243.57,
+    "pct_over": 0.0
    }
   ],
-  "n_hits": 83,
+  "n_hits": 84,
   "entries": 1,
   "max_trades": 3
  },
@@ -1544,6 +1544,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796138700,
+   "et": "2026-12-01 10:25",
+   "kind": "busy",
+   "text": "1 more breakout (IBM) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "IBM"
+   ]
+  },
+  {
    "ts": 1796138400,
    "et": "2026-12-01 10:20",
    "kind": "busy",
@@ -2535,26 +2544,6 @@
     "SONY",
     "TXN",
     "VRTX"
-   ]
-  },
-  {
-   "ts": 1795792500,
-   "et": "2026-11-27 10:15",
-   "kind": "busy",
-   "text": "12 more breakouts (AVGO, EOG, HMC, HPQ, IBM, IONQ, NKE, NXPI ...) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "AVGO",
-    "EOG",
-    "HMC",
-    "HPQ",
-    "IBM",
-    "IONQ",
-    "NKE",
-    "NXPI",
-    "QBTS",
-    "QCOM",
-    "RGTI",
-    "XOM"
    ]
   }
  ],
@@ -9323,6 +9312,11 @@
    "ts": 1796138612,
    "equity": 9411.1,
    "spy": 9670.51
+  },
+  {
+   "ts": 1796138927,
+   "equity": 9404.89,
+   "spy": 9670.12
   }
  ],
  "daily": [
@@ -9448,6 +9442,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796138927,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.2,
+   "errors": [],
+   "run_id": "46679504177",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796138612,
    "phase": "open",
@@ -9837,29 +9841,19 @@
    "errors": [],
    "run_id": "46493903269",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796066052,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 15.9,
-   "errors": [],
-   "run_id": "46492948446",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796138612,
+  "tick_at": 1796138927,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796138621,
-  "candidates": 17,
-  "charts_fetched": 19,
+  "yahoo_time": 1796138937,
+  "candidates": 24,
+  "charts_fetched": 26,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
