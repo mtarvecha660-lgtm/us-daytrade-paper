@@ -1,38 +1,23 @@
 {
- "updated": 1796158553,
- "updated_et": "2026-12-01 15:55 ET",
- "phase": "open",
+ "updated": 1796158869,
+ "updated_et": "2026-12-01 16:01 ET",
+ "phase": "after-close",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 5452.21,
-  "equity": 9600.63,
-  "return": -0.03993700000000011,
+  "cash": 9591.11,
+  "equity": 9591.11,
+  "return": -0.04088899999999995,
   "started": 1793559735
  },
  "spy": {
-  "value": 9740.53,
-  "return": -0.025946999999999942,
+  "value": 9723.42,
+  "return": -0.02765799999999996,
   "start_price": 759.47998046875,
-  "last": 740.0700073242188
+  "last": 738.77001953125
  },
- "position": {
-  "symbol": "STX",
-  "qty": 7,
-  "entry": 583.3416,
-  "entry_et": "12:50",
-  "stop": 569.66,
-  "target": 597.26,
-  "last": null,
-  "why": {
-   "scanner": "STX: the 12:45 bar closed at $583.46, above the 15-min opening range high $582.00 (range 557.32-582.00)",
-   "exit": "plan: entry $583.46, stop $569.66 (opening-range midpoint), target $597.26 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on STX: 7 shares, bound by your $100 max loss per trade (7 x 13.80 = $96.60 at the stop) (limits: max loss 7; position cap 12; max order 13; cash 14)",
-   "risk": "trader-risk PASS: entry 583.46 (the plan's entry), stop 569.66, target 597.26: risk 13.80 a share; max loss $96.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $79.92 of $300 daily loss",
-   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
- },
+ "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-01",
@@ -522,23 +507,23 @@
   "entries": 2,
   "max_trades": 3
  },
- "next_move": "Holding 7 STX bought at $583.34. It sells at the stop $569.66, the target $597.26, or at 15:55 ET, whichever comes first.",
+ "next_move": "Market closed. Next open: Wed Dec 2, 9:30 AM ET (8:00 PM IST). At 9:45 AM ET each of the 234 stocks has its 15-minute opening range; from 9:50 the bot buys the first one whose 5-minute bar CLOSES above its range high (most traded first), stop at the range middle, target 1R, sold by 3:55 PM ET at the latest.",
  "stats": {
-  "trades": 42,
-  "wins": 20,
-  "win_rate": 0.47619047619047616,
-  "avg_r": -0.09133333333333338,
-  "t_stat_r": -0.666524929283802,
-  "net_pnl": -464.43,
-  "profit_factor": 0.6861726209380428,
-  "expectancy_usd": -11.06,
-  "avg_win": 50.77,
+  "trades": 43,
+  "wins": 21,
+  "win_rate": 0.4883720930232558,
+  "avg_r": -0.07583720930232563,
+  "t_stat_r": -0.5630132754484591,
+  "net_pnl": -408.92,
+  "profit_factor": 0.7236821655663598,
+  "expectancy_usd": -9.51,
+  "avg_win": 51.0,
   "avg_loss": -67.27,
-  "costs_usd": 88.76,
+  "costs_usd": 90.4,
   "exits": {
    "stop": 17,
    "target": 13,
-   "flat-by": 12
+   "flat-by": 13
   }
  },
  "curve": {
@@ -557,6 +542,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-12-01",
+   "symbol": "STX",
+   "qty": 7,
+   "entry_et": "12:50",
+   "entry_fill": 583.3416,
+   "exit_et": "15:55",
+   "exit_fill": 591.2717,
+   "exit_reason": "flat by 15:55 ET (the skill's flat-by rule)",
+   "stop": 569.66,
+   "target": 597.26,
+   "pnl": 55.51,
+   "r": 0.575,
+   "risk_usd": 96.6,
+   "cost_usd": 1.64,
+   "why": {
+    "scanner": "STX: the 12:45 bar closed at $583.46, above the 15-min opening range high $582.00 (range 557.32-582.00)",
+    "exit": "plan: entry $583.46, stop $569.66 (opening-range midpoint), target $597.26 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on STX: 7 shares, bound by your $100 max loss per trade (7 x 13.80 = $96.60 at the stop) (limits: max loss 7; position cap 12; max order 13; cash 14)",
+    "risk": "trader-risk PASS: entry 583.46 (the plan's entry), stop 569.66, target 597.26: risk 13.80 a share; max loss $96.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $79.92 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-01",
    "symbol": "AMZN",
@@ -1568,6 +1577,13 @@
  ],
  "decisions": [
   {
+   "ts": 1796158500,
+   "et": "2026-12-01 15:55",
+   "kind": "exit",
+   "text": "SELL 7 STX at $591.27: flat by 15:55 ET (the skill's flat-by rule). P&L $+55.51 (+0.57R)",
+   "symbol": "STX"
+  },
+  {
    "ts": 1796156100,
    "et": "2026-12-01 15:15",
    "kind": "busy",
@@ -2486,21 +2502,6 @@
    "text": "1 more breakout (CPNG) not taken: already in PANW (one trade at a time)",
    "symbols": [
     "CPNG"
-   ]
-  },
-  {
-   "ts": 1796053200,
-   "et": "2026-11-30 10:40",
-   "kind": "busy",
-   "text": "7 more breakouts (AMZN, APP, LI, MDB, MSFT, NCLH, ZM) not taken: already in PANW (one trade at a time)",
-   "symbols": [
-    "AMZN",
-    "APP",
-    "LI",
-    "MDB",
-    "MSFT",
-    "NCLH",
-    "ZM"
    ]
   }
  ],
@@ -9584,6 +9585,11 @@
    "ts": 1796158553,
    "equity": 9600.63,
    "spy": 9740.53
+  },
+  {
+   "ts": 1796158869,
+   "equity": 9591.11,
+   "spy": 9723.42
   }
  ],
  "daily": [
@@ -9709,6 +9715,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796158869,
+   "phase": "after-close",
+   "status": "ok",
+   "bars": 2,
+   "secs": 9.4,
+   "errors": [],
+   "run_id": "46744136822",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796158553,
    "phase": "open",
@@ -10098,29 +10114,19 @@
    "errors": [],
    "run_id": "46704993134",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796146249,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.6,
-   "errors": [],
-   "run_id": "46703892516",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796158553,
+  "tick_at": 1796158869,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796158565,
-  "candidates": 19,
-  "charts_fetched": 21,
+  "yahoo_time": 1796158801,
+  "candidates": 20,
+  "charts_fetched": 22,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": null,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
