@@ -1017,7 +1017,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796149500,
+  "last_bar_end": 1796149800,
   "position": {
    "symbol": "STX",
    "qty": 7,
@@ -1093,7 +1093,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 134,
+  "triggers_seen": 135,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1178,7 +1178,8 @@
    "FSLR",
    "TMUS",
    "SEDG",
-   "DE"
+   "DE",
+   "SBUX"
   ],
   "triggered": [
    "AFRM",
@@ -1314,7 +1315,8 @@
    "TMUS",
    "STX",
    "SEDG",
-   "DE"
+   "DE",
+   "SBUX"
   ],
   "hits": [
    {
@@ -2388,6 +2390,14 @@
     "or_high": 660.25,
     "or_low": 650.0,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "SBUX",
+    "at": "13:30",
+    "price": 109.53,
+    "or_high": 109.5,
+    "or_low": 108.76,
+    "pct_over": 0.03
    }
   ]
  },
@@ -2395,8 +2405,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.22998046875,
-  "last_ts": 1796149500
+  "last": 738.2100219726562,
+  "last_ts": 1796149800
  },
  "seen_trades": 0,
  "daily": [

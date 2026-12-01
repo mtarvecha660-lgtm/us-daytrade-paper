@@ -1,21 +1,21 @@
 {
- "updated": 1796149723,
- "updated_et": "2026-12-01 13:28 ET",
+ "updated": 1796150040,
+ "updated_et": "2026-12-01 13:34 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 5452.21,
-  "equity": 9550.66,
-  "return": -0.04493400000000003,
+  "equity": 9551.92,
+  "return": -0.04480799999999996,
   "started": 1793559735
  },
  "spy": {
-  "value": 9716.32,
-  "return": -0.02836800000000006,
+  "value": 9716.05,
+  "return": -0.02839500000000006,
   "start_price": 759.47998046875,
-  "last": 738.22998046875
+  "last": 738.2100219726562
  },
  "position": {
   "symbol": "STX",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "SPOT",
-    "at": "10:00",
-    "price": 625.26,
-    "or_high": 624.91,
-    "or_low": 610.0,
-    "pct_over": 0.06
-   },
    {
     "symbol": "TWLO",
     "at": "10:00",
@@ -516,9 +508,17 @@
     "or_high": 660.25,
     "or_low": 650.0,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "SBUX",
+    "at": "13:30",
+    "price": 109.53,
+    "or_high": 109.5,
+    "or_low": 108.76,
+    "pct_over": 0.03
    }
   ],
-  "n_hits": 134,
+  "n_hits": 135,
   "entries": 2,
   "max_trades": 3
  },
@@ -1568,6 +1568,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796149800,
+   "et": "2026-12-01 13:30",
+   "kind": "busy",
+   "text": "1 more breakout (SBUX) not taken: already in STX (one trade at a time)",
+   "symbols": [
+    "SBUX"
+   ]
+  },
+  {
    "ts": 1796149200,
    "et": "2026-12-01 13:20",
    "kind": "busy",
@@ -2508,20 +2517,6 @@
    "symbols": [
     "NFLX",
     "SEDG"
-   ]
-  },
-  {
-   "ts": 1796050800,
-   "et": "2026-11-30 10:00",
-   "kind": "busy",
-   "text": "6 more breakouts (COP, EOG, NXPI, RUN, T, VLO) not taken: already in TSM (one trade at a time)",
-   "symbols": [
-    "COP",
-    "EOG",
-    "NXPI",
-    "RUN",
-    "T",
-    "VLO"
    ]
   }
  ],
@@ -9465,6 +9460,11 @@
    "ts": 1796149723,
    "equity": 9550.66,
    "spy": 9716.32
+  },
+  {
+   "ts": 1796150040,
+   "equity": 9551.92,
+   "spy": 9716.05
   }
  ],
  "daily": [
@@ -9590,6 +9590,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796150040,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.0,
+   "errors": [],
+   "run_id": "46716195570",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796149723,
    "phase": "open",
@@ -9979,25 +9989,15 @@
    "errors": [],
    "run_id": "46675316257",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796137344,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 17.7,
-   "errors": [],
-   "run_id": "46674283208",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796149723,
+  "tick_at": 1796150040,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796149729,
-  "candidates": 15,
-  "charts_fetched": 17,
+  "yahoo_time": 1796150048,
+  "candidates": 17,
+  "charts_fetched": 19,
   "ok": true,
   "errors": [],
   "stale_data": false,
