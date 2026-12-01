@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796138700,
+  "last_bar_end": 1796139000,
   "position": {
    "symbol": "AMZN",
    "qty": 27,
@@ -1044,7 +1044,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 84,
+  "triggers_seen": 87,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1080,7 +1080,10 @@
    "DIS",
    "CHTR",
    "DELL",
-   "IBM"
+   "IBM",
+   "HD",
+   "LYFT",
+   "MRNA"
   ],
   "triggered": [
    "AFRM",
@@ -1166,7 +1169,10 @@
    "DIS",
    "CHTR",
    "DELL",
-   "IBM"
+   "IBM",
+   "HD",
+   "LYFT",
+   "MRNA"
   ],
   "hits": [
    {
@@ -1840,6 +1846,30 @@
     "or_high": 246.22,
     "or_low": 243.57,
     "pct_over": 0.0
+   },
+   {
+    "symbol": "HD",
+    "at": "10:30",
+    "price": 356.42,
+    "or_high": 356.28,
+    "or_low": 351.51,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "LYFT",
+    "at": "10:30",
+    "price": 17.33,
+    "or_high": 17.31,
+    "or_low": 17.0,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "MRNA",
+    "at": "10:30",
+    "price": 249.18,
+    "or_high": 247.32,
+    "or_low": 238.56,
+    "pct_over": 0.75
    }
   ]
  },
@@ -1847,8 +1877,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 734.719970703125,
-  "last_ts": 1796138700
+  "last": 735.3599853515625,
+  "last_ts": 1796139000
  },
  "seen_trades": 0,
  "daily": [

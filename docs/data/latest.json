@@ -1,21 +1,21 @@
 {
- "updated": 1796138927,
- "updated_et": "2026-12-01 10:28 ET",
+ "updated": 1796139246,
+ "updated_et": "2026-12-01 10:34 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2525.05,
-  "equity": 9404.89,
-  "return": -0.05951100000000009,
+  "equity": 9424.87,
+  "return": -0.057512999999999925,
   "started": 1793559735
  },
  "spy": {
-  "value": 9670.12,
-  "return": -0.032987999999999906,
+  "value": 9678.54,
+  "return": -0.0321459999999999,
   "start_price": 759.47998046875,
-  "last": 734.719970703125
+  "last": 735.3599853515625
  },
  "position": {
   "symbol": "AMZN",
@@ -37,30 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "NET",
-    "at": "09:50",
-    "price": 333.72,
-    "or_high": 333.32,
-    "or_low": 323.62,
-    "pct_over": 0.12
-   },
-   {
-    "symbol": "NFLX",
-    "at": "09:50",
-    "price": 61.41,
-    "or_high": 61.37,
-    "or_low": 60.88,
-    "pct_over": 0.07
-   },
-   {
-    "symbol": "NXPI",
-    "at": "09:50",
-    "price": 264.42,
-    "or_high": 263.21,
-    "or_low": 259.45,
-    "pct_over": 0.46
-   },
    {
     "symbol": "ON",
     "at": "09:50",
@@ -516,9 +492,33 @@
     "or_high": 246.22,
     "or_low": 243.57,
     "pct_over": 0.0
+   },
+   {
+    "symbol": "HD",
+    "at": "10:30",
+    "price": 356.42,
+    "or_high": 356.28,
+    "or_low": 351.51,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "LYFT",
+    "at": "10:30",
+    "price": 17.33,
+    "or_high": 17.31,
+    "or_low": 17.0,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "MRNA",
+    "at": "10:30",
+    "price": 249.18,
+    "or_high": 247.32,
+    "or_low": 238.56,
+    "pct_over": 0.75
    }
   ],
-  "n_hits": 84,
+  "n_hits": 87,
   "entries": 1,
   "max_trades": 3
  },
@@ -1544,6 +1544,17 @@
  ],
  "decisions": [
   {
+   "ts": 1796139000,
+   "et": "2026-12-01 10:30",
+   "kind": "busy",
+   "text": "3 more breakouts (HD, LYFT, MRNA) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "HD",
+    "LYFT",
+    "MRNA"
+   ]
+  },
+  {
    "ts": 1796138700,
    "et": "2026-12-01 10:25",
    "kind": "busy",
@@ -2525,25 +2536,6 @@
     "F",
     "TSLA",
     "UAL"
-   ]
-  },
-  {
-   "ts": 1795792800,
-   "et": "2026-11-27 10:20",
-   "kind": "busy",
-   "text": "11 more breakouts (BB, CVNA, MA, META, ON, RBLX, RIVN, SEDG ...) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "BB",
-    "CVNA",
-    "MA",
-    "META",
-    "ON",
-    "RBLX",
-    "RIVN",
-    "SEDG",
-    "SONY",
-    "TXN",
-    "VRTX"
    ]
   }
  ],
@@ -9317,6 +9309,11 @@
    "ts": 1796138927,
    "equity": 9404.89,
    "spy": 9670.12
+  },
+  {
+   "ts": 1796139246,
+   "equity": 9424.87,
+   "spy": 9678.54
   }
  ],
  "daily": [
@@ -9442,6 +9439,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796139246,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.5,
+   "errors": [],
+   "run_id": "46680567310",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796138927,
    "phase": "open",
@@ -9831,25 +9838,15 @@
    "errors": [],
    "run_id": "46494859248",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796066364,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 14.7,
-   "errors": [],
-   "run_id": "46493903269",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796138927,
+  "tick_at": 1796139246,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796138937,
-  "candidates": 24,
-  "charts_fetched": 26,
+  "yahoo_time": 1796139256,
+  "candidates": 29,
+  "charts_fetched": 31,
   "ok": true,
   "errors": [],
   "stale_data": false,
