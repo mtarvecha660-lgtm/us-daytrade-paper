@@ -1,5 +1,5 @@
 {
- "cash": 9456.6596,
+ "cash": 2525.0495,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -993,11 +993,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796136600,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1796136900,
+  "position": {
    "symbol": "AMZN",
    "qty": 27,
+   "entry_fill": 256.7263,
+   "entry_ts": 1796136600,
    "plan": {
     "symbol": "AMZN",
     "side": "buy",
@@ -1009,7 +1010,8 @@
     "target": 259.65,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 256.67498779296875
    },
    "why": {
     "scanner": "AMZN: the 09:45 bar closed at $256.69, above the 15-min opening range high $256.31 (range 251.15-256.31)",
@@ -1018,9 +1020,9 @@
     "risk": "trader-risk PASS: entry 256.69 (the latest price), stop 253.73, target 259.65: risk 2.96 a share; max loss $79.92 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1796136600,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1030,12 +1032,38 @@
     "kind": "entry",
     "max_loss": 79.92,
     "at": "2026-12-01T09:50:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-01",
+    "symbol": "AMZN",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 27
    }
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 49,
-  "missed": [],
+  "triggers_seen": 66,
+  "missed": [
+   "ABNB",
+   "BIDU",
+   "CCL",
+   "CHWY",
+   "DXCM",
+   "GME",
+   "HLT",
+   "LULU",
+   "MELI",
+   "MS",
+   "PYPL",
+   "RBLX",
+   "RUN",
+   "TSLA",
+   "W",
+   "WFC",
+   "XPEV"
+  ],
   "triggered": [
    "AFRM",
    "AI",
@@ -1085,7 +1113,24 @@
    "TTD",
    "UPST",
    "VRTX",
-   "ZM"
+   "ZM",
+   "ABNB",
+   "BIDU",
+   "CCL",
+   "CHWY",
+   "DXCM",
+   "GME",
+   "HLT",
+   "LULU",
+   "MELI",
+   "MS",
+   "PYPL",
+   "RBLX",
+   "RUN",
+   "TSLA",
+   "W",
+   "WFC",
+   "XPEV"
   ],
   "hits": [
    {
@@ -1479,6 +1524,142 @@
     "or_high": 88.39,
     "or_low": 87.33,
     "pct_over": 0.12
+   },
+   {
+    "symbol": "ABNB",
+    "at": "09:55",
+    "price": 180.34,
+    "or_high": 180.0,
+    "or_low": 178.02,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "BIDU",
+    "at": "09:55",
+    "price": 65.66,
+    "or_high": 65.35,
+    "or_low": 64.75,
+    "pct_over": 0.47
+   },
+   {
+    "symbol": "CCL",
+    "at": "09:55",
+    "price": 29.45,
+    "or_high": 29.28,
+    "or_low": 28.65,
+    "pct_over": 0.56
+   },
+   {
+    "symbol": "CHWY",
+    "at": "09:55",
+    "price": 20.08,
+    "or_high": 20.06,
+    "or_low": 19.42,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "DXCM",
+    "at": "09:55",
+    "price": 85.63,
+    "or_high": 85.34,
+    "or_low": 82.93,
+    "pct_over": 0.33
+   },
+   {
+    "symbol": "GME",
+    "at": "09:55",
+    "price": 26.1,
+    "or_high": 26.09,
+    "or_low": 25.64,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "HLT",
+    "at": "09:55",
+    "price": 369.92,
+    "or_high": 369.23,
+    "or_low": 367.24,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "LULU",
+    "at": "09:55",
+    "price": 101.6,
+    "or_high": 101.6,
+    "or_low": 100.12,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "MELI",
+    "at": "09:55",
+    "price": 1539.91,
+    "or_high": 1538.0,
+    "or_low": 1525.56,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "MS",
+    "at": "09:55",
+    "price": 175.41,
+    "or_high": 174.98,
+    "or_low": 173.83,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "PYPL",
+    "at": "09:55",
+    "price": 59.45,
+    "or_high": 59.34,
+    "or_low": 58.9,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "RBLX",
+    "at": "09:55",
+    "price": 57.58,
+    "or_high": 57.38,
+    "or_low": 56.3,
+    "pct_over": 0.35
+   },
+   {
+    "symbol": "RUN",
+    "at": "09:55",
+    "price": 7.18,
+    "or_high": 7.09,
+    "or_low": 6.9,
+    "pct_over": 1.27
+   },
+   {
+    "symbol": "TSLA",
+    "at": "09:55",
+    "price": 420.52,
+    "or_high": 419.3,
+    "or_low": 413.13,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "W",
+    "at": "09:55",
+    "price": 98.11,
+    "or_high": 97.7,
+    "or_low": 96.08,
+    "pct_over": 0.42
+   },
+   {
+    "symbol": "WFC",
+    "at": "09:55",
+    "price": 82.63,
+    "or_high": 82.61,
+    "or_low": 81.89,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "XPEV",
+    "at": "09:55",
+    "price": 8.77,
+    "or_high": 8.77,
+    "or_low": 8.69,
+    "pct_over": 0.01
    }
   ]
  },
@@ -1486,8 +1667,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 737.6483154296875,
-  "last_ts": 1796136600
+  "last": 737.8300170898438,
+  "last_ts": 1796136900
  },
  "seen_trades": 0,
  "daily": [
