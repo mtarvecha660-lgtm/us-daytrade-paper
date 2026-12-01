@@ -1,49 +1,39 @@
 {
- "updated": 1796147519,
- "updated_et": "2026-12-01 12:51 ET",
+ "updated": 1796147832,
+ "updated_et": "2026-12-01 12:57 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9535.6,
-  "equity": 9535.6,
-  "return": -0.046439999999999926,
+  "cash": 5452.21,
+  "equity": 9539.6,
+  "return": -0.04603999999999997,
   "started": 1793559735
  },
  "spy": {
-  "value": 9723.16,
-  "return": -0.027684000000000042,
+  "value": 9726.45,
+  "return": -0.027354999999999907,
   "start_price": 759.47998046875,
-  "last": 738.75
+  "last": 739.0
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "STX",
   "qty": 7,
-  "plan": {
-   "symbol": "STX",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-01",
-   "entry_time": "12:50 PM",
-   "entry": 583.46,
-   "stop": 569.66,
-   "target": 597.26,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 583.3416,
+  "entry_et": "12:50",
+  "stop": 569.66,
+  "target": 597.26,
+  "last": null,
   "why": {
    "scanner": "STX: the 12:45 bar closed at $583.46, above the 15-min opening range high $582.00 (range 557.32-582.00)",
    "exit": "plan: entry $583.46, stop $569.66 (opening-range midpoint), target $597.26 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on STX: 7 shares, bound by your $100 max loss per trade (7 x 13.80 = $96.60 at the stop) (limits: max loss 7; position cap 12; max order 13; cash 14)",
    "risk": "trader-risk PASS: entry 583.46 (the plan's entry), stop 569.66, target 597.26: risk 13.80 a share; max loss $96.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $79.92 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1796147400,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-01",
   "hits": [
@@ -532,7 +522,7 @@
   "entries": 2,
   "max_trades": 3
  },
- "next_move": "Buying 7 STX at the next bar's open (signal at 12:50 ET). Then: stop $569.66, target $597.26.",
+ "next_move": "Holding 7 STX bought at $583.34. It sells at the stop $569.66, the target $597.26, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 42,
   "wins": 20,
@@ -1580,6 +1570,13 @@
   {
    "ts": 1796147400,
    "et": "2026-12-01 12:50",
+   "kind": "fill",
+   "text": "BUY 7 STX filled at $583.34 (next bar's open $583.22 + slippage). Stop $569.66, target $597.26",
+   "symbol": "STX"
+  },
+  {
+   "ts": 1796147400,
+   "et": "2026-12-01 12:50",
    "kind": "order",
    "text": "BUY 7 STX at market (decided on the 12:50 close). opening-range breakout on STX: 7 shares, bound by your $100 max loss per trade (7 x 13.80 = $96.60 at the stop) (limits: max loss 7; position cap 12; max order 13; cash 14)",
    "symbol": "STX",
@@ -2530,38 +2527,6 @@
    "kind": "fill",
    "text": "BUY 18 TSM filled at $369.44 (next bar's open $369.36 + slippage). Stop $365.77, target $372.87",
    "symbol": "TSM"
-  },
-  {
-   "ts": 1796050200,
-   "et": "2026-11-30 09:50",
-   "kind": "order",
-   "text": "BUY 18 TSM at market (decided on the 09:50 close). opening-range breakout on TSM: 18 shares, bound by your position cap (18 x 3.55 = $63.90 at the stop) (limits: max loss 28; position cap 18; max order 21; cash 22)",
-   "symbol": "TSM",
-   "why": {
-    "scanner": "TSM: the 09:45 bar closed at $369.32, above the 15-min opening range high $368.74 (range 362.80-368.74)",
-    "exit": "plan: entry $369.32, stop $365.77 (opening-range midpoint), target $372.87 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on TSM: 18 shares, bound by your position cap (18 x 3.55 = $63.90 at the stop) (limits: max loss 28; position cap 18; max order 21; cash 22)",
-    "risk": "trader-risk PASS: entry 369.32 (the latest price), stop 365.77, target 372.87: risk 3.55 a share; max loss $63.90 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": [
-    "DELL",
-    "ORCL",
-    "ASML",
-    "LRCX",
-    "CAT",
-    "TER",
-    "U",
-    "ON",
-    "SNPS",
-    "LMT",
-    "RIOT",
-    "SBUX",
-    "RDDT",
-    "NOC",
-    "BB",
-    "SNAP"
-   ]
   }
  ],
  "equity": [
@@ -9469,6 +9434,11 @@
    "ts": 1796147519,
    "equity": 9535.6,
    "spy": 9723.16
+  },
+  {
+   "ts": 1796147832,
+   "equity": 9539.6,
+   "spy": 9726.45
   }
  ],
  "daily": [
@@ -9594,6 +9564,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796147832,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.3,
+   "errors": [],
+   "run_id": "46709053025",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796147519,
    "phase": "open",
@@ -9983,25 +9963,15 @@
    "errors": [],
    "run_id": "46668154951",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796135118,
-   "phase": "pre-open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "46667130834",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796147519,
+  "tick_at": 1796147832,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796147526,
-  "candidates": 19,
-  "charts_fetched": 21,
+  "yahoo_time": 1796147841,
+  "candidates": 16,
+  "charts_fetched": 18,
   "ok": true,
   "errors": [],
   "stale_data": false,
