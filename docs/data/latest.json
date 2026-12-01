@@ -1,21 +1,21 @@
 {
- "updated": 1796154454,
- "updated_et": "2026-12-01 14:47 ET",
+ "updated": 1796154766,
+ "updated_et": "2026-12-01 14:52 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 5452.21,
-  "equity": 9577.74,
-  "return": -0.042225999999999986,
+  "equity": 9575.91,
+  "return": -0.04240900000000003,
   "started": 1793559735
  },
  "spy": {
-  "value": 9726.06,
-  "return": -0.02739400000000003,
+  "value": 9729.48,
+  "return": -0.027052000000000076,
   "start_price": 759.47998046875,
-  "last": 738.969970703125
+  "last": 739.22998046875
  },
  "position": {
   "symbol": "STX",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "BA",
-    "at": "10:10",
-    "price": 171.4,
-    "or_high": 171.0,
-    "or_low": 169.1,
-    "pct_over": 0.24
-   },
    {
     "symbol": "DIS",
     "at": "10:10",
@@ -516,9 +508,17 @@
     "or_high": 22.81,
     "or_low": 22.11,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "NEE",
+    "at": "14:50",
+    "price": 85.31,
+    "or_high": 85.3,
+    "or_low": 84.81,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 139,
+  "n_hits": 140,
   "entries": 2,
   "max_trades": 3
  },
@@ -1568,6 +1568,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796154600,
+   "et": "2026-12-01 14:50",
+   "kind": "busy",
+   "text": "1 more breakout (NEE) not taken: already in STX (one trade at a time)",
+   "symbols": [
+    "NEE"
+   ]
+  },
+  {
    "ts": 1796154300,
    "et": "2026-12-01 14:45",
    "kind": "busy",
@@ -2495,26 +2504,6 @@
    "kind": "fill",
    "text": "BUY 10 PANW filled at $395.22 (next bar's open $395.14 + slippage). Stop $385.66, target $404.18",
    "symbol": "PANW"
-  },
-  {
-   "ts": 1796052000,
-   "et": "2026-11-30 10:20",
-   "kind": "order",
-   "text": "BUY 10 PANW at market (decided on the 10:20 close). opening-range breakout on PANW: 10 shares, bound by your $100 max loss per trade (10 x 9.26 = $92.60 at the stop) (limits: max loss 10; position cap 17; max order 20; cash 21)",
-   "symbol": "PANW",
-   "why": {
-    "scanner": "PANW: the 10:15 bar closed at $394.92, above the 15-min opening range high $393.31 (range 378.01-393.31)",
-    "exit": "plan: entry $394.92, stop $385.66 (opening-range midpoint), target $404.18 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on PANW: 10 shares, bound by your $100 max loss per trade (10 x 9.26 = $92.60 at the stop) (limits: max loss 10; position cap 17; max order 20; cash 21)",
-    "risk": "trader-risk PASS: entry 394.92 (the plan's entry), stop 385.66, target 404.18: risk 9.26 a share; max loss $92.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $63.90 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": [
-    "BSX",
-    "TTD",
-    "BIDU",
-    "PINS"
-   ]
   }
  ],
  "equity": [
@@ -9532,6 +9521,11 @@
    "ts": 1796154454,
    "equity": 9577.74,
    "spy": 9726.06
+  },
+  {
+   "ts": 1796154766,
+   "equity": 9575.91,
+   "spy": 9729.48
   }
  ],
  "daily": [
@@ -9657,6 +9651,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796154766,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.5,
+   "errors": [],
+   "run_id": "46731292003",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796154454,
    "phase": "open",
@@ -10046,25 +10050,15 @@
    "errors": [],
    "run_id": "46691276513",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796142112,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.5,
-   "errors": [],
-   "run_id": "46690200066",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796154454,
+  "tick_at": 1796154766,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796154460,
-  "candidates": 14,
-  "charts_fetched": 16,
+  "yahoo_time": 1796154774,
+  "candidates": 15,
+  "charts_fetched": 17,
   "ok": true,
   "errors": [],
   "stale_data": false,
