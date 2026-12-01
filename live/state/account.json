@@ -1017,7 +1017,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796153700,
+  "last_bar_end": 1796154000,
   "position": {
    "symbol": "STX",
    "qty": 7,
@@ -2435,8 +2435,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.7899780273438,
-  "last_ts": 1796153700
+  "last": 739.0910034179688,
+  "last_ts": 1796154000
  },
  "seen_trades": 0,
  "daily": [
