@@ -1,21 +1,21 @@
 {
- "updated": 1796142744,
- "updated_et": "2026-12-01 11:32 ET",
+ "updated": 1796143064,
+ "updated_et": "2026-12-01 11:37 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2525.05,
-  "equity": 9449.43,
-  "return": -0.05505700000000002,
+  "equity": 9455.64,
+  "return": -0.05443600000000004,
   "started": 1793559735
  },
  "spy": {
-  "value": 9720.4,
-  "return": -0.027959999999999985,
+  "value": 9721.25,
+  "return": -0.027874999999999983,
   "start_price": 759.47998046875,
-  "last": 738.5399780273438
+  "last": 738.60498046875
  },
  "position": {
   "symbol": "AMZN",
@@ -9369,6 +9369,11 @@
    "ts": 1796142744,
    "equity": 9449.43,
    "spy": 9720.4
+  },
+  {
+   "ts": 1796143064,
+   "equity": 9455.64,
+   "spy": 9721.25
   }
  ],
  "daily": [
@@ -9494,6 +9499,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796143064,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.2,
+   "errors": [],
+   "run_id": "46693415875",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796142744,
    "phase": "open",
@@ -9883,25 +9898,15 @@
    "errors": [],
    "run_id": "46506250496",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796070124,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 17.0,
-   "errors": [],
-   "run_id": "46505294257",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796142744,
+  "tick_at": 1796143064,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796142751,
-  "candidates": 25,
-  "charts_fetched": 27,
+  "yahoo_time": 1796143072,
+  "candidates": 26,
+  "charts_fetched": 28,
   "ok": true,
   "errors": [],
   "stale_data": false,

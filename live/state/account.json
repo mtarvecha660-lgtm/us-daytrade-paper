@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796142600,
+  "last_bar_end": 1796142900,
   "position": {
    "symbol": "AMZN",
    "qty": 27,
@@ -2227,8 +2227,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.5399780273438,
-  "last_ts": 1796142600
+  "last": 738.60498046875,
+  "last_ts": 1796142900
  },
  "seen_trades": 0,
  "daily": [
