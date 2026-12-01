@@ -1,21 +1,21 @@
 {
- "updated": 1796146249,
- "updated_et": "2026-12-01 12:30 ET",
+ "updated": 1796146561,
+ "updated_et": "2026-12-01 12:36 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2525.05,
-  "equity": 9452.94,
-  "return": -0.05470599999999992,
+  "equity": 9471.03,
+  "return": -0.05289699999999997,
   "started": 1793559735
  },
  "spy": {
-  "value": 9708.94,
-  "return": -0.029105999999999965,
+  "value": 9714.74,
+  "return": -0.02852600000000005,
   "start_price": 759.47998046875,
-  "last": 737.6699829101562
+  "last": 738.1099853515625
  },
  "position": {
   "symbol": "AMZN",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "CDNS",
-    "at": "10:00",
-    "price": 311.43,
-    "or_high": 311.32,
-    "or_low": 306.38,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "CRM",
-    "at": "10:00",
-    "price": 194.21,
-    "or_high": 193.95,
-    "or_low": 190.32,
-    "pct_over": 0.13
-   },
    {
     "symbol": "DDOG",
     "at": "10:00",
@@ -516,9 +500,25 @@
     "or_high": 29.14,
     "or_low": 28.82,
     "pct_over": 0.21
+   },
+   {
+    "symbol": "APO",
+    "at": "12:30",
+    "price": 124.84,
+    "or_high": 124.8,
+    "or_low": 122.5,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "ASML",
+    "at": "12:35",
+    "price": 1326.98,
+    "or_high": 1326.85,
+    "or_low": 1299.46,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 127,
+  "n_hits": 129,
   "entries": 1,
   "max_trades": 3
  },
@@ -1544,6 +1544,24 @@
  ],
  "decisions": [
   {
+   "ts": 1796146500,
+   "et": "2026-12-01 12:35",
+   "kind": "busy",
+   "text": "1 more breakout (ASML) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "ASML"
+   ]
+  },
+  {
+   "ts": 1796146200,
+   "et": "2026-12-01 12:30",
+   "kind": "busy",
+   "text": "1 more breakout (APO) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "APO"
+   ]
+  },
+  {
    "ts": 1796145300,
    "et": "2026-12-01 12:15",
    "kind": "busy",
@@ -2503,24 +2521,6 @@
    "symbols": [
     "ABBV",
     "MCD"
-   ]
-  },
-  {
-   "ts": 1795799400,
-   "et": "2026-11-27 12:10",
-   "kind": "busy",
-   "text": "1 more breakout (W) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "W"
-   ]
-  },
-  {
-   "ts": 1795799100,
-   "et": "2026-11-27 12:05",
-   "kind": "busy",
-   "text": "1 more breakout (T) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "T"
    ]
   }
  ],
@@ -9409,6 +9409,11 @@
    "ts": 1796146249,
    "equity": 9452.94,
    "spy": 9708.94
+  },
+  {
+   "ts": 1796146561,
+   "equity": 9471.03,
+   "spy": 9714.74
   }
  ],
  "daily": [
@@ -9534,6 +9539,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796146561,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 10.3,
+   "errors": [],
+   "run_id": "46704993134",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796146249,
    "phase": "open",
@@ -9923,25 +9938,15 @@
    "errors": [],
    "run_id": "46564008393",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796073584,
-   "phase": "after-close",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "46515528842",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796146249,
+  "tick_at": 1796146561,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796146257,
-  "candidates": 19,
-  "charts_fetched": 21,
+  "yahoo_time": 1796146570,
+  "candidates": 24,
+  "charts_fetched": 26,
   "ok": true,
   "errors": [],
   "stale_data": false,

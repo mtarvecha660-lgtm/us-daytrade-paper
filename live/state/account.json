@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796145900,
+  "last_bar_end": 1796146500,
   "position": {
    "symbol": "AMZN",
    "qty": 27,
@@ -1044,7 +1044,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 127,
+  "triggers_seen": 129,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1123,7 +1123,9 @@
    "ARM",
    "KLAC",
    "TM",
-   "Z"
+   "Z",
+   "APO",
+   "ASML"
   ],
   "triggered": [
    "AFRM",
@@ -1252,7 +1254,9 @@
    "ARM",
    "KLAC",
    "TM",
-   "Z"
+   "Z",
+   "APO",
+   "ASML"
   ],
   "hits": [
    {
@@ -2270,6 +2274,22 @@
     "or_high": 29.14,
     "or_low": 28.82,
     "pct_over": 0.21
+   },
+   {
+    "symbol": "APO",
+    "at": "12:30",
+    "price": 124.84,
+    "or_high": 124.8,
+    "or_low": 122.5,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "ASML",
+    "at": "12:35",
+    "price": 1326.98,
+    "or_high": 1326.85,
+    "or_low": 1299.46,
+    "pct_over": 0.01
    }
   ]
  },
@@ -2277,8 +2297,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 737.6699829101562,
-  "last_ts": 1796145900
+  "last": 738.1099853515625,
+  "last_ts": 1796146500
  },
  "seen_trades": 0,
  "daily": [
