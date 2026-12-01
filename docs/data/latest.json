@@ -1,21 +1,21 @@
 {
- "updated": 1796147832,
- "updated_et": "2026-12-01 12:57 ET",
+ "updated": 1796148146,
+ "updated_et": "2026-12-01 13:02 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 5452.21,
-  "equity": 9539.6,
-  "return": -0.04603999999999997,
+  "equity": 9537.43,
+  "return": -0.04625699999999999,
   "started": 1793559735
  },
  "spy": {
-  "value": 9726.45,
-  "return": -0.027354999999999907,
+  "value": 9717.24,
+  "return": -0.028275999999999968,
   "start_price": 759.47998046875,
-  "last": 739.0
+  "last": 738.2999877929688
  },
  "position": {
   "symbol": "STX",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "MU",
-    "at": "10:00",
-    "price": 711.3,
-    "or_high": 707.92,
-    "or_low": 691.2,
-    "pct_over": 0.48
-   },
    {
     "symbol": "NVDA",
     "at": "10:00",
@@ -516,9 +508,17 @@
     "or_high": 582.0,
     "or_low": 557.32,
     "pct_over": 0.25
+   },
+   {
+    "symbol": "SEDG",
+    "at": "13:00",
+    "price": 22.15,
+    "or_high": 22.03,
+    "or_low": 21.09,
+    "pct_over": 0.54
    }
   ],
-  "n_hits": 132,
+  "n_hits": 133,
   "entries": 2,
   "max_trades": 3
  },
@@ -1568,6 +1568,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796148000,
+   "et": "2026-12-01 13:00",
+   "kind": "busy",
+   "text": "1 more breakout (SEDG) not taken: already in STX (one trade at a time)",
+   "symbols": [
+    "SEDG"
+   ]
+  },
+  {
    "ts": 1796147400,
    "et": "2026-12-01 12:50",
    "kind": "fill",
@@ -2520,13 +2529,6 @@
     "OKTA",
     "OXY"
    ]
-  },
-  {
-   "ts": 1796050200,
-   "et": "2026-11-30 09:50",
-   "kind": "fill",
-   "text": "BUY 18 TSM filled at $369.44 (next bar's open $369.36 + slippage). Stop $365.77, target $372.87",
-   "symbol": "TSM"
   }
  ],
  "equity": [
@@ -9439,6 +9441,11 @@
    "ts": 1796147832,
    "equity": 9539.6,
    "spy": 9726.45
+  },
+  {
+   "ts": 1796148146,
+   "equity": 9537.43,
+   "spy": 9717.24
   }
  ],
  "daily": [
@@ -9564,6 +9571,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796148146,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 8.4,
+   "errors": [],
+   "run_id": "46710055709",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796147832,
    "phase": "open",
@@ -9953,25 +9970,15 @@
    "errors": [],
    "run_id": "46669163973",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796135434,
-   "phase": "open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 4.9,
-   "errors": [],
-   "run_id": "46668154951",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796147832,
+  "tick_at": 1796148146,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796147841,
-  "candidates": 16,
-  "charts_fetched": 18,
+  "yahoo_time": 1796148154,
+  "candidates": 17,
+  "charts_fetched": 19,
   "ok": true,
   "errors": [],
   "stale_data": false,
