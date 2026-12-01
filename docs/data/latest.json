@@ -1,21 +1,21 @@
 {
- "updated": 1796141155,
- "updated_et": "2026-12-01 11:05 ET",
+ "updated": 1796141475,
+ "updated_et": "2026-12-01 11:11 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2525.05,
-  "equity": 9480.34,
-  "return": -0.05196599999999996,
+  "equity": 9472.51,
+  "return": -0.052748999999999935,
   "started": 1793559735
  },
  "spy": {
-  "value": 9720.53,
-  "return": -0.027946999999999944,
+  "value": 9725.92,
+  "return": -0.027407999999999988,
   "start_price": 759.47998046875,
-  "last": 738.5499877929688
+  "last": 738.9600219726562
  },
  "position": {
   "symbol": "AMZN",
@@ -37,46 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "CCL",
-    "at": "09:55",
-    "price": 29.45,
-    "or_high": 29.28,
-    "or_low": 28.65,
-    "pct_over": 0.56
-   },
-   {
-    "symbol": "CHWY",
-    "at": "09:55",
-    "price": 20.08,
-    "or_high": 20.06,
-    "or_low": 19.42,
-    "pct_over": 0.12
-   },
-   {
-    "symbol": "DXCM",
-    "at": "09:55",
-    "price": 85.63,
-    "or_high": 85.34,
-    "or_low": 82.93,
-    "pct_over": 0.33
-   },
-   {
-    "symbol": "GME",
-    "at": "09:55",
-    "price": 26.1,
-    "or_high": 26.09,
-    "or_low": 25.64,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "HLT",
-    "at": "09:55",
-    "price": 369.92,
-    "or_high": 369.23,
-    "or_low": 367.24,
-    "pct_over": 0.19
-   },
    {
     "symbol": "LULU",
     "at": "09:55",
@@ -516,9 +476,49 @@
     "or_high": 77.56,
     "or_low": 75.68,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "GM",
+    "at": "11:05",
+    "price": 84.66,
+    "or_high": 84.57,
+    "or_low": 83.59,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "UPS",
+    "at": "11:05",
+    "price": 114.37,
+    "or_high": 114.36,
+    "or_low": 113.66,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "TER",
+    "at": "11:10",
+    "price": 245.39,
+    "or_high": 244.49,
+    "or_low": 236.45,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "TGT",
+    "at": "11:10",
+    "price": 171.3,
+    "or_high": 170.9,
+    "or_low": 169.61,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "TXN",
+    "at": "11:10",
+    "price": 293.22,
+    "or_high": 292.97,
+    "or_low": 289.6,
+    "pct_over": 0.09
    }
   ],
-  "n_hits": 111,
+  "n_hits": 116,
   "entries": 1,
   "max_trades": 3
  },
@@ -1544,6 +1544,27 @@
  ],
  "decisions": [
   {
+   "ts": 1796141400,
+   "et": "2026-12-01 11:10",
+   "kind": "busy",
+   "text": "3 more breakouts (TER, TGT, TXN) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "TER",
+    "TGT",
+    "TXN"
+   ]
+  },
+  {
+   "ts": 1796141100,
+   "et": "2026-12-01 11:05",
+   "kind": "busy",
+   "text": "2 more breakouts (GM, UPS) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "GM",
+    "UPS"
+   ]
+  },
+  {
    "ts": 1796140800,
    "et": "2026-12-01 11:00",
    "kind": "busy",
@@ -2514,26 +2535,6 @@
    "symbols": [
     "AAL",
     "RIOT"
-   ]
-  },
-  {
-   "ts": 1795795200,
-   "et": "2026-11-27 11:00",
-   "kind": "busy",
-   "text": "1 more breakout (DUOL) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "DUOL"
-   ]
-  },
-  {
-   "ts": 1795794900,
-   "et": "2026-11-27 10:55",
-   "kind": "busy",
-   "text": "3 more breakouts (DPZ, PLTR, SNOW) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "DPZ",
-    "PLTR",
-    "SNOW"
    ]
   }
  ],
@@ -9342,6 +9343,11 @@
    "ts": 1796141155,
    "equity": 9480.34,
    "spy": 9720.53
+  },
+  {
+   "ts": 1796141475,
+   "equity": 9472.51,
+   "spy": 9725.92
   }
  ],
  "daily": [
@@ -9467,6 +9473,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796141475,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 15.6,
+   "errors": [],
+   "run_id": "46688057358",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796141155,
    "phase": "open",
@@ -9856,25 +9872,15 @@
    "errors": [],
    "run_id": "46501495401",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796068561,
-   "phase": "open",
-   "status": "ok",
-   "bars": 2,
-   "secs": 20.0,
-   "errors": [],
-   "run_id": "46500561562",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796141155,
+  "tick_at": 1796141475,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796141167,
-  "candidates": 30,
-  "charts_fetched": 32,
+  "yahoo_time": 1796141489,
+  "candidates": 34,
+  "charts_fetched": 36,
   "ok": true,
   "errors": [],
   "stale_data": false,

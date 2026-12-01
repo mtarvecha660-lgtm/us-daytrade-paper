@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796140800,
+  "last_bar_end": 1796141400,
   "position": {
    "symbol": "AMZN",
    "qty": 27,
@@ -1044,7 +1044,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 111,
+  "triggers_seen": 116,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1107,7 +1107,12 @@
    "GE",
    "MMM",
    "BKNG",
-   "DOCU"
+   "DOCU",
+   "GM",
+   "UPS",
+   "TER",
+   "TGT",
+   "TXN"
   ],
   "triggered": [
    "AFRM",
@@ -1220,7 +1225,12 @@
    "GE",
    "MMM",
    "BKNG",
-   "DOCU"
+   "DOCU",
+   "GM",
+   "UPS",
+   "TER",
+   "TGT",
+   "TXN"
   ],
   "hits": [
    {
@@ -2110,6 +2120,46 @@
     "or_high": 77.56,
     "or_low": 75.68,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "GM",
+    "at": "11:05",
+    "price": 84.66,
+    "or_high": 84.57,
+    "or_low": 83.59,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "UPS",
+    "at": "11:05",
+    "price": 114.37,
+    "or_high": 114.36,
+    "or_low": 113.66,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "TER",
+    "at": "11:10",
+    "price": 245.39,
+    "or_high": 244.49,
+    "or_low": 236.45,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "TGT",
+    "at": "11:10",
+    "price": 171.3,
+    "or_high": 170.9,
+    "or_low": 169.61,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "TXN",
+    "at": "11:10",
+    "price": 293.22,
+    "or_high": 292.97,
+    "or_low": 289.6,
+    "pct_over": 0.09
    }
   ]
  },
@@ -2117,8 +2167,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.5499877929688,
-  "last_ts": 1796140800
+  "last": 738.9600219726562,
+  "last_ts": 1796141400
  },
  "seen_trades": 0,
  "daily": [
