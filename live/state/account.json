@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796140500,
+  "last_bar_end": 1796140800,
   "position": {
    "symbol": "AMZN",
    "qty": 27,
@@ -1044,7 +1044,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 109,
+  "triggers_seen": 111,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1105,7 +1105,9 @@
    "UBER",
    "DASH",
    "GE",
-   "MMM"
+   "MMM",
+   "BKNG",
+   "DOCU"
   ],
   "triggered": [
    "AFRM",
@@ -1216,7 +1218,9 @@
    "UBER",
    "DASH",
    "GE",
-   "MMM"
+   "MMM",
+   "BKNG",
+   "DOCU"
   ],
   "hits": [
    {
@@ -2090,6 +2094,22 @@
     "or_high": 189.4,
     "or_low": 186.22,
     "pct_over": 0.0
+   },
+   {
+    "symbol": "BKNG",
+    "at": "11:00",
+    "price": 149.16,
+    "or_high": 149.15,
+    "or_low": 147.0,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "DOCU",
+    "at": "11:00",
+    "price": 77.57,
+    "or_high": 77.56,
+    "or_low": 75.68,
+    "pct_over": 0.01
    }
   ]
  },
@@ -2097,8 +2117,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.0399780273438,
-  "last_ts": 1796140500
+  "last": 738.5499877929688,
+  "last_ts": 1796140800
  },
  "seen_trades": 0,
  "daily": [
