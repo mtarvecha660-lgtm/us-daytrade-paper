@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796140200,
+  "last_bar_end": 1796140500,
   "position": {
    "symbol": "AMZN",
    "qty": 27,
@@ -1044,7 +1044,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 106,
+  "triggers_seen": 109,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1102,7 +1102,10 @@
    "GS",
    "RKT",
    "SHOP",
-   "UBER"
+   "UBER",
+   "DASH",
+   "GE",
+   "MMM"
   ],
   "triggered": [
    "AFRM",
@@ -1210,7 +1213,10 @@
    "GS",
    "RKT",
    "SHOP",
-   "UBER"
+   "UBER",
+   "DASH",
+   "GE",
+   "MMM"
   ],
   "hits": [
    {
@@ -2060,6 +2066,30 @@
     "or_high": 65.62,
     "or_low": 64.64,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "DASH",
+    "at": "10:55",
+    "price": 167.73,
+    "or_high": 167.7,
+    "or_low": 163.31,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "GE",
+    "at": "10:55",
+    "price": 333.19,
+    "or_high": 333.17,
+    "or_low": 329.16,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "MMM",
+    "at": "10:55",
+    "price": 189.4,
+    "or_high": 189.4,
+    "or_low": 186.22,
+    "pct_over": 0.0
    }
   ]
  },
@@ -2067,8 +2097,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.0700073242188,
-  "last_ts": 1796140200
+  "last": 738.0399780273438,
+  "last_ts": 1796140500
  },
  "seen_trades": 0,
  "daily": [
