@@ -1,21 +1,21 @@
 {
- "updated": 1796139885,
- "updated_et": "2026-12-01 10:44 ET",
+ "updated": 1796140206,
+ "updated_et": "2026-12-01 10:50 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2525.05,
-  "equity": 9470.76,
-  "return": -0.05292399999999997,
+  "equity": 9478.86,
+  "return": -0.052113999999999994,
   "started": 1793559735
  },
  "spy": {
-  "value": 9704.6,
-  "return": -0.02954000000000001,
+  "value": 9713.95,
+  "return": -0.02860499999999988,
   "start_price": 759.47998046875,
-  "last": 737.3400268554688
+  "last": 738.0499877929688
  },
  "position": {
   "symbol": "AMZN",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "SNOW",
-    "at": "09:50",
-    "price": 298.57,
-    "or_high": 297.23,
-    "or_low": 290.94,
-    "pct_over": 0.45
-   },
-   {
-    "symbol": "SNPS",
-    "at": "09:50",
-    "price": 432.1,
-    "or_high": 432.0,
-    "or_low": 427.0,
-    "pct_over": 0.02
-   },
    {
     "symbol": "SOFI",
     "at": "09:50",
@@ -516,9 +500,25 @@
     "or_high": 237.49,
     "or_low": 234.75,
     "pct_over": 0.15
+   },
+   {
+    "symbol": "EXPE",
+    "at": "10:45",
+    "price": 248.28,
+    "or_high": 247.98,
+    "or_low": 244.38,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "FANG",
+    "at": "10:45",
+    "price": 188.08,
+    "or_high": 187.94,
+    "or_low": 183.52,
+    "pct_over": 0.07
    }
   ],
-  "n_hits": 98,
+  "n_hits": 100,
   "entries": 1,
   "max_trades": 3
  },
@@ -1544,6 +1544,16 @@
  ],
  "decisions": [
   {
+   "ts": 1796139900,
+   "et": "2026-12-01 10:45",
+   "kind": "busy",
+   "text": "2 more breakouts (EXPE, FANG) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "EXPE",
+    "FANG"
+   ]
+  },
+  {
    "ts": 1796139600,
    "et": "2026-12-01 10:40",
    "kind": "busy",
@@ -2526,18 +2536,6 @@
     "UPST",
     "YUM",
     "Z"
-   ]
-  },
-  {
-   "ts": 1795793700,
-   "et": "2026-11-27 10:35",
-   "kind": "busy",
-   "text": "4 more breakouts (ANET, CVX, DUK, ETSY) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "ANET",
-    "CVX",
-    "DUK",
-    "ETSY"
    ]
   }
  ],
@@ -9326,6 +9324,11 @@
    "ts": 1796139885,
    "equity": 9470.76,
    "spy": 9704.6
+  },
+  {
+   "ts": 1796140206,
+   "equity": 9478.86,
+   "spy": 9713.95
   }
  ],
  "daily": [
@@ -9451,6 +9454,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796140206,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.7,
+   "errors": [],
+   "run_id": "46683790065",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796139885,
    "phase": "open",
@@ -9840,25 +9853,15 @@
    "errors": [],
    "run_id": "46497745282",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796067307,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 13.1,
-   "errors": [],
-   "run_id": "46496785030",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796139885,
+  "tick_at": 1796140206,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796139896,
-  "candidates": 35,
-  "charts_fetched": 37,
+  "yahoo_time": 1796140221,
+  "candidates": 34,
+  "charts_fetched": 36,
   "ok": true,
   "errors": [],
   "stale_data": false,
