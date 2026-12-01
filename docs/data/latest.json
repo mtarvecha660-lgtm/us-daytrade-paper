@@ -1,21 +1,21 @@
 {
- "updated": 1796146882,
- "updated_et": "2026-12-01 12:41 ET",
+ "updated": 1796147197,
+ "updated_et": "2026-12-01 12:46 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2525.05,
-  "equity": 9478.05,
-  "return": -0.0521950000000001,
+  "equity": 9489.12,
+  "return": -0.05108799999999991,
   "started": 1793559735
  },
  "spy": {
-  "value": 9718.33,
-  "return": -0.028167000000000053,
+  "value": 9721.84,
+  "return": -0.027815999999999952,
   "start_price": 759.47998046875,
-  "last": 738.3829956054688
+  "last": 738.6500244140625
  },
  "position": {
   "symbol": "AMZN",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "DDOG",
-    "at": "10:00",
-    "price": 174.05,
-    "or_high": 173.82,
-    "or_low": 170.65,
-    "pct_over": 0.13
-   },
-   {
-    "symbol": "DPZ",
-    "at": "10:00",
-    "price": 351.9,
-    "or_high": 351.62,
-    "or_low": 347.89,
-    "pct_over": 0.08
-   },
    {
     "symbol": "LRCX",
     "at": "10:00",
@@ -516,9 +500,25 @@
     "or_high": 1326.85,
     "or_low": 1299.46,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "FSLR",
+    "at": "12:45",
+    "price": 153.0,
+    "or_high": 152.6,
+    "or_low": 148.74,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "TMUS",
+    "at": "12:45",
+    "price": 168.74,
+    "or_high": 168.72,
+    "or_low": 167.07,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 129,
+  "n_hits": 131,
   "entries": 1,
   "max_trades": 3
  },
@@ -1544,6 +1544,16 @@
  ],
  "decisions": [
   {
+   "ts": 1796147100,
+   "et": "2026-12-01 12:45",
+   "kind": "busy",
+   "text": "2 more breakouts (FSLR, TMUS) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "FSLR",
+    "TMUS"
+   ]
+  },
+  {
    "ts": 1796146500,
    "et": "2026-12-01 12:35",
    "kind": "busy",
@@ -2511,16 +2521,6 @@
    "text": "1 more breakout (HLT) not taken: already in COST (one trade at a time)",
    "symbols": [
     "HLT"
-   ]
-  },
-  {
-   "ts": 1795800300,
-   "et": "2026-11-27 12:25",
-   "kind": "busy",
-   "text": "2 more breakouts (ABBV, MCD) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "ABBV",
-    "MCD"
    ]
   }
  ],
@@ -9419,6 +9419,11 @@
    "ts": 1796146882,
    "equity": 9478.05,
    "spy": 9718.33
+  },
+  {
+   "ts": 1796147197,
+   "equity": 9489.12,
+   "spy": 9721.84
   }
  ],
  "daily": [
@@ -9544,6 +9549,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796147197,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.6,
+   "errors": [],
+   "run_id": "46707041151",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796146882,
    "phase": "open",
@@ -9933,25 +9948,15 @@
    "errors": [],
    "run_id": "46660595698",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796113208,
-   "phase": "pre-open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "46569084417",
-   "event": "schedule"
   }
  ],
  "health": {
-  "tick_at": 1796146882,
+  "tick_at": 1796147197,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796146892,
-  "candidates": 24,
-  "charts_fetched": 26,
+  "yahoo_time": 1796147207,
+  "candidates": 22,
+  "charts_fetched": 24,
   "ok": true,
   "errors": [],
   "stale_data": false,
