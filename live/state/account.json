@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796138100,
+  "last_bar_end": 1796138400,
   "position": {
    "symbol": "AMZN",
    "qty": 27,
@@ -1044,7 +1044,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 82,
+  "triggers_seen": 83,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1078,7 +1078,8 @@
    "RCL",
    "BA",
    "DIS",
-   "CHTR"
+   "CHTR",
+   "DELL"
   ],
   "triggered": [
    "AFRM",
@@ -1162,7 +1163,8 @@
    "RCL",
    "BA",
    "DIS",
-   "CHTR"
+   "CHTR",
+   "DELL"
   ],
   "hits": [
    {
@@ -1820,6 +1822,14 @@
     "or_high": 150.62,
     "or_low": 148.48,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "DELL",
+    "at": "10:20",
+    "price": 341.73,
+    "or_high": 341.28,
+    "or_low": 333.5,
+    "pct_over": 0.13
    }
   ]
  },
@@ -1827,8 +1837,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 733.9000244140625,
-  "last_ts": 1796138100
+  "last": 734.75,
+  "last_ts": 1796138400
  },
  "seen_trades": 0,
  "daily": [

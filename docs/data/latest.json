@@ -1,21 +1,21 @@
 {
- "updated": 1796138293,
- "updated_et": "2026-12-01 10:18 ET",
+ "updated": 1796138612,
+ "updated_et": "2026-12-01 10:23 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2525.05,
-  "equity": 9432.97,
-  "return": -0.05670300000000006,
+  "equity": 9411.1,
+  "return": -0.05889,
   "started": 1793559735
  },
  "spy": {
-  "value": 9659.33,
-  "return": -0.03406699999999996,
+  "value": 9670.51,
+  "return": -0.032949000000000006,
   "start_price": 759.47998046875,
-  "last": 733.9000244140625
+  "last": 734.75
  },
  "position": {
   "symbol": "AMZN",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "MSTR",
-    "at": "09:50",
-    "price": 87.0,
-    "or_high": 86.11,
-    "or_low": 84.2,
-    "pct_over": 1.03
-   },
    {
     "symbol": "NCLH",
     "at": "09:50",
@@ -516,9 +508,17 @@
     "or_high": 150.62,
     "or_low": 148.48,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "DELL",
+    "at": "10:20",
+    "price": 341.73,
+    "or_high": 341.28,
+    "or_low": 333.5,
+    "pct_over": 0.13
    }
   ],
-  "n_hits": 82,
+  "n_hits": 83,
   "entries": 1,
   "max_trades": 3
  },
@@ -1544,6 +1544,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796138400,
+   "et": "2026-12-01 10:20",
+   "kind": "busy",
+   "text": "1 more breakout (DELL) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "DELL"
+   ]
+  },
+  {
    "ts": 1796138100,
    "et": "2026-12-01 10:15",
    "kind": "busy",
@@ -2546,19 +2555,6 @@
     "QCOM",
     "RGTI",
     "XOM"
-   ]
-  },
-  {
-   "ts": 1795792200,
-   "et": "2026-11-27 10:10",
-   "kind": "busy",
-   "text": "5 more breakouts (AMZN, GILD, NEE, SBUX, TOST) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "AMZN",
-    "GILD",
-    "NEE",
-    "SBUX",
-    "TOST"
    ]
   }
  ],
@@ -9322,6 +9318,11 @@
    "ts": 1796138293,
    "equity": 9432.97,
    "spy": 9659.33
+  },
+  {
+   "ts": 1796138612,
+   "equity": 9411.1,
+   "spy": 9670.51
   }
  ],
  "daily": [
@@ -9447,6 +9448,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796138612,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.8,
+   "errors": [],
+   "run_id": "46678453076",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796138293,
    "phase": "open",
@@ -9836,25 +9847,15 @@
    "errors": [],
    "run_id": "46492948446",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796065737,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 19.8,
-   "errors": [],
-   "run_id": "46491990027",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796138293,
+  "tick_at": 1796138612,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796138300,
-  "candidates": 12,
-  "charts_fetched": 14,
+  "yahoo_time": 1796138621,
+  "candidates": 17,
+  "charts_fetched": 19,
   "ok": true,
   "errors": [],
   "stale_data": false,
