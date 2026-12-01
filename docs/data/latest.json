@@ -1,21 +1,21 @@
 {
- "updated": 1796137977,
- "updated_et": "2026-12-01 10:12 ET",
+ "updated": 1796138293,
+ "updated_et": "2026-12-01 10:18 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2525.05,
-  "equity": 9484.39,
-  "return": -0.05156100000000008,
+  "equity": 9432.97,
+  "return": -0.05670300000000006,
   "started": 1793559735
  },
  "spy": {
-  "value": 9683.15,
-  "return": -0.031685000000000074,
+  "value": 9659.33,
+  "return": -0.03406699999999996,
   "start_price": 759.47998046875,
-  "last": 735.7100219726562
+  "last": 733.9000244140625
  },
  "position": {
   "symbol": "AMZN",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "MRVL",
-    "at": "09:50",
-    "price": 150.99,
-    "or_high": 150.44,
-    "or_low": 146.79,
-    "pct_over": 0.37
-   },
    {
     "symbol": "MSTR",
     "at": "09:50",
@@ -516,9 +508,17 @@
     "or_high": 129.01,
     "or_low": 128.03,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "CHTR",
+    "at": "10:15",
+    "price": 150.7,
+    "or_high": 150.62,
+    "or_low": 148.48,
+    "pct_over": 0.05
    }
   ],
-  "n_hits": 81,
+  "n_hits": 82,
   "entries": 1,
   "max_trades": 3
  },
@@ -1544,6 +1544,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796138100,
+   "et": "2026-12-01 10:15",
+   "kind": "busy",
+   "text": "1 more breakout (CHTR) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "CHTR"
+   ]
+  },
+  {
    "ts": 1796137800,
    "et": "2026-12-01 10:10",
    "kind": "busy",
@@ -2550,15 +2559,6 @@
     "NEE",
     "SBUX",
     "TOST"
-   ]
-  },
-  {
-   "ts": 1795791900,
-   "et": "2026-11-27 10:05",
-   "kind": "busy",
-   "text": "1 more breakout (PATH) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "PATH"
    ]
   }
  ],
@@ -9317,6 +9317,11 @@
    "ts": 1796137977,
    "equity": 9484.39,
    "spy": 9683.15
+  },
+  {
+   "ts": 1796138293,
+   "equity": 9432.97,
+   "spy": 9659.33
   }
  ],
  "daily": [
@@ -9442,6 +9447,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796138293,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 8.8,
+   "errors": [],
+   "run_id": "46677405024",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796137977,
    "phase": "open",
@@ -9831,25 +9846,15 @@
    "errors": [],
    "run_id": "46491990027",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796065424,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 15.8,
-   "errors": [],
-   "run_id": "46491026951",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796137977,
+  "tick_at": 1796138293,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796137984,
-  "candidates": 21,
-  "charts_fetched": 23,
+  "yahoo_time": 1796138300,
+  "candidates": 12,
+  "charts_fetched": 14,
   "ok": true,
   "errors": [],
   "stale_data": false,

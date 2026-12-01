@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796137800,
+  "last_bar_end": 1796138100,
   "position": {
    "symbol": "AMZN",
    "qty": 27,
@@ -1044,7 +1044,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 81,
+  "triggers_seen": 82,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1077,7 +1077,8 @@
    "MAR",
    "RCL",
    "BA",
-   "DIS"
+   "DIS",
+   "CHTR"
   ],
   "triggered": [
    "AFRM",
@@ -1160,7 +1161,8 @@
    "MAR",
    "RCL",
    "BA",
-   "DIS"
+   "DIS",
+   "CHTR"
   ],
   "hits": [
    {
@@ -1810,6 +1812,14 @@
     "or_high": 129.01,
     "or_low": 128.03,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "CHTR",
+    "at": "10:15",
+    "price": 150.7,
+    "or_high": 150.62,
+    "or_low": 148.48,
+    "pct_over": 0.05
    }
   ]
  },
@@ -1817,8 +1827,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 735.7100219726562,
-  "last_ts": 1796137800
+  "last": 733.9000244140625,
+  "last_ts": 1796138100
  },
  "seen_trades": 0,
  "daily": [
