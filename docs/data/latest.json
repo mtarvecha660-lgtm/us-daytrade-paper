@@ -1,21 +1,21 @@
 {
- "updated": 1796140206,
- "updated_et": "2026-12-01 10:50 ET",
+ "updated": 1796140522,
+ "updated_et": "2026-12-01 10:55 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2525.05,
-  "equity": 9478.86,
-  "return": -0.052113999999999994,
+  "equity": 9482.77,
+  "return": -0.05172299999999996,
   "started": 1793559735
  },
  "spy": {
-  "value": 9713.95,
-  "return": -0.02860499999999988,
+  "value": 9714.21,
+  "return": -0.028579000000000132,
   "start_price": 759.47998046875,
-  "last": 738.0499877929688
+  "last": 738.0700073242188
  },
  "position": {
   "symbol": "AMZN",
@@ -37,54 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "SOFI",
-    "at": "09:50",
-    "price": 13.9,
-    "or_high": 13.84,
-    "or_low": 13.58,
-    "pct_over": 0.45
-   },
-   {
-    "symbol": "SONY",
-    "at": "09:50",
-    "price": 27.18,
-    "or_high": 27.17,
-    "or_low": 27.02,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "SWKS",
-    "at": "09:50",
-    "price": 86.89,
-    "or_high": 86.55,
-    "or_low": 85.12,
-    "pct_over": 0.39
-   },
-   {
-    "symbol": "TOST",
-    "at": "09:50",
-    "price": 34.26,
-    "or_high": 34.2,
-    "or_low": 33.87,
-    "pct_over": 0.18
-   },
-   {
-    "symbol": "TSM",
-    "at": "09:50",
-    "price": 372.8,
-    "or_high": 371.99,
-    "or_low": 368.04,
-    "pct_over": 0.22
-   },
-   {
-    "symbol": "TTD",
-    "at": "09:50",
-    "price": 14.68,
-    "or_high": 14.65,
-    "or_low": 14.49,
-    "pct_over": 0.17
-   },
    {
     "symbol": "UPST",
     "at": "09:50",
@@ -516,9 +468,57 @@
     "or_high": 187.94,
     "or_low": 183.52,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "CAT",
+    "at": "10:50",
+    "price": 587.53,
+    "or_high": 587.53,
+    "or_low": 582.95,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "ETSY",
+    "at": "10:50",
+    "price": 79.27,
+    "or_high": 79.23,
+    "or_low": 78.43,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "GS",
+    "at": "10:50",
+    "price": 842.73,
+    "or_high": 842.5,
+    "or_low": 833.0,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "RKT",
+    "at": "10:50",
+    "price": 14.59,
+    "or_high": 14.57,
+    "or_low": 14.32,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "SHOP",
+    "at": "10:50",
+    "price": 138.58,
+    "or_high": 138.46,
+    "or_low": 134.84,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "UBER",
+    "at": "10:50",
+    "price": 65.66,
+    "or_high": 65.62,
+    "or_low": 64.64,
+    "pct_over": 0.05
    }
   ],
-  "n_hits": 100,
+  "n_hits": 106,
   "entries": 1,
   "max_trades": 3
  },
@@ -1544,6 +1544,20 @@
  ],
  "decisions": [
   {
+   "ts": 1796140200,
+   "et": "2026-12-01 10:50",
+   "kind": "busy",
+   "text": "6 more breakouts (CAT, ETSY, GS, RKT, SHOP, UBER) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "CAT",
+    "ETSY",
+    "GS",
+    "RKT",
+    "SHOP",
+    "UBER"
+   ]
+  },
+  {
    "ts": 1796139900,
    "et": "2026-12-01 10:45",
    "kind": "busy",
@@ -2521,21 +2535,6 @@
     "JPM",
     "MPC",
     "TTD"
-   ]
-  },
-  {
-   "ts": 1795794000,
-   "et": "2026-11-27 10:40",
-   "kind": "busy",
-   "text": "7 more breakouts (MU, OKTA, SHOP, STX, UPST, YUM, Z) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "MU",
-    "OKTA",
-    "SHOP",
-    "STX",
-    "UPST",
-    "YUM",
-    "Z"
    ]
   }
  ],
@@ -9329,6 +9328,11 @@
    "ts": 1796140206,
    "equity": 9478.86,
    "spy": 9713.95
+  },
+  {
+   "ts": 1796140522,
+   "equity": 9482.77,
+   "spy": 9714.21
   }
  ],
  "daily": [
@@ -9454,6 +9458,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796140522,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 17.8,
+   "errors": [],
+   "run_id": "46684864029",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796140206,
    "phase": "open",
@@ -9843,29 +9857,19 @@
    "errors": [],
    "run_id": "46498684458",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796067620,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 14.2,
-   "errors": [],
-   "run_id": "46497745282",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796140206,
+  "tick_at": 1796140522,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796140221,
-  "candidates": 34,
-  "charts_fetched": 36,
+  "yahoo_time": 1796140538,
+  "candidates": 35,
+  "charts_fetched": 37,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
