@@ -1,6 +1,6 @@
 {
- "updated": 1796158869,
- "updated_et": "2026-12-01 16:01 ET",
+ "updated": 1796159181,
+ "updated_et": "2026-12-01 16:06 ET",
  "phase": "after-close",
  "paper": true,
  "version": "orb-v1",
@@ -12,10 +12,10 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9723.42,
-  "return": -0.02765799999999996,
+  "value": 9728.56,
+  "return": -0.027144000000000057,
   "start_price": 759.47998046875,
-  "last": 738.77001953125
+  "last": 739.1599731445312
  },
  "position": null,
  "pending": null,
@@ -9716,6 +9716,16 @@
  ],
  "runs": [
   {
+   "ts": 1796159181,
+   "phase": "after-close",
+   "status": "ok",
+   "bars": 0,
+   "secs": 8.5,
+   "errors": [],
+   "run_id": "46745097831",
+   "event": "workflow_dispatch"
+  },
+  {
    "ts": 1796158869,
    "phase": "after-close",
    "status": "ok",
@@ -10104,25 +10114,15 @@
    "errors": [],
    "run_id": "46706013040",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796146561,
-   "phase": "open",
-   "status": "ok",
-   "bars": 2,
-   "secs": 10.3,
-   "errors": [],
-   "run_id": "46704993134",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796158869,
+  "tick_at": 1796159181,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796158801,
-  "candidates": 20,
-  "charts_fetched": 22,
+  "yahoo_time": 1796158800,
+  "candidates": 2,
+  "charts_fetched": 3,
   "ok": true,
   "errors": [],
   "stale_data": false,
