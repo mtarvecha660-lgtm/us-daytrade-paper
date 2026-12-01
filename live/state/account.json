@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796139300,
+  "last_bar_end": 1796139600,
   "position": {
    "symbol": "AMZN",
    "qty": 27,
@@ -1044,7 +1044,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 94,
+  "triggers_seen": 98,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1090,7 +1090,11 @@
    "CSCO",
    "HPQ",
    "PATH",
-   "RTX"
+   "RTX",
+   "GD",
+   "HON",
+   "LMT",
+   "LOW"
   ],
   "triggered": [
    "AFRM",
@@ -1186,7 +1190,11 @@
    "CSCO",
    "HPQ",
    "PATH",
-   "RTX"
+   "RTX",
+   "GD",
+   "HON",
+   "LMT",
+   "LOW"
   ],
   "hits": [
    {
@@ -1940,6 +1948,38 @@
     "or_high": 200.04,
     "or_low": 198.89,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "GD",
+    "at": "10:40",
+    "price": 366.0,
+    "or_high": 365.83,
+    "or_low": 363.29,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "HON",
+    "at": "10:40",
+    "price": 231.74,
+    "or_high": 231.67,
+    "or_low": 227.4,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "LMT",
+    "at": "10:40",
+    "price": 612.88,
+    "or_high": 612.43,
+    "or_low": 605.11,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "LOW",
+    "at": "10:40",
+    "price": 237.86,
+    "or_high": 237.49,
+    "or_low": 234.75,
+    "pct_over": 0.15
    }
   ]
  },
@@ -1947,8 +1987,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 736.47998046875,
-  "last_ts": 1796139300
+  "last": 737.3400268554688,
+  "last_ts": 1796139600
  },
  "seen_trades": 0,
  "daily": [
