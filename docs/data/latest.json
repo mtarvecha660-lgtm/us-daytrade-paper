@@ -1,50 +1,52 @@
 {
- "updated": 1796147197,
- "updated_et": "2026-12-01 12:46 ET",
+ "updated": 1796147519,
+ "updated_et": "2026-12-01 12:51 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2525.05,
-  "equity": 9489.12,
-  "return": -0.05108799999999991,
+  "cash": 9535.6,
+  "equity": 9535.6,
+  "return": -0.046439999999999926,
   "started": 1793559735
  },
  "spy": {
-  "value": 9721.84,
-  "return": -0.027815999999999952,
+  "value": 9723.16,
+  "return": -0.027684000000000042,
   "start_price": 759.47998046875,
-  "last": 738.6500244140625
+  "last": 738.75
  },
- "position": {
-  "symbol": "AMZN",
-  "qty": 27,
-  "entry": 256.7263,
-  "entry_et": "09:50",
-  "stop": 253.73,
-  "target": 259.65,
-  "last": null,
+ "position": null,
+ "pending": {
+  "symbol": "STX",
+  "qty": 7,
+  "plan": {
+   "symbol": "STX",
+   "side": "buy",
+   "setup": "orb",
+   "date": "2026-12-01",
+   "entry_time": "12:50 PM",
+   "entry": 583.46,
+   "stop": 569.66,
+   "target": 597.26,
+   "stop_label": "opening-range midpoint",
+   "target_label": "1R (one times the risk)",
+   "flat_by": "15:55"
+  },
   "why": {
-   "scanner": "AMZN: the 09:45 bar closed at $256.69, above the 15-min opening range high $256.31 (range 251.15-256.31)",
-   "exit": "plan: entry $256.69, stop $253.73 (opening-range midpoint), target $259.65 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on AMZN: 27 shares, bound by your position cap (27 x 2.96 = $79.92 at the stop) (limits: max loss 33; position cap 27; max order 31; cash 33)",
-   "risk": "trader-risk PASS: entry 256.69 (the latest price), stop 253.73, target 259.65: risk 2.96 a share; max loss $79.92 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+   "scanner": "STX: the 12:45 bar closed at $583.46, above the 15-min opening range high $582.00 (range 557.32-582.00)",
+   "exit": "plan: entry $583.46, stop $569.66 (opening-range midpoint), target $597.26 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on STX: 7 shares, bound by your $100 max loss per trade (7 x 13.80 = $96.60 at the stop) (limits: max loss 7; position cap 12; max order 13; cash 14)",
+   "risk": "trader-risk PASS: entry 583.46 (the plan's entry), stop 569.66, target 597.26: risk 13.80 a share; max loss $96.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $79.92 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
+  },
+  "decided_ts": 1796147400,
+  "late": false
  },
- "pending": null,
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "LRCX",
-    "at": "10:00",
-    "price": 203.99,
-    "or_high": 203.49,
-    "or_low": 198.85,
-    "pct_over": 0.25
-   },
    {
     "symbol": "MU",
     "at": "10:00",
@@ -516,28 +518,36 @@
     "or_high": 168.72,
     "or_low": 167.07,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "STX",
+    "at": "12:50",
+    "price": 583.46,
+    "or_high": 582.0,
+    "or_low": 557.32,
+    "pct_over": 0.25
    }
   ],
-  "n_hits": 131,
-  "entries": 1,
+  "n_hits": 132,
+  "entries": 2,
   "max_trades": 3
  },
- "next_move": "Holding 27 AMZN bought at $256.73. It sells at the stop $253.73, the target $259.65, or at 15:55 ET, whichever comes first.",
+ "next_move": "Buying 7 STX at the next bar's open (signal at 12:50 ET). Then: stop $569.66, target $597.26.",
  "stats": {
-  "trades": 41,
-  "wins": 19,
-  "win_rate": 0.4634146341463415,
-  "avg_r": -0.11765853658536589,
-  "t_stat_r": -0.8538507016416869,
-  "net_pnl": -543.37,
-  "profit_factor": 0.6328308185067809,
-  "expectancy_usd": -13.25,
-  "avg_win": 49.29,
+  "trades": 42,
+  "wins": 20,
+  "win_rate": 0.47619047619047616,
+  "avg_r": -0.09133333333333338,
+  "t_stat_r": -0.666524929283802,
+  "net_pnl": -464.43,
+  "profit_factor": 0.6861726209380428,
+  "expectancy_usd": -11.06,
+  "avg_win": 50.77,
   "avg_loss": -67.27,
-  "costs_usd": 87.37,
+  "costs_usd": 88.76,
   "exits": {
    "stop": 17,
-   "target": 12,
+   "target": 13,
    "flat-by": 12
   }
  },
@@ -557,6 +567,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-12-01",
+   "symbol": "AMZN",
+   "qty": 27,
+   "entry_et": "09:50",
+   "entry_fill": 256.7263,
+   "exit_et": "12:50",
+   "exit_fill": 259.65,
+   "exit_reason": "target $259.65 hit (1R)",
+   "stop": 253.73,
+   "target": 259.65,
+   "pnl": 78.94,
+   "r": 0.988,
+   "risk_usd": 79.92,
+   "cost_usd": 1.39,
+   "why": {
+    "scanner": "AMZN: the 09:45 bar closed at $256.69, above the 15-min opening range high $256.31 (range 251.15-256.31)",
+    "exit": "plan: entry $256.69, stop $253.73 (opening-range midpoint), target $259.65 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AMZN: 27 shares, bound by your position cap (27 x 2.96 = $79.92 at the stop) (limits: max loss 33; position cap 27; max order 31; cash 33)",
+    "risk": "trader-risk PASS: entry 256.69 (the latest price), stop 253.73, target 259.65: risk 2.96 a share; max loss $79.92 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-11-30",
    "symbol": "AMAT",
@@ -1544,6 +1578,28 @@
  ],
  "decisions": [
   {
+   "ts": 1796147400,
+   "et": "2026-12-01 12:50",
+   "kind": "order",
+   "text": "BUY 7 STX at market (decided on the 12:50 close). opening-range breakout on STX: 7 shares, bound by your $100 max loss per trade (7 x 13.80 = $96.60 at the stop) (limits: max loss 7; position cap 12; max order 13; cash 14)",
+   "symbol": "STX",
+   "why": {
+    "scanner": "STX: the 12:45 bar closed at $583.46, above the 15-min opening range high $582.00 (range 557.32-582.00)",
+    "exit": "plan: entry $583.46, stop $569.66 (opening-range midpoint), target $597.26 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on STX: 7 shares, bound by your $100 max loss per trade (7 x 13.80 = $96.60 at the stop) (limits: max loss 7; position cap 12; max order 13; cash 14)",
+    "risk": "trader-risk PASS: entry 583.46 (the plan's entry), stop 569.66, target 597.26: risk 13.80 a share; max loss $96.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $79.92 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": []
+  },
+  {
+   "ts": 1796147400,
+   "et": "2026-12-01 12:50",
+   "kind": "exit",
+   "text": "SELL 27 AMZN at $259.65: target $259.65 hit (1R). P&L $+78.94 (+0.99R)",
+   "symbol": "AMZN"
+  },
+  {
    "ts": 1796147100,
    "et": "2026-12-01 12:45",
    "kind": "busy",
@@ -2505,22 +2561,6 @@
     "NOC",
     "BB",
     "SNAP"
-   ]
-  },
-  {
-   "ts": 1795801200,
-   "et": "2026-11-27 12:40",
-   "kind": "exit",
-   "text": "SELL 6 COST at $1099.43: target $1099.43 hit (1R). P&L $+28.15 (+1.02R)",
-   "symbol": "COST"
-  },
-  {
-   "ts": 1795800600,
-   "et": "2026-11-27 12:30",
-   "kind": "busy",
-   "text": "1 more breakout (HLT) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "HLT"
    ]
   }
  ],
@@ -9424,6 +9464,11 @@
    "ts": 1796147197,
    "equity": 9489.12,
    "spy": 9721.84
+  },
+  {
+   "ts": 1796147519,
+   "equity": 9535.6,
+   "spy": 9723.16
   }
  ],
  "daily": [
@@ -9549,6 +9594,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796147519,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 8.8,
+   "errors": [],
+   "run_id": "46708045088",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796147197,
    "phase": "open",
@@ -9938,29 +9993,19 @@
    "errors": [],
    "run_id": "46667130834",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796133025,
-   "phase": "pre-open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "46660595698",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796147197,
+  "tick_at": 1796147519,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796147207,
-  "candidates": 22,
-  "charts_fetched": 24,
+  "yahoo_time": 1796147526,
+  "candidates": 19,
+  "charts_fetched": 21,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

@@ -1,5 +1,5 @@
 {
- "cash": 2525.0495,
+ "cash": 9535.5995,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -987,32 +987,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-01",
-  "last_bar_end": 1796147100,
-  "position": {
+  },
+  {
+   "date": "2026-12-01",
    "symbol": "AMZN",
    "qty": 27,
+   "entry_et": "09:50",
    "entry_fill": 256.7263,
-   "entry_ts": 1796136600,
-   "plan": {
-    "symbol": "AMZN",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-01",
-    "entry_time": "9:50 AM",
-    "entry": 256.69,
-    "stop": 253.73,
-    "target": 259.65,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 256.67498779296875
-   },
+   "exit_et": "12:50",
+   "exit_fill": 259.65,
+   "exit_reason": "target $259.65 hit (1R)",
+   "stop": 253.73,
+   "target": 259.65,
+   "pnl": 78.94,
+   "r": 0.988,
+   "risk_usd": 79.92,
+   "cost_usd": 1.39,
    "why": {
     "scanner": "AMZN: the 09:45 bar closed at $256.69, above the 15-min opening range high $256.31 (range 251.15-256.31)",
     "exit": "plan: entry $256.69, stop $253.73 (opening-range midpoint), target $259.65 (1R (one times the risk)), flat by 15:55 ET",
@@ -1021,8 +1011,40 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-01",
+  "last_bar_end": 1796147400,
+  "position": null,
+  "pending": {
+   "symbol": "STX",
+   "qty": 7,
+   "plan": {
+    "symbol": "STX",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-01",
+    "entry_time": "12:50 PM",
+    "entry": 583.46,
+    "stop": 569.66,
+    "target": 597.26,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "STX: the 12:45 bar closed at $583.46, above the 15-min opening range high $582.00 (range 557.32-582.00)",
+    "exit": "plan: entry $583.46, stop $569.66 (opening-range midpoint), target $597.26 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on STX: 7 shares, bound by your $100 max loss per trade (7 x 13.80 = $96.60 at the stop) (limits: max loss 7; position cap 12; max order 13; cash 14)",
+    "risk": "trader-risk PASS: entry 583.46 (the plan's entry), stop 569.66, target 597.26: risk 13.80 a share; max loss $96.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $79.92 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1796147400,
+   "late": false
   },
-  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1040,11 +1062,28 @@
     "side": "buy",
     "kind": "entry",
     "qty": 27
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-01",
+    "symbol": "AMZN",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 27
+   },
+   {
+    "status": "placed",
+    "date": "2026-12-01",
+    "symbol": "STX",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 96.6,
+    "at": "2026-12-01T12:50:00"
    }
   ],
-  "entries": 1,
+  "entries": 2,
   "skips": 0,
-  "triggers_seen": 131,
+  "triggers_seen": 132,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1260,7 +1299,8 @@
    "APO",
    "ASML",
    "FSLR",
-   "TMUS"
+   "TMUS",
+   "STX"
   ],
   "hits": [
    {
@@ -2310,6 +2350,14 @@
     "or_high": 168.72,
     "or_low": 167.07,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "STX",
+    "at": "12:50",
+    "price": 583.46,
+    "or_high": 582.0,
+    "or_low": 557.32,
+    "pct_over": 0.25
    }
   ]
  },
@@ -2317,8 +2365,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.6500244140625,
-  "last_ts": 1796147100
+  "last": 738.75,
+  "last_ts": 1796147400
  },
  "seen_trades": 0,
  "daily": [
