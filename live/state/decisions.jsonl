@@ -653,3 +653,4 @@
 {"ts": 1796136600, "et": "2026-12-01 09:50", "kind": "fill", "text": "BUY 27 AMZN filled at $256.73 (next bar's open $256.67 + slippage). Stop $253.73, target $259.65", "symbol": "AMZN"}
 {"ts": 1796136900, "et": "2026-12-01 09:55", "kind": "busy", "text": "17 more breakouts (ABNB, BIDU, CCL, CHWY, DXCM, GME, HLT, LULU ...) not taken: already in AMZN (one trade at a time)", "symbols": ["ABNB", "BIDU", "CCL", "CHWY", "DXCM", "GME", "HLT", "LULU", "MELI", "MS", "PYPL", "RBLX", "RUN", "TSLA", "W", "WFC", "XPEV"]}
 {"ts": 1796137200, "et": "2026-12-01 10:00", "kind": "busy", "text": "11 more breakouts (AMAT, CDNS, CRM, DDOG, DPZ, LRCX, MU, NVDA ...) not taken: already in AMZN (one trade at a time)", "symbols": ["AMAT", "CDNS", "CRM", "DDOG", "DPZ", "LRCX", "MU", "NVDA", "SPOT", "TWLO", "UAL"]}
+{"ts": 1796137500, "et": "2026-12-01 10:05", "kind": "busy", "text": "2 more breakouts (MAR, RCL) not taken: already in AMZN (one trade at a time)", "symbols": ["MAR", "RCL"]}
