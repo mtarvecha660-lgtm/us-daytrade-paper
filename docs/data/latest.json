@@ -1,21 +1,21 @@
 {
- "updated": 1796142112,
- "updated_et": "2026-12-01 11:21 ET",
+ "updated": 1796142427,
+ "updated_et": "2026-12-01 11:27 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2525.05,
-  "equity": 9448.62,
-  "return": -0.05513799999999991,
+  "equity": 9427.3,
+  "return": -0.05727000000000004,
   "started": 1793559735
  },
  "spy": {
-  "value": 9712.37,
-  "return": -0.028762999999999872,
+  "value": 9710.0,
+  "return": -0.029000000000000026,
   "start_price": 759.47998046875,
-  "last": 737.9299926757812
+  "last": 737.75
  },
  "position": {
   "symbol": "AMZN",
@@ -37,30 +37,6 @@
  "today": {
   "date": "2026-12-01",
   "hits": [
-   {
-    "symbol": "MS",
-    "at": "09:55",
-    "price": 175.41,
-    "or_high": 174.98,
-    "or_low": 173.83,
-    "pct_over": 0.25
-   },
-   {
-    "symbol": "PYPL",
-    "at": "09:55",
-    "price": 59.45,
-    "or_high": 59.34,
-    "or_low": 58.9,
-    "pct_over": 0.19
-   },
-   {
-    "symbol": "RBLX",
-    "at": "09:55",
-    "price": 57.58,
-    "or_high": 57.38,
-    "or_low": 56.3,
-    "pct_over": 0.35
-   },
    {
     "symbol": "RUN",
     "at": "09:55",
@@ -516,9 +492,33 @@
     "or_high": 262.58,
     "or_low": 253.32,
     "pct_over": 0.16
+   },
+   {
+    "symbol": "BB",
+    "at": "11:25",
+    "price": 9.72,
+    "or_high": 9.7,
+    "or_low": 9.5,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "DAL",
+    "at": "11:25",
+    "price": 83.46,
+    "or_high": 83.36,
+    "or_low": 81.61,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "REGN",
+    "at": "11:25",
+    "price": 982.99,
+    "or_high": 982.98,
+    "or_low": 972.16,
+    "pct_over": 0.0
    }
   ],
-  "n_hits": 118,
+  "n_hits": 121,
   "entries": 1,
   "max_trades": 3
  },
@@ -1544,6 +1544,17 @@
  ],
  "decisions": [
   {
+   "ts": 1796142300,
+   "et": "2026-12-01 11:25",
+   "kind": "busy",
+   "text": "3 more breakouts (BB, DAL, REGN) not taken: already in AMZN (one trade at a time)",
+   "symbols": [
+    "BB",
+    "DAL",
+    "REGN"
+   ]
+  },
+  {
    "ts": 1796141700,
    "et": "2026-12-01 11:15",
    "kind": "busy",
@@ -2526,15 +2537,6 @@
    "symbols": [
     "BX",
     "MCHP"
-   ]
-  },
-  {
-   "ts": 1795795800,
-   "et": "2026-11-27 11:10",
-   "kind": "busy",
-   "text": "1 more breakout (NET) not taken: already in COST (one trade at a time)",
-   "symbols": [
-    "NET"
    ]
   }
  ],
@@ -9358,6 +9360,11 @@
    "ts": 1796142112,
    "equity": 9448.62,
    "spy": 9712.37
+  },
+  {
+   "ts": 1796142427,
+   "equity": 9427.3,
+   "spy": 9710.0
   }
  ],
  "daily": [
@@ -9483,6 +9490,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796142427,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 14.3,
+   "errors": [],
+   "run_id": "46691276513",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796142112,
    "phase": "open",
@@ -9872,29 +9889,19 @@
    "errors": [],
    "run_id": "46504362401",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796069498,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 17.1,
-   "errors": [],
-   "run_id": "46503395260",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796142112,
+  "tick_at": 1796142427,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796142121,
-  "candidates": 24,
-  "charts_fetched": 26,
+  "yahoo_time": 1796142440,
+  "candidates": 25,
+  "charts_fetched": 27,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

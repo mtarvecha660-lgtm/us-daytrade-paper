@@ -993,7 +993,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-01",
-  "last_bar_end": 1796142000,
+  "last_bar_end": 1796142300,
   "position": {
    "symbol": "AMZN",
    "qty": 27,
@@ -1044,7 +1044,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 118,
+  "triggers_seen": 121,
   "missed": [
    "ABNB",
    "BIDU",
@@ -1114,7 +1114,10 @@
    "TGT",
    "TXN",
    "CRWD",
-   "ZS"
+   "ZS",
+   "BB",
+   "DAL",
+   "REGN"
   ],
   "triggered": [
    "AFRM",
@@ -1234,7 +1237,10 @@
    "TGT",
    "TXN",
    "CRWD",
-   "ZS"
+   "ZS",
+   "BB",
+   "DAL",
+   "REGN"
   ],
   "hits": [
    {
@@ -2180,6 +2186,30 @@
     "or_high": 262.58,
     "or_low": 253.32,
     "pct_over": 0.16
+   },
+   {
+    "symbol": "BB",
+    "at": "11:25",
+    "price": 9.72,
+    "or_high": 9.7,
+    "or_low": 9.5,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "DAL",
+    "at": "11:25",
+    "price": 83.46,
+    "or_high": 83.36,
+    "or_low": 81.61,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "REGN",
+    "at": "11:25",
+    "price": 982.99,
+    "or_high": 982.98,
+    "or_low": 972.16,
+    "pct_over": 0.0
    }
   ]
  },
@@ -2187,8 +2217,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 737.9299926757812,
-  "last_ts": 1796142000
+  "last": 737.75,
+  "last_ts": 1796142300
  },
  "seen_trades": 0,
  "daily": [
