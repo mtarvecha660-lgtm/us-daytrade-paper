@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796225400,
+  "last_bar_end": 1796225700,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 131,
+  "triggers_seen": 133,
   "missed": [
    "AI",
    "ANET",
@@ -1158,7 +1158,9 @@
    "PDD",
    "SONY",
    "T",
-   "VZ"
+   "VZ",
+   "DOCU",
+   "KO"
   ],
   "triggered": [
    "ABBV",
@@ -1291,7 +1293,9 @@
    "PDD",
    "SONY",
    "T",
-   "VZ"
+   "VZ",
+   "DOCU",
+   "KO"
   ],
   "hits": [
    {
@@ -2341,6 +2345,22 @@
     "or_high": 47.32,
     "or_low": 47.06,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "DOCU",
+    "at": "10:35",
+    "price": 78.92,
+    "or_high": 78.89,
+    "or_low": 77.79,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "KO",
+    "at": "10:35",
+    "price": 95.39,
+    "or_high": 95.35,
+    "or_low": 94.44,
+    "pct_over": 0.04
    }
   ]
  },
@@ -2348,8 +2368,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 737.2239990234375,
-  "last_ts": 1796225400
+  "last": 737.4600219726562,
+  "last_ts": 1796225700
  },
  "seen_trades": 0,
  "daily": [

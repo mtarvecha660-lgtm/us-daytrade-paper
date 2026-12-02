@@ -1,21 +1,21 @@
 {
- "updated": 1796225664,
- "updated_et": "2026-12-02 10:34 ET",
+ "updated": 1796225983,
+ "updated_et": "2026-12-02 10:39 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9524.89,
-  "return": -0.04751100000000008,
+  "equity": 9543.33,
+  "return": -0.04566700000000001,
   "started": 1793559735
  },
  "spy": {
-  "value": 9703.08,
-  "return": -0.02969200000000005,
+  "value": 9706.18,
+  "return": -0.02938200000000002,
   "start_price": 759.47998046875,
-  "last": 737.2239990234375
+  "last": 737.4600219726562
  },
  "position": {
   "symbol": "MU",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "BX",
-    "at": "09:55",
-    "price": 124.64,
-    "or_high": 124.03,
-    "or_low": 121.7,
-    "pct_over": 0.49
-   },
-   {
-    "symbol": "C",
-    "at": "09:55",
-    "price": 120.71,
-    "or_high": 120.46,
-    "or_low": 118.97,
-    "pct_over": 0.21
-   },
    {
     "symbol": "CDNS",
     "at": "09:55",
@@ -516,9 +500,25 @@
     "or_high": 47.32,
     "or_low": 47.06,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "DOCU",
+    "at": "10:35",
+    "price": 78.92,
+    "or_high": 78.89,
+    "or_low": 77.79,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "KO",
+    "at": "10:35",
+    "price": 95.39,
+    "or_high": 95.35,
+    "or_low": 94.44,
+    "pct_over": 0.04
    }
   ],
-  "n_hits": 131,
+  "n_hits": 133,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,16 @@
  ],
  "decisions": [
   {
+   "ts": 1796225700,
+   "et": "2026-12-02 10:35",
+   "kind": "busy",
+   "text": "2 more breakouts (DOCU, KO) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "DOCU",
+    "KO"
+   ]
+  },
+  {
    "ts": 1796225100,
    "et": "2026-12-02 10:25",
    "kind": "busy",
@@ -2617,18 +2627,6 @@
     "scanner": "FSLR: the 11:15 bar closed at $150.11, above the 15-min opening range high $149.40 (range 146.29-149.40)",
     "exit": "plan: entry $150.11, stop $147.84 (opening-range midpoint), target $152.38 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on FSLR: 44 shares, bound by your $100 max loss per trade (44 x 2.27 = $99.88 at the stop) (limits: max loss 44; position cap 47; max order 53; cash 56)"
-   }
-  },
-  {
-   "ts": 1796055600,
-   "et": "2026-11-30 11:20",
-   "kind": "skip",
-   "text": "INTC triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $97.20 for this one = $336.50, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "INTC",
-   "why": {
-    "scanner": "INTC: the 11:15 bar closed at $59.04, above the 15-min opening range high $58.94 (range 57.52-58.94)",
-    "exit": "plan: entry $59.04, stop $58.23 (opening-range midpoint), target $59.85 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on INTC: 120 shares, bound by your position cap (120 x 0.81 = $97.20 at the stop) (limits: max loss 123; position cap 120; max order 135; cash 144)"
    }
   }
  ],
@@ -9782,6 +9780,11 @@
    "ts": 1796225664,
    "equity": 9524.89,
    "spy": 9703.08
+  },
+  {
+   "ts": 1796225983,
+   "equity": 9543.33,
+   "spy": 9706.18
   }
  ],
  "daily": [
@@ -9913,6 +9916,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796225983,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.1,
+   "errors": [],
+   "run_id": "46917235073",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796225664,
    "phase": "open",
@@ -10302,29 +10315,19 @@
    "errors": [],
    "run_id": "46726288522",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796152874,
-   "phase": "open",
-   "status": "ok",
-   "bars": 2,
-   "secs": 9.9,
-   "errors": [],
-   "run_id": "46725285191",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796225664,
+  "tick_at": 1796225983,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796225670,
-  "candidates": 18,
-  "charts_fetched": 20,
+  "yahoo_time": 1796225993,
+  "candidates": 19,
+  "charts_fetched": 21,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
