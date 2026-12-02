@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796228700,
+  "last_bar_end": 1796229000,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 136,
+  "triggers_seen": 140,
   "missed": [
    "AI",
    "ANET",
@@ -1163,7 +1163,11 @@
    "KO",
    "UNH",
    "TMUS",
-   "GILD"
+   "GILD",
+   "DPZ",
+   "PEP",
+   "SPOT",
+   "V"
   ],
   "triggered": [
    "ABBV",
@@ -1301,7 +1305,11 @@
    "KO",
    "UNH",
    "TMUS",
-   "GILD"
+   "GILD",
+   "DPZ",
+   "PEP",
+   "SPOT",
+   "V"
   ],
   "hits": [
    {
@@ -2391,6 +2399,38 @@
     "or_high": 175.96,
     "or_low": 173.78,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "DPZ",
+    "at": "11:30",
+    "price": 352.7,
+    "or_high": 352.01,
+    "or_low": 345.59,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "PEP",
+    "at": "11:30",
+    "price": 143.05,
+    "or_high": 143.05,
+    "or_low": 142.29,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "SPOT",
+    "at": "11:30",
+    "price": 632.63,
+    "or_high": 632.44,
+    "or_low": 625.0,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "V",
+    "at": "11:30",
+    "price": 432.48,
+    "or_high": 432.35,
+    "or_low": 426.64,
+    "pct_over": 0.03
    }
   ]
  },
@@ -2398,8 +2438,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.0999755859375,
-  "last_ts": 1796228700
+  "last": 738.77001953125,
+  "last_ts": 1796229000
  },
  "seen_trades": 0,
  "daily": [
