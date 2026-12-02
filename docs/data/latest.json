@@ -1,21 +1,21 @@
 {
- "updated": 1796240289,
- "updated_et": "2026-12-02 14:38 ET",
+ "updated": 1796240601,
+ "updated_et": "2026-12-02 14:43 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9538.05,
-  "return": -0.0461950000000001,
+  "equity": 9536.63,
+  "return": -0.04633700000000007,
   "started": 1793559735
  },
  "spy": {
-  "value": 9740.2,
-  "return": -0.025979999999999892,
+  "value": 9738.3,
+  "return": -0.026170000000000027,
   "start_price": 759.47998046875,
-  "last": 740.0449829101562
+  "last": 739.9000244140625
  },
  "position": {
   "symbol": "MU",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "OKTA",
-    "at": "10:00",
-    "price": 206.66,
-    "or_high": 204.88,
-    "or_low": 190.0,
-    "pct_over": 0.87
-   },
    {
     "symbol": "OXY",
     "at": "10:00",
@@ -516,9 +508,17 @@
     "or_high": 675.82,
     "or_low": 665.1,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "MSFT",
+    "at": "14:40",
+    "price": 476.47,
+    "or_high": 476.18,
+    "or_low": 468.07,
+    "pct_over": 0.06
    }
   ],
-  "n_hits": 160,
+  "n_hits": 161,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796240400,
+   "et": "2026-12-02 14:40",
+   "kind": "busy",
+   "text": "1 more breakout (MSFT) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "MSFT"
+   ]
+  },
+  {
    "ts": 1796239500,
    "et": "2026-12-02 14:25",
    "kind": "busy",
@@ -2570,18 +2579,6 @@
     "scanner": "BKNG: the 13:20 bar closed at $149.69, above the 15-min opening range high $149.68 (range 147.01-149.68)",
     "exit": "plan: entry $149.69, stop $148.34 (opening-range midpoint), target $151.04 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on BKNG: 47 shares, bound by your position cap (47 x 1.35 = $63.45 at the stop) (limits: max loss 74; position cap 47; max order 53; cash 56)"
-   }
-  },
-  {
-   "ts": 1796062800,
-   "et": "2026-11-30 13:20",
-   "kind": "skip",
-   "text": "PYPL triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "PYPL",
-   "why": {
-    "scanner": "PYPL: the 13:15 bar closed at $59.04, above the 15-min opening range high $59.00 (range 58.14-59.00)",
-    "exit": "plan: entry $59.04, stop $58.57 (opening-range midpoint), target $59.51 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on PYPL: 120 shares, bound by your position cap (120 x 0.47 = $56.40 at the stop) (limits: max loss 212; position cap 120; max order 135; cash 144)"
    }
   }
  ],
@@ -9965,6 +9962,11 @@
    "ts": 1796240289,
    "equity": 9538.05,
    "spy": 9740.2
+  },
+  {
+   "ts": 1796240601,
+   "equity": 9536.63,
+   "spy": 9738.3
   }
  ],
  "daily": [
@@ -10096,6 +10098,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796240601,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 8.8,
+   "errors": [],
+   "run_id": "46955148831",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796240289,
    "phase": "open",
@@ -10485,25 +10497,15 @@
    "errors": [],
    "run_id": "46923988863",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796227877,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 15.5,
-   "errors": [],
-   "run_id": "46923149262",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796240289,
+  "tick_at": 1796240601,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796240296,
-  "candidates": 16,
-  "charts_fetched": 18,
+  "yahoo_time": 1796240607,
+  "candidates": 15,
+  "charts_fetched": 17,
   "ok": true,
   "errors": [],
   "stale_data": false,
