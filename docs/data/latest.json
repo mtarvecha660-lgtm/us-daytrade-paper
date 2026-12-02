@@ -1,21 +1,21 @@
 {
- "updated": 1796226300,
- "updated_et": "2026-12-02 10:45 ET",
+ "updated": 1796226618,
+ "updated_et": "2026-12-02 10:50 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9527.77,
-  "return": -0.047222999999999904,
+  "equity": 9520.31,
+  "return": -0.04796900000000004,
   "started": 1793559735
  },
  "spy": {
-  "value": 9706.18,
-  "return": -0.02938200000000002,
+  "value": 9712.3,
+  "return": -0.028770000000000073,
   "start_price": 759.47998046875,
-  "last": 737.4600219726562
+  "last": 737.9249877929688
  },
  "position": {
   "symbol": "MU",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "CDNS",
-    "at": "09:55",
-    "price": 310.73,
-    "or_high": 310.63,
-    "or_low": 307.49,
-    "pct_over": 0.03
-   },
    {
     "symbol": "DAL",
     "at": "09:55",
@@ -516,9 +508,17 @@
     "or_high": 95.35,
     "or_low": 94.44,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "UNH",
+    "at": "10:45",
+    "price": 357.84,
+    "or_high": 357.5,
+    "or_low": 351.19,
+    "pct_over": 0.1
    }
   ],
-  "n_hits": 133,
+  "n_hits": 134,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796226300,
+   "et": "2026-12-02 10:45",
+   "kind": "busy",
+   "text": "1 more breakout (UNH) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "UNH"
+   ]
+  },
+  {
    "ts": 1796225700,
    "et": "2026-12-02 10:35",
    "kind": "busy",
@@ -2615,18 +2624,6 @@
     "scanner": "RIVN: the 11:20 bar closed at $12.26, above the 15-min opening range high $12.25 (range 12.08-12.25)",
     "exit": "plan: entry $12.26, stop $12.16 (opening-range midpoint), target $12.36 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on RIVN: 578 shares, bound by your position cap (578 x 0.10 = $57.80 at the stop) (limits: max loss 1000; position cap 578; max order 652; cash 694)"
-   }
-  },
-  {
-   "ts": 1796055600,
-   "et": "2026-11-30 11:20",
-   "kind": "skip",
-   "text": "FSLR triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $99.88 for this one = $339.18, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "FSLR",
-   "why": {
-    "scanner": "FSLR: the 11:15 bar closed at $150.11, above the 15-min opening range high $149.40 (range 146.29-149.40)",
-    "exit": "plan: entry $150.11, stop $147.84 (opening-range midpoint), target $152.38 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on FSLR: 44 shares, bound by your $100 max loss per trade (44 x 2.27 = $99.88 at the stop) (limits: max loss 44; position cap 47; max order 53; cash 56)"
    }
   }
  ],
@@ -9790,6 +9787,11 @@
    "ts": 1796226300,
    "equity": 9527.77,
    "spy": 9706.18
+  },
+  {
+   "ts": 1796226618,
+   "equity": 9520.31,
+   "spy": 9712.3
   }
  ],
  "daily": [
@@ -9921,6 +9923,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796226618,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 8.7,
+   "errors": [],
+   "run_id": "46919409436",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796226300,
    "phase": "open",
@@ -10310,25 +10322,15 @@
    "errors": [],
    "run_id": "46728297781",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796153506,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.9,
-   "errors": [],
-   "run_id": "46727301793",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796226300,
+  "tick_at": 1796226618,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796226309,
-  "candidates": 15,
-  "charts_fetched": 17,
+  "yahoo_time": 1796226623,
+  "candidates": 19,
+  "charts_fetched": 21,
   "ok": true,
   "errors": [],
   "stale_data": false,
