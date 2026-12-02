@@ -1,21 +1,21 @@
 {
- "updated": 1796223759,
- "updated_et": "2026-12-02 10:02 ET",
+ "updated": 1796224072,
+ "updated_et": "2026-12-02 10:07 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9602.14,
-  "return": -0.0397860000000001,
+  "equity": 9586.72,
+  "return": -0.04132800000000003,
   "started": 1793559735
  },
  "spy": {
-  "value": 9738.43,
-  "return": -0.026156999999999986,
+  "value": 9741.19,
+  "return": -0.025880999999999932,
   "start_price": 759.47998046875,
-  "last": 739.9099731445312
+  "last": 740.1199951171875
  },
  "position": {
   "symbol": "MU",
@@ -37,110 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "RCL",
-    "at": "09:50",
-    "price": 331.21,
-    "or_high": 330.92,
-    "or_low": 323.2,
-    "pct_over": 0.09
-   },
-   {
-    "symbol": "RGTI",
-    "at": "09:50",
-    "price": 9.75,
-    "or_high": 9.75,
-    "or_low": 9.51,
-    "pct_over": 0.02
-   },
-   {
-    "symbol": "RUN",
-    "at": "09:50",
-    "price": 7.11,
-    "or_high": 7.11,
-    "or_low": 6.98,
-    "pct_over": 0.1
-   },
-   {
-    "symbol": "SBUX",
-    "at": "09:50",
-    "price": 110.61,
-    "or_high": 110.07,
-    "or_low": 109.43,
-    "pct_over": 0.49
-   },
-   {
-    "symbol": "SHOP",
-    "at": "09:50",
-    "price": 143.08,
-    "or_high": 141.79,
-    "or_low": 139.18,
-    "pct_over": 0.91
-   },
-   {
-    "symbol": "SMCI",
-    "at": "09:50",
-    "price": 25.35,
-    "or_high": 25.18,
-    "or_low": 24.86,
-    "pct_over": 0.69
-   },
-   {
-    "symbol": "SO",
-    "at": "09:50",
-    "price": 95.13,
-    "or_high": 95.12,
-    "or_low": 94.28,
-    "pct_over": 0.01
-   },
-   {
-    "symbol": "SOFI",
-    "at": "09:50",
-    "price": 13.9,
-    "or_high": 13.85,
-    "or_low": 13.66,
-    "pct_over": 0.43
-   },
-   {
-    "symbol": "STX",
-    "at": "09:50",
-    "price": 607.08,
-    "or_high": 593.65,
-    "or_low": 577.05,
-    "pct_over": 2.26
-   },
-   {
-    "symbol": "TER",
-    "at": "09:50",
-    "price": 249.05,
-    "or_high": 246.68,
-    "or_low": 242.24,
-    "pct_over": 0.96
-   },
-   {
-    "symbol": "TGT",
-    "at": "09:50",
-    "price": 170.84,
-    "or_high": 170.05,
-    "or_low": 168.39,
-    "pct_over": 0.46
-   },
-   {
-    "symbol": "TJX",
-    "at": "09:50",
-    "price": 136.76,
-    "or_high": 136.53,
-    "or_low": 135.55,
-    "pct_over": 0.17
-   },
-   {
-    "symbol": "TMO",
-    "at": "09:50",
-    "price": 696.86,
-    "or_high": 694.84,
-    "or_low": 676.0,
-    "pct_over": 0.29
-   },
    {
     "symbol": "TWLO",
     "at": "09:50",
@@ -516,9 +412,113 @@
     "or_high": 30.01,
     "or_low": 29.48,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "BMY",
+    "at": "10:05",
+    "price": 63.08,
+    "or_high": 63.01,
+    "or_low": 62.16,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "COP",
+    "at": "10:05",
+    "price": 142.25,
+    "or_high": 142.07,
+    "or_low": 140.69,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "CVX",
+    "at": "10:05",
+    "price": 217.29,
+    "or_high": 217.02,
+    "or_low": 215.33,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "DVN",
+    "at": "10:05",
+    "price": 45.58,
+    "or_high": 45.53,
+    "or_low": 44.73,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "EOG",
+    "at": "10:05",
+    "price": 155.75,
+    "or_high": 155.59,
+    "or_low": 153.85,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "GM",
+    "at": "10:05",
+    "price": 85.37,
+    "or_high": 85.33,
+    "or_low": 83.91,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "LMT",
+    "at": "10:05",
+    "price": 609.33,
+    "or_high": 608.4,
+    "or_low": 597.29,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "PANW",
+    "at": "10:05",
+    "price": 399.7,
+    "or_high": 396.36,
+    "or_low": 386.46,
+    "pct_over": 0.84
+   },
+   {
+    "symbol": "PG",
+    "at": "10:05",
+    "price": 172.7,
+    "or_high": 172.6,
+    "or_low": 172.04,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "PSX",
+    "at": "10:05",
+    "price": 255.32,
+    "or_high": 254.7,
+    "or_low": 250.25,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "RIOT",
+    "at": "10:05",
+    "price": 20.26,
+    "or_high": 20.16,
+    "or_low": 19.5,
+    "pct_over": 0.5
+   },
+   {
+    "symbol": "ROST",
+    "at": "10:05",
+    "price": 212.59,
+    "or_high": 212.48,
+    "or_low": 210.12,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "YUM",
+    "at": "10:05",
+    "price": 164.24,
+    "or_high": 163.99,
+    "or_low": 162.88,
+    "pct_over": 0.15
    }
   ],
-  "n_hits": 107,
+  "n_hits": 120,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,27 @@
  ],
  "decisions": [
   {
+   "ts": 1796223900,
+   "et": "2026-12-02 10:05",
+   "kind": "busy",
+   "text": "13 more breakouts (BMY, COP, CVX, DVN, EOG, GM, LMT, PANW ...) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "BMY",
+    "COP",
+    "CVX",
+    "DVN",
+    "EOG",
+    "GM",
+    "LMT",
+    "PANW",
+    "PG",
+    "PSX",
+    "RIOT",
+    "ROST",
+    "YUM"
+   ]
+  },
+  {
    "ts": 1796223600,
    "et": "2026-12-02 10:00",
    "kind": "busy",
@@ -2605,20 +2626,6 @@
    "text": "1 more breakout (AAL) not taken: already in AMAT (one trade at a time)",
    "symbols": [
     "AAL"
-   ]
-  },
-  {
-   "ts": 1796054100,
-   "et": "2026-11-30 10:55",
-   "kind": "busy",
-   "text": "6 more breakouts (BA, DDOG, QBTS, RGTI, SPOT, TWLO) not taken: already in AMAT (one trade at a time)",
-   "symbols": [
-    "BA",
-    "DDOG",
-    "QBTS",
-    "RGTI",
-    "SPOT",
-    "TWLO"
    ]
   }
  ],
@@ -9742,6 +9749,11 @@
    "ts": 1796223759,
    "equity": 9602.14,
    "spy": 9738.43
+  },
+  {
+   "ts": 1796224072,
+   "equity": 9586.72,
+   "spy": 9741.19
   }
  ],
  "daily": [
@@ -9873,6 +9885,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796224072,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 21.4,
+   "errors": [],
+   "run_id": "46910781377",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796223759,
    "phase": "open",
@@ -10262,29 +10284,19 @@
    "errors": [],
    "run_id": "46720240436",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796150989,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.1,
-   "errors": [],
-   "run_id": "46719215601",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796223759,
+  "tick_at": 1796224072,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796223782,
-  "candidates": 66,
-  "charts_fetched": 68,
+  "yahoo_time": 1796224091,
+  "candidates": 53,
+  "charts_fetched": 55,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.4,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

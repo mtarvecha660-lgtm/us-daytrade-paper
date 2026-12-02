@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796223600,
+  "last_bar_end": 1796223900,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 107,
+  "triggers_seen": 120,
   "missed": [
    "AI",
    "ANET",
@@ -1134,7 +1134,20 @@
    "RTX",
    "TM",
    "VLO",
-   "Z"
+   "Z",
+   "BMY",
+   "COP",
+   "CVX",
+   "DVN",
+   "EOG",
+   "GM",
+   "LMT",
+   "PANW",
+   "PG",
+   "PSX",
+   "RIOT",
+   "ROST",
+   "YUM"
   ],
   "triggered": [
    "ABBV",
@@ -1243,7 +1256,20 @@
    "RTX",
    "TM",
    "VLO",
-   "Z"
+   "Z",
+   "BMY",
+   "COP",
+   "CVX",
+   "DVN",
+   "EOG",
+   "GM",
+   "LMT",
+   "PANW",
+   "PG",
+   "PSX",
+   "RIOT",
+   "ROST",
+   "YUM"
   ],
   "hits": [
    {
@@ -2101,6 +2127,110 @@
     "or_high": 30.01,
     "or_low": 29.48,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "BMY",
+    "at": "10:05",
+    "price": 63.08,
+    "or_high": 63.01,
+    "or_low": 62.16,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "COP",
+    "at": "10:05",
+    "price": 142.25,
+    "or_high": 142.07,
+    "or_low": 140.69,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "CVX",
+    "at": "10:05",
+    "price": 217.29,
+    "or_high": 217.02,
+    "or_low": 215.33,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "DVN",
+    "at": "10:05",
+    "price": 45.58,
+    "or_high": 45.53,
+    "or_low": 44.73,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "EOG",
+    "at": "10:05",
+    "price": 155.75,
+    "or_high": 155.59,
+    "or_low": 153.85,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "GM",
+    "at": "10:05",
+    "price": 85.37,
+    "or_high": 85.33,
+    "or_low": 83.91,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "LMT",
+    "at": "10:05",
+    "price": 609.33,
+    "or_high": 608.4,
+    "or_low": 597.29,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "PANW",
+    "at": "10:05",
+    "price": 399.7,
+    "or_high": 396.36,
+    "or_low": 386.46,
+    "pct_over": 0.84
+   },
+   {
+    "symbol": "PG",
+    "at": "10:05",
+    "price": 172.7,
+    "or_high": 172.6,
+    "or_low": 172.04,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "PSX",
+    "at": "10:05",
+    "price": 255.32,
+    "or_high": 254.7,
+    "or_low": 250.25,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "RIOT",
+    "at": "10:05",
+    "price": 20.26,
+    "or_high": 20.16,
+    "or_low": 19.5,
+    "pct_over": 0.5
+   },
+   {
+    "symbol": "ROST",
+    "at": "10:05",
+    "price": 212.59,
+    "or_high": 212.48,
+    "or_low": 210.12,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "YUM",
+    "at": "10:05",
+    "price": 164.24,
+    "or_high": 163.99,
+    "or_low": 162.88,
+    "pct_over": 0.15
    }
   ]
  },
@@ -2108,8 +2238,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 739.9099731445312,
-  "last_ts": 1796223600
+  "last": 740.1199951171875,
+  "last_ts": 1796223900
  },
  "seen_trades": 0,
  "daily": [
