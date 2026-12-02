@@ -1,21 +1,21 @@
 {
- "updated": 1796225025,
- "updated_et": "2026-12-02 10:23 ET",
+ "updated": 1796225339,
+ "updated_et": "2026-12-02 10:28 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9545.73,
-  "return": -0.045426999999999995,
+  "equity": 9515.58,
+  "return": -0.048441999999999985,
   "started": 1793559735
  },
  "spy": {
-  "value": 9717.37,
-  "return": -0.028262999999999927,
+  "value": 9703.29,
+  "return": -0.029670999999999892,
   "start_price": 759.47998046875,
-  "last": 738.3099975585938
+  "last": 737.239990234375
  },
  "position": {
   "symbol": "MU",
@@ -37,46 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "AI",
-    "at": "09:55",
-    "price": 10.9,
-    "or_high": 10.83,
-    "or_low": 10.65,
-    "pct_over": 0.68
-   },
-   {
-    "symbol": "ANET",
-    "at": "09:55",
-    "price": 197.1,
-    "or_high": 196.77,
-    "or_low": 193.87,
-    "pct_over": 0.17
-   },
-   {
-    "symbol": "BAC",
-    "at": "09:55",
-    "price": 49.29,
-    "or_high": 49.2,
-    "or_low": 48.73,
-    "pct_over": 0.18
-   },
-   {
-    "symbol": "BBY",
-    "at": "09:55",
-    "price": 104.69,
-    "or_high": 104.18,
-    "or_low": 102.5,
-    "pct_over": 0.49
-   },
-   {
-    "symbol": "BLK",
-    "at": "09:55",
-    "price": 1187.56,
-    "or_high": 1184.86,
-    "or_low": 1166.73,
-    "pct_over": 0.23
-   },
    {
     "symbol": "BX",
     "at": "09:55",
@@ -516,9 +476,49 @@
     "or_high": 131.53,
     "or_low": 130.79,
     "pct_over": 0.21
+   },
+   {
+    "symbol": "CPNG",
+    "at": "10:25",
+    "price": 16.39,
+    "or_high": 16.36,
+    "or_low": 16.16,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "PDD",
+    "at": "10:25",
+    "price": 88.65,
+    "or_high": 88.46,
+    "or_low": 86.95,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "SONY",
+    "at": "10:25",
+    "price": 27.06,
+    "or_high": 27.0,
+    "or_low": 26.77,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "T",
+    "at": "10:25",
+    "price": 23.04,
+    "or_high": 23.03,
+    "or_low": 22.88,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "VZ",
+    "at": "10:25",
+    "price": 47.38,
+    "or_high": 47.32,
+    "or_low": 47.06,
+    "pct_over": 0.13
    }
   ],
-  "n_hits": 126,
+  "n_hits": 131,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,19 @@
  ],
  "decisions": [
   {
+   "ts": 1796225100,
+   "et": "2026-12-02 10:25",
+   "kind": "busy",
+   "text": "5 more breakouts (CPNG, PDD, SONY, T, VZ) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "CPNG",
+    "PDD",
+    "SONY",
+    "T",
+    "VZ"
+   ]
+  },
+  {
    "ts": 1796224800,
    "et": "2026-12-02 10:20",
    "kind": "busy",
@@ -2616,18 +2629,6 @@
     "scanner": "INTC: the 11:15 bar closed at $59.04, above the 15-min opening range high $58.94 (range 57.52-58.94)",
     "exit": "plan: entry $59.04, stop $58.23 (opening-range midpoint), target $59.85 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on INTC: 120 shares, bound by your position cap (120 x 0.81 = $97.20 at the stop) (limits: max loss 123; position cap 120; max order 135; cash 144)"
-   }
-  },
-  {
-   "ts": 1796055300,
-   "et": "2026-11-30 11:15",
-   "kind": "skip",
-   "text": "BX triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "BX",
-   "why": {
-    "scanner": "BX: the 11:10 bar closed at $123.04, above the 15-min opening range high $123.02 (range 121.57-123.02)",
-    "exit": "plan: entry $123.04, stop $122.29 (opening-range midpoint), target $123.79 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on BX: 57 shares, bound by your position cap (57 x 0.75 = $42.75 at the stop) (limits: max loss 133; position cap 57; max order 65; cash 69)"
    }
   }
  ],
@@ -9771,6 +9772,11 @@
    "ts": 1796225025,
    "equity": 9545.73,
    "spy": 9717.37
+  },
+  {
+   "ts": 1796225339,
+   "equity": 9515.58,
+   "spy": 9703.29
   }
  ],
  "daily": [
@@ -9902,6 +9908,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796225339,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.3,
+   "errors": [],
+   "run_id": "46915072281",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796225025,
    "phase": "open",
@@ -10291,29 +10307,19 @@
    "errors": [],
    "run_id": "46724286550",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796152245,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.6,
-   "errors": [],
-   "run_id": "46723275939",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796225025,
+  "tick_at": 1796225339,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796225035,
-  "candidates": 28,
-  "charts_fetched": 30,
+  "yahoo_time": 1796225347,
+  "candidates": 24,
+  "charts_fetched": 26,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

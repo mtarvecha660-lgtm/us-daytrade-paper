@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796224800,
+  "last_bar_end": 1796225100,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 126,
+  "triggers_seen": 131,
   "missed": [
    "AI",
    "ANET",
@@ -1153,7 +1153,12 @@
    "DXCM",
    "PINS",
    "TSLA",
-   "DUK"
+   "DUK",
+   "CPNG",
+   "PDD",
+   "SONY",
+   "T",
+   "VZ"
   ],
   "triggered": [
    "ABBV",
@@ -1281,7 +1286,12 @@
    "DXCM",
    "PINS",
    "TSLA",
-   "DUK"
+   "DUK",
+   "CPNG",
+   "PDD",
+   "SONY",
+   "T",
+   "VZ"
   ],
   "hits": [
    {
@@ -2291,6 +2301,46 @@
     "or_high": 131.53,
     "or_low": 130.79,
     "pct_over": 0.21
+   },
+   {
+    "symbol": "CPNG",
+    "at": "10:25",
+    "price": 16.39,
+    "or_high": 16.36,
+    "or_low": 16.16,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "PDD",
+    "at": "10:25",
+    "price": 88.65,
+    "or_high": 88.46,
+    "or_low": 86.95,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "SONY",
+    "at": "10:25",
+    "price": 27.06,
+    "or_high": 27.0,
+    "or_low": 26.77,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "T",
+    "at": "10:25",
+    "price": 23.04,
+    "or_high": 23.03,
+    "or_low": 22.88,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "VZ",
+    "at": "10:25",
+    "price": 47.38,
+    "or_high": 47.32,
+    "or_low": 47.06,
+    "pct_over": 0.13
    }
   ]
  },
@@ -2298,8 +2348,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.3099975585938,
-  "last_ts": 1796224800
+  "last": 737.239990234375,
+  "last_ts": 1796225100
  },
  "seen_trades": 0,
  "daily": [
