@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796240700,
+  "last_bar_end": 1796241000,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 161,
+  "triggers_seen": 162,
   "missed": [
    "AI",
    "ANET",
@@ -1188,7 +1188,8 @@
    "ELV",
    "ISRG",
    "MA",
-   "MSFT"
+   "MSFT",
+   "ORCL"
   ],
   "triggered": [
    "ABBV",
@@ -1351,7 +1352,8 @@
    "ELV",
    "ISRG",
    "MA",
-   "MSFT"
+   "MSFT",
+   "ORCL"
   ],
   "hits": [
    {
@@ -2641,6 +2643,14 @@
     "or_high": 476.18,
     "or_low": 468.07,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "ORCL",
+    "at": "14:50",
+    "price": 108.09,
+    "or_high": 108.04,
+    "or_low": 105.55,
+    "pct_over": 0.05
    }
   ]
  },
@@ -2648,8 +2658,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 739.9600219726562,
-  "last_ts": 1796240700
+  "last": 740.239990234375,
+  "last_ts": 1796241000
  },
  "seen_trades": 0,
  "daily": [

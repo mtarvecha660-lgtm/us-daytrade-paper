@@ -1,21 +1,21 @@
 {
- "updated": 1796240918,
- "updated_et": "2026-12-02 14:48 ET",
+ "updated": 1796241236,
+ "updated_et": "2026-12-02 14:53 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9531.23,
-  "return": -0.04687700000000006,
+  "equity": 9529.61,
+  "return": -0.04703899999999994,
   "started": 1793559735
  },
  "spy": {
-  "value": 9739.09,
-  "return": -0.026090999999999975,
+  "value": 9742.77,
+  "return": -0.02572299999999994,
   "start_price": 759.47998046875,
-  "last": 739.9600219726562
+  "last": 740.239990234375
  },
  "position": {
   "symbol": "MU",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "OXY",
-    "at": "10:00",
-    "price": 56.83,
-    "or_high": 56.74,
-    "or_low": 56.1,
-    "pct_over": 0.17
-   },
    {
     "symbol": "PFE",
     "at": "10:00",
@@ -516,9 +508,17 @@
     "or_high": 476.18,
     "or_low": 468.07,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "ORCL",
+    "at": "14:50",
+    "price": 108.09,
+    "or_high": 108.04,
+    "or_low": 105.55,
+    "pct_over": 0.05
    }
   ],
-  "n_hits": 161,
+  "n_hits": 162,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796241000,
+   "et": "2026-12-02 14:50",
+   "kind": "busy",
+   "text": "1 more breakout (ORCL) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "ORCL"
+   ]
+  },
+  {
    "ts": 1796240400,
    "et": "2026-12-02 14:40",
    "kind": "busy",
@@ -2567,18 +2576,6 @@
     "scanner": "DIS: the 14:15 bar closed at $128.04, above the 15-min opening range high $128.02 (range 126.72-128.02)",
     "exit": "plan: entry $128.04, stop $127.37 (opening-range midpoint), target $128.71 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on DIS: 55 shares, bound by your position cap (55 x 0.67 = $36.85 at the stop) (limits: max loss 149; position cap 55; max order 62; cash 66)"
-   }
-  },
-  {
-   "ts": 1796063100,
-   "et": "2026-11-30 13:25",
-   "kind": "skip",
-   "text": "BKNG triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $63.45 for this one = $302.75, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "BKNG",
-   "why": {
-    "scanner": "BKNG: the 13:20 bar closed at $149.69, above the 15-min opening range high $149.68 (range 147.01-149.68)",
-    "exit": "plan: entry $149.69, stop $148.34 (opening-range midpoint), target $151.04 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on BKNG: 47 shares, bound by your position cap (47 x 1.35 = $63.45 at the stop) (limits: max loss 74; position cap 47; max order 53; cash 56)"
    }
   }
  ],
@@ -9972,6 +9969,11 @@
    "ts": 1796240918,
    "equity": 9531.23,
    "spy": 9739.09
+  },
+  {
+   "ts": 1796241236,
+   "equity": 9529.61,
+   "spy": 9742.77
   }
  ],
  "daily": [
@@ -10103,6 +10105,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796241236,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.3,
+   "errors": [],
+   "run_id": "46957160140",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796240918,
    "phase": "open",
@@ -10492,29 +10504,19 @@
    "errors": [],
    "run_id": "46925659148",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796228518,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.8,
-   "errors": [],
-   "run_id": "46924777817",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796240918,
+  "tick_at": 1796241236,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796240925,
+  "yahoo_time": 1796241246,
   "candidates": 15,
   "charts_fetched": 17,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
