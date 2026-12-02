@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796241000,
+  "last_bar_end": 1796241300,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -2658,8 +2658,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 740.239990234375,
-  "last_ts": 1796241000
+  "last": 740.030029296875,
+  "last_ts": 1796241300
  },
  "seen_trades": 0,
  "daily": [
