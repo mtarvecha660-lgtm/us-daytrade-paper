@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796236500,
+  "last_bar_end": 1796236800,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 155,
+  "triggers_seen": 157,
   "missed": [
    "AI",
    "ANET",
@@ -1182,7 +1182,9 @@
    "PLTR",
    "GD",
    "DIS",
-   "BKNG"
+   "BKNG",
+   "HUM",
+   "SLB"
   ],
   "triggered": [
    "ABBV",
@@ -1339,7 +1341,9 @@
    "PLTR",
    "GD",
    "DIS",
-   "BKNG"
+   "BKNG",
+   "HUM",
+   "SLB"
   ],
   "hits": [
    {
@@ -2581,6 +2585,22 @@
     "or_high": 151.91,
     "or_low": 149.9,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "HUM",
+    "at": "13:40",
+    "price": 430.17,
+    "or_high": 429.52,
+    "or_low": 416.8,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "SLB",
+    "at": "13:40",
+    "price": 49.69,
+    "or_high": 49.69,
+    "or_low": 49.0,
+    "pct_over": 0.01
    }
   ]
  },
@@ -2588,8 +2608,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 739.8300170898438,
-  "last_ts": 1796236500
+  "last": 739.6099853515625,
+  "last_ts": 1796236800
  },
  "seen_trades": 0,
  "daily": [

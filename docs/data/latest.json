@@ -1,21 +1,21 @@
 {
- "updated": 1796236768,
- "updated_et": "2026-12-02 13:39 ET",
+ "updated": 1796237082,
+ "updated_et": "2026-12-02 13:44 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9532.34,
-  "return": -0.046765999999999974,
+  "equity": 9535.09,
+  "return": -0.04649099999999995,
   "started": 1793559735
  },
  "spy": {
-  "value": 9737.38,
-  "return": -0.02626200000000012,
+  "value": 9734.48,
+  "return": -0.02655200000000002,
   "start_price": 759.47998046875,
-  "last": 739.8300170898438
+  "last": 739.6099853515625
  },
  "position": {
   "symbol": "MU",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "HPQ",
-    "at": "10:00",
-    "price": 30.75,
-    "or_high": 30.67,
-    "or_low": 30.13,
-    "pct_over": 0.28
-   },
-   {
-    "symbol": "IBM",
-    "at": "10:00",
-    "price": 249.25,
-    "or_high": 248.93,
-    "or_low": 247.43,
-    "pct_over": 0.13
-   },
    {
     "symbol": "MCD",
     "at": "10:00",
@@ -516,9 +500,25 @@
     "or_high": 151.91,
     "or_low": 149.9,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "HUM",
+    "at": "13:40",
+    "price": 430.17,
+    "or_high": 429.52,
+    "or_low": 416.8,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "SLB",
+    "at": "13:40",
+    "price": 49.69,
+    "or_high": 49.69,
+    "or_low": 49.0,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 155,
+  "n_hits": 157,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,16 @@
  ],
  "decisions": [
   {
+   "ts": 1796236800,
+   "et": "2026-12-02 13:40",
+   "kind": "busy",
+   "text": "2 more breakouts (HUM, SLB) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "HUM",
+    "SLB"
+   ]
+  },
+  {
    "ts": 1796235600,
    "et": "2026-12-02 13:20",
    "kind": "busy",
@@ -2577,18 +2587,6 @@
     "scanner": "F: the 13:15 bar closed at $12.33, above the 15-min opening range high $12.31 (range 12.10-12.31)",
     "exit": "plan: entry $12.33, stop $12.20 (opening-range midpoint), target $12.46 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on F: 575 shares, bound by your position cap (575 x 0.13 = $74.75 at the stop) (limits: max loss 769; position cap 575; max order 648; cash 690)"
-   }
-  },
-  {
-   "ts": 1796061300,
-   "et": "2026-11-30 12:55",
-   "kind": "skip",
-   "text": "EXPE triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $95.97 for this one = $335.27, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "EXPE",
-   "why": {
-    "scanner": "EXPE: the 12:50 bar closed at $248.24, above the 15-min opening range high $247.26 (range 240.08-247.26)",
-    "exit": "plan: entry $248.24, stop $243.67 (opening-range midpoint), target $252.81 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on EXPE: 21 shares, bound by your $100 max loss per trade (21 x 4.57 = $95.97 at the stop) (limits: max loss 21; position cap 28; max order 32; cash 34)"
    }
   }
  ],
@@ -9917,6 +9915,11 @@
    "ts": 1796236768,
    "equity": 9532.34,
    "spy": 9737.38
+  },
+  {
+   "ts": 1796237082,
+   "equity": 9535.09,
+   "spy": 9734.48
   }
  ],
  "daily": [
@@ -10048,6 +10051,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796237082,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.2,
+   "errors": [],
+   "run_id": "46943519759",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796236768,
    "phase": "open",
@@ -10437,23 +10450,13 @@
    "errors": [],
    "run_id": "46912904362",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796224387,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 20.1,
-   "errors": [],
-   "run_id": "46911836198",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796236768,
+  "tick_at": 1796237082,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796236775,
+  "yahoo_time": 1796237091,
   "candidates": 20,
   "charts_fetched": 22,
   "ok": true,
