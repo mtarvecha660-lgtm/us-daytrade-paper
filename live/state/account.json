@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796228100,
+  "last_bar_end": 1796228400,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 135,
+  "triggers_seen": 136,
   "missed": [
    "AI",
    "ANET",
@@ -1162,7 +1162,8 @@
    "DOCU",
    "KO",
    "UNH",
-   "TMUS"
+   "TMUS",
+   "GILD"
   ],
   "triggered": [
    "ABBV",
@@ -1299,7 +1300,8 @@
    "DOCU",
    "KO",
    "UNH",
-   "TMUS"
+   "TMUS",
+   "GILD"
   ],
   "hits": [
    {
@@ -2381,6 +2383,14 @@
     "or_high": 171.92,
     "or_low": 170.62,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "GILD",
+    "at": "11:20",
+    "price": 176.04,
+    "or_high": 175.96,
+    "or_low": 173.78,
+    "pct_over": 0.04
    }
   ]
  },
@@ -2388,8 +2398,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 739.7899780273438,
-  "last_ts": 1796228100
+  "last": 739.27001953125,
+  "last_ts": 1796228400
  },
  "seen_trades": 0,
  "daily": [

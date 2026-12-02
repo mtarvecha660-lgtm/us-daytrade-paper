@@ -1,21 +1,21 @@
 {
- "updated": 1796228202,
- "updated_et": "2026-12-02 11:16 ET",
+ "updated": 1796228518,
+ "updated_et": "2026-12-02 11:21 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9550.97,
-  "return": -0.044903000000000026,
+  "equity": 9544.92,
+  "return": -0.04550799999999999,
   "started": 1793559735
  },
  "spy": {
-  "value": 9736.85,
-  "return": -0.026314999999999977,
+  "value": 9730.0,
+  "return": -0.027000000000000024,
   "start_price": 759.47998046875,
-  "last": 739.7899780273438
+  "last": 739.27001953125
  },
  "position": {
   "symbol": "MU",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "ENPH",
-    "at": "09:55",
-    "price": 22.48,
-    "or_high": 22.4,
-    "or_low": 22.01,
-    "pct_over": 0.36
-   },
    {
     "symbol": "ETSY",
     "at": "09:55",
@@ -516,9 +508,17 @@
     "or_high": 171.92,
     "or_low": 170.62,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "GILD",
+    "at": "11:20",
+    "price": 176.04,
+    "or_high": 175.96,
+    "or_low": 173.78,
+    "pct_over": 0.04
    }
   ],
-  "n_hits": 135,
+  "n_hits": 136,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796228400,
+   "et": "2026-12-02 11:20",
+   "kind": "busy",
+   "text": "1 more breakout (GILD) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "GILD"
+   ]
+  },
+  {
    "ts": 1796227800,
    "et": "2026-12-02 11:10",
    "kind": "busy",
@@ -2609,18 +2618,6 @@
     "scanner": "SOFI: the 11:50 bar closed at $13.44, above the 15-min opening range high $13.44 (range 13.24-13.44)",
     "exit": "plan: entry $13.44, stop $13.34 (opening-range midpoint), target $13.54 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on SOFI: 527 shares, bound by your position cap (527 x 0.10 = $52.70 at the stop) (limits: max loss 1000; position cap 527; max order 595; cash 633)"
-   }
-  },
-  {
-   "ts": 1796057700,
-   "et": "2026-11-30 11:55",
-   "kind": "skip",
-   "text": "NVDA triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $97.98 for this one = $337.28, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "NVDA",
-   "why": {
-    "scanner": "NVDA: the 11:50 bar closed at $150.74, above the 15-min opening range high $150.34 (range 146.88-150.34)",
-    "exit": "plan: entry $150.74, stop $148.61 (opening-range midpoint), target $152.87 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on NVDA: 46 shares, bound by your $100 max loss per trade (46 x 2.13 = $97.98 at the stop) (limits: max loss 46; position cap 47; max order 53; cash 56)"
    }
   }
  ],
@@ -9814,6 +9811,11 @@
    "ts": 1796228202,
    "equity": 9550.97,
    "spy": 9736.85
+  },
+  {
+   "ts": 1796228518,
+   "equity": 9544.92,
+   "spy": 9730.0
   }
  ],
  "daily": [
@@ -9945,6 +9947,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796228518,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.8,
+   "errors": [],
+   "run_id": "46924777817",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796228202,
    "phase": "open",
@@ -10334,25 +10346,15 @@
    "errors": [],
    "run_id": "46734281723",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796155399,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.1,
-   "errors": [],
-   "run_id": "46733274443",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796228202,
+  "tick_at": 1796228518,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796228212,
-  "candidates": 31,
-  "charts_fetched": 33,
+  "yahoo_time": 1796228529,
+  "candidates": 29,
+  "charts_fetched": 31,
   "ok": true,
   "errors": [],
   "stale_data": false,
