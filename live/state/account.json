@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796223300,
+  "last_bar_end": 1796223600,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 89,
+  "triggers_seen": 107,
   "missed": [
    "AI",
    "ANET",
@@ -1116,7 +1116,25 @@
    "SE",
    "UAL",
    "UPST",
-   "WFC"
+   "WFC",
+   "ABT",
+   "CHTR",
+   "COST",
+   "D",
+   "DE",
+   "HMC",
+   "HPQ",
+   "IBM",
+   "MCD",
+   "MDT",
+   "MPC",
+   "OKTA",
+   "OXY",
+   "PFE",
+   "RTX",
+   "TM",
+   "VLO",
+   "Z"
   ],
   "triggered": [
    "ABBV",
@@ -1207,7 +1225,25 @@
    "SE",
    "UAL",
    "UPST",
-   "WFC"
+   "WFC",
+   "ABT",
+   "CHTR",
+   "COST",
+   "D",
+   "DE",
+   "HMC",
+   "HPQ",
+   "IBM",
+   "MCD",
+   "MDT",
+   "MPC",
+   "OKTA",
+   "OXY",
+   "PFE",
+   "RTX",
+   "TM",
+   "VLO",
+   "Z"
   ],
   "hits": [
    {
@@ -1921,6 +1957,150 @@
     "or_high": 83.04,
     "or_low": 81.46,
     "pct_over": 0.37
+   },
+   {
+    "symbol": "ABT",
+    "at": "10:00",
+    "price": 106.77,
+    "or_high": 106.69,
+    "or_low": 105.05,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "CHTR",
+    "at": "10:00",
+    "price": 149.74,
+    "or_high": 149.29,
+    "or_low": 146.4,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "COST",
+    "at": "10:00",
+    "price": 1084.66,
+    "or_high": 1084.64,
+    "or_low": 1078.19,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "D",
+    "at": "10:00",
+    "price": 69.57,
+    "or_high": 69.54,
+    "or_low": 69.02,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "DE",
+    "at": "10:00",
+    "price": 656.65,
+    "or_high": 656.29,
+    "or_low": 647.12,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "HMC",
+    "at": "10:00",
+    "price": 34.02,
+    "or_high": 34.01,
+    "or_low": 33.87,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "HPQ",
+    "at": "10:00",
+    "price": 30.75,
+    "or_high": 30.67,
+    "or_low": 30.13,
+    "pct_over": 0.28
+   },
+   {
+    "symbol": "IBM",
+    "at": "10:00",
+    "price": 249.25,
+    "or_high": 248.93,
+    "or_low": 247.43,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "MCD",
+    "at": "10:00",
+    "price": 273.92,
+    "or_high": 273.64,
+    "or_low": 272.27,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "MDT",
+    "at": "10:00",
+    "price": 94.64,
+    "or_high": 94.41,
+    "or_low": 93.55,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "MPC",
+    "at": "10:00",
+    "price": 383.49,
+    "or_high": 383.32,
+    "or_low": 374.84,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "OKTA",
+    "at": "10:00",
+    "price": 206.66,
+    "or_high": 204.88,
+    "or_low": 190.0,
+    "pct_over": 0.87
+   },
+   {
+    "symbol": "OXY",
+    "at": "10:00",
+    "price": 56.83,
+    "or_high": 56.74,
+    "or_low": 56.1,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "PFE",
+    "at": "10:00",
+    "price": 28.86,
+    "or_high": 28.82,
+    "or_low": 28.44,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "RTX",
+    "at": "10:00",
+    "price": 203.92,
+    "or_high": 203.37,
+    "or_low": 200.79,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "TM",
+    "at": "10:00",
+    "price": 214.28,
+    "or_high": 213.82,
+    "or_low": 212.53,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "VLO",
+    "at": "10:00",
+    "price": 357.13,
+    "or_high": 356.0,
+    "or_low": 348.77,
+    "pct_over": 0.32
+   },
+   {
+    "symbol": "Z",
+    "at": "10:00",
+    "price": 30.03,
+    "or_high": 30.01,
+    "or_low": 29.48,
+    "pct_over": 0.08
    }
   ]
  },
@@ -1928,8 +2108,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 740.5800170898438,
-  "last_ts": 1796223300
+  "last": 739.9099731445312,
+  "last_ts": 1796223600
  },
  "seen_trades": 0,
  "daily": [
