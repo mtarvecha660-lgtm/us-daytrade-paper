@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796229900,
+  "last_bar_end": 1796230200,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 142,
+  "triggers_seen": 143,
   "missed": [
    "AI",
    "ANET",
@@ -1169,7 +1169,8 @@
    "SPOT",
    "V",
    "CVS",
-   "TOST"
+   "TOST",
+   "BB"
   ],
   "triggered": [
    "ABBV",
@@ -1313,7 +1314,8 @@
    "SPOT",
    "V",
    "CVS",
-   "TOST"
+   "TOST",
+   "BB"
   ],
   "hits": [
    {
@@ -2451,6 +2453,14 @@
     "or_high": 35.54,
     "or_low": 35.05,
     "pct_over": 0.25
+   },
+   {
+    "symbol": "BB",
+    "at": "11:50",
+    "price": 10.19,
+    "or_high": 10.18,
+    "or_low": 9.89,
+    "pct_over": 0.15
    }
   ]
  },
@@ -2458,8 +2468,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.5599975585938,
-  "last_ts": 1796229900
+  "last": 738.9500122070312,
+  "last_ts": 1796230200
  },
  "seen_trades": 0,
  "daily": [

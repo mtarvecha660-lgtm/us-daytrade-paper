@@ -1,21 +1,21 @@
 {
- "updated": 1796230091,
- "updated_et": "2026-12-02 11:48 ET",
+ "updated": 1796230407,
+ "updated_et": "2026-12-02 11:53 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9531.79,
-  "return": -0.04682099999999989,
+  "equity": 9533.21,
+  "return": -0.04667900000000014,
   "started": 1793559735
  },
  "spy": {
-  "value": 9720.66,
-  "return": -0.027934000000000014,
+  "value": 9725.79,
+  "return": -0.027420999999999918,
   "start_price": 759.47998046875,
-  "last": 738.5599975585938
+  "last": 738.9500122070312
  },
  "position": {
   "symbol": "MU",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "MSTR",
-    "at": "09:55",
-    "price": 85.76,
-    "or_high": 84.99,
-    "or_low": 82.98,
-    "pct_over": 0.91
-   },
    {
     "symbol": "PYPL",
     "at": "09:55",
@@ -516,9 +508,17 @@
     "or_high": 35.54,
     "or_low": 35.05,
     "pct_over": 0.25
+   },
+   {
+    "symbol": "BB",
+    "at": "11:50",
+    "price": 10.19,
+    "or_high": 10.18,
+    "or_low": 9.89,
+    "pct_over": 0.15
    }
   ],
-  "n_hits": 142,
+  "n_hits": 143,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796230200,
+   "et": "2026-12-02 11:50",
+   "kind": "busy",
+   "text": "1 more breakout (BB) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "BB"
+   ]
+  },
+  {
    "ts": 1796229600,
    "et": "2026-12-02 11:40",
    "kind": "busy",
@@ -2600,18 +2609,6 @@
     "scanner": "AI: the 12:00 bar closed at $10.43, above the 15-min opening range high $10.38 (range 10.20-10.38)",
     "exit": "plan: entry $10.43, stop $10.29 (opening-range midpoint), target $10.57 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on AI: 680 shares, bound by your position cap (680 x 0.14 = $95.20 at the stop) (limits: max loss 714; position cap 680; max order 767; cash 816)"
-   }
-  },
-  {
-   "ts": 1796058000,
-   "et": "2026-11-30 12:00",
-   "kind": "skip",
-   "text": "UAL triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "UAL",
-   "why": {
-    "scanner": "UAL: the 11:55 bar closed at $107.71, above the 15-min opening range high $107.69 (range 106.14-107.69)",
-    "exit": "plan: entry $107.71, stop $106.91 (opening-range midpoint), target $108.51 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on UAL: 65 shares, bound by your position cap (65 x 0.80 = $52 at the stop) (limits: max loss 125; position cap 65; max order 74; cash 79)"
    }
   }
  ],
@@ -9835,6 +9832,11 @@
    "ts": 1796230091,
    "equity": 9531.79,
    "spy": 9720.66
+  },
+  {
+   "ts": 1796230407,
+   "equity": 9533.21,
+   "spy": 9725.79
   }
  ],
  "daily": [
@@ -9966,6 +9968,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796230407,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.8,
+   "errors": [],
+   "run_id": "46929516952",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796230091,
    "phase": "open",
@@ -10355,29 +10367,19 @@
    "errors": [],
    "run_id": "46740227220",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796157289,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.7,
-   "errors": [],
-   "run_id": "46739243043",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796230091,
+  "tick_at": 1796230407,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796230098,
+  "yahoo_time": 1796230417,
   "candidates": 22,
   "charts_fetched": 24,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
