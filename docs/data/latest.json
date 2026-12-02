@@ -1,21 +1,21 @@
 {
- "updated": 1796238669,
- "updated_et": "2026-12-02 14:11 ET",
+ "updated": 1796239009,
+ "updated_et": "2026-12-02 14:16 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9545.33,
-  "return": -0.045467000000000035,
+  "equity": 9542.57,
+  "return": -0.04574299999999998,
   "started": 1793559735
  },
  "spy": {
-  "value": 9743.36,
-  "return": -0.02566399999999991,
+  "value": 9746.48,
+  "return": -0.02535200000000004,
   "start_price": 759.47998046875,
-  "last": 740.2849731445312
+  "last": 740.5219116210938
  },
  "position": {
   "symbol": "MU",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "MCD",
-    "at": "10:00",
-    "price": 273.92,
-    "or_high": 273.64,
-    "or_low": 272.27,
-    "pct_over": 0.1
-   },
    {
     "symbol": "MDT",
     "at": "10:00",
@@ -516,9 +508,17 @@
     "or_high": 49.69,
     "or_low": 49.0,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "ELV",
+    "at": "14:15",
+    "price": 383.25,
+    "or_high": 383.0,
+    "or_low": 379.42,
+    "pct_over": 0.07
    }
   ],
-  "n_hits": 157,
+  "n_hits": 158,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796238900,
+   "et": "2026-12-02 14:15",
+   "kind": "busy",
+   "text": "1 more breakout (ELV) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "ELV"
+   ]
+  },
+  {
    "ts": 1796236800,
    "et": "2026-12-02 13:40",
    "kind": "busy",
@@ -2575,18 +2584,6 @@
     "scanner": "TMUS: the 13:15 bar closed at $170.21, above the 15-min opening range high $170.02 (range 167.07-170.02)",
     "exit": "plan: entry $170.21, stop $168.54 (opening-range midpoint), target $171.88 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on TMUS: 41 shares, bound by your position cap (41 x 1.67 = $68.47 at the stop) (limits: max loss 59; position cap 41; max order 47; cash 50)"
-   }
-  },
-  {
-   "ts": 1796062800,
-   "et": "2026-11-30 13:20",
-   "kind": "skip",
-   "text": "F triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $74.75 for this one = $314.05, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "F",
-   "why": {
-    "scanner": "F: the 13:15 bar closed at $12.33, above the 15-min opening range high $12.31 (range 12.10-12.31)",
-    "exit": "plan: entry $12.33, stop $12.20 (opening-range midpoint), target $12.46 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on F: 575 shares, bound by your position cap (575 x 0.13 = $74.75 at the stop) (limits: max loss 769; position cap 575; max order 648; cash 690)"
    }
   }
  ],
@@ -9945,6 +9942,11 @@
    "ts": 1796238669,
    "equity": 9545.33,
    "spy": 9743.36
+  },
+  {
+   "ts": 1796239009,
+   "equity": 9542.57,
+   "spy": 9746.48
   }
  ],
  "daily": [
@@ -10076,6 +10078,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796239009,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.5,
+   "errors": [],
+   "run_id": "46949669924",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796238669,
    "phase": "open",
@@ -10465,25 +10477,15 @@
    "errors": [],
    "run_id": "46919409436",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796226300,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.8,
-   "errors": [],
-   "run_id": "46918334165",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796238669,
+  "tick_at": 1796239009,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796238678,
-  "candidates": 23,
-  "charts_fetched": 25,
+  "yahoo_time": 1796239018,
+  "candidates": 25,
+  "charts_fetched": 27,
   "ok": true,
   "errors": [],
   "stale_data": false,
