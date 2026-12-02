@@ -1,21 +1,21 @@
 {
- "updated": 1796239332,
- "updated_et": "2026-12-02 14:22 ET",
+ "updated": 1796239650,
+ "updated_et": "2026-12-02 14:27 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9540.26,
-  "return": -0.04597399999999996,
+  "equity": 9539.56,
+  "return": -0.046044000000000085,
   "started": 1793559735
  },
  "spy": {
-  "value": 9743.17,
-  "return": -0.02568300000000001,
+  "value": 9742.64,
+  "return": -0.025736000000000092,
   "start_price": 759.47998046875,
-  "last": 740.27001953125
+  "last": 740.22998046875
  },
  "position": {
   "symbol": "MU",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "MDT",
-    "at": "10:00",
-    "price": 94.64,
-    "or_high": 94.41,
-    "or_low": 93.55,
-    "pct_over": 0.24
-   },
-   {
-    "symbol": "MPC",
-    "at": "10:00",
-    "price": 383.49,
-    "or_high": 383.32,
-    "or_low": 374.84,
-    "pct_over": 0.04
-   },
    {
     "symbol": "OKTA",
     "at": "10:00",
@@ -516,9 +500,25 @@
     "or_high": 383.0,
     "or_low": 379.42,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "ISRG",
+    "at": "14:25",
+    "price": 420.29,
+    "or_high": 420.19,
+    "or_low": 416.25,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "MA",
+    "at": "14:25",
+    "price": 675.95,
+    "or_high": 675.82,
+    "or_low": 665.1,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 158,
+  "n_hits": 160,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,16 @@
  ],
  "decisions": [
   {
+   "ts": 1796239500,
+   "et": "2026-12-02 14:25",
+   "kind": "busy",
+   "text": "2 more breakouts (ISRG, MA) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "ISRG",
+    "MA"
+   ]
+  },
+  {
    "ts": 1796238900,
    "et": "2026-12-02 14:15",
    "kind": "busy",
@@ -2572,18 +2582,6 @@
     "scanner": "PYPL: the 13:15 bar closed at $59.04, above the 15-min opening range high $59.00 (range 58.14-59.00)",
     "exit": "plan: entry $59.04, stop $58.57 (opening-range midpoint), target $59.51 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on PYPL: 120 shares, bound by your position cap (120 x 0.47 = $56.40 at the stop) (limits: max loss 212; position cap 120; max order 135; cash 144)"
-   }
-  },
-  {
-   "ts": 1796062800,
-   "et": "2026-11-30 13:20",
-   "kind": "skip",
-   "text": "TMUS triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $68.47 for this one = $307.77, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "TMUS",
-   "why": {
-    "scanner": "TMUS: the 13:15 bar closed at $170.21, above the 15-min opening range high $170.02 (range 167.07-170.02)",
-    "exit": "plan: entry $170.21, stop $168.54 (opening-range midpoint), target $171.88 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on TMUS: 41 shares, bound by your position cap (41 x 1.67 = $68.47 at the stop) (limits: max loss 59; position cap 41; max order 47; cash 50)"
    }
   }
  ],
@@ -9952,6 +9950,11 @@
    "ts": 1796239332,
    "equity": 9540.26,
    "spy": 9743.17
+  },
+  {
+   "ts": 1796239650,
+   "equity": 9539.56,
+   "spy": 9742.64
   }
  ],
  "daily": [
@@ -10083,6 +10086,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796239650,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.2,
+   "errors": [],
+   "run_id": "46952032025",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796239332,
    "phase": "open",
@@ -10472,25 +10485,15 @@
    "errors": [],
    "run_id": "46921544578",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796226932,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.0,
-   "errors": [],
-   "run_id": "46920490601",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796239332,
+  "tick_at": 1796239650,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796239341,
-  "candidates": 17,
-  "charts_fetched": 19,
+  "yahoo_time": 1796239656,
+  "candidates": 20,
+  "charts_fetched": 22,
   "ok": true,
   "errors": [],
   "stale_data": false,
