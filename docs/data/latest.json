@@ -1,21 +1,21 @@
 {
- "updated": 1796229459,
- "updated_et": "2026-12-02 11:37 ET",
+ "updated": 1796229774,
+ "updated_et": "2026-12-02 11:42 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9533.27,
-  "return": -0.046672999999999965,
+  "equity": 9527.47,
+  "return": -0.0472530000000001,
   "started": 1793559735
  },
  "spy": {
-  "value": 9727.9,
-  "return": -0.027210000000000067,
+  "value": 9721.05,
+  "return": -0.027895000000000114,
   "start_price": 759.47998046875,
-  "last": 739.1099853515625
+  "last": 738.5900268554688
  },
  "position": {
   "symbol": "MU",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "MELI",
-    "at": "09:55",
-    "price": 1556.93,
-    "or_high": 1554.5,
-    "or_low": 1542.67,
-    "pct_over": 0.16
-   },
    {
     "symbol": "MSTR",
     "at": "09:55",
@@ -516,9 +508,17 @@
     "or_high": 82.97,
     "or_low": 81.69,
     "pct_over": 0.12
+   },
+   {
+    "symbol": "TOST",
+    "at": "11:40",
+    "price": 35.63,
+    "or_high": 35.54,
+    "or_low": 35.05,
+    "pct_over": 0.25
    }
   ],
-  "n_hits": 141,
+  "n_hits": 142,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796229600,
+   "et": "2026-12-02 11:40",
+   "kind": "busy",
+   "text": "1 more breakout (TOST) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "TOST"
+   ]
+  },
+  {
    "ts": 1796229300,
    "et": "2026-12-02 11:35",
    "kind": "busy",
@@ -2603,18 +2612,6 @@
     "scanner": "UAL: the 11:55 bar closed at $107.71, above the 15-min opening range high $107.69 (range 106.14-107.69)",
     "exit": "plan: entry $107.71, stop $106.91 (opening-range midpoint), target $108.51 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on UAL: 65 shares, bound by your position cap (65 x 0.80 = $52 at the stop) (limits: max loss 125; position cap 65; max order 74; cash 79)"
-   }
-  },
-  {
-   "ts": 1796058000,
-   "et": "2026-11-30 12:00",
-   "kind": "skip",
-   "text": "APO triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "APO",
-   "why": {
-    "scanner": "APO: the 11:55 bar closed at $124.81, above the 15-min opening range high $124.79 (range 123.47-124.79)",
-    "exit": "plan: entry $124.81, stop $124.13 (opening-range midpoint), target $125.49 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on APO: 56 shares, bound by your position cap (56 x 0.68 = $38.08 at the stop) (limits: max loss 147; position cap 56; max order 64; cash 68)"
    }
   }
  ],
@@ -9828,6 +9825,11 @@
    "ts": 1796229459,
    "equity": 9533.27,
    "spy": 9727.9
+  },
+  {
+   "ts": 1796229774,
+   "equity": 9527.47,
+   "spy": 9721.05
   }
  ],
  "daily": [
@@ -9959,6 +9961,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796229774,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.0,
+   "errors": [],
+   "run_id": "46927991839",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796229459,
    "phase": "open",
@@ -10348,29 +10360,19 @@
    "errors": [],
    "run_id": "46738250445",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796156662,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.7,
-   "errors": [],
-   "run_id": "46737271582",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796229459,
+  "tick_at": 1796229774,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796229470,
-  "candidates": 27,
-  "charts_fetched": 29,
+  "yahoo_time": 1796229783,
+  "candidates": 20,
+  "charts_fetched": 22,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
