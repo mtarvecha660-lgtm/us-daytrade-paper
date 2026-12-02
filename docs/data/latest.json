@@ -1,6 +1,6 @@
 {
- "updated": 1796222813,
- "updated_et": "2026-12-02 09:46 ET",
+ "updated": 1796223127,
+ "updated_et": "2026-12-02 09:52 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,21 +12,527 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9718.95,
-  "return": -0.028104999999999936,
+  "value": 9743.7,
+  "return": -0.02562999999999993,
   "start_price": 759.47998046875,
-  "last": 738.4299926757812
+  "last": 740.3106079101562
  },
  "position": null,
- "pending": null,
+ "pending": {
+  "symbol": "MU",
+  "qty": 4,
+  "plan": {
+   "symbol": "MU",
+   "side": "buy",
+   "setup": "orb",
+   "date": "2026-12-02",
+   "entry_time": "9:50 AM",
+   "entry": 744.11,
+   "stop": 722.91,
+   "target": 765.31,
+   "stop_label": "opening-range midpoint",
+   "target_label": "1R (one times the risk)",
+   "flat_by": "15:55"
+  },
+  "why": {
+   "scanner": "MU: the 09:45 bar closed at $744.11, above the 15-min opening range high $732.90 (range 712.92-732.90)",
+   "exit": "plan: entry $744.11, stop $722.91 (opening-range midpoint), target $765.31 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on MU: 4 shares, bound by your $100 max loss per trade (4 x 21.20 = $84.80 at the stop) (limits: max loss 4; position cap 9; max order 10; cash 11)",
+   "risk": "trader-risk PASS: entry 744.11 (the plan's entry), stop 722.91, target 765.31: risk 21.20 a share; max loss $84.80 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+  },
+  "decided_ts": 1796223000,
+  "late": false
+ },
  "today": {
   "date": "2026-12-02",
-  "hits": [],
-  "n_hits": 0,
-  "entries": 0,
+  "hits": [
+   {
+    "symbol": "AXP",
+    "at": "09:50",
+    "price": 320.71,
+    "or_high": 319.99,
+    "or_low": 315.5,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "BA",
+    "at": "09:50",
+    "price": 176.42,
+    "or_high": 176.17,
+    "or_low": 173.95,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "BABA",
+    "at": "09:50",
+    "price": 89.1,
+    "or_high": 88.75,
+    "or_low": 87.97,
+    "pct_over": 0.39
+   },
+   {
+    "symbol": "BIDU",
+    "at": "09:50",
+    "price": 66.5,
+    "or_high": 66.42,
+    "or_low": 65.62,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "BIIB",
+    "at": "09:50",
+    "price": 261.0,
+    "or_high": 260.89,
+    "or_low": 255.55,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "CAT",
+    "at": "09:50",
+    "price": 595.65,
+    "or_high": 591.48,
+    "or_low": 586.0,
+    "pct_over": 0.71
+   },
+   {
+    "symbol": "CCL",
+    "at": "09:50",
+    "price": 29.57,
+    "or_high": 29.52,
+    "or_low": 28.94,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "CHPT",
+    "at": "09:50",
+    "price": 10.01,
+    "or_high": 9.88,
+    "or_low": 9.48,
+    "pct_over": 1.27
+   },
+   {
+    "symbol": "CLSK",
+    "at": "09:50",
+    "price": 5.61,
+    "or_high": 5.43,
+    "or_low": 5.16,
+    "pct_over": 3.5
+   },
+   {
+    "symbol": "CMG",
+    "at": "09:50",
+    "price": 38.61,
+    "or_high": 38.55,
+    "or_low": 37.99,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "COF",
+    "at": "09:50",
+    "price": 185.49,
+    "or_high": 184.54,
+    "or_low": 182.01,
+    "pct_over": 0.51
+   },
+   {
+    "symbol": "COIN",
+    "at": "09:50",
+    "price": 109.25,
+    "or_high": 109.2,
+    "or_low": 106.82,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "CVNA",
+    "at": "09:50",
+    "price": 74.19,
+    "or_high": 73.71,
+    "or_low": 72.8,
+    "pct_over": 0.65
+   },
+   {
+    "symbol": "DASH",
+    "at": "09:50",
+    "price": 174.55,
+    "or_high": 173.71,
+    "or_low": 169.7,
+    "pct_over": 0.49
+   },
+   {
+    "symbol": "DELL",
+    "at": "09:50",
+    "price": 355.35,
+    "or_high": 349.29,
+    "or_low": 340.87,
+    "pct_over": 1.74
+   },
+   {
+    "symbol": "DHR",
+    "at": "09:50",
+    "price": 230.84,
+    "or_high": 230.49,
+    "or_low": 223.15,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "DLTR",
+    "at": "09:50",
+    "price": 144.46,
+    "or_high": 143.4,
+    "or_low": 141.52,
+    "pct_over": 0.74
+   },
+   {
+    "symbol": "EXPE",
+    "at": "09:50",
+    "price": 252.1,
+    "or_high": 251.93,
+    "or_low": 248.91,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "GME",
+    "at": "09:50",
+    "price": 25.75,
+    "or_high": 25.72,
+    "or_low": 25.49,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "GS",
+    "at": "09:50",
+    "price": 853.96,
+    "or_high": 852.52,
+    "or_low": 837.94,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "HLT",
+    "at": "09:50",
+    "price": 372.87,
+    "or_high": 372.14,
+    "or_low": 368.53,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "HON",
+    "at": "09:50",
+    "price": 235.62,
+    "or_high": 234.84,
+    "or_low": 232.7,
+    "pct_over": 0.33
+   },
+   {
+    "symbol": "HOOD",
+    "at": "09:50",
+    "price": 74.34,
+    "or_high": 73.56,
+    "or_low": 72.36,
+    "pct_over": 1.06
+   },
+   {
+    "symbol": "IDXX",
+    "at": "09:50",
+    "price": 719.74,
+    "or_high": 717.39,
+    "or_low": 710.84,
+    "pct_over": 0.33
+   },
+   {
+    "symbol": "IONQ",
+    "at": "09:50",
+    "price": 27.89,
+    "or_high": 27.42,
+    "or_low": 26.92,
+    "pct_over": 1.71
+   },
+   {
+    "symbol": "JPM",
+    "at": "09:50",
+    "price": 328.19,
+    "or_high": 327.85,
+    "or_low": 324.72,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "KLAC",
+    "at": "09:50",
+    "price": 150.96,
+    "or_high": 150.79,
+    "or_low": 149.0,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "LLY",
+    "at": "09:50",
+    "price": 1418.31,
+    "or_high": 1417.54,
+    "or_low": 1390.55,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "LULU",
+    "at": "09:50",
+    "price": 104.54,
+    "or_high": 103.96,
+    "or_low": 102.5,
+    "pct_over": 0.56
+   },
+   {
+    "symbol": "MAR",
+    "at": "09:50",
+    "price": 427.6,
+    "or_high": 426.77,
+    "or_low": 422.25,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "MARA",
+    "at": "09:50",
+    "price": 6.28,
+    "or_high": 6.17,
+    "or_low": 6.0,
+    "pct_over": 1.86
+   },
+   {
+    "symbol": "MMM",
+    "at": "09:50",
+    "price": 192.15,
+    "or_high": 192.04,
+    "or_low": 190.76,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "MRNA",
+    "at": "09:50",
+    "price": 255.49,
+    "or_high": 249.7,
+    "or_low": 238.43,
+    "pct_over": 2.32
+   },
+   {
+    "symbol": "MS",
+    "at": "09:50",
+    "price": 176.52,
+    "or_high": 176.47,
+    "or_low": 174.79,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "MU",
+    "at": "09:50",
+    "price": 744.11,
+    "or_high": 732.9,
+    "or_low": 712.92,
+    "pct_over": 1.53
+   },
+   {
+    "symbol": "NCLH",
+    "at": "09:50",
+    "price": 19.37,
+    "or_high": 19.14,
+    "or_low": 18.75,
+    "pct_over": 1.2
+   },
+   {
+    "symbol": "NKE",
+    "at": "09:50",
+    "price": 35.89,
+    "or_high": 35.82,
+    "or_low": 35.24,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "NOC",
+    "at": "09:50",
+    "price": 563.09,
+    "or_high": 562.82,
+    "or_low": 557.96,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "PNC",
+    "at": "09:50",
+    "price": 220.48,
+    "or_high": 220.19,
+    "or_low": 218.32,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "QBTS",
+    "at": "09:50",
+    "price": 8.78,
+    "or_high": 8.7,
+    "or_low": 8.47,
+    "pct_over": 0.92
+   },
+   {
+    "symbol": "QCOM",
+    "at": "09:50",
+    "price": 169.43,
+    "or_high": 168.99,
+    "or_low": 166.81,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "RCL",
+    "at": "09:50",
+    "price": 331.21,
+    "or_high": 330.92,
+    "or_low": 323.2,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "RGTI",
+    "at": "09:50",
+    "price": 9.75,
+    "or_high": 9.75,
+    "or_low": 9.51,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "RUN",
+    "at": "09:50",
+    "price": 7.11,
+    "or_high": 7.11,
+    "or_low": 6.98,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "SBUX",
+    "at": "09:50",
+    "price": 110.61,
+    "or_high": 110.07,
+    "or_low": 109.43,
+    "pct_over": 0.49
+   },
+   {
+    "symbol": "SHOP",
+    "at": "09:50",
+    "price": 143.08,
+    "or_high": 141.79,
+    "or_low": 139.18,
+    "pct_over": 0.91
+   },
+   {
+    "symbol": "SMCI",
+    "at": "09:50",
+    "price": 25.35,
+    "or_high": 25.18,
+    "or_low": 24.86,
+    "pct_over": 0.69
+   },
+   {
+    "symbol": "SO",
+    "at": "09:50",
+    "price": 95.13,
+    "or_high": 95.12,
+    "or_low": 94.28,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "SOFI",
+    "at": "09:50",
+    "price": 13.9,
+    "or_high": 13.85,
+    "or_low": 13.66,
+    "pct_over": 0.43
+   },
+   {
+    "symbol": "STX",
+    "at": "09:50",
+    "price": 607.08,
+    "or_high": 593.65,
+    "or_low": 577.05,
+    "pct_over": 2.26
+   },
+   {
+    "symbol": "TER",
+    "at": "09:50",
+    "price": 249.05,
+    "or_high": 246.68,
+    "or_low": 242.24,
+    "pct_over": 0.96
+   },
+   {
+    "symbol": "TGT",
+    "at": "09:50",
+    "price": 170.84,
+    "or_high": 170.05,
+    "or_low": 168.39,
+    "pct_over": 0.46
+   },
+   {
+    "symbol": "TJX",
+    "at": "09:50",
+    "price": 136.76,
+    "or_high": 136.53,
+    "or_low": 135.55,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "TMO",
+    "at": "09:50",
+    "price": 696.86,
+    "or_high": 694.84,
+    "or_low": 676.0,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "TWLO",
+    "at": "09:50",
+    "price": 192.17,
+    "or_high": 191.61,
+    "or_low": 188.52,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "UPS",
+    "at": "09:50",
+    "price": 116.67,
+    "or_high": 116.5,
+    "or_low": 115.72,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "USB",
+    "at": "09:50",
+    "price": 58.88,
+    "or_high": 58.71,
+    "or_low": 58.26,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "VRTX",
+    "at": "09:50",
+    "price": 536.16,
+    "or_high": 534.98,
+    "or_low": 524.18,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "WDC",
+    "at": "09:50",
+    "price": 340.77,
+    "or_high": 337.64,
+    "or_low": 327.46,
+    "pct_over": 0.93
+   },
+   {
+    "symbol": "WMT",
+    "at": "09:50",
+    "price": 128.44,
+    "or_high": 128.09,
+    "or_low": 126.85,
+    "pct_over": 0.27
+   }
+  ],
+  "n_hits": 66,
+  "entries": 1,
   "max_trades": 3
  },
- "next_move": "Flat and watching 234 stocks for a 5-minute close above the opening-range high. 0 of 3 trades used today.",
+ "next_move": "Buying 4 MU at the next bar's open (signal at 09:50 ET). Then: stop $722.91, target $765.31.",
  "stats": {
   "trades": 43,
   "wins": 21,
@@ -1096,6 +1602,87 @@
  ],
  "decisions": [
   {
+   "ts": 1796223000,
+   "et": "2026-12-02 09:50",
+   "kind": "order",
+   "text": "BUY 4 MU at market (decided on the 09:50 close). opening-range breakout on MU: 4 shares, bound by your $100 max loss per trade (4 x 21.20 = $84.80 at the stop) (limits: max loss 4; position cap 9; max order 10; cash 11)",
+   "symbol": "MU",
+   "why": {
+    "scanner": "MU: the 09:45 bar closed at $744.11, above the 15-min opening range high $732.90 (range 712.92-732.90)",
+    "exit": "plan: entry $744.11, stop $722.91 (opening-range midpoint), target $765.31 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MU: 4 shares, bound by your $100 max loss per trade (4 x 21.20 = $84.80 at the stop) (limits: max loss 4; position cap 9; max order 10; cash 11)",
+    "risk": "trader-risk PASS: entry 744.11 (the plan's entry), stop 722.91, target 765.31: risk 21.20 a share; max loss $84.80 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": [
+    "AMD",
+    "LLY",
+    "MRNA",
+    "DELL",
+    "CVNA",
+    "WMT",
+    "STX",
+    "AMGN",
+    "WDC",
+    "QCOM",
+    "SHOP",
+    "GS",
+    "KLAC",
+    "CAT",
+    "BA",
+    "ABBV",
+    "HOOD",
+    "JPM",
+    "BABA",
+    "IONQ",
+    "ARM",
+    "SMCI",
+    "COIN",
+    "TGT",
+    "TER",
+    "TMO",
+    "AXP",
+    "NKE",
+    "DASH",
+    "VRTX",
+    "CCL",
+    "SOFI",
+    "TJX",
+    "SBUX",
+    "MS",
+    "NCLH",
+    "DHR",
+    "AFRM",
+    "RCL",
+    "UPS",
+    "COF",
+    "MMM",
+    "NOC",
+    "AEP",
+    "CMG",
+    "MAR",
+    "BIDU",
+    "RGTI",
+    "HLT",
+    "HON",
+    "QBTS",
+    "LULU",
+    "SO",
+    "TWLO",
+    "MARA",
+    "DLTR",
+    "USB",
+    "CLSK",
+    "BIIB",
+    "IDXX",
+    "PNC",
+    "EXPE",
+    "GME",
+    "RUN",
+    "CHPT"
+   ]
+  },
+  {
    "ts": 1796158500,
    "et": "2026-12-01 15:55",
    "kind": "exit",
@@ -2013,15 +2600,6 @@
    "kind": "exit",
    "text": "SELL 10 PANW at $404.18: target $404.18 hit (1R). P&L $+89.56 (+0.97R)",
    "symbol": "PANW"
-  },
-  {
-   "ts": 1796053500,
-   "et": "2026-11-30 10:45",
-   "kind": "busy",
-   "text": "1 more breakout (CPNG) not taken: already in PANW (one trade at a time)",
-   "symbols": [
-    "CPNG"
-   ]
   }
  ],
  "equity": [
@@ -9129,6 +9707,11 @@
    "ts": 1796222813,
    "equity": 9591.11,
    "spy": 9718.95
+  },
+  {
+   "ts": 1796223127,
+   "equity": 9591.11,
+   "spy": 9743.7
   }
  ],
  "daily": [
@@ -9260,6 +9843,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796223127,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 36.7,
+   "errors": [],
+   "run_id": "46907599777",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796222813,
    "phase": "open",
@@ -9649,29 +10242,19 @@
    "errors": [],
    "run_id": "46717209020",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796150040,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.0,
-   "errors": [],
-   "run_id": "46716195570",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796222813,
+  "tick_at": 1796223127,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796222816,
-  "candidates": 2,
-  "charts_fetched": 3,
+  "yahoo_time": 1796223163,
+  "candidates": 141,
+  "charts_fetched": 142,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.6,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
