@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796232600,
+  "last_bar_end": 1796232900,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 147,
+  "triggers_seen": 149,
   "missed": [
    "AI",
    "ANET",
@@ -1174,7 +1174,9 @@
    "DDOG",
    "CRWD",
    "ZS",
-   "MRVL"
+   "MRVL",
+   "ASML",
+   "AVGO"
   ],
   "triggered": [
    "ABBV",
@@ -1323,7 +1325,9 @@
    "DDOG",
    "CRWD",
    "ZS",
-   "MRVL"
+   "MRVL",
+   "ASML",
+   "AVGO"
   ],
   "hits": [
    {
@@ -2501,6 +2505,22 @@
     "or_high": 153.3,
     "or_low": 144.0,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "ASML",
+    "at": "12:35",
+    "price": 1318.91,
+    "or_high": 1317.89,
+    "or_low": 1301.4,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "AVGO",
+    "at": "12:35",
+    "price": 342.16,
+    "or_high": 341.7,
+    "or_low": 336.95,
+    "pct_over": 0.13
    }
   ]
  },
@@ -2508,8 +2528,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 739.6599731445312,
-  "last_ts": 1796232600
+  "last": 739.989990234375,
+  "last_ts": 1796232900
  },
  "seen_trades": 0,
  "daily": [

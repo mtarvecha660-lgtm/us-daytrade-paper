@@ -1,21 +1,21 @@
 {
- "updated": 1796232936,
- "updated_et": "2026-12-02 12:35 ET",
+ "updated": 1796233252,
+ "updated_et": "2026-12-02 12:40 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9553.63,
-  "return": -0.04463700000000004,
+  "equity": 9563.31,
+  "return": -0.04366900000000007,
   "started": 1793559735
  },
  "spy": {
-  "value": 9735.14,
-  "return": -0.02648600000000001,
+  "value": 9739.48,
+  "return": -0.026052000000000075,
   "start_price": 759.47998046875,
-  "last": 739.6599731445312
+  "last": 739.989990234375
  },
  "position": {
   "symbol": "MU",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "UPST",
-    "at": "09:55",
-    "price": 17.53,
-    "or_high": 17.49,
-    "or_low": 17.05,
-    "pct_over": 0.22
-   },
-   {
-    "symbol": "WFC",
-    "at": "09:55",
-    "price": 83.36,
-    "or_high": 83.04,
-    "or_low": 81.46,
-    "pct_over": 0.37
-   },
    {
     "symbol": "ABT",
     "at": "10:00",
@@ -516,9 +500,25 @@
     "or_high": 153.3,
     "or_low": 144.0,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "ASML",
+    "at": "12:35",
+    "price": 1318.91,
+    "or_high": 1317.89,
+    "or_low": 1301.4,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "AVGO",
+    "at": "12:35",
+    "price": 342.16,
+    "or_high": 341.7,
+    "or_low": 336.95,
+    "pct_over": 0.13
    }
   ],
-  "n_hits": 147,
+  "n_hits": 149,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,16 @@
  ],
  "decisions": [
   {
+   "ts": 1796232900,
+   "et": "2026-12-02 12:35",
+   "kind": "busy",
+   "text": "2 more breakouts (ASML, AVGO) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "ASML",
+    "AVGO"
+   ]
+  },
+  {
    "ts": 1796232600,
    "et": "2026-12-02 12:30",
    "kind": "busy",
@@ -2589,18 +2599,6 @@
     "scanner": "GE: the 12:10 bar closed at $330.04, above the 15-min opening range high $329.50 (range 326.00-329.50)",
     "exit": "plan: entry $330.04, stop $327.75 (opening-range midpoint), target $332.33 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on GE: 21 shares, bound by your position cap (21 x 2.29 = $48.09 at the stop) (limits: max loss 43; position cap 21; max order 24; cash 25)"
-   }
-  },
-  {
-   "ts": 1796058900,
-   "et": "2026-11-30 12:15",
-   "kind": "skip",
-   "text": "TXN triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "TXN",
-   "why": {
-    "scanner": "TXN: the 12:10 bar closed at $288.16, above the 15-min opening range high $288.00 (range 284.55-288.00)",
-    "exit": "plan: entry $288.16, stop $286.27 (opening-range midpoint), target $290.05 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on TXN: 24 shares, bound by your position cap (24 x 1.89 = $45.36 at the stop) (limits: max loss 52; position cap 24; max order 27; cash 29)"
    }
   }
  ],
@@ -9869,6 +9867,11 @@
    "ts": 1796232936,
    "equity": 9553.63,
    "spy": 9735.14
+  },
+  {
+   "ts": 1796233252,
+   "equity": 9563.31,
+   "spy": 9739.48
   }
  ],
  "daily": [
@@ -10000,6 +10003,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796233252,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.1,
+   "errors": [],
+   "run_id": "46934184258",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796232936,
    "phase": "open",
@@ -10389,29 +10402,19 @@
    "errors": [],
    "run_id": "46839884692",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796179627,
-   "phase": "after-close",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "46797638150",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796232936,
+  "tick_at": 1796233252,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796232943,
-  "candidates": 24,
-  "charts_fetched": 26,
+  "yahoo_time": 1796233265,
+  "candidates": 25,
+  "charts_fetched": 27,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
