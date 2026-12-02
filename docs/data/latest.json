@@ -1,21 +1,21 @@
 {
- "updated": 1796224713,
- "updated_et": "2026-12-02 10:18 ET",
+ "updated": 1796225025,
+ "updated_et": "2026-12-02 10:23 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9539.05,
-  "return": -0.04609500000000011,
+  "equity": 9545.73,
+  "return": -0.045426999999999995,
   "started": 1793559735
  },
  "spy": {
-  "value": 9727.24,
-  "return": -0.027275999999999967,
+  "value": 9717.37,
+  "return": -0.028262999999999927,
   "start_price": 759.47998046875,
-  "last": 739.0599975585938
+  "last": 738.3099975585938
  },
  "position": {
   "symbol": "MU",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "WMT",
-    "at": "09:50",
-    "price": 128.44,
-    "or_high": 128.09,
-    "or_low": 126.85,
-    "pct_over": 0.27
-   },
    {
     "symbol": "AI",
     "at": "09:55",
@@ -516,9 +508,17 @@
     "or_high": 422.0,
     "or_low": 415.48,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "DUK",
+    "at": "10:20",
+    "price": 131.8,
+    "or_high": 131.53,
+    "or_low": 130.79,
+    "pct_over": 0.21
    }
   ],
-  "n_hits": 125,
+  "n_hits": 126,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796224800,
+   "et": "2026-12-02 10:20",
+   "kind": "busy",
+   "text": "1 more breakout (DUK) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "DUK"
+   ]
+  },
+  {
    "ts": 1796224500,
    "et": "2026-12-02 10:15",
    "kind": "busy",
@@ -2619,18 +2628,6 @@
     "scanner": "BX: the 11:10 bar closed at $123.04, above the 15-min opening range high $123.02 (range 121.57-123.02)",
     "exit": "plan: entry $123.04, stop $122.29 (opening-range midpoint), target $123.79 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on BX: 57 shares, bound by your position cap (57 x 0.75 = $42.75 at the stop) (limits: max loss 133; position cap 57; max order 65; cash 69)"
-   }
-  },
-  {
-   "ts": 1796055300,
-   "et": "2026-11-30 11:15",
-   "kind": "skip",
-   "text": "MU triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $90.40 for this one = $329.70, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "MU",
-   "why": {
-    "scanner": "MU: the 11:10 bar closed at $692.10, above the 15-min opening range high $691.76 (range 669.84-691.76)",
-    "exit": "plan: entry $692.10, stop $680.80 (opening-range midpoint), target $703.40 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on MU: 8 shares, bound by your $100 max loss per trade (8 x 11.30 = $90.40 at the stop) (limits: max loss 8; position cap 10; max order 11; cash 12)"
    }
   }
  ],
@@ -9769,6 +9766,11 @@
    "ts": 1796224713,
    "equity": 9539.05,
    "spy": 9727.24
+  },
+  {
+   "ts": 1796225025,
+   "equity": 9545.73,
+   "spy": 9717.37
   }
  ],
  "daily": [
@@ -9900,6 +9902,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796225025,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.3,
+   "errors": [],
+   "run_id": "46913997466",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796224713,
    "phase": "open",
@@ -10289,25 +10301,15 @@
    "errors": [],
    "run_id": "46723275939",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796151929,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.8,
-   "errors": [],
-   "run_id": "46722263628",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796224713,
+  "tick_at": 1796225025,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796224723,
-  "candidates": 33,
-  "charts_fetched": 35,
+  "yahoo_time": 1796225035,
+  "candidates": 28,
+  "charts_fetched": 30,
   "ok": true,
   "errors": [],
   "stale_data": false,

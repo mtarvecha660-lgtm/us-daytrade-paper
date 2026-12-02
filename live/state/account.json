@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796224500,
+  "last_bar_end": 1796224800,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 125,
+  "triggers_seen": 126,
   "missed": [
    "AI",
    "ANET",
@@ -1152,7 +1152,8 @@
    "ABNB",
    "DXCM",
    "PINS",
-   "TSLA"
+   "TSLA",
+   "DUK"
   ],
   "triggered": [
    "ABBV",
@@ -1279,7 +1280,8 @@
    "ABNB",
    "DXCM",
    "PINS",
-   "TSLA"
+   "TSLA",
+   "DUK"
   ],
   "hits": [
    {
@@ -2281,6 +2283,14 @@
     "or_high": 422.0,
     "or_low": 415.48,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "DUK",
+    "at": "10:20",
+    "price": 131.8,
+    "or_high": 131.53,
+    "or_low": 130.79,
+    "pct_over": 0.21
    }
   ]
  },
@@ -2288,8 +2298,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 739.0599975585938,
-  "last_ts": 1796224500
+  "last": 738.3099975585938,
+  "last_ts": 1796224800
  },
  "seen_trades": 0,
  "daily": [
