@@ -1,21 +1,21 @@
 {
- "updated": 1796227562,
- "updated_et": "2026-12-02 11:06 ET",
+ "updated": 1796227877,
+ "updated_et": "2026-12-02 11:11 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9542.65,
-  "return": -0.04573500000000008,
+  "equity": 9544.07,
+  "return": -0.045592999999999995,
   "started": 1793559735
  },
  "spy": {
-  "value": 9727.63,
-  "return": -0.027237000000000067,
+  "value": 9732.5,
+  "return": -0.02675000000000005,
   "start_price": 759.47998046875,
-  "last": 739.0899047851562
+  "last": 739.4600219726562
  },
  "position": {
   "symbol": "MU",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "DAL",
-    "at": "09:55",
-    "price": 83.6,
-    "or_high": 83.44,
-    "or_low": 82.51,
-    "pct_over": 0.19
-   },
    {
     "symbol": "ENPH",
     "at": "09:55",
@@ -516,9 +508,17 @@
     "or_high": 357.5,
     "or_low": 351.19,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "TMUS",
+    "at": "11:10",
+    "price": 172.07,
+    "or_high": 171.92,
+    "or_low": 170.62,
+    "pct_over": 0.09
    }
   ],
-  "n_hits": 134,
+  "n_hits": 135,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796227800,
+   "et": "2026-12-02 11:10",
+   "kind": "busy",
+   "text": "1 more breakout (TMUS) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "TMUS"
+   ]
+  },
+  {
    "ts": 1796226300,
    "et": "2026-12-02 10:45",
    "kind": "busy",
@@ -2612,18 +2621,6 @@
     "scanner": "NVDA: the 11:50 bar closed at $150.74, above the 15-min opening range high $150.34 (range 146.88-150.34)",
     "exit": "plan: entry $150.74, stop $148.61 (opening-range midpoint), target $152.87 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on NVDA: 46 shares, bound by your $100 max loss per trade (46 x 2.13 = $97.98 at the stop) (limits: max loss 46; position cap 47; max order 53; cash 56)"
-   }
-  },
-  {
-   "ts": 1796055900,
-   "et": "2026-11-30 11:25",
-   "kind": "skip",
-   "text": "RIVN triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "RIVN",
-   "why": {
-    "scanner": "RIVN: the 11:20 bar closed at $12.26, above the 15-min opening range high $12.25 (range 12.08-12.25)",
-    "exit": "plan: entry $12.26, stop $12.16 (opening-range midpoint), target $12.36 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on RIVN: 578 shares, bound by your position cap (578 x 0.10 = $57.80 at the stop) (limits: max loss 1000; position cap 578; max order 652; cash 694)"
    }
   }
  ],
@@ -9807,6 +9804,11 @@
    "ts": 1796227562,
    "equity": 9542.65,
    "spy": 9727.63
+  },
+  {
+   "ts": 1796227877,
+   "equity": 9544.07,
+   "spy": 9732.5
   }
  ],
  "daily": [
@@ -9938,6 +9940,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796227877,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.5,
+   "errors": [],
+   "run_id": "46923149262",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796227562,
    "phase": "open",
@@ -10327,29 +10339,19 @@
    "errors": [],
    "run_id": "46732263408",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796154766,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.5,
-   "errors": [],
-   "run_id": "46731292003",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796227562,
+  "tick_at": 1796227877,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796227570,
+  "yahoo_time": 1796227889,
   "candidates": 28,
   "charts_fetched": 30,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
