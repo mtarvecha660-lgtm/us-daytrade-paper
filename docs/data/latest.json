@@ -1,21 +1,21 @@
 {
- "updated": 1796224387,
- "updated_et": "2026-12-02 10:13 ET",
+ "updated": 1796224713,
+ "updated_et": "2026-12-02 10:18 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9564.08,
-  "return": -0.043591999999999964,
+  "equity": 9539.05,
+  "return": -0.04609500000000011,
   "started": 1793559735
  },
  "spy": {
-  "value": 9732.77,
-  "return": -0.02672299999999994,
+  "value": 9727.24,
+  "return": -0.027275999999999967,
   "start_price": 759.47998046875,
-  "last": 739.47998046875
+  "last": 739.0599975585938
  },
  "position": {
   "symbol": "MU",
@@ -37,38 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "UPS",
-    "at": "09:50",
-    "price": 116.67,
-    "or_high": 116.5,
-    "or_low": 115.72,
-    "pct_over": 0.14
-   },
-   {
-    "symbol": "USB",
-    "at": "09:50",
-    "price": 58.88,
-    "or_high": 58.71,
-    "or_low": 58.26,
-    "pct_over": 0.29
-   },
-   {
-    "symbol": "VRTX",
-    "at": "09:50",
-    "price": 536.16,
-    "or_high": 534.98,
-    "or_low": 524.18,
-    "pct_over": 0.22
-   },
-   {
-    "symbol": "WDC",
-    "at": "09:50",
-    "price": 340.77,
-    "or_high": 337.64,
-    "or_low": 327.46,
-    "pct_over": 0.93
-   },
    {
     "symbol": "WMT",
     "at": "09:50",
@@ -516,9 +484,41 @@
     "or_high": 86.91,
     "or_low": 86.18,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "ABNB",
+    "at": "10:15",
+    "price": 185.04,
+    "or_high": 184.96,
+    "or_low": 183.02,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "DXCM",
+    "at": "10:15",
+    "price": 85.64,
+    "or_high": 85.58,
+    "or_low": 84.61,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "PINS",
+    "at": "10:15",
+    "price": 22.07,
+    "or_high": 22.04,
+    "or_low": 21.39,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "TSLA",
+    "at": "10:15",
+    "price": 422.18,
+    "or_high": 422.0,
+    "or_low": 415.48,
+    "pct_over": 0.04
    }
   ],
-  "n_hits": 121,
+  "n_hits": 125,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796224500,
+   "et": "2026-12-02 10:15",
+   "kind": "busy",
+   "text": "4 more breakouts (ABNB, DXCM, PINS, TSLA) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "ABNB",
+    "DXCM",
+    "PINS",
+    "TSLA"
+   ]
+  },
+  {
    "ts": 1796224200,
    "et": "2026-12-02 10:10",
    "kind": "busy",
@@ -2620,13 +2632,6 @@
     "exit": "plan: entry $692.10, stop $680.80 (opening-range midpoint), target $703.40 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on MU: 8 shares, bound by your $100 max loss per trade (8 x 11.30 = $90.40 at the stop) (limits: max loss 8; position cap 10; max order 11; cash 12)"
    }
-  },
-  {
-   "ts": 1796055300,
-   "et": "2026-11-30 11:15",
-   "kind": "exit",
-   "text": "SELL 20 AMAT at $339.78: target $339.78 hit (1R). P&L $+82.26 (+0.99R)",
-   "symbol": "AMAT"
   }
  ],
  "equity": [
@@ -9759,6 +9764,11 @@
    "ts": 1796224387,
    "equity": 9564.08,
    "spy": 9732.77
+  },
+  {
+   "ts": 1796224713,
+   "equity": 9539.05,
+   "spy": 9727.24
   }
  ],
  "daily": [
@@ -9890,6 +9900,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796224713,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.3,
+   "errors": [],
+   "run_id": "46912904362",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796224387,
    "phase": "open",
@@ -10279,29 +10299,19 @@
    "errors": [],
    "run_id": "46722263628",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796151615,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.7,
-   "errors": [],
-   "run_id": "46721233599",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796224387,
+  "tick_at": 1796224713,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796224405,
-  "candidates": 38,
-  "charts_fetched": 40,
+  "yahoo_time": 1796224723,
+  "candidates": 33,
+  "charts_fetched": 35,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.3,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

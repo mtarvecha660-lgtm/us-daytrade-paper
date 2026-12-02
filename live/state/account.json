@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796224200,
+  "last_bar_end": 1796224500,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 121,
+  "triggers_seen": 125,
   "missed": [
    "AI",
    "ANET",
@@ -1148,7 +1148,11 @@
    "RIOT",
    "ROST",
    "YUM",
-   "NEE"
+   "NEE",
+   "ABNB",
+   "DXCM",
+   "PINS",
+   "TSLA"
   ],
   "triggered": [
    "ABBV",
@@ -1271,7 +1275,11 @@
    "RIOT",
    "ROST",
    "YUM",
-   "NEE"
+   "NEE",
+   "ABNB",
+   "DXCM",
+   "PINS",
+   "TSLA"
   ],
   "hits": [
    {
@@ -2241,6 +2249,38 @@
     "or_high": 86.91,
     "or_low": 86.18,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "ABNB",
+    "at": "10:15",
+    "price": 185.04,
+    "or_high": 184.96,
+    "or_low": 183.02,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "DXCM",
+    "at": "10:15",
+    "price": 85.64,
+    "or_high": 85.58,
+    "or_low": 84.61,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "PINS",
+    "at": "10:15",
+    "price": 22.07,
+    "or_high": 22.04,
+    "or_low": 21.39,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "TSLA",
+    "at": "10:15",
+    "price": 422.18,
+    "or_high": 422.0,
+    "or_low": 415.48,
+    "pct_over": 0.04
    }
   ]
  },
@@ -2248,8 +2288,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 739.47998046875,
-  "last_ts": 1796224200
+  "last": 739.0599975585938,
+  "last_ts": 1796224500
  },
  "seen_trades": 0,
  "daily": [
