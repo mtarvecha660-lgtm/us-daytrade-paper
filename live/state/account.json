@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796223900,
+  "last_bar_end": 1796224200,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 120,
+  "triggers_seen": 121,
   "missed": [
    "AI",
    "ANET",
@@ -1147,7 +1147,8 @@
    "PSX",
    "RIOT",
    "ROST",
-   "YUM"
+   "YUM",
+   "NEE"
   ],
   "triggered": [
    "ABBV",
@@ -1269,7 +1270,8 @@
    "PSX",
    "RIOT",
    "ROST",
-   "YUM"
+   "YUM",
+   "NEE"
   ],
   "hits": [
    {
@@ -2231,6 +2233,14 @@
     "or_high": 163.99,
     "or_low": 162.88,
     "pct_over": 0.15
+   },
+   {
+    "symbol": "NEE",
+    "at": "10:10",
+    "price": 86.97,
+    "or_high": 86.91,
+    "or_low": 86.18,
+    "pct_over": 0.07
    }
   ]
  },
@@ -2238,8 +2248,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 740.1199951171875,
-  "last_ts": 1796223900
+  "last": 739.47998046875,
+  "last_ts": 1796224200
  },
  "seen_trades": 0,
  "daily": [
