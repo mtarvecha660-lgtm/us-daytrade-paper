@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796235300,
+  "last_bar_end": 1796235600,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 154,
+  "triggers_seen": 155,
   "missed": [
    "AI",
    "ANET",
@@ -1181,7 +1181,8 @@
    "NXPI",
    "PLTR",
    "GD",
-   "DIS"
+   "DIS",
+   "BKNG"
   ],
   "triggered": [
    "ABBV",
@@ -1337,7 +1338,8 @@
    "NXPI",
    "PLTR",
    "GD",
-   "DIS"
+   "DIS",
+   "BKNG"
   ],
   "hits": [
    {
@@ -2571,6 +2573,14 @@
     "or_high": 130.8,
     "or_low": 129.38,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "BKNG",
+    "at": "13:20",
+    "price": 152.1,
+    "or_high": 151.91,
+    "or_low": 149.9,
+    "pct_over": 0.13
    }
   ]
  },
@@ -2578,8 +2588,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 740.280029296875,
-  "last_ts": 1796235300
+  "last": 740.7899780273438,
+  "last_ts": 1796235600
  },
  "seen_trades": 0,
  "daily": [

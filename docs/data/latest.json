@@ -1,21 +1,21 @@
 {
- "updated": 1796235488,
- "updated_et": "2026-12-02 13:18 ET",
+ "updated": 1796235810,
+ "updated_et": "2026-12-02 13:23 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9543.49,
-  "return": -0.045651,
+  "equity": 9547.81,
+  "return": -0.04521900000000001,
   "started": 1793559735
  },
  "spy": {
-  "value": 9743.3,
-  "return": -0.02567000000000008,
+  "value": 9750.01,
+  "return": -0.024998999999999993,
   "start_price": 759.47998046875,
-  "last": 740.280029296875
+  "last": 740.7899780273438
  },
  "position": {
   "symbol": "MU",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "HMC",
-    "at": "10:00",
-    "price": 34.02,
-    "or_high": 34.01,
-    "or_low": 33.87,
-    "pct_over": 0.01
-   },
    {
     "symbol": "HPQ",
     "at": "10:00",
@@ -516,9 +508,17 @@
     "or_high": 130.8,
     "or_low": 129.38,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "BKNG",
+    "at": "13:20",
+    "price": 152.1,
+    "or_high": 151.91,
+    "or_low": 149.9,
+    "pct_over": 0.13
    }
   ],
-  "n_hits": 154,
+  "n_hits": 155,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796235600,
+   "et": "2026-12-02 13:20",
+   "kind": "busy",
+   "text": "1 more breakout (BKNG) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "BKNG"
+   ]
+  },
+  {
    "ts": 1796233800,
    "et": "2026-12-02 12:50",
    "kind": "busy",
@@ -2580,18 +2589,6 @@
     "scanner": "EXPE: the 12:50 bar closed at $248.24, above the 15-min opening range high $247.26 (range 240.08-247.26)",
     "exit": "plan: entry $248.24, stop $243.67 (opening-range midpoint), target $252.81 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on EXPE: 21 shares, bound by your $100 max loss per trade (21 x 4.57 = $95.97 at the stop) (limits: max loss 21; position cap 28; max order 32; cash 34)"
-   }
-  },
-  {
-   "ts": 1796061300,
-   "et": "2026-11-30 12:55",
-   "kind": "skip",
-   "text": "ADI triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $80.37 for this one = $319.67, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "ADI",
-   "why": {
-    "scanner": "ADI: the 12:50 bar closed at $357.30, above the 15-min opening range high $356.85 (range 349.29-356.85)",
-    "exit": "plan: entry $357.30, stop $353.07 (opening-range midpoint), target $361.53 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on ADI: 19 shares, bound by your position cap (19 x 4.23 = $80.37 at the stop) (limits: max loss 23; position cap 19; max order 22; cash 23)"
    }
   }
  ],
@@ -9900,6 +9897,11 @@
    "ts": 1796235488,
    "equity": 9543.49,
    "spy": 9743.3
+  },
+  {
+   "ts": 1796235810,
+   "equity": 9547.81,
+   "spy": 9750.01
   }
  ],
  "daily": [
@@ -10031,6 +10033,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796235810,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.4,
+   "errors": [],
+   "run_id": "46939378453",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796235488,
    "phase": "open",
@@ -10420,29 +10432,19 @@
    "errors": [],
    "run_id": "46908651215",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796223127,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 36.7,
-   "errors": [],
-   "run_id": "46907599777",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796235488,
+  "tick_at": 1796235810,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796235498,
-  "candidates": 21,
-  "charts_fetched": 23,
+  "yahoo_time": 1796235818,
+  "candidates": 22,
+  "charts_fetched": 24,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
