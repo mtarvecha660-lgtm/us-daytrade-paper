@@ -1041,7 +1041,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-02",
-  "last_bar_end": 1796232900,
+  "last_bar_end": 1796233500,
   "position": {
    "symbol": "MU",
    "qty": 4,
@@ -1092,7 +1092,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 149,
+  "triggers_seen": 153,
   "missed": [
    "AI",
    "ANET",
@@ -1176,7 +1176,11 @@
    "ZS",
    "MRVL",
    "ASML",
-   "AVGO"
+   "AVGO",
+   "CSCO",
+   "NXPI",
+   "PLTR",
+   "GD"
   ],
   "triggered": [
    "ABBV",
@@ -1327,7 +1331,11 @@
    "ZS",
    "MRVL",
    "ASML",
-   "AVGO"
+   "AVGO",
+   "CSCO",
+   "NXPI",
+   "PLTR",
+   "GD"
   ],
   "hits": [
    {
@@ -2521,6 +2529,38 @@
     "or_high": 341.7,
     "or_low": 336.95,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "CSCO",
+    "at": "12:40",
+    "price": 101.82,
+    "or_high": 101.73,
+    "or_low": 100.83,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "NXPI",
+    "at": "12:40",
+    "price": 268.24,
+    "or_high": 267.88,
+    "or_low": 263.01,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "PLTR",
+    "at": "12:40",
+    "price": 183.78,
+    "or_high": 183.64,
+    "or_low": 179.91,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "GD",
+    "at": "12:45",
+    "price": 373.92,
+    "or_high": 373.92,
+    "or_low": 370.5,
+    "pct_over": 0.0
    }
   ]
  },
@@ -2528,8 +2568,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 739.989990234375,
-  "last_ts": 1796232900
+  "last": 740.77001953125,
+  "last_ts": 1796233500
  },
  "seen_trades": 0,
  "daily": [

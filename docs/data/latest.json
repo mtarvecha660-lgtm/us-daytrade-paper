@@ -1,21 +1,21 @@
 {
- "updated": 1796233252,
- "updated_et": "2026-12-02 12:40 ET",
+ "updated": 1796233576,
+ "updated_et": "2026-12-02 12:46 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9563.31,
-  "return": -0.04366900000000007,
+  "equity": 9565.78,
+  "return": -0.04342199999999996,
   "started": 1793559735
  },
  "spy": {
-  "value": 9739.48,
-  "return": -0.026052000000000075,
+  "value": 9749.75,
+  "return": -0.025024999999999964,
   "start_price": 759.47998046875,
-  "last": 739.989990234375
+  "last": 740.77001953125
  },
  "position": {
   "symbol": "MU",
@@ -37,38 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "ABT",
-    "at": "10:00",
-    "price": 106.77,
-    "or_high": 106.69,
-    "or_low": 105.05,
-    "pct_over": 0.07
-   },
-   {
-    "symbol": "CHTR",
-    "at": "10:00",
-    "price": 149.74,
-    "or_high": 149.29,
-    "or_low": 146.4,
-    "pct_over": 0.3
-   },
-   {
-    "symbol": "COST",
-    "at": "10:00",
-    "price": 1084.66,
-    "or_high": 1084.64,
-    "or_low": 1078.19,
-    "pct_over": 0.0
-   },
-   {
-    "symbol": "D",
-    "at": "10:00",
-    "price": 69.57,
-    "or_high": 69.54,
-    "or_low": 69.02,
-    "pct_over": 0.04
-   },
    {
     "symbol": "DE",
     "at": "10:00",
@@ -516,9 +484,41 @@
     "or_high": 341.7,
     "or_low": 336.95,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "CSCO",
+    "at": "12:40",
+    "price": 101.82,
+    "or_high": 101.73,
+    "or_low": 100.83,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "NXPI",
+    "at": "12:40",
+    "price": 268.24,
+    "or_high": 267.88,
+    "or_low": 263.01,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "PLTR",
+    "at": "12:40",
+    "price": 183.78,
+    "or_high": 183.64,
+    "or_low": 179.91,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "GD",
+    "at": "12:45",
+    "price": 373.92,
+    "or_high": 373.92,
+    "or_low": 370.5,
+    "pct_over": 0.0
    }
   ],
-  "n_hits": 149,
+  "n_hits": 153,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,26 @@
  ],
  "decisions": [
   {
+   "ts": 1796233500,
+   "et": "2026-12-02 12:45",
+   "kind": "busy",
+   "text": "1 more breakout (GD) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "GD"
+   ]
+  },
+  {
+   "ts": 1796233200,
+   "et": "2026-12-02 12:40",
+   "kind": "busy",
+   "text": "3 more breakouts (CSCO, NXPI, PLTR) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "CSCO",
+    "NXPI",
+    "PLTR"
+   ]
+  },
+  {
    "ts": 1796232900,
    "et": "2026-12-02 12:35",
    "kind": "busy",
@@ -2575,30 +2595,6 @@
     "scanner": "HOOD: the 12:15 bar closed at $68.96, above the 15-min opening range high $68.94 (range 67.54-68.94)",
     "exit": "plan: entry $68.96, stop $68.24 (opening-range midpoint), target $69.68 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on HOOD: 102 shares, bound by your position cap (102 x 0.72 = $73.44 at the stop) (limits: max loss 138; position cap 102; max order 116; cash 123)"
-   }
-  },
-  {
-   "ts": 1796059200,
-   "et": "2026-11-30 12:20",
-   "kind": "skip",
-   "text": "WDC triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $93.08 for this one = $332.38, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "WDC",
-   "why": {
-    "scanner": "WDC: the 12:15 bar closed at $322.07, above the 15-min opening range high $321.83 (range 308.00-321.83)",
-    "exit": "plan: entry $322.07, stop $314.91 (opening-range midpoint), target $329.23 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on WDC: 13 shares, bound by your $100 max loss per trade (13 x 7.16 = $93.08 at the stop) (limits: max loss 13; position cap 22; max order 24; cash 26)"
-   }
-  },
-  {
-   "ts": 1796058900,
-   "et": "2026-11-30 12:15",
-   "kind": "skip",
-   "text": "GE triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "GE",
-   "why": {
-    "scanner": "GE: the 12:10 bar closed at $330.04, above the 15-min opening range high $329.50 (range 326.00-329.50)",
-    "exit": "plan: entry $330.04, stop $327.75 (opening-range midpoint), target $332.33 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on GE: 21 shares, bound by your position cap (21 x 2.29 = $48.09 at the stop) (limits: max loss 43; position cap 21; max order 24; cash 25)"
    }
   }
  ],
@@ -9872,6 +9868,11 @@
    "ts": 1796233252,
    "equity": 9563.31,
    "spy": 9739.48
+  },
+  {
+   "ts": 1796233576,
+   "equity": 9565.78,
+   "spy": 9749.75
   }
  ],
  "daily": [
@@ -10003,6 +10004,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796233576,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 10.8,
+   "errors": [],
+   "run_id": "46934503854",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796233252,
    "phase": "open",
@@ -10392,29 +10403,19 @@
    "errors": [],
    "run_id": "46872266888",
    "event": "schedule"
-  },
-  {
-   "ts": 1796199443,
-   "phase": "pre-open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "46839884692",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796233252,
+  "tick_at": 1796233576,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796233265,
-  "candidates": 25,
-  "charts_fetched": 27,
+  "yahoo_time": 1796233584,
+  "candidates": 27,
+  "charts_fetched": 29,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
