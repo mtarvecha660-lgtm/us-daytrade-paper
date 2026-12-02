@@ -723,3 +723,4 @@
 {"ts": 1796240400, "et": "2026-12-02 14:40", "kind": "busy", "text": "1 more breakout (MSFT) not taken: already in MU (one trade at a time)", "symbols": ["MSFT"]}
 {"ts": 1796241000, "et": "2026-12-02 14:50", "kind": "busy", "text": "1 more breakout (ORCL) not taken: already in MU (one trade at a time)", "symbols": ["ORCL"]}
 {"ts": 1796242500, "et": "2026-12-02 15:15", "kind": "busy", "text": "1 more breakout (ADBE) not taken: already in MU (one trade at a time)", "symbols": ["ADBE"]}
+{"ts": 1796244900, "et": "2026-12-02 15:55", "kind": "exit", "text": "SELL 4 MU at $726.13: flat by 15:55 ET (the skill's flat-by rule). P&L $-72.50 (-0.85R)", "symbol": "MU"}

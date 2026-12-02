@@ -1,38 +1,23 @@
 {
- "updated": 1796244714,
- "updated_et": "2026-12-02 15:51 ET",
+ "updated": 1796245035,
+ "updated_et": "2026-12-02 15:57 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 6614.07,
-  "equity": 9520.45,
-  "return": -0.04795499999999997,
+  "cash": 9518.61,
+  "equity": 9518.61,
+  "return": -0.04813899999999993,
   "started": 1793559735
  },
  "spy": {
-  "value": 9740.27,
-  "return": -0.025972999999999913,
+  "value": 9732.77,
+  "return": -0.02672299999999994,
   "start_price": 759.47998046875,
-  "last": 740.0499877929688
+  "last": 739.47998046875
  },
- "position": {
-  "symbol": "MU",
-  "qty": 4,
-  "entry": 744.2588,
-  "entry_et": "09:50",
-  "stop": 722.91,
-  "target": 765.31,
-  "last": null,
-  "why": {
-   "scanner": "MU: the 09:45 bar closed at $744.11, above the 15-min opening range high $732.90 (range 712.92-732.90)",
-   "exit": "plan: entry $744.11, stop $722.91 (opening-range midpoint), target $765.31 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on MU: 4 shares, bound by your $100 max loss per trade (4 x 21.20 = $84.80 at the stop) (limits: max loss 4; position cap 9; max order 10; cash 11)",
-   "risk": "trader-risk PASS: entry 744.11 (the plan's entry), stop 722.91, target 765.31: risk 21.20 a share; max loss $84.80 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
-   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
- },
+ "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-02",
@@ -522,23 +507,23 @@
   "entries": 1,
   "max_trades": 3
  },
- "next_move": "Holding 4 MU bought at $744.26. It sells at the stop $722.91, the target $765.31, or at 15:55 ET, whichever comes first.",
+ "next_move": "No new entries after 15:30 ET (the skill's rule). Flat, waiting for tomorrow.",
  "stats": {
-  "trades": 43,
+  "trades": 44,
   "wins": 21,
-  "win_rate": 0.4883720930232558,
-  "avg_r": -0.07583720930232563,
-  "t_stat_r": -0.5630132754484591,
-  "net_pnl": -408.92,
-  "profit_factor": 0.7236821655663598,
-  "expectancy_usd": -9.51,
+  "win_rate": 0.4772727272727273,
+  "avg_r": -0.09354545454545458,
+  "t_stat_r": -0.7044726487075673,
+  "net_pnl": -481.42,
+  "profit_factor": 0.6898846295067607,
+  "expectancy_usd": -10.94,
   "avg_win": 51.0,
-  "avg_loss": -67.27,
-  "costs_usd": 90.4,
+  "avg_loss": -67.5,
+  "costs_usd": 91.58,
   "exits": {
    "stop": 17,
    "target": 13,
-   "flat-by": 13
+   "flat-by": 14
   }
  },
  "curve": {
@@ -557,6 +542,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-12-02",
+   "symbol": "MU",
+   "qty": 4,
+   "entry_et": "09:50",
+   "entry_fill": 744.2588,
+   "exit_et": "15:55",
+   "exit_fill": 726.1348,
+   "exit_reason": "flat by 15:55 ET (the skill's flat-by rule)",
+   "stop": 722.91,
+   "target": 765.31,
+   "pnl": -72.5,
+   "r": -0.855,
+   "risk_usd": 84.8,
+   "cost_usd": 1.18,
+   "why": {
+    "scanner": "MU: the 09:45 bar closed at $744.11, above the 15-min opening range high $732.90 (range 712.92-732.90)",
+    "exit": "plan: entry $744.11, stop $722.91 (opening-range midpoint), target $765.31 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MU: 4 shares, bound by your $100 max loss per trade (4 x 21.20 = $84.80 at the stop) (limits: max loss 4; position cap 9; max order 10; cash 11)",
+    "risk": "trader-risk PASS: entry 744.11 (the plan's entry), stop 722.91, target 765.31: risk 21.20 a share; max loss $84.80 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-01",
    "symbol": "STX",
@@ -1592,6 +1601,13 @@
  ],
  "decisions": [
   {
+   "ts": 1796244900,
+   "et": "2026-12-02 15:55",
+   "kind": "exit",
+   "text": "SELL 4 MU at $726.13: flat by 15:55 ET (the skill's flat-by rule). P&L $-72.50 (-0.85R)",
+   "symbol": "MU"
+  },
+  {
    "ts": 1796242500,
    "et": "2026-12-02 15:15",
    "kind": "busy",
@@ -2561,18 +2577,6 @@
     "scanner": "AFRM: the 14:30 bar closed at $63.28, above the 15-min opening range high $63.18 (range 61.69-63.18)",
     "exit": "plan: entry $63.28, stop $62.43 (opening-range midpoint), target $64.13 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on AFRM: 112 shares, bound by your position cap (112 x 0.85 = $95.20 at the stop) (limits: max loss 117; position cap 112; max order 126; cash 134)"
-   }
-  },
-  {
-   "ts": 1796067300,
-   "et": "2026-11-30 14:35",
-   "kind": "skip",
-   "text": "MELI triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "MELI",
-   "why": {
-    "scanner": "MELI: the 14:30 bar closed at $1543.09, above the 15-min opening range high $1542.80 (range 1520.28-1542.80)",
-    "exit": "plan: entry $1543.09, stop $1531.54 (opening-range midpoint), target $1554.64 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on MELI: 4 shares, bound by your position cap (4 x 11.55 = $46.20 at the stop) (limits: max loss 8; position cap 4; max order 5; cash 5)"
    }
   }
  ],
@@ -10026,6 +10030,11 @@
    "ts": 1796244714,
    "equity": 9520.45,
    "spy": 9740.27
+  },
+  {
+   "ts": 1796245035,
+   "equity": 9518.61,
+   "spy": 9732.77
   }
  ],
  "daily": [
@@ -10157,6 +10166,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796245035,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.0,
+   "errors": [],
+   "run_id": "46968957473",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796244714,
    "phase": "open",
@@ -10546,29 +10565,19 @@
    "errors": [],
    "run_id": "46933521655",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796232309,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.6,
-   "errors": [],
-   "run_id": "46933180006",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796244714,
+  "tick_at": 1796245035,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796244721,
-  "candidates": 18,
-  "charts_fetched": 20,
+  "yahoo_time": 1796245045,
+  "candidates": 17,
+  "charts_fetched": 19,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
