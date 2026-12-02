@@ -1,21 +1,21 @@
 {
- "updated": 1796233576,
- "updated_et": "2026-12-02 12:46 ET",
+ "updated": 1796233889,
+ "updated_et": "2026-12-02 12:51 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6614.07,
-  "equity": 9565.78,
-  "return": -0.04342199999999996,
+  "equity": 9563.28,
+  "return": -0.04367199999999993,
   "started": 1793559735
  },
  "spy": {
-  "value": 9749.75,
-  "return": -0.025024999999999964,
+  "value": 9746.22,
+  "return": -0.02537800000000001,
   "start_price": 759.47998046875,
-  "last": 740.77001953125
+  "last": 740.5023193359375
  },
  "position": {
   "symbol": "MU",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-02",
   "hits": [
-   {
-    "symbol": "DE",
-    "at": "10:00",
-    "price": 656.65,
-    "or_high": 656.29,
-    "or_low": 647.12,
-    "pct_over": 0.05
-   },
    {
     "symbol": "HMC",
     "at": "10:00",
@@ -516,9 +508,17 @@
     "or_high": 373.92,
     "or_low": 370.5,
     "pct_over": 0.0
+   },
+   {
+    "symbol": "DIS",
+    "at": "12:50",
+    "price": 130.81,
+    "or_high": 130.8,
+    "or_low": 129.38,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 153,
+  "n_hits": 154,
   "entries": 1,
   "max_trades": 3
  },
@@ -1592,6 +1592,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796233800,
+   "et": "2026-12-02 12:50",
+   "kind": "busy",
+   "text": "1 more breakout (DIS) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "DIS"
+   ]
+  },
+  {
    "ts": 1796233500,
    "et": "2026-12-02 12:45",
    "kind": "busy",
@@ -2583,18 +2592,6 @@
     "scanner": "ADI: the 12:50 bar closed at $357.30, above the 15-min opening range high $356.85 (range 349.29-356.85)",
     "exit": "plan: entry $357.30, stop $353.07 (opening-range midpoint), target $361.53 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on ADI: 19 shares, bound by your position cap (19 x 4.23 = $80.37 at the stop) (limits: max loss 23; position cap 19; max order 22; cash 23)"
-   }
-  },
-  {
-   "ts": 1796059200,
-   "et": "2026-11-30 12:20",
-   "kind": "skip",
-   "text": "HOOD triggered but skipped. trader-risk BLOCK: daily loss: $239.30 already at risk today plus $73.44 for this one = $312.74, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "HOOD",
-   "why": {
-    "scanner": "HOOD: the 12:15 bar closed at $68.96, above the 15-min opening range high $68.94 (range 67.54-68.94)",
-    "exit": "plan: entry $68.96, stop $68.24 (opening-range midpoint), target $69.68 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on HOOD: 102 shares, bound by your position cap (102 x 0.72 = $73.44 at the stop) (limits: max loss 138; position cap 102; max order 116; cash 123)"
    }
   }
  ],
@@ -9873,6 +9870,11 @@
    "ts": 1796233576,
    "equity": 9565.78,
    "spy": 9749.75
+  },
+  {
+   "ts": 1796233889,
+   "equity": 9563.28,
+   "spy": 9746.22
   }
  ],
  "daily": [
@@ -10004,6 +10006,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796233889,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 14.2,
+   "errors": [],
+   "run_id": "46934832709",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796233576,
    "phase": "open",
@@ -10393,29 +10405,19 @@
    "errors": [],
    "run_id": "46902328017",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796219257,
-   "phase": "pre-open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "46872266888",
-   "event": "schedule"
   }
  ],
  "health": {
-  "tick_at": 1796233576,
+  "tick_at": 1796233889,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796233584,
-  "candidates": 27,
-  "charts_fetched": 29,
+  "yahoo_time": 1796233900,
+  "candidates": 22,
+  "charts_fetched": 24,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
