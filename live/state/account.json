@@ -1089,7 +1089,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796312100,
+  "last_bar_end": 1796312400,
   "position": {
    "symbol": "CAT",
    "qty": 12,
@@ -1165,7 +1165,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 111,
+  "triggers_seen": 114,
   "missed": [
    "AAL",
    "ADBE",
@@ -1240,7 +1240,10 @@
    "BIDU",
    "PDD",
    "TOST",
-   "TSM"
+   "TSM",
+   "CRM",
+   "CRWD",
+   "DUOL"
   ],
   "triggered": [
    "ABNB",
@@ -1353,7 +1356,10 @@
    "BIDU",
    "PDD",
    "TOST",
-   "TSM"
+   "TSM",
+   "CRM",
+   "CRWD",
+   "DUOL"
   ],
   "hits": [
    {
@@ -2243,6 +2249,30 @@
     "or_high": 376.23,
     "or_low": 372.13,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "CRM",
+    "at": "10:40",
+    "price": 174.21,
+    "or_high": 173.25,
+    "or_low": 167.88,
+    "pct_over": 0.55
+   },
+   {
+    "symbol": "CRWD",
+    "at": "10:40",
+    "price": 273.87,
+    "or_high": 273.64,
+    "or_low": 260.0,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "DUOL",
+    "at": "10:40",
+    "price": 149.59,
+    "or_high": 149.32,
+    "or_low": 146.1,
+    "pct_over": 0.18
    }
   ]
  },
@@ -2250,8 +2280,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 736.8099975585938,
-  "last_ts": 1796312100
+  "last": 735.6500244140625,
+  "last_ts": 1796312400
  },
  "seen_trades": 0,
  "daily": [
