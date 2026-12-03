@@ -1,74 +1,27 @@
 {
- "updated": 1796314248,
- "updated_et": "2026-12-03 11:10 ET",
+ "updated": 1796314566,
+ "updated_et": "2026-12-03 11:16 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 4508.12,
-  "equity": 9658.98,
-  "return": -0.03410200000000008,
+  "cash": 9705.89,
+  "equity": 9705.89,
+  "return": -0.029411000000000076,
   "started": 1793559735
  },
  "spy": {
-  "value": 9722.21,
-  "return": -0.02777900000000011,
+  "value": 9710.99,
+  "return": -0.028901000000000066,
   "start_price": 759.47998046875,
-  "last": 738.677978515625
+  "last": 737.8250122070312
  },
- "position": {
-  "symbol": "MSTR",
-  "qty": 69,
-  "entry": 73.8648,
-  "entry_et": "11:00",
-  "stop": 72.45,
-  "target": 75.33,
-  "last": null,
-  "why": {
-   "scanner": "MSTR: the 10:55 bar closed at $73.89, above the 15-min opening range high $73.86 (range 71.05-73.86)",
-   "exit": "plan: entry $73.89, stop $72.45 (opening-range midpoint), target $75.33 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on MSTR: 69 shares, bound by your $100 max loss per trade (69 x 1.44 = $99.36 at the stop) (limits: max loss 69; position cap 97; max order 108; cash 116)",
-   "risk": "trader-risk PASS: entry 73.89 (the plan's entry), stop 72.45, target 75.33: risk 1.44 a share; max loss $99.36 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $90.68 of $300 daily loss",
-   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
- },
+ "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "LMT",
-    "at": "10:05",
-    "price": 612.99,
-    "or_high": 611.88,
-    "or_low": 607.0,
-    "pct_over": 0.18
-   },
-   {
-    "symbol": "LULU",
-    "at": "10:05",
-    "price": 103.74,
-    "or_high": 103.53,
-    "or_low": 101.54,
-    "pct_over": 0.2
-   },
-   {
-    "symbol": "MCD",
-    "at": "10:05",
-    "price": 277.48,
-    "or_high": 277.4,
-    "or_low": 275.31,
-    "pct_over": 0.03
-   },
-   {
-    "symbol": "NOC",
-    "at": "10:05",
-    "price": 573.22,
-    "or_high": 572.18,
-    "or_low": 567.6,
-    "pct_over": 0.18
-   },
    {
     "symbol": "RUN",
     "at": "10:05",
@@ -516,28 +469,60 @@
     "or_high": 334.88,
     "or_low": 324.79,
     "pct_over": 0.53
+   },
+   {
+    "symbol": "AMZN",
+    "at": "11:10",
+    "price": 259.85,
+    "or_high": 258.99,
+    "or_low": 255.18,
+    "pct_over": 0.33
+   },
+   {
+    "symbol": "DELL",
+    "at": "11:10",
+    "price": 382.42,
+    "or_high": 382.33,
+    "or_low": 365.0,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "ETSY",
+    "at": "11:10",
+    "price": 81.05,
+    "or_high": 80.8,
+    "or_low": 79.81,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "JPM",
+    "at": "11:10",
+    "price": 321.19,
+    "or_high": 320.98,
+    "or_low": 317.25,
+    "pct_over": 0.07
    }
   ],
-  "n_hits": 130,
+  "n_hits": 134,
   "entries": 3,
   "max_trades": 3
  },
- "next_move": "Holding 69 MSTR bought at $73.86. It sells at the stop $72.45, the target $75.33, or at 15:55 ET, whichever comes first.",
+ "next_move": "Done for today: 3 of 3 trades used (the skill's daily limit). Flat until tomorrow.",
  "stats": {
-  "trades": 46,
-  "wins": 23,
-  "win_rate": 0.5,
-  "avg_r": -0.047978260869565255,
-  "t_stat_r": -0.3665511173813138,
-  "net_pnl": -395.24,
-  "profit_factor": 0.7453990298829548,
-  "expectancy_usd": -8.59,
-  "avg_win": 50.31,
+  "trades": 47,
+  "wins": 24,
+  "win_rate": 0.5106382978723404,
+  "avg_r": -0.025297872340425565,
+  "t_stat_r": -0.19449646824417413,
+  "net_pnl": -294.14,
+  "profit_factor": 0.8105244171889796,
+  "expectancy_usd": -6.26,
+  "avg_win": 52.43,
   "avg_loss": -67.5,
-  "costs_usd": 94.36,
+  "costs_usd": 95.38,
   "exits": {
    "stop": 17,
-   "target": 15,
+   "target": 16,
    "flat-by": 14
   }
  },
@@ -557,6 +542,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-12-03",
+   "symbol": "MSTR",
+   "qty": 69,
+   "entry_et": "11:00",
+   "entry_fill": 73.8648,
+   "exit_et": "11:10",
+   "exit_fill": 75.33,
+   "exit_reason": "target $75.33 hit (1R)",
+   "stop": 72.45,
+   "target": 75.33,
+   "pnl": 101.1,
+   "r": 1.018,
+   "risk_usd": 99.36,
+   "cost_usd": 1.02,
+   "why": {
+    "scanner": "MSTR: the 10:55 bar closed at $73.89, above the 15-min opening range high $73.86 (range 71.05-73.86)",
+    "exit": "plan: entry $73.89, stop $72.45 (opening-range midpoint), target $75.33 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MSTR: 69 shares, bound by your $100 max loss per trade (69 x 1.44 = $99.36 at the stop) (limits: max loss 69; position cap 97; max order 108; cash 116)",
+    "risk": "trader-risk PASS: entry 73.89 (the plan's entry), stop 72.45, target 75.33: risk 1.44 a share; max loss $99.36 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $90.68 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-03",
    "symbol": "CAT",
@@ -1664,6 +1673,61 @@
  ],
  "decisions": [
   {
+   "ts": 1796314200,
+   "et": "2026-12-03 11:10",
+   "kind": "skip",
+   "text": "ETSY triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "ETSY",
+   "why": {
+    "scanner": "ETSY: the 11:05 bar closed at $81.05, above the 15-min opening range high $80.80 (range 79.81-80.80)",
+    "exit": "plan: entry $81.05, stop $80.30 (opening-range midpoint), target $81.80 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on ETSY: 89 shares, bound by your position cap (89 x 0.75 = $66.75 at the stop) (limits: max loss 133; position cap 89; max order 98; cash 107)"
+   }
+  },
+  {
+   "ts": 1796314200,
+   "et": "2026-12-03 11:10",
+   "kind": "skip",
+   "text": "JPM triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "JPM",
+   "why": {
+    "scanner": "JPM: the 11:05 bar closed at $321.19, above the 15-min opening range high $320.98 (range 317.25-320.98)",
+    "exit": "plan: entry $321.19, stop $319.11 (opening-range midpoint), target $323.27 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on JPM: 22 shares, bound by your position cap (22 x 2.08 = $45.76 at the stop) (limits: max loss 48; position cap 22; max order 24; cash 27)"
+   }
+  },
+  {
+   "ts": 1796314200,
+   "et": "2026-12-03 11:10",
+   "kind": "skip",
+   "text": "DELL triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "DELL",
+   "why": {
+    "scanner": "DELL: the 11:05 bar closed at $382.42, above the 15-min opening range high $382.33 (range 365.00-382.33)",
+    "exit": "plan: entry $382.42, stop $373.66 (opening-range midpoint), target $391.18 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on DELL: 11 shares, bound by your $100 max loss per trade (11 x 8.76 = $96.36 at the stop) (limits: max loss 11; position cap 19; max order 20; cash 22)"
+   }
+  },
+  {
+   "ts": 1796314200,
+   "et": "2026-12-03 11:10",
+   "kind": "skip",
+   "text": "AMZN triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "AMZN",
+   "why": {
+    "scanner": "AMZN: the 11:05 bar closed at $259.85, above the 15-min opening range high $258.99 (range 255.18-258.99)",
+    "exit": "plan: entry $259.85, stop $257.08 (opening-range midpoint), target $262.62 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AMZN: 28 shares, bound by your position cap (28 x 2.77 = $77.56 at the stop) (limits: max loss 36; position cap 28; max order 30; cash 33)"
+   }
+  },
+  {
+   "ts": 1796314200,
+   "et": "2026-12-03 11:10",
+   "kind": "exit",
+   "text": "SELL 69 MSTR at $75.33: target $75.33 hit (1R). P&L $+101.10 (+1.02R)",
+   "symbol": "MSTR"
+  },
+  {
    "ts": 1796313900,
    "et": "2026-12-03 11:05",
    "kind": "busy",
@@ -2598,57 +2662,6 @@
    "text": "1 more breakout (DVN) not taken: already in AMZN (one trade at a time)",
    "symbols": [
     "DVN"
-   ]
-  },
-  {
-   "ts": 1796142600,
-   "et": "2026-12-01 11:30",
-   "kind": "busy",
-   "text": "1 more breakout (IDXX) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "IDXX"
-   ]
-  },
-  {
-   "ts": 1796142300,
-   "et": "2026-12-01 11:25",
-   "kind": "busy",
-   "text": "3 more breakouts (BB, DAL, REGN) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "BB",
-    "DAL",
-    "REGN"
-   ]
-  },
-  {
-   "ts": 1796141700,
-   "et": "2026-12-01 11:15",
-   "kind": "busy",
-   "text": "2 more breakouts (CRWD, ZS) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "CRWD",
-    "ZS"
-   ]
-  },
-  {
-   "ts": 1796141400,
-   "et": "2026-12-01 11:10",
-   "kind": "busy",
-   "text": "3 more breakouts (TER, TGT, TXN) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "TER",
-    "TGT",
-    "TXN"
-   ]
-  },
-  {
-   "ts": 1796141100,
-   "et": "2026-12-01 11:05",
-   "kind": "busy",
-   "text": "2 more breakouts (GM, UPS) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "GM",
-    "UPS"
    ]
   }
  ],
@@ -10212,6 +10225,11 @@
    "ts": 1796314248,
    "equity": 9658.98,
    "spy": 9722.21
+  },
+  {
+   "ts": 1796314566,
+   "equity": 9705.89,
+   "spy": 9710.99
   }
  ],
  "daily": [
@@ -10349,6 +10367,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796314566,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 17.7,
+   "errors": [],
+   "run_id": "47148488151",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796314248,
    "phase": "open",
@@ -10738,29 +10766,19 @@
    "errors": [],
    "run_id": "46959157047",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796241554,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.5,
-   "errors": [],
-   "run_id": "46958159458",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796314248,
+  "tick_at": 1796314566,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796314262,
-  "candidates": 44,
-  "charts_fetched": 46,
+  "yahoo_time": 1796314582,
+  "candidates": 45,
+  "charts_fetched": 47,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
