@@ -1,6 +1,6 @@
 {
- "updated": 1796328831,
- "updated_et": "2026-12-03 15:13 ET",
+ "updated": 1796329148,
+ "updated_et": "2026-12-03 15:19 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9718.55,
-  "return": -0.028145000000000087,
+  "value": 9723.03,
+  "return": -0.02769699999999997,
   "start_price": 759.47998046875,
-  "last": 738.4000244140625
+  "last": 738.7399291992188
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "QCOM",
-    "at": "10:25",
-    "price": 166.54,
-    "or_high": 166.48,
-    "or_low": 164.0,
-    "pct_over": 0.04
-   },
    {
     "symbol": "SEDG",
     "at": "10:25",
@@ -501,9 +493,17 @@
     "or_high": 206.04,
     "or_low": 203.2,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "CVS",
+    "at": "15:15",
+    "price": 85.14,
+    "or_high": 85.09,
+    "or_low": 83.85,
+    "pct_over": 0.05
    }
   ],
-  "n_hits": 159,
+  "n_hits": 160,
   "entries": 3,
   "max_trades": 3
  },
@@ -1673,6 +1673,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796328900,
+   "et": "2026-12-03 15:15",
+   "kind": "skip",
+   "text": "CVS triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "CVS",
+   "why": {
+    "scanner": "CVS: the 15:10 bar closed at $85.14, above the 15-min opening range high $85.09 (range 83.85-85.09)",
+    "exit": "plan: entry $85.14, stop $84.47 (opening-range midpoint), target $85.81 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on CVS: 85 shares, bound by your position cap (85 x 0.67 = $56.95 at the stop) (limits: max loss 149; position cap 85; max order 93; cash 102)"
+   }
+  },
+  {
    "ts": 1796327100,
    "et": "2026-12-03 14:45",
    "kind": "skip",
@@ -2618,32 +2630,6 @@
     "RIOT",
     "ROST",
     "YUM"
-   ]
-  },
-  {
-   "ts": 1796223600,
-   "et": "2026-12-02 10:00",
-   "kind": "busy",
-   "text": "18 more breakouts (ABT, CHTR, COST, D, DE, HMC, HPQ, IBM ...) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "ABT",
-    "CHTR",
-    "COST",
-    "D",
-    "DE",
-    "HMC",
-    "HPQ",
-    "IBM",
-    "MCD",
-    "MDT",
-    "MPC",
-    "OKTA",
-    "OXY",
-    "PFE",
-    "RTX",
-    "TM",
-    "VLO",
-    "Z"
    ]
   }
  ],
@@ -10437,6 +10423,11 @@
    "ts": 1796328831,
    "equity": 9705.89,
    "spy": 9718.55
+  },
+  {
+   "ts": 1796329148,
+   "equity": 9705.89,
+   "spy": 9723.03
   }
  ],
  "daily": [
@@ -10574,6 +10565,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796329148,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.7,
+   "errors": [],
+   "run_id": "47194598612",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796328831,
    "phase": "open",
@@ -10963,29 +10964,19 @@
    "errors": [],
    "run_id": "47155794844",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796316454,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 16.0,
-   "errors": [],
-   "run_id": "47154752492",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796328831,
+  "tick_at": 1796329148,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796328841,
-  "candidates": 24,
-  "charts_fetched": 25,
+  "yahoo_time": 1796329157,
+  "candidates": 26,
+  "charts_fetched": 27,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
