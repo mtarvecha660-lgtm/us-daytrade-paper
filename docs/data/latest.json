@@ -1,21 +1,21 @@
 {
- "updated": 1796311089,
- "updated_et": "2026-12-03 10:18 ET",
+ "updated": 1796311403,
+ "updated_et": "2026-12-03 10:23 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2409.83,
-  "equity": 9551.88,
-  "return": -0.044812000000000074,
+  "equity": 9587.76,
+  "return": -0.04122399999999993,
   "started": 1793559735
  },
  "spy": {
-  "value": 9670.38,
-  "return": -0.03296200000000005,
+  "value": 9688.02,
+  "return": -0.031197999999999948,
   "start_price": 759.47998046875,
-  "last": 734.739990234375
+  "last": 736.0800170898438
  },
  "position": {
   "symbol": "CAT",
@@ -37,86 +37,6 @@
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "AAL",
-    "at": "09:55",
-    "price": 12.56,
-    "or_high": 12.5,
-    "or_low": 12.32,
-    "pct_over": 0.48
-   },
-   {
-    "symbol": "ADBE",
-    "at": "09:55",
-    "price": 217.02,
-    "or_high": 216.96,
-    "or_low": 213.38,
-    "pct_over": 0.03
-   },
-   {
-    "symbol": "ADI",
-    "at": "09:55",
-    "price": 355.55,
-    "or_high": 354.2,
-    "or_low": 350.01,
-    "pct_over": 0.38
-   },
-   {
-    "symbol": "AEP",
-    "at": "09:55",
-    "price": 130.89,
-    "or_high": 130.78,
-    "or_low": 129.57,
-    "pct_over": 0.08
-   },
-   {
-    "symbol": "APO",
-    "at": "09:55",
-    "price": 122.21,
-    "or_high": 121.71,
-    "or_low": 120.0,
-    "pct_over": 0.41
-   },
-   {
-    "symbol": "AXP",
-    "at": "09:55",
-    "price": 316.07,
-    "or_high": 315.25,
-    "or_low": 312.7,
-    "pct_over": 0.26
-   },
-   {
-    "symbol": "BAC",
-    "at": "09:55",
-    "price": 47.64,
-    "or_high": 47.63,
-    "or_low": 47.01,
-    "pct_over": 0.03
-   },
-   {
-    "symbol": "BBY",
-    "at": "09:55",
-    "price": 104.14,
-    "or_high": 103.64,
-    "or_low": 102.0,
-    "pct_over": 0.48
-   },
-   {
-    "symbol": "HLT",
-    "at": "09:55",
-    "price": 372.46,
-    "or_high": 371.48,
-    "or_low": 368.24,
-    "pct_over": 0.26
-   },
-   {
-    "symbol": "HOOD",
-    "at": "09:55",
-    "price": 71.9,
-    "or_high": 71.75,
-    "or_low": 69.6,
-    "pct_over": 0.21
-   },
    {
     "symbol": "IBM",
     "at": "09:55",
@@ -516,9 +436,89 @@
     "or_high": 126.06,
     "or_low": 125.06,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "AMD",
+    "at": "10:20",
+    "price": 478.16,
+    "or_high": 477.99,
+    "or_low": 465.02,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "DHR",
+    "at": "10:20",
+    "price": 228.35,
+    "or_high": 228.03,
+    "or_low": 225.86,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "ENPH",
+    "at": "10:20",
+    "price": 22.42,
+    "or_high": 22.34,
+    "or_low": 22.0,
+    "pct_over": 0.34
+   },
+   {
+    "symbol": "INTC",
+    "at": "10:20",
+    "price": 62.48,
+    "or_high": 62.39,
+    "or_low": 60.95,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "MCHP",
+    "at": "10:20",
+    "price": 64.75,
+    "or_high": 64.73,
+    "or_low": 62.9,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "MRVL",
+    "at": "10:20",
+    "price": 163.21,
+    "or_high": 162.2,
+    "or_low": 155.51,
+    "pct_over": 0.62
+   },
+   {
+    "symbol": "ON",
+    "at": "10:20",
+    "price": 70.48,
+    "or_high": 70.15,
+    "or_low": 68.76,
+    "pct_over": 0.47
+   },
+   {
+    "symbol": "QBTS",
+    "at": "10:20",
+    "price": 10.56,
+    "or_high": 10.43,
+    "or_low": 9.8,
+    "pct_over": 1.29
+   },
+   {
+    "symbol": "RGTI",
+    "at": "10:20",
+    "price": 11.63,
+    "or_high": 11.42,
+    "or_low": 10.74,
+    "pct_over": 1.84
+   },
+   {
+    "symbol": "TER",
+    "at": "10:20",
+    "price": 250.4,
+    "or_high": 246.93,
+    "or_low": 241.03,
+    "pct_over": 1.41
    }
   ],
-  "n_hits": 88,
+  "n_hits": 98,
   "entries": 2,
   "max_trades": 3
  },
@@ -1640,6 +1640,24 @@
  ],
  "decisions": [
   {
+   "ts": 1796311200,
+   "et": "2026-12-03 10:20",
+   "kind": "busy",
+   "text": "10 more breakouts (AMD, DHR, ENPH, INTC, MCHP, MRVL, ON, QBTS ...) not taken: already in CAT (one trade at a time)",
+   "symbols": [
+    "AMD",
+    "DHR",
+    "ENPH",
+    "INTC",
+    "MCHP",
+    "MRVL",
+    "ON",
+    "QBTS",
+    "RGTI",
+    "TER"
+   ]
+  },
+  {
    "ts": 1796310900,
    "et": "2026-12-03 10:15",
    "kind": "busy",
@@ -2602,16 +2620,6 @@
    "symbols": [
     "BA",
     "DIS"
-   ]
-  },
-  {
-   "ts": 1796137500,
-   "et": "2026-12-01 10:05",
-   "kind": "busy",
-   "text": "2 more breakouts (MAR, RCL) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "MAR",
-    "RCL"
    ]
   }
  ],
@@ -10125,6 +10133,11 @@
    "ts": 1796311089,
    "equity": 9551.88,
    "spy": 9670.38
+  },
+  {
+   "ts": 1796311403,
+   "equity": 9587.76,
+   "spy": 9688.02
   }
  ],
  "daily": [
@@ -10262,6 +10275,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796311403,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 23.3,
+   "errors": [],
+   "run_id": "47137910244",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796311089,
    "phase": "open",
@@ -10651,29 +10674,19 @@
    "errors": [],
    "run_id": "46948415337",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796238352,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.6,
-   "errors": [],
-   "run_id": "46947257289",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796311089,
+  "tick_at": 1796311403,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796311101,
-  "candidates": 41,
-  "charts_fetched": 43,
+  "yahoo_time": 1796311423,
+  "candidates": 51,
+  "charts_fetched": 53,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

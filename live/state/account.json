@@ -1089,7 +1089,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796310900,
+  "last_bar_end": 1796311200,
   "position": {
    "symbol": "CAT",
    "qty": 12,
@@ -1165,7 +1165,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 88,
+  "triggers_seen": 98,
   "missed": [
    "AAL",
    "ADBE",
@@ -1217,7 +1217,17 @@
    "CPNG",
    "TMO",
    "UPST",
-   "WMT"
+   "WMT",
+   "AMD",
+   "DHR",
+   "ENPH",
+   "INTC",
+   "MCHP",
+   "MRVL",
+   "ON",
+   "QBTS",
+   "RGTI",
+   "TER"
   ],
   "triggered": [
    "ABNB",
@@ -1307,7 +1317,17 @@
    "CPNG",
    "TMO",
    "UPST",
-   "WMT"
+   "WMT",
+   "AMD",
+   "DHR",
+   "ENPH",
+   "INTC",
+   "MCHP",
+   "MRVL",
+   "ON",
+   "QBTS",
+   "RGTI",
+   "TER"
   ],
   "hits": [
    {
@@ -2013,6 +2033,86 @@
     "or_high": 126.06,
     "or_low": 125.06,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "AMD",
+    "at": "10:20",
+    "price": 478.16,
+    "or_high": 477.99,
+    "or_low": 465.02,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "DHR",
+    "at": "10:20",
+    "price": 228.35,
+    "or_high": 228.03,
+    "or_low": 225.86,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "ENPH",
+    "at": "10:20",
+    "price": 22.42,
+    "or_high": 22.34,
+    "or_low": 22.0,
+    "pct_over": 0.34
+   },
+   {
+    "symbol": "INTC",
+    "at": "10:20",
+    "price": 62.48,
+    "or_high": 62.39,
+    "or_low": 60.95,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "MCHP",
+    "at": "10:20",
+    "price": 64.75,
+    "or_high": 64.73,
+    "or_low": 62.9,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "MRVL",
+    "at": "10:20",
+    "price": 163.21,
+    "or_high": 162.2,
+    "or_low": 155.51,
+    "pct_over": 0.62
+   },
+   {
+    "symbol": "ON",
+    "at": "10:20",
+    "price": 70.48,
+    "or_high": 70.15,
+    "or_low": 68.76,
+    "pct_over": 0.47
+   },
+   {
+    "symbol": "QBTS",
+    "at": "10:20",
+    "price": 10.56,
+    "or_high": 10.43,
+    "or_low": 9.8,
+    "pct_over": 1.29
+   },
+   {
+    "symbol": "RGTI",
+    "at": "10:20",
+    "price": 11.63,
+    "or_high": 11.42,
+    "or_low": 10.74,
+    "pct_over": 1.84
+   },
+   {
+    "symbol": "TER",
+    "at": "10:20",
+    "price": 250.4,
+    "or_high": 246.93,
+    "or_low": 241.03,
+    "pct_over": 1.41
    }
   ]
  },
@@ -2020,8 +2120,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 734.739990234375,
-  "last_ts": 1796310900
+  "last": 736.0800170898438,
+  "last_ts": 1796311200
  },
  "seen_trades": 0,
  "daily": [
