@@ -1,21 +1,21 @@
 {
- "updated": 1796312035,
- "updated_et": "2026-12-03 10:33 ET",
+ "updated": 1796312351,
+ "updated_et": "2026-12-03 10:39 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2409.83,
-  "equity": 9589.79,
-  "return": -0.04102099999999986,
+  "equity": 9587.28,
+  "return": -0.041271999999999975,
   "started": 1793559735
  },
  "spy": {
-  "value": 9690.26,
-  "return": -0.030973999999999946,
+  "value": 9697.63,
+  "return": -0.03023700000000007,
   "start_price": 759.47998046875,
-  "last": 736.25
+  "last": 736.8099975585938
  },
  "position": {
   "symbol": "CAT",
@@ -37,38 +37,6 @@
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "SMCI",
-    "at": "09:55",
-    "price": 26.57,
-    "or_high": 26.46,
-    "or_low": 25.93,
-    "pct_over": 0.4
-   },
-   {
-    "symbol": "SOFI",
-    "at": "09:55",
-    "price": 13.55,
-    "or_high": 13.52,
-    "or_low": 13.32,
-    "pct_over": 0.26
-   },
-   {
-    "symbol": "TXN",
-    "at": "09:55",
-    "price": 289.61,
-    "or_high": 289.18,
-    "or_low": 283.8,
-    "pct_over": 0.15
-   },
-   {
-    "symbol": "UAL",
-    "at": "09:55",
-    "price": 108.9,
-    "or_high": 107.81,
-    "or_low": 106.35,
-    "pct_over": 1.01
-   },
    {
     "symbol": "W",
     "at": "09:55",
@@ -516,9 +484,41 @@
     "or_high": 20.42,
     "or_low": 19.94,
     "pct_over": 0.66
+   },
+   {
+    "symbol": "BIDU",
+    "at": "10:35",
+    "price": 65.29,
+    "or_high": 65.26,
+    "or_low": 64.68,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "PDD",
+    "at": "10:35",
+    "price": 85.31,
+    "or_high": 85.24,
+    "or_low": 84.38,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "TOST",
+    "at": "10:35",
+    "price": 34.26,
+    "or_high": 34.14,
+    "or_low": 33.06,
+    "pct_over": 0.35
+   },
+   {
+    "symbol": "TSM",
+    "at": "10:35",
+    "price": 376.41,
+    "or_high": 376.23,
+    "or_low": 372.13,
+    "pct_over": 0.05
    }
   ],
-  "n_hits": 107,
+  "n_hits": 111,
   "entries": 2,
   "max_trades": 3
  },
@@ -1640,6 +1640,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796312100,
+   "et": "2026-12-03 10:35",
+   "kind": "busy",
+   "text": "4 more breakouts (BIDU, PDD, TOST, TSM) not taken: already in CAT (one trade at a time)",
+   "symbols": [
+    "BIDU",
+    "PDD",
+    "TOST",
+    "TSM"
+   ]
+  },
+  {
    "ts": 1796311800,
    "et": "2026-12-03 10:30",
    "kind": "busy",
@@ -2617,15 +2629,6 @@
    "text": "1 more breakout (IBM) not taken: already in AMZN (one trade at a time)",
    "symbols": [
     "IBM"
-   ]
-  },
-  {
-   "ts": 1796138400,
-   "et": "2026-12-01 10:20",
-   "kind": "busy",
-   "text": "1 more breakout (DELL) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "DELL"
    ]
   }
  ],
@@ -10154,6 +10157,11 @@
    "ts": 1796312035,
    "equity": 9589.79,
    "spy": 9690.26
+  },
+  {
+   "ts": 1796312351,
+   "equity": 9587.28,
+   "spy": 9697.63
   }
  ],
  "daily": [
@@ -10291,6 +10299,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796312351,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 14.8,
+   "errors": [],
+   "run_id": "47140274202",
+   "event": "schedule"
+  },
   {
    "ts": 1796312035,
    "phase": "open",
@@ -10680,25 +10698,15 @@
    "errors": [],
    "run_id": "46952032025",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796239332,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.9,
-   "errors": [],
-   "run_id": "46950934050",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796312035,
+  "tick_at": 1796312351,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796312047,
-  "candidates": 43,
-  "charts_fetched": 45,
+  "yahoo_time": 1796312364,
+  "candidates": 47,
+  "charts_fetched": 49,
   "ok": true,
   "errors": [],
   "stale_data": false,

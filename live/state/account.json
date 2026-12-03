@@ -1089,7 +1089,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796311800,
+  "last_bar_end": 1796312100,
   "position": {
    "symbol": "CAT",
    "qty": 12,
@@ -1165,7 +1165,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 107,
+  "triggers_seen": 111,
   "missed": [
    "AAL",
    "ADBE",
@@ -1236,7 +1236,11 @@
    "YUM",
    "PANW",
    "PINS",
-   "RIOT"
+   "RIOT",
+   "BIDU",
+   "PDD",
+   "TOST",
+   "TSM"
   ],
   "triggered": [
    "ABNB",
@@ -1345,7 +1349,11 @@
    "YUM",
    "PANW",
    "PINS",
-   "RIOT"
+   "RIOT",
+   "BIDU",
+   "PDD",
+   "TOST",
+   "TSM"
   ],
   "hits": [
    {
@@ -2203,6 +2211,38 @@
     "or_high": 20.42,
     "or_low": 19.94,
     "pct_over": 0.66
+   },
+   {
+    "symbol": "BIDU",
+    "at": "10:35",
+    "price": 65.29,
+    "or_high": 65.26,
+    "or_low": 64.68,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "PDD",
+    "at": "10:35",
+    "price": 85.31,
+    "or_high": 85.24,
+    "or_low": 84.38,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "TOST",
+    "at": "10:35",
+    "price": 34.26,
+    "or_high": 34.14,
+    "or_low": 33.06,
+    "pct_over": 0.35
+   },
+   {
+    "symbol": "TSM",
+    "at": "10:35",
+    "price": 376.41,
+    "or_high": 376.23,
+    "or_low": 372.13,
+    "pct_over": 0.05
    }
   ]
  },
@@ -2210,8 +2250,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 736.25,
-  "last_ts": 1796311800
+  "last": 736.8099975585938,
+  "last_ts": 1796312100
  },
  "seen_trades": 0,
  "daily": [
