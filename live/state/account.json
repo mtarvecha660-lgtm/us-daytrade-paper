@@ -1089,7 +1089,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796312700,
+  "last_bar_end": 1796313000,
   "position": {
    "symbol": "CAT",
    "qty": 12,
@@ -1165,7 +1165,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 117,
+  "triggers_seen": 118,
   "missed": [
    "AAL",
    "ADBE",
@@ -1246,7 +1246,8 @@
    "DUOL",
    "ARM",
    "OKTA",
-   "ZS"
+   "ZS",
+   "NET"
   ],
   "triggered": [
    "ABNB",
@@ -1365,7 +1366,8 @@
    "DUOL",
    "ARM",
    "OKTA",
-   "ZS"
+   "ZS",
+   "NET"
   ],
   "hits": [
    {
@@ -2303,6 +2305,14 @@
     "or_high": 304.47,
     "or_low": 288.1,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "NET",
+    "at": "10:50",
+    "price": 380.58,
+    "or_high": 378.0,
+    "or_low": 363.09,
+    "pct_over": 0.68
    }
   ]
  },
@@ -2310,8 +2320,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 735.8800048828125,
-  "last_ts": 1796312700
+  "last": 735.6699829101562,
+  "last_ts": 1796313000
  },
  "seen_trades": 0,
  "daily": [

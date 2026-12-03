@@ -1,21 +1,21 @@
 {
- "updated": 1796312981,
- "updated_et": "2026-12-03 10:49 ET",
+ "updated": 1796313295,
+ "updated_et": "2026-12-03 10:54 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2409.83,
-  "equity": 9579.24,
-  "return": -0.042076,
+  "equity": 9586.01,
+  "return": -0.041398999999999964,
   "started": 1793559735
  },
  "spy": {
-  "value": 9685.39,
-  "return": -0.03146100000000007,
+  "value": 9682.62,
+  "return": -0.03173799999999993,
   "start_price": 759.47998046875,
-  "last": 735.8800048828125
+  "last": 735.6699829101562
  },
  "position": {
   "symbol": "CAT",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "KLAC",
-    "at": "10:00",
-    "price": 151.14,
-    "or_high": 150.87,
-    "or_low": 147.98,
-    "pct_over": 0.18
-   },
    {
     "symbol": "NXPI",
     "at": "10:00",
@@ -516,9 +508,17 @@
     "or_high": 304.47,
     "or_low": 288.1,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "NET",
+    "at": "10:50",
+    "price": 380.58,
+    "or_high": 378.0,
+    "or_low": 363.09,
+    "pct_over": 0.68
    }
   ],
-  "n_hits": 117,
+  "n_hits": 118,
   "entries": 2,
   "max_trades": 3
  },
@@ -1640,6 +1640,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796313000,
+   "et": "2026-12-03 10:50",
+   "kind": "busy",
+   "text": "1 more breakout (NET) not taken: already in CAT (one trade at a time)",
+   "symbols": [
+    "NET"
+   ]
+  },
+  {
    "ts": 1796312700,
    "et": "2026-12-03 10:45",
    "kind": "busy",
@@ -2616,21 +2625,6 @@
     "HON",
     "LMT",
     "LOW"
-   ]
-  },
-  {
-   "ts": 1796139300,
-   "et": "2026-12-01 10:35",
-   "kind": "busy",
-   "text": "7 more breakouts (ADI, ANET, CMCSA, CSCO, HPQ, PATH, RTX) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "ADI",
-    "ANET",
-    "CMCSA",
-    "CSCO",
-    "HPQ",
-    "PATH",
-    "RTX"
    ]
   }
  ],
@@ -10174,6 +10168,11 @@
    "ts": 1796312981,
    "equity": 9579.24,
    "spy": 9685.39
+  },
+  {
+   "ts": 1796313295,
+   "equity": 9586.01,
+   "spy": 9682.62
   }
  ],
  "daily": [
@@ -10311,6 +10310,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796313295,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.9,
+   "errors": [],
+   "run_id": "47144242688",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796312981,
    "phase": "open",
@@ -10700,25 +10709,15 @@
    "errors": [],
    "run_id": "46955148831",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796240289,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.3,
-   "errors": [],
-   "run_id": "46954131970",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796312981,
+  "tick_at": 1796313295,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796312993,
-  "candidates": 37,
-  "charts_fetched": 39,
+  "yahoo_time": 1796313306,
+  "candidates": 30,
+  "charts_fetched": 32,
   "ok": true,
   "errors": [],
   "stale_data": false,
