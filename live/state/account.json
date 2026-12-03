@@ -1089,7 +1089,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796313000,
+  "last_bar_end": 1796313300,
   "position": {
    "symbol": "CAT",
    "qty": 12,
@@ -1165,7 +1165,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 118,
+  "triggers_seen": 122,
   "missed": [
    "AAL",
    "ADBE",
@@ -1247,7 +1247,11 @@
    "ARM",
    "OKTA",
    "ZS",
-   "NET"
+   "NET",
+   "MU",
+   "NVDA",
+   "SHOP",
+   "STX"
   ],
   "triggered": [
    "ABNB",
@@ -1367,7 +1371,11 @@
    "ARM",
    "OKTA",
    "ZS",
-   "NET"
+   "NET",
+   "MU",
+   "NVDA",
+   "SHOP",
+   "STX"
   ],
   "hits": [
    {
@@ -2313,6 +2321,38 @@
     "or_high": 378.0,
     "or_low": 363.09,
     "pct_over": 0.68
+   },
+   {
+    "symbol": "MU",
+    "at": "10:55",
+    "price": 757.52,
+    "or_high": 756.06,
+    "or_low": 737.89,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "NVDA",
+    "at": "10:55",
+    "price": 150.05,
+    "or_high": 149.47,
+    "or_low": 146.18,
+    "pct_over": 0.39
+   },
+   {
+    "symbol": "SHOP",
+    "at": "10:55",
+    "price": 140.49,
+    "or_high": 140.24,
+    "or_low": 137.53,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "STX",
+    "at": "10:55",
+    "price": 583.18,
+    "or_high": 583.03,
+    "or_low": 561.34,
+    "pct_over": 0.03
    }
   ]
  },
@@ -2320,8 +2360,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 735.6699829101562,
-  "last_ts": 1796313000
+  "last": 736.6300048828125,
+  "last_ts": 1796313300
  },
  "seen_trades": 0,
  "daily": [

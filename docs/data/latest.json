@@ -1,21 +1,21 @@
 {
- "updated": 1796313295,
- "updated_et": "2026-12-03 10:54 ET",
+ "updated": 1796313618,
+ "updated_et": "2026-12-03 11:00 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2409.83,
-  "equity": 9586.01,
-  "return": -0.041398999999999964,
+  "equity": 9597.59,
+  "return": -0.04024099999999997,
   "started": 1793559735
  },
  "spy": {
-  "value": 9682.62,
-  "return": -0.03173799999999993,
+  "value": 9695.26,
+  "return": -0.030474,
   "start_price": 759.47998046875,
-  "last": 735.6699829101562
+  "last": 736.6300048828125
  },
  "position": {
   "symbol": "CAT",
@@ -37,38 +37,6 @@
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "NXPI",
-    "at": "10:00",
-    "price": 268.65,
-    "or_high": 268.27,
-    "or_low": 259.0,
-    "pct_over": 0.14
-   },
-   {
-    "symbol": "SWKS",
-    "at": "10:00",
-    "price": 78.69,
-    "or_high": 78.49,
-    "or_low": 76.32,
-    "pct_over": 0.26
-   },
-   {
-    "symbol": "TGT",
-    "at": "10:00",
-    "price": 176.75,
-    "or_high": 176.63,
-    "or_low": 173.25,
-    "pct_over": 0.07
-   },
-   {
-    "symbol": "ZM",
-    "at": "10:00",
-    "price": 89.3,
-    "or_high": 89.27,
-    "or_low": 87.9,
-    "pct_over": 0.03
-   },
    {
     "symbol": "ASML",
     "at": "10:05",
@@ -516,9 +484,41 @@
     "or_high": 378.0,
     "or_low": 363.09,
     "pct_over": 0.68
+   },
+   {
+    "symbol": "MU",
+    "at": "10:55",
+    "price": 757.52,
+    "or_high": 756.06,
+    "or_low": 737.89,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "NVDA",
+    "at": "10:55",
+    "price": 150.05,
+    "or_high": 149.47,
+    "or_low": 146.18,
+    "pct_over": 0.39
+   },
+   {
+    "symbol": "SHOP",
+    "at": "10:55",
+    "price": 140.49,
+    "or_high": 140.24,
+    "or_low": 137.53,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "STX",
+    "at": "10:55",
+    "price": 583.18,
+    "or_high": 583.03,
+    "or_low": 561.34,
+    "pct_over": 0.03
    }
   ],
-  "n_hits": 118,
+  "n_hits": 122,
   "entries": 2,
   "max_trades": 3
  },
@@ -1640,6 +1640,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796313300,
+   "et": "2026-12-03 10:55",
+   "kind": "busy",
+   "text": "4 more breakouts (MU, NVDA, SHOP, STX) not taken: already in CAT (one trade at a time)",
+   "symbols": [
+    "MU",
+    "NVDA",
+    "SHOP",
+    "STX"
+   ]
+  },
+  {
    "ts": 1796313000,
    "et": "2026-12-03 10:50",
    "kind": "busy",
@@ -2613,18 +2625,6 @@
    "symbols": [
     "EXPE",
     "FANG"
-   ]
-  },
-  {
-   "ts": 1796139600,
-   "et": "2026-12-01 10:40",
-   "kind": "busy",
-   "text": "4 more breakouts (GD, HON, LMT, LOW) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "GD",
-    "HON",
-    "LMT",
-    "LOW"
    ]
   }
  ],
@@ -10173,6 +10173,11 @@
    "ts": 1796313295,
    "equity": 9586.01,
    "spy": 9682.62
+  },
+  {
+   "ts": 1796313618,
+   "equity": 9597.59,
+   "spy": 9695.26
   }
  ],
  "daily": [
@@ -10310,6 +10315,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796313618,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 14.7,
+   "errors": [],
+   "run_id": "47145289165",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796313295,
    "phase": "open",
@@ -10699,25 +10714,15 @@
    "errors": [],
    "run_id": "46956157631",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796240601,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.8,
-   "errors": [],
-   "run_id": "46955148831",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796313295,
+  "tick_at": 1796313618,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796313306,
-  "candidates": 30,
-  "charts_fetched": 32,
+  "yahoo_time": 1796313631,
+  "candidates": 39,
+  "charts_fetched": 41,
   "ok": true,
   "errors": [],
   "stale_data": false,
