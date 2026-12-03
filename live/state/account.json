@@ -1089,7 +1089,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796311500,
+  "last_bar_end": 1796311800,
   "position": {
    "symbol": "CAT",
    "qty": 12,
@@ -1165,7 +1165,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 104,
+  "triggers_seen": 107,
   "missed": [
    "AAL",
    "ADBE",
@@ -1233,7 +1233,10 @@
    "SEDG",
    "VLO",
    "VZ",
-   "YUM"
+   "YUM",
+   "PANW",
+   "PINS",
+   "RIOT"
   ],
   "triggered": [
    "ABNB",
@@ -1339,7 +1342,10 @@
    "SEDG",
    "VLO",
    "VZ",
-   "YUM"
+   "YUM",
+   "PANW",
+   "PINS",
+   "RIOT"
   ],
   "hits": [
    {
@@ -2173,6 +2179,30 @@
     "or_high": 165.23,
     "or_low": 163.34,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "PANW",
+    "at": "10:30",
+    "price": 467.09,
+    "or_high": 465.95,
+    "or_low": 444.91,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "PINS",
+    "at": "10:30",
+    "price": 21.33,
+    "or_high": 21.3,
+    "or_low": 20.85,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "RIOT",
+    "at": "10:30",
+    "price": 20.56,
+    "or_high": 20.42,
+    "or_low": 19.94,
+    "pct_over": 0.66
    }
   ]
  },
@@ -2180,8 +2210,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 735.4600219726562,
-  "last_ts": 1796311500
+  "last": 736.25,
+  "last_ts": 1796311800
  },
  "seen_trades": 0,
  "daily": [
