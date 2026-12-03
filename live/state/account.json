@@ -1,5 +1,5 @@
 {
- "cash": 2750.8606,
+ "cash": 9557.2606,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1059,32 +1059,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-03",
-  "last_bar_end": 1796309700,
-  "position": {
+  },
+  {
+   "date": "2026-12-03",
    "symbol": "TSLA",
    "qty": 16,
+   "entry_et": "09:50",
    "entry_fill": 422.9846,
-   "entry_ts": 1796309400,
-   "plan": {
-    "symbol": "TSLA",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-03",
-    "entry_time": "9:50 AM",
-    "entry": 422.95,
-    "stop": 420.5,
-    "target": 425.4,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 422.8999938964844
-   },
+   "exit_et": "10:00",
+   "exit_fill": 425.4,
+   "exit_reason": "target $425.40 hit (1R)",
+   "stop": 420.5,
+   "target": 425.4,
+   "pnl": 38.65,
+   "r": 0.986,
+   "risk_usd": 39.2,
+   "cost_usd": 1.35,
    "why": {
     "scanner": "TSLA: the 09:45 bar closed at $422.95, above the 15-min opening range high $422.92 (range 418.08-422.92)",
     "exit": "plan: entry $422.95, stop $420.50 (opening-range midpoint), target $425.40 (1R (one times the risk)), flat by 15:55 ET",
@@ -1093,8 +1083,40 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-03",
+  "last_bar_end": 1796310000,
+  "position": null,
+  "pending": {
+   "symbol": "CAT",
+   "qty": 12,
+   "plan": {
+    "symbol": "CAT",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-03",
+    "entry_time": "10:00 AM",
+    "entry": 595.29,
+    "stop": 591.0,
+    "target": 599.58,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "CAT: the 09:55 bar closed at $595.29, above the 15-min opening range high $595.00 (range 587.00-595.00)",
+    "exit": "plan: entry $595.29, stop $591.00 (opening-range midpoint), target $599.58 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on CAT: 12 shares, bound by your position cap (12 x 4.29 = $51.48 at the stop) (limits: max loss 23; position cap 12; max order 13; cash 14)",
+    "risk": "trader-risk PASS: entry 595.29 (the plan's entry), stop 591.00, target 599.58: risk 4.29 a share; max loss $51.48 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $39.20 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1796310000,
+   "late": false
   },
-  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1112,11 +1134,28 @@
     "side": "buy",
     "kind": "entry",
     "qty": 16
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-03",
+    "symbol": "TSLA",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 16
+   },
+   {
+    "status": "placed",
+    "date": "2026-12-03",
+    "symbol": "CAT",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 51.48,
+    "at": "2026-12-03T10:00:00"
    }
   ],
-  "entries": 1,
+  "entries": 2,
   "skips": 0,
-  "triggers_seen": 53,
+  "triggers_seen": 62,
   "missed": [
    "AAL",
    "ADBE",
@@ -1197,7 +1236,16 @@
    "TXN",
    "UAL",
    "W",
-   "XPEV"
+   "XPEV",
+   "AMAT",
+   "CAT",
+   "CMG",
+   "FSLR",
+   "KLAC",
+   "NXPI",
+   "SWKS",
+   "TGT",
+   "ZM"
   ],
   "hits": [
    {
@@ -1623,6 +1671,78 @@
     "or_high": 8.22,
     "or_low": 8.14,
     "pct_over": 0.24
+   },
+   {
+    "symbol": "AMAT",
+    "at": "10:00",
+    "price": 336.03,
+    "or_high": 335.91,
+    "or_low": 330.0,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "CAT",
+    "at": "10:00",
+    "price": 595.29,
+    "or_high": 595.0,
+    "or_low": 587.0,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "CMG",
+    "at": "10:00",
+    "price": 37.97,
+    "or_high": 37.91,
+    "or_low": 37.54,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "FSLR",
+    "at": "10:00",
+    "price": 154.1,
+    "or_high": 154.09,
+    "or_low": 150.37,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "KLAC",
+    "at": "10:00",
+    "price": 151.14,
+    "or_high": 150.87,
+    "or_low": 147.98,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "NXPI",
+    "at": "10:00",
+    "price": 268.65,
+    "or_high": 268.27,
+    "or_low": 259.0,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "SWKS",
+    "at": "10:00",
+    "price": 78.69,
+    "or_high": 78.49,
+    "or_low": 76.32,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "TGT",
+    "at": "10:00",
+    "price": 176.75,
+    "or_high": 176.63,
+    "or_low": 173.25,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "ZM",
+    "at": "10:00",
+    "price": 89.3,
+    "or_high": 89.27,
+    "or_low": 87.9,
+    "pct_over": 0.03
    }
   ]
  },
@@ -1630,8 +1750,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 735.3250122070312,
-  "last_ts": 1796309700
+  "last": 735.72998046875,
+  "last_ts": 1796310000
  },
  "seen_trades": 0,
  "daily": [

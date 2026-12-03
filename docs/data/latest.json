@@ -1,58 +1,52 @@
 {
- "updated": 1796309829,
- "updated_et": "2026-12-03 09:57 ET",
+ "updated": 1796310145,
+ "updated_et": "2026-12-03 10:02 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2750.86,
-  "equity": 9549.98,
-  "return": -0.0450020000000001,
+  "cash": 9557.26,
+  "equity": 9557.26,
+  "return": -0.044273999999999925,
   "started": 1793559735
  },
  "spy": {
-  "value": 9678.08,
-  "return": -0.032192,
+  "value": 9683.41,
+  "return": -0.03165899999999999,
   "start_price": 759.47998046875,
-  "last": 735.3250122070312
+  "last": 735.72998046875
  },
- "position": {
-  "symbol": "TSLA",
-  "qty": 16,
-  "entry": 422.9846,
-  "entry_et": "09:50",
-  "stop": 420.5,
-  "target": 425.4,
-  "last": null,
+ "position": null,
+ "pending": {
+  "symbol": "CAT",
+  "qty": 12,
+  "plan": {
+   "symbol": "CAT",
+   "side": "buy",
+   "setup": "orb",
+   "date": "2026-12-03",
+   "entry_time": "10:00 AM",
+   "entry": 595.29,
+   "stop": 591.0,
+   "target": 599.58,
+   "stop_label": "opening-range midpoint",
+   "target_label": "1R (one times the risk)",
+   "flat_by": "15:55"
+  },
   "why": {
-   "scanner": "TSLA: the 09:45 bar closed at $422.95, above the 15-min opening range high $422.92 (range 418.08-422.92)",
-   "exit": "plan: entry $422.95, stop $420.50 (opening-range midpoint), target $425.40 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on TSLA: 16 shares, bound by your position cap (16 x 2.45 = $39.20 at the stop) (limits: max loss 40; position cap 16; max order 18; cash 20)",
-   "risk": "trader-risk PASS: entry 422.95 (the latest price), stop 420.50, target 425.40: risk 2.45 a share; max loss $39.20 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+   "scanner": "CAT: the 09:55 bar closed at $595.29, above the 15-min opening range high $595.00 (range 587.00-595.00)",
+   "exit": "plan: entry $595.29, stop $591.00 (opening-range midpoint), target $599.58 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on CAT: 12 shares, bound by your position cap (12 x 4.29 = $51.48 at the stop) (limits: max loss 23; position cap 12; max order 13; cash 14)",
+   "risk": "trader-risk PASS: entry 595.29 (the plan's entry), stop 591.00, target 599.58: risk 4.29 a share; max loss $51.48 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $39.20 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
+  },
+  "decided_ts": 1796310000,
+  "late": false
  },
- "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "ABNB",
-    "at": "09:50",
-    "price": 182.43,
-    "or_high": 182.27,
-    "or_low": 179.2,
-    "pct_over": 0.09
-   },
-   {
-    "symbol": "BX",
-    "at": "09:50",
-    "price": 120.89,
-    "or_high": 120.68,
-    "or_low": 119.66,
-    "pct_over": 0.18
-   },
    {
     "symbol": "CCL",
     "at": "09:50",
@@ -460,28 +454,100 @@
     "or_high": 8.22,
     "or_low": 8.14,
     "pct_over": 0.24
+   },
+   {
+    "symbol": "AMAT",
+    "at": "10:00",
+    "price": 336.03,
+    "or_high": 335.91,
+    "or_low": 330.0,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "CAT",
+    "at": "10:00",
+    "price": 595.29,
+    "or_high": 595.0,
+    "or_low": 587.0,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "CMG",
+    "at": "10:00",
+    "price": 37.97,
+    "or_high": 37.91,
+    "or_low": 37.54,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "FSLR",
+    "at": "10:00",
+    "price": 154.1,
+    "or_high": 154.09,
+    "or_low": 150.37,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "KLAC",
+    "at": "10:00",
+    "price": 151.14,
+    "or_high": 150.87,
+    "or_low": 147.98,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "NXPI",
+    "at": "10:00",
+    "price": 268.65,
+    "or_high": 268.27,
+    "or_low": 259.0,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "SWKS",
+    "at": "10:00",
+    "price": 78.69,
+    "or_high": 78.49,
+    "or_low": 76.32,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "TGT",
+    "at": "10:00",
+    "price": 176.75,
+    "or_high": 176.63,
+    "or_low": 173.25,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "ZM",
+    "at": "10:00",
+    "price": 89.3,
+    "or_high": 89.27,
+    "or_low": 87.9,
+    "pct_over": 0.03
    }
   ],
-  "n_hits": 53,
-  "entries": 1,
+  "n_hits": 62,
+  "entries": 2,
   "max_trades": 3
  },
- "next_move": "Holding 16 TSLA bought at $422.98. It sells at the stop $420.50, the target $425.40, or at 15:55 ET, whichever comes first.",
+ "next_move": "Buying 12 CAT at the next bar's open (signal at 10:00 ET). Then: stop $591.00, target $599.58.",
  "stats": {
-  "trades": 44,
-  "wins": 21,
-  "win_rate": 0.4772727272727273,
-  "avg_r": -0.09354545454545458,
-  "t_stat_r": -0.7044726487075673,
-  "net_pnl": -481.42,
-  "profit_factor": 0.6898846295067607,
-  "expectancy_usd": -10.94,
-  "avg_win": 51.0,
+  "trades": 45,
+  "wins": 22,
+  "win_rate": 0.4888888888888889,
+  "avg_r": -0.06955555555555559,
+  "t_stat_r": -0.5269288704952111,
+  "net_pnl": -442.77,
+  "profit_factor": 0.7147817236648009,
+  "expectancy_usd": -9.84,
+  "avg_win": 50.44,
   "avg_loss": -67.5,
-  "costs_usd": 91.58,
+  "costs_usd": 92.93,
   "exits": {
    "stop": 17,
-   "target": 13,
+   "target": 14,
    "flat-by": 14
   }
  },
@@ -501,6 +567,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-12-03",
+   "symbol": "TSLA",
+   "qty": 16,
+   "entry_et": "09:50",
+   "entry_fill": 422.9846,
+   "exit_et": "10:00",
+   "exit_fill": 425.4,
+   "exit_reason": "target $425.40 hit (1R)",
+   "stop": 420.5,
+   "target": 425.4,
+   "pnl": 38.65,
+   "r": 0.986,
+   "risk_usd": 39.2,
+   "cost_usd": 1.35,
+   "why": {
+    "scanner": "TSLA: the 09:45 bar closed at $422.95, above the 15-min opening range high $422.92 (range 418.08-422.92)",
+    "exit": "plan: entry $422.95, stop $420.50 (opening-range midpoint), target $425.40 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on TSLA: 16 shares, bound by your position cap (16 x 2.45 = $39.20 at the stop) (limits: max loss 40; position cap 16; max order 18; cash 20)",
+    "risk": "trader-risk PASS: entry 422.95 (the latest price), stop 420.50, target 425.40: risk 2.45 a share; max loss $39.20 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-02",
    "symbol": "MU",
@@ -1560,6 +1650,37 @@
  ],
  "decisions": [
   {
+   "ts": 1796310000,
+   "et": "2026-12-03 10:00",
+   "kind": "order",
+   "text": "BUY 12 CAT at market (decided on the 10:00 close). opening-range breakout on CAT: 12 shares, bound by your position cap (12 x 4.29 = $51.48 at the stop) (limits: max loss 23; position cap 12; max order 13; cash 14)",
+   "symbol": "CAT",
+   "why": {
+    "scanner": "CAT: the 09:55 bar closed at $595.29, above the 15-min opening range high $595.00 (range 587.00-595.00)",
+    "exit": "plan: entry $595.29, stop $591.00 (opening-range midpoint), target $599.58 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on CAT: 12 shares, bound by your position cap (12 x 4.29 = $51.48 at the stop) (limits: max loss 23; position cap 12; max order 13; cash 14)",
+    "risk": "trader-risk PASS: entry 595.29 (the plan's entry), stop 591.00, target 599.58: risk 4.29 a share; max loss $51.48 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $39.20 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": [
+    "AMAT",
+    "NXPI",
+    "KLAC",
+    "TGT",
+    "FSLR",
+    "SWKS",
+    "CMG",
+    "ZM"
+   ]
+  },
+  {
+   "ts": 1796310000,
+   "et": "2026-12-03 10:00",
+   "kind": "exit",
+   "text": "SELL 16 TSLA at $425.40: target $425.40 hit (1R). P&L $+38.65 (+0.99R)",
+   "symbol": "TSLA"
+  },
+  {
    "ts": 1796309700,
    "et": "2026-12-03 09:55",
    "kind": "busy",
@@ -2560,30 +2681,6 @@
     "DUOL",
     "AI"
    ]
-  },
-  {
-   "ts": 1796070300,
-   "et": "2026-11-30 15:25",
-   "kind": "skip",
-   "text": "HUM triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "HUM",
-   "why": {
-    "scanner": "HUM: the 15:20 bar closed at $410.88, above the 15-min opening range high $410.71 (range 405.46-410.71)",
-    "exit": "plan: entry $410.88, stop $408.08 (opening-range midpoint), target $413.68 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on HUM: 17 shares, bound by your position cap (17 x 2.80 = $47.60 at the stop) (limits: max loss 35; position cap 17; max order 19; cash 20)"
-   }
-  },
-  {
-   "ts": 1796070300,
-   "et": "2026-11-30 15:25",
-   "kind": "skip",
-   "text": "PFE triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "PFE",
-   "why": {
-    "scanner": "PFE: the 15:20 bar closed at $28.63, above the 15-min opening range high $28.62 (range 28.36-28.62)",
-    "exit": "plan: entry $28.63, stop $28.49 (opening-range midpoint), target $28.77 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on PFE: 247 shares, bound by your position cap (247 x 0.14 = $34.58 at the stop) (limits: max loss 714; position cap 247; max order 279; cash 297)"
-   }
   }
  ],
  "equity": [
@@ -10076,6 +10173,11 @@
    "ts": 1796309829,
    "equity": 9549.98,
    "spy": 9678.08
+  },
+  {
+   "ts": 1796310145,
+   "equity": 9557.26,
+   "spy": 9683.41
   }
  ],
  "daily": [
@@ -10213,6 +10315,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796310145,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 19.9,
+   "errors": [],
+   "run_id": "47133672473",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796309829,
    "phase": "open",
@@ -10602,29 +10714,19 @@
    "errors": [],
    "run_id": "46944334731",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796237082,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.2,
-   "errors": [],
-   "run_id": "46943519759",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796309829,
+  "tick_at": 1796310145,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796309863,
-  "candidates": 106,
-  "charts_fetched": 108,
+  "yahoo_time": 1796310163,
+  "candidates": 65,
+  "charts_fetched": 67,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.6,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
