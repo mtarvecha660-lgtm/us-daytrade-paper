@@ -1,5 +1,5 @@
 {
- "cash": 9557.2606,
+ "cash": 2409.8314,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1089,11 +1089,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796310000,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1796310300,
+  "position": {
    "symbol": "CAT",
    "qty": 12,
+   "entry_fill": 595.6191,
+   "entry_ts": 1796310000,
    "plan": {
     "symbol": "CAT",
     "side": "buy",
@@ -1105,7 +1106,8 @@
     "target": 599.58,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 595.5
    },
    "why": {
     "scanner": "CAT: the 09:55 bar closed at $595.29, above the 15-min opening range high $595.00 (range 587.00-595.00)",
@@ -1114,9 +1116,9 @@
     "risk": "trader-risk PASS: entry 595.29 (the plan's entry), stop 591.00, target 599.58: risk 4.29 a share; max loss $51.48 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $39.20 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1796310000,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1151,11 +1153,19 @@
     "kind": "entry",
     "max_loss": 51.48,
     "at": "2026-12-03T10:00:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-03",
+    "symbol": "CAT",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 12
    }
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 62,
+  "triggers_seen": 81,
   "missed": [
    "AAL",
    "ADBE",
@@ -1181,7 +1191,26 @@
    "TXN",
    "UAL",
    "W",
-   "XPEV"
+   "XPEV",
+   "ASML",
+   "C",
+   "CDNS",
+   "CLSK",
+   "DG",
+   "DPZ",
+   "GS",
+   "IONQ",
+   "LMT",
+   "LULU",
+   "MCD",
+   "NOC",
+   "RUN",
+   "SNPS",
+   "SO",
+   "TM",
+   "TTD",
+   "V",
+   "WFC"
   ],
   "triggered": [
    "ABNB",
@@ -1245,7 +1274,26 @@
    "NXPI",
    "SWKS",
    "TGT",
-   "ZM"
+   "ZM",
+   "ASML",
+   "C",
+   "CDNS",
+   "CLSK",
+   "DG",
+   "DPZ",
+   "GS",
+   "IONQ",
+   "LMT",
+   "LULU",
+   "MCD",
+   "NOC",
+   "RUN",
+   "SNPS",
+   "SO",
+   "TM",
+   "TTD",
+   "V",
+   "WFC"
   ],
   "hits": [
    {
@@ -1743,6 +1791,158 @@
     "or_high": 89.27,
     "or_low": 87.9,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "ASML",
+    "at": "10:05",
+    "price": 1350.24,
+    "or_high": 1348.8,
+    "or_low": 1327.8,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "C",
+    "at": "10:05",
+    "price": 117.93,
+    "or_high": 117.78,
+    "or_low": 115.79,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "CDNS",
+    "at": "10:05",
+    "price": 307.59,
+    "or_high": 307.25,
+    "or_low": 302.57,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "CLSK",
+    "at": "10:05",
+    "price": 5.51,
+    "or_high": 5.47,
+    "or_low": 5.27,
+    "pct_over": 0.55
+   },
+   {
+    "symbol": "DG",
+    "at": "10:05",
+    "price": 130.07,
+    "or_high": 129.93,
+    "or_low": 126.71,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "DPZ",
+    "at": "10:05",
+    "price": 349.25,
+    "or_high": 349.17,
+    "or_low": 345.33,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "GS",
+    "at": "10:05",
+    "price": 841.08,
+    "or_high": 839.39,
+    "or_low": 830.8,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "IONQ",
+    "at": "10:05",
+    "price": 32.53,
+    "or_high": 32.43,
+    "or_low": 30.41,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "LMT",
+    "at": "10:05",
+    "price": 612.99,
+    "or_high": 611.88,
+    "or_low": 607.0,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "LULU",
+    "at": "10:05",
+    "price": 103.74,
+    "or_high": 103.53,
+    "or_low": 101.54,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "MCD",
+    "at": "10:05",
+    "price": 277.48,
+    "or_high": 277.4,
+    "or_low": 275.31,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "NOC",
+    "at": "10:05",
+    "price": 573.22,
+    "or_high": 572.18,
+    "or_low": 567.6,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "RUN",
+    "at": "10:05",
+    "price": 7.28,
+    "or_high": 7.28,
+    "or_low": 7.15,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "SNPS",
+    "at": "10:05",
+    "price": 428.97,
+    "or_high": 428.7,
+    "or_low": 422.01,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "SO",
+    "at": "10:05",
+    "price": 96.14,
+    "or_high": 96.0,
+    "or_low": 95.38,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "TM",
+    "at": "10:05",
+    "price": 212.63,
+    "or_high": 212.57,
+    "or_low": 211.64,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "TTD",
+    "at": "10:05",
+    "price": 14.59,
+    "or_high": 14.57,
+    "or_low": 14.29,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "V",
+    "at": "10:05",
+    "price": 427.7,
+    "or_high": 427.39,
+    "or_low": 423.37,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "WFC",
+    "at": "10:05",
+    "price": 80.5,
+    "or_high": 80.44,
+    "or_low": 79.24,
+    "pct_over": 0.07
    }
   ]
  },
@@ -1750,8 +1950,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 735.72998046875,
-  "last_ts": 1796310000
+  "last": 735.780029296875,
+  "last_ts": 1796310300
  },
  "seen_trades": 0,
  "daily": [
