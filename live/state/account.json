@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796320800,
+  "last_bar_end": 1796321100,
   "position": null,
   "pending": null,
   "orders": [
@@ -1218,8 +1218,8 @@
    }
   ],
   "entries": 3,
-  "skips": 21,
-  "triggers_seen": 151,
+  "skips": 22,
+  "triggers_seen": 152,
   "missed": [
    "AAL",
    "ADBE",
@@ -1462,7 +1462,8 @@
    "AVGO",
    "DLTR",
    "MPC",
-   "GE"
+   "GE",
+   "PSX"
   ],
   "hits": [
    {
@@ -2672,6 +2673,14 @@
     "or_high": 340.13,
     "or_low": 336.22,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "PSX",
+    "at": "13:05",
+    "price": 254.0,
+    "or_high": 253.91,
+    "or_low": 249.15,
+    "pct_over": 0.04
    }
   ]
  },
@@ -2679,8 +2688,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 739.6300048828125,
-  "last_ts": 1796320800
+  "last": 740.219970703125,
+  "last_ts": 1796321100
  },
  "seen_trades": 0,
  "daily": [

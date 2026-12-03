@@ -1,6 +1,6 @@
 {
- "updated": 1796320885,
- "updated_et": "2026-12-03 13:01 ET",
+ "updated": 1796321214,
+ "updated_et": "2026-12-03 13:06 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9734.74,
-  "return": -0.02652600000000005,
+  "value": 9742.51,
+  "return": -0.025749000000000022,
   "start_price": 759.47998046875,
-  "last": 739.6300048828125
+  "last": 740.219970703125
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "INTC",
-    "at": "10:20",
-    "price": 62.48,
-    "or_high": 62.39,
-    "or_low": 60.95,
-    "pct_over": 0.14
-   },
    {
     "symbol": "MCHP",
     "at": "10:20",
@@ -501,9 +493,17 @@
     "or_high": 340.13,
     "or_low": 336.22,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "PSX",
+    "at": "13:05",
+    "price": 254.0,
+    "or_high": 253.91,
+    "or_low": 249.15,
+    "pct_over": 0.04
    }
   ],
-  "n_hits": 151,
+  "n_hits": 152,
   "entries": 3,
   "max_trades": 3
  },
@@ -1673,6 +1673,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796321100,
+   "et": "2026-12-03 13:05",
+   "kind": "skip",
+   "text": "PSX triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "PSX",
+   "why": {
+    "scanner": "PSX: the 13:00 bar closed at $254.00, above the 15-min opening range high $253.91 (range 249.15-253.91)",
+    "exit": "plan: entry $254.00, stop $251.53 (opening-range midpoint), target $256.47 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on PSX: 28 shares, bound by your position cap (28 x 2.47 = $69.16 at the stop) (limits: max loss 40; position cap 28; max order 31; cash 34)"
+   }
+  },
+  {
    "ts": 1796320800,
    "et": "2026-12-03 13:00",
    "kind": "skip",
@@ -2701,15 +2713,6 @@
    "text": "1 more breakout (NEE) not taken: already in STX (one trade at a time)",
    "symbols": [
     "NEE"
-   ]
-  },
-  {
-   "ts": 1796154300,
-   "et": "2026-12-01 14:45",
-   "kind": "busy",
-   "text": "1 more breakout (ENPH) not taken: already in STX (one trade at a time)",
-   "symbols": [
-    "ENPH"
    ]
   }
  ],
@@ -10378,6 +10381,11 @@
    "ts": 1796320885,
    "equity": 9705.89,
    "spy": 9734.74
+  },
+  {
+   "ts": 1796321214,
+   "equity": 9705.89,
+   "spy": 9742.51
   }
  ],
  "daily": [
@@ -10515,6 +10523,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796321214,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.9,
+   "errors": [],
+   "run_id": "47170007859",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796320885,
    "phase": "open",
@@ -10904,25 +10922,15 @@
    "errors": [],
    "run_id": "47129483655",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796308563,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 5.5,
-   "errors": [],
-   "run_id": "47128454107",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796320885,
+  "tick_at": 1796321214,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796320894,
-  "candidates": 23,
-  "charts_fetched": 24,
+  "yahoo_time": 1796321223,
+  "candidates": 28,
+  "charts_fetched": 29,
   "ok": true,
   "errors": [],
   "stale_data": false,
