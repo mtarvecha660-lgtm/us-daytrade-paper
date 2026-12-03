@@ -1,6 +1,6 @@
 {
- "updated": 1796318667,
- "updated_et": "2026-12-03 12:24 ET",
+ "updated": 1796318983,
+ "updated_et": "2026-12-03 12:29 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9729.08,
-  "return": -0.027092000000000005,
+  "value": 9737.18,
+  "return": -0.026281999999999917,
   "start_price": 759.47998046875,
-  "last": 739.2000122070312
+  "last": 739.8151245117188
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "UPST",
-    "at": "10:15",
-    "price": 16.71,
-    "or_high": 16.65,
-    "or_low": 16.36,
-    "pct_over": 0.36
-   },
    {
     "symbol": "WMT",
     "at": "10:15",
@@ -501,9 +493,17 @@
     "or_high": 629.33,
     "or_low": 618.26,
     "pct_over": 0.16
+   },
+   {
+    "symbol": "DOCU",
+    "at": "12:25",
+    "price": 79.37,
+    "or_high": 79.23,
+    "or_low": 77.85,
+    "pct_over": 0.18
    }
   ],
-  "n_hits": 146,
+  "n_hits": 147,
   "entries": 3,
   "max_trades": 3
  },
@@ -1673,6 +1673,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796318700,
+   "et": "2026-12-03 12:25",
+   "kind": "skip",
+   "text": "DOCU triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "DOCU",
+   "why": {
+    "scanner": "DOCU: the 12:20 bar closed at $79.37, above the 15-min opening range high $79.23 (range 77.85-79.23)",
+    "exit": "plan: entry $79.37, stop $78.54 (opening-range midpoint), target $80.20 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on DOCU: 91 shares, bound by your position cap (91 x 0.83 = $75.53 at the stop) (limits: max loss 120; position cap 91; max order 100; cash 110)"
+   }
+  },
+  {
    "ts": 1796318400,
    "et": "2026-12-03 12:20",
    "kind": "skip",
@@ -2686,15 +2698,6 @@
    "text": "1 more breakout (SBUX) not taken: already in STX (one trade at a time)",
    "symbols": [
     "SBUX"
-   ]
-  },
-  {
-   "ts": 1796149200,
-   "et": "2026-12-01 13:20",
-   "kind": "busy",
-   "text": "1 more breakout (DE) not taken: already in STX (one trade at a time)",
-   "symbols": [
-    "DE"
    ]
   }
  ],
@@ -10328,6 +10331,11 @@
    "ts": 1796318667,
    "equity": 9705.89,
    "spy": 9729.08
+  },
+  {
+   "ts": 1796318983,
+   "equity": 9705.89,
+   "spy": 9737.18
   }
  ],
  "daily": [
@@ -10465,6 +10473,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796318983,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.3,
+   "errors": [],
+   "run_id": "47162970663",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796318667,
    "phase": "open",
@@ -10854,23 +10872,13 @@
    "errors": [],
    "run_id": "46972845309",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796245986,
-   "phase": "after-close",
-   "status": "ok",
-   "bars": 0,
-   "secs": 5.0,
-   "errors": [],
-   "run_id": "46971879423",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796318667,
+  "tick_at": 1796318983,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796318678,
+  "yahoo_time": 1796318996,
   "candidates": 32,
   "charts_fetched": 33,
   "ok": true,
