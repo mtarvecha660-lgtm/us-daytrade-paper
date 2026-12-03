@@ -1,5 +1,5 @@
 {
- "cash": 9604.7914,
+ "cash": 4508.1202,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1113,11 +1113,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796313600,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1796313900,
+  "position": {
    "symbol": "MSTR",
    "qty": 69,
+   "entry_fill": 73.8648,
+   "entry_ts": 1796313600,
    "plan": {
     "symbol": "MSTR",
     "side": "buy",
@@ -1129,7 +1130,8 @@
     "target": 75.33,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 73.8499984741211
    },
    "why": {
     "scanner": "MSTR: the 10:55 bar closed at $73.89, above the 15-min opening range high $73.86 (range 71.05-73.86)",
@@ -1138,9 +1140,9 @@
     "risk": "trader-risk PASS: entry 73.89 (the plan's entry), stop 72.45, target 75.33: risk 1.44 a share; max loss $99.36 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $90.68 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1796313600,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1200,11 +1202,19 @@
     "kind": "entry",
     "max_loss": 99.36,
     "at": "2026-12-03T11:00:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-03",
+    "symbol": "MSTR",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 69
    }
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 126,
+  "triggers_seen": 130,
   "missed": [
    "AAL",
    "ADBE",
@@ -1290,7 +1300,11 @@
    "MU",
    "NVDA",
    "SHOP",
-   "STX"
+   "STX",
+   "CVNA",
+   "GOOGL",
+   "MS",
+   "WDC"
   ],
   "triggered": [
    "ABNB",
@@ -1418,7 +1432,11 @@
    "COIN",
    "MARA",
    "MSTR",
-   "ORCL"
+   "ORCL",
+   "CVNA",
+   "GOOGL",
+   "MS",
+   "WDC"
   ],
   "hits": [
    {
@@ -2428,6 +2446,38 @@
     "or_high": 106.2,
     "or_low": 104.65,
     "pct_over": 0.46
+   },
+   {
+    "symbol": "CVNA",
+    "at": "11:05",
+    "price": 71.97,
+    "or_high": 71.94,
+    "or_low": 70.43,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "GOOGL",
+    "at": "11:05",
+    "price": 291.46,
+    "or_high": 291.42,
+    "or_low": 288.77,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "MS",
+    "at": "11:05",
+    "price": 174.17,
+    "or_high": 173.74,
+    "or_low": 171.4,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "WDC",
+    "at": "11:05",
+    "price": 336.66,
+    "or_high": 334.88,
+    "or_low": 324.79,
+    "pct_over": 0.53
    }
   ]
  },
@@ -2435,8 +2485,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 736.7999877929688,
-  "last_ts": 1796313600
+  "last": 738.677978515625,
+  "last_ts": 1796313900
  },
  "seen_trades": 0,
  "daily": [

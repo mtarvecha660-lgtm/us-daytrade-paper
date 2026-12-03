@@ -1,84 +1,42 @@
 {
- "updated": 1796313930,
- "updated_et": "2026-12-03 11:05 ET",
+ "updated": 1796314248,
+ "updated_et": "2026-12-03 11:10 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9604.79,
-  "equity": 9604.79,
-  "return": -0.03952099999999992,
+  "cash": 4508.12,
+  "equity": 9658.98,
+  "return": -0.03410200000000008,
   "started": 1793559735
  },
  "spy": {
-  "value": 9697.49,
-  "return": -0.030251000000000028,
+  "value": 9722.21,
+  "return": -0.02777900000000011,
   "start_price": 759.47998046875,
-  "last": 736.7999877929688
+  "last": 738.677978515625
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "MSTR",
   "qty": 69,
-  "plan": {
-   "symbol": "MSTR",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-03",
-   "entry_time": "11:00 AM",
-   "entry": 73.89,
-   "stop": 72.45,
-   "target": 75.33,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 73.8648,
+  "entry_et": "11:00",
+  "stop": 72.45,
+  "target": 75.33,
+  "last": null,
   "why": {
    "scanner": "MSTR: the 10:55 bar closed at $73.89, above the 15-min opening range high $73.86 (range 71.05-73.86)",
    "exit": "plan: entry $73.89, stop $72.45 (opening-range midpoint), target $75.33 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on MSTR: 69 shares, bound by your $100 max loss per trade (69 x 1.44 = $99.36 at the stop) (limits: max loss 69; position cap 97; max order 108; cash 116)",
    "risk": "trader-risk PASS: entry 73.89 (the plan's entry), stop 72.45, target 75.33: risk 1.44 a share; max loss $99.36 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $90.68 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1796313600,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "DG",
-    "at": "10:05",
-    "price": 130.07,
-    "or_high": 129.93,
-    "or_low": 126.71,
-    "pct_over": 0.1
-   },
-   {
-    "symbol": "DPZ",
-    "at": "10:05",
-    "price": 349.25,
-    "or_high": 349.17,
-    "or_low": 345.33,
-    "pct_over": 0.02
-   },
-   {
-    "symbol": "GS",
-    "at": "10:05",
-    "price": 841.08,
-    "or_high": 839.39,
-    "or_low": 830.8,
-    "pct_over": 0.2
-   },
-   {
-    "symbol": "IONQ",
-    "at": "10:05",
-    "price": 32.53,
-    "or_high": 32.43,
-    "or_low": 30.41,
-    "pct_over": 0.31
-   },
    {
     "symbol": "LMT",
     "at": "10:05",
@@ -526,13 +484,45 @@
     "or_high": 106.2,
     "or_low": 104.65,
     "pct_over": 0.46
+   },
+   {
+    "symbol": "CVNA",
+    "at": "11:05",
+    "price": 71.97,
+    "or_high": 71.94,
+    "or_low": 70.43,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "GOOGL",
+    "at": "11:05",
+    "price": 291.46,
+    "or_high": 291.42,
+    "or_low": 288.77,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "MS",
+    "at": "11:05",
+    "price": 174.17,
+    "or_high": 173.74,
+    "or_low": 171.4,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "WDC",
+    "at": "11:05",
+    "price": 336.66,
+    "or_high": 334.88,
+    "or_low": 324.79,
+    "pct_over": 0.53
    }
   ],
-  "n_hits": 126,
+  "n_hits": 130,
   "entries": 3,
   "max_trades": 3
  },
- "next_move": "Buying 69 MSTR at the next bar's open (signal at 11:00 ET). Then: stop $72.45, target $75.33.",
+ "next_move": "Holding 69 MSTR bought at $73.86. It sells at the stop $72.45, the target $75.33, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 46,
   "wins": 23,
@@ -1674,6 +1664,25 @@
  ],
  "decisions": [
   {
+   "ts": 1796313900,
+   "et": "2026-12-03 11:05",
+   "kind": "busy",
+   "text": "4 more breakouts (CVNA, GOOGL, MS, WDC) not taken: already in MSTR (one trade at a time)",
+   "symbols": [
+    "CVNA",
+    "GOOGL",
+    "MS",
+    "WDC"
+   ]
+  },
+  {
+   "ts": 1796313600,
+   "et": "2026-12-03 11:00",
+   "kind": "fill",
+   "text": "BUY 69 MSTR filled at $73.86 (next bar's open $73.85 + slippage). Stop $72.45, target $75.33",
+   "symbol": "MSTR"
+  },
+  {
    "ts": 1796313600,
    "et": "2026-12-03 11:00",
    "kind": "order",
@@ -2640,27 +2649,6 @@
    "symbols": [
     "GM",
     "UPS"
-   ]
-  },
-  {
-   "ts": 1796140800,
-   "et": "2026-12-01 11:00",
-   "kind": "busy",
-   "text": "2 more breakouts (BKNG, DOCU) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "BKNG",
-    "DOCU"
-   ]
-  },
-  {
-   "ts": 1796140500,
-   "et": "2026-12-01 10:55",
-   "kind": "busy",
-   "text": "3 more breakouts (DASH, GE, MMM) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "DASH",
-    "GE",
-    "MMM"
    ]
   }
  ],
@@ -10219,6 +10207,11 @@
    "ts": 1796313930,
    "equity": 9604.79,
    "spy": 9697.49
+  },
+  {
+   "ts": 1796314248,
+   "equity": 9658.98,
+   "spy": 9722.21
   }
  ],
  "daily": [
@@ -10356,6 +10349,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796314248,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.0,
+   "errors": [],
+   "run_id": "47147429543",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796313930,
    "phase": "open",
@@ -10745,29 +10748,19 @@
    "errors": [],
    "run_id": "46958159458",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796241236,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.3,
-   "errors": [],
-   "run_id": "46957160140",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796313930,
+  "tick_at": 1796314248,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796313969,
-  "candidates": 34,
-  "charts_fetched": 36,
+  "yahoo_time": 1796314262,
+  "candidates": 44,
+  "charts_fetched": 46,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.7,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
