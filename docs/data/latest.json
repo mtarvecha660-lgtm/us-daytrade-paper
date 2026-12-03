@@ -1,49 +1,39 @@
 {
- "updated": 1796309511,
- "updated_et": "2026-12-03 09:51 ET",
+ "updated": 1796309829,
+ "updated_et": "2026-12-03 09:57 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9518.61,
-  "equity": 9518.61,
-  "return": -0.04813899999999993,
+  "cash": 2750.86,
+  "equity": 9549.98,
+  "return": -0.0450020000000001,
   "started": 1793559735
  },
  "spy": {
-  "value": 9665.31,
-  "return": -0.03346900000000008,
+  "value": 9678.08,
+  "return": -0.032192,
   "start_price": 759.47998046875,
-  "last": 734.35498046875
+  "last": 735.3250122070312
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "TSLA",
   "qty": 16,
-  "plan": {
-   "symbol": "TSLA",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-03",
-   "entry_time": "9:50 AM",
-   "entry": 422.95,
-   "stop": 420.5,
-   "target": 425.4,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 422.9846,
+  "entry_et": "09:50",
+  "stop": 420.5,
+  "target": 425.4,
+  "last": null,
   "why": {
    "scanner": "TSLA: the 09:45 bar closed at $422.95, above the 15-min opening range high $422.92 (range 418.08-422.92)",
    "exit": "plan: entry $422.95, stop $420.50 (opening-range midpoint), target $425.40 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on TSLA: 16 shares, bound by your position cap (16 x 2.45 = $39.20 at the stop) (limits: max loss 40; position cap 16; max order 18; cash 20)",
    "risk": "trader-risk PASS: entry 422.95 (the latest price), stop 420.50, target 425.40: risk 2.45 a share; max loss $39.20 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1796309400,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
@@ -270,13 +260,213 @@
     "or_high": 117.9,
     "or_low": 116.93,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "AAL",
+    "at": "09:55",
+    "price": 12.56,
+    "or_high": 12.5,
+    "or_low": 12.32,
+    "pct_over": 0.48
+   },
+   {
+    "symbol": "ADBE",
+    "at": "09:55",
+    "price": 217.02,
+    "or_high": 216.96,
+    "or_low": 213.38,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "ADI",
+    "at": "09:55",
+    "price": 355.55,
+    "or_high": 354.2,
+    "or_low": 350.01,
+    "pct_over": 0.38
+   },
+   {
+    "symbol": "AEP",
+    "at": "09:55",
+    "price": 130.89,
+    "or_high": 130.78,
+    "or_low": 129.57,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "APO",
+    "at": "09:55",
+    "price": 122.21,
+    "or_high": 121.71,
+    "or_low": 120.0,
+    "pct_over": 0.41
+   },
+   {
+    "symbol": "AXP",
+    "at": "09:55",
+    "price": 316.07,
+    "or_high": 315.25,
+    "or_low": 312.7,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "BAC",
+    "at": "09:55",
+    "price": 47.64,
+    "or_high": 47.63,
+    "or_low": 47.01,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "BBY",
+    "at": "09:55",
+    "price": 104.14,
+    "or_high": 103.64,
+    "or_low": 102.0,
+    "pct_over": 0.48
+   },
+   {
+    "symbol": "HLT",
+    "at": "09:55",
+    "price": 372.46,
+    "or_high": 371.48,
+    "or_low": 368.24,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "HOOD",
+    "at": "09:55",
+    "price": 71.9,
+    "or_high": 71.75,
+    "or_low": 69.6,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "IBM",
+    "at": "09:55",
+    "price": 267.86,
+    "or_high": 267.37,
+    "or_low": 261.16,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "KKR",
+    "at": "09:55",
+    "price": 95.41,
+    "or_high": 95.12,
+    "or_low": 93.87,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "LRCX",
+    "at": "09:55",
+    "price": 203.9,
+    "or_high": 203.4,
+    "or_low": 199.2,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "MDB",
+    "at": "09:55",
+    "price": 270.13,
+    "or_high": 269.54,
+    "or_low": 261.73,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "NCLH",
+    "at": "09:55",
+    "price": 19.05,
+    "or_high": 18.99,
+    "or_low": 18.65,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "PYPL",
+    "at": "09:55",
+    "price": 58.09,
+    "or_high": 57.99,
+    "or_low": 57.28,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "RIVN",
+    "at": "09:55",
+    "price": 12.14,
+    "or_high": 12.08,
+    "or_low": 11.84,
+    "pct_over": 0.5
+   },
+   {
+    "symbol": "ROST",
+    "at": "09:55",
+    "price": 208.38,
+    "or_high": 207.09,
+    "or_low": 203.68,
+    "pct_over": 0.62
+   },
+   {
+    "symbol": "SE",
+    "at": "09:55",
+    "price": 69.22,
+    "or_high": 68.97,
+    "or_low": 68.1,
+    "pct_over": 0.36
+   },
+   {
+    "symbol": "SMCI",
+    "at": "09:55",
+    "price": 26.57,
+    "or_high": 26.46,
+    "or_low": 25.93,
+    "pct_over": 0.4
+   },
+   {
+    "symbol": "SOFI",
+    "at": "09:55",
+    "price": 13.55,
+    "or_high": 13.52,
+    "or_low": 13.32,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "TXN",
+    "at": "09:55",
+    "price": 289.61,
+    "or_high": 289.18,
+    "or_low": 283.8,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "UAL",
+    "at": "09:55",
+    "price": 108.9,
+    "or_high": 107.81,
+    "or_low": 106.35,
+    "pct_over": 1.01
+   },
+   {
+    "symbol": "W",
+    "at": "09:55",
+    "price": 99.42,
+    "or_high": 98.76,
+    "or_low": 96.04,
+    "pct_over": 0.66
+   },
+   {
+    "symbol": "XPEV",
+    "at": "09:55",
+    "price": 8.24,
+    "or_high": 8.22,
+    "or_low": 8.14,
+    "pct_over": 0.24
    }
   ],
-  "n_hits": 28,
+  "n_hits": 53,
   "entries": 1,
   "max_trades": 3
  },
- "next_move": "Buying 16 TSLA at the next bar's open (signal at 09:50 ET). Then: stop $420.50, target $425.40.",
+ "next_move": "Holding 16 TSLA bought at $422.98. It sells at the stop $420.50, the target $425.40, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 44,
   "wins": 21,
@@ -1370,6 +1560,46 @@
  ],
  "decisions": [
   {
+   "ts": 1796309700,
+   "et": "2026-12-03 09:55",
+   "kind": "busy",
+   "text": "25 more breakouts (AAL, ADBE, ADI, AEP, APO, AXP, BAC, BBY ...) not taken: already in TSLA (one trade at a time)",
+   "symbols": [
+    "AAL",
+    "ADBE",
+    "ADI",
+    "AEP",
+    "APO",
+    "AXP",
+    "BAC",
+    "BBY",
+    "HLT",
+    "HOOD",
+    "IBM",
+    "KKR",
+    "LRCX",
+    "MDB",
+    "NCLH",
+    "PYPL",
+    "RIVN",
+    "ROST",
+    "SE",
+    "SMCI",
+    "SOFI",
+    "TXN",
+    "UAL",
+    "W",
+    "XPEV"
+   ]
+  },
+  {
+   "ts": 1796309400,
+   "et": "2026-12-03 09:50",
+   "kind": "fill",
+   "text": "BUY 16 TSLA filled at $422.98 (next bar's open $422.90 + slippage). Stop $420.50, target $425.40",
+   "symbol": "TSLA"
+  },
+  {
    "ts": 1796309400,
    "et": "2026-12-03 09:50",
    "kind": "order",
@@ -2353,30 +2583,6 @@
     "scanner": "PFE: the 15:20 bar closed at $28.63, above the 15-min opening range high $28.62 (range 28.36-28.62)",
     "exit": "plan: entry $28.63, stop $28.49 (opening-range midpoint), target $28.77 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on PFE: 247 shares, bound by your position cap (247 x 0.14 = $34.58 at the stop) (limits: max loss 714; position cap 247; max order 279; cash 297)"
-   }
-  },
-  {
-   "ts": 1796070000,
-   "et": "2026-11-30 15:20",
-   "kind": "skip",
-   "text": "UPS triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "UPS",
-   "why": {
-    "scanner": "UPS: the 15:15 bar closed at $113.69, above the 15-min opening range high $113.67 (range 112.04-113.67)",
-    "exit": "plan: entry $113.69, stop $112.85 (opening-range midpoint), target $114.53 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on UPS: 62 shares, bound by your position cap (62 x 0.84 = $52.08 at the stop) (limits: max loss 119; position cap 62; max order 70; cash 74)"
-   }
-  },
-  {
-   "ts": 1796069100,
-   "et": "2026-11-30 15:05",
-   "kind": "skip",
-   "text": "DE triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "DE",
-   "why": {
-    "scanner": "DE: the 15:00 bar closed at $664.35, above the 15-min opening range high $664.28 (range 655.32-664.28)",
-    "exit": "plan: entry $664.35, stop $659.80 (opening-range midpoint), target $668.90 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on DE: 10 shares, bound by your position cap (10 x 4.55 = $45.50 at the stop) (limits: max loss 21; position cap 10; max order 12; cash 12)"
    }
   }
  ],
@@ -9865,6 +10071,11 @@
    "ts": 1796309511,
    "equity": 9518.61,
    "spy": 9665.31
+  },
+  {
+   "ts": 1796309829,
+   "equity": 9549.98,
+   "spy": 9678.08
   }
  ],
  "daily": [
@@ -10002,6 +10213,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796309829,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 36.0,
+   "errors": [],
+   "run_id": "47132617294",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796309511,
    "phase": "open",
@@ -10391,29 +10612,19 @@
    "errors": [],
    "run_id": "46943519759",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796236768,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.7,
-   "errors": [],
-   "run_id": "46942670330",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796309511,
+  "tick_at": 1796309829,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796309535,
-  "candidates": 89,
-  "charts_fetched": 90,
+  "yahoo_time": 1796309863,
+  "candidates": 106,
+  "charts_fetched": 108,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.4,
+  "yahoo_lag_min": -0.6,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
