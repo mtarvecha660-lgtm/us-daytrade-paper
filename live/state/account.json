@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796317800,
+  "last_bar_end": 1796318100,
   "position": null,
   "pending": null,
   "orders": [
@@ -1218,8 +1218,8 @@
    }
   ],
   "entries": 3,
-  "skips": 14,
-  "triggers_seen": 144,
+  "skips": 15,
+  "triggers_seen": 145,
   "missed": [
    "AAL",
    "ADBE",
@@ -1455,7 +1455,8 @@
    "PLTR",
    "ZTS",
    "ANET",
-   "LYFT"
+   "LYFT",
+   "SNAP"
   ],
   "hits": [
    {
@@ -2609,6 +2610,14 @@
     "or_high": 17.18,
     "or_low": 16.73,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "SNAP",
+    "at": "12:15",
+    "price": 5.72,
+    "or_high": 5.72,
+    "or_low": 5.55,
+    "pct_over": 0.17
    }
   ]
  },
@@ -2616,8 +2625,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 739.719970703125,
-  "last_ts": 1796317800
+  "last": 739.6099853515625,
+  "last_ts": 1796318100
  },
  "seen_trades": 0,
  "daily": [

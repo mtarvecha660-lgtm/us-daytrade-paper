@@ -1,6 +1,6 @@
 {
- "updated": 1796318036,
- "updated_et": "2026-12-03 12:13 ET",
+ "updated": 1796318350,
+ "updated_et": "2026-12-03 12:19 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9735.93,
-  "return": -0.02640699999999996,
+  "value": 9734.48,
+  "return": -0.02655200000000002,
   "start_price": 759.47998046875,
-  "last": 739.719970703125
+  "last": 739.6099853515625
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "CPNG",
-    "at": "10:15",
-    "price": 16.5,
-    "or_high": 16.46,
-    "or_low": 16.28,
-    "pct_over": 0.24
-   },
    {
     "symbol": "TMO",
     "at": "10:15",
@@ -501,9 +493,17 @@
     "or_high": 17.18,
     "or_low": 16.73,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "SNAP",
+    "at": "12:15",
+    "price": 5.72,
+    "or_high": 5.72,
+    "or_low": 5.55,
+    "pct_over": 0.17
    }
   ],
-  "n_hits": 144,
+  "n_hits": 145,
   "entries": 3,
   "max_trades": 3
  },
@@ -1673,6 +1673,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796318100,
+   "et": "2026-12-03 12:15",
+   "kind": "skip",
+   "text": "SNAP triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "SNAP",
+   "why": {
+    "scanner": "SNAP: the 12:10 bar closed at $5.72, above the 15-min opening range high $5.72 (range 5.55-5.72)",
+    "exit": "plan: entry $5.72, stop $5.63 (opening-range midpoint), target $5.81 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on SNAP: 1111 shares, bound by your $100 max loss per trade (1111 x 0.09 = $99.99 at the stop) (limits: max loss 1111; position cap 1272; max order 1398; cash 1527)"
+   }
+  },
+  {
    "ts": 1796317800,
    "et": "2026-12-03 12:10",
    "kind": "skip",
@@ -2681,13 +2693,6 @@
    "symbols": [
     "SEDG"
    ]
-  },
-  {
-   "ts": 1796147400,
-   "et": "2026-12-01 12:50",
-   "kind": "fill",
-   "text": "BUY 7 STX filled at $583.34 (next bar's open $583.22 + slippage). Stop $569.66, target $597.26",
-   "symbol": "STX"
   }
  ],
  "equity": [
@@ -10310,6 +10315,11 @@
    "ts": 1796318036,
    "equity": 9705.89,
    "spy": 9735.93
+  },
+  {
+   "ts": 1796318350,
+   "equity": 9705.89,
+   "spy": 9734.48
   }
  ],
  "daily": [
@@ -10447,6 +10457,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796318350,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 14.2,
+   "errors": [],
+   "run_id": "47160958392",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796318036,
    "phase": "open",
@@ -10836,29 +10856,19 @@
    "errors": [],
    "run_id": "46970906445",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796245359,
-   "phase": "after-close",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.2,
-   "errors": [],
-   "run_id": "46969938301",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796318036,
+  "tick_at": 1796318350,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796318052,
-  "candidates": 34,
-  "charts_fetched": 35,
+  "yahoo_time": 1796318361,
+  "candidates": 33,
+  "charts_fetched": 34,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.3,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
