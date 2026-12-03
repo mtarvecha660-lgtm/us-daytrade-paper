@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796314800,
+  "last_bar_end": 1796315100,
   "position": null,
   "pending": null,
   "orders": [
@@ -1218,8 +1218,8 @@
    }
   ],
   "entries": 3,
-  "skips": 4,
-  "triggers_seen": 134,
+  "skips": 6,
+  "triggers_seen": 136,
   "missed": [
    "AAL",
    "ADBE",
@@ -1445,7 +1445,9 @@
    "AMZN",
    "DELL",
    "ETSY",
-   "JPM"
+   "JPM",
+   "EXPE",
+   "MA"
   ],
   "hits": [
    {
@@ -2519,6 +2521,22 @@
     "or_high": 320.98,
     "or_low": 317.25,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "EXPE",
+    "at": "11:25",
+    "price": 249.67,
+    "or_high": 249.59,
+    "or_low": 244.56,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "MA",
+    "at": "11:25",
+    "price": 664.72,
+    "or_high": 664.48,
+    "or_low": 657.16,
+    "pct_over": 0.04
    }
   ]
  },
@@ -2526,8 +2544,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 737.8099975585938,
-  "last_ts": 1796314800
+  "last": 738.8400268554688,
+  "last_ts": 1796315100
  },
  "seen_trades": 0,
  "daily": [
