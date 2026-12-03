@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796322600,
+  "last_bar_end": 1796322900,
   "position": null,
   "pending": null,
   "orders": [
@@ -1218,8 +1218,8 @@
    }
   ],
   "entries": 3,
-  "skips": 23,
-  "triggers_seen": 153,
+  "skips": 25,
+  "triggers_seen": 155,
   "missed": [
    "AAL",
    "ADBE",
@@ -1464,7 +1464,9 @@
    "MPC",
    "GE",
    "PSX",
-   "ELV"
+   "ELV",
+   "GM",
+   "MMM"
   ],
   "hits": [
    {
@@ -2690,6 +2692,22 @@
     "or_high": 386.0,
     "or_low": 380.93,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "GM",
+    "at": "13:35",
+    "price": 81.3,
+    "or_high": 81.24,
+    "or_low": 80.28,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "MMM",
+    "at": "13:35",
+    "price": 192.0,
+    "or_high": 191.9,
+    "or_low": 190.08,
+    "pct_over": 0.05
    }
   ]
  },
@@ -2697,8 +2715,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.4299926757812,
-  "last_ts": 1796322600
+  "last": 738.4296875,
+  "last_ts": 1796322900
  },
  "seen_trades": 0,
  "daily": [
