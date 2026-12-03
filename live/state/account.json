@@ -1,5 +1,5 @@
 {
- "cash": 2409.8314,
+ "cash": 9604.7914,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1083,32 +1083,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-03",
-  "last_bar_end": 1796313300,
-  "position": {
+  },
+  {
+   "date": "2026-12-03",
    "symbol": "CAT",
    "qty": 12,
+   "entry_et": "10:00",
    "entry_fill": 595.6191,
-   "entry_ts": 1796310000,
-   "plan": {
-    "symbol": "CAT",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-03",
-    "entry_time": "10:00 AM",
-    "entry": 595.29,
-    "stop": 591.0,
-    "target": 599.58,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 595.5
-   },
+   "exit_et": "11:00",
+   "exit_fill": 599.58,
+   "exit_reason": "target $599.58 hit (1R)",
+   "stop": 591.0,
+   "target": 599.58,
+   "pnl": 47.53,
+   "r": 0.923,
+   "risk_usd": 51.48,
+   "cost_usd": 1.43,
    "why": {
     "scanner": "CAT: the 09:55 bar closed at $595.29, above the 15-min opening range high $595.00 (range 587.00-595.00)",
     "exit": "plan: entry $595.29, stop $591.00 (opening-range midpoint), target $599.58 (1R (one times the risk)), flat by 15:55 ET",
@@ -1117,8 +1107,40 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-03",
+  "last_bar_end": 1796313600,
+  "position": null,
+  "pending": {
+   "symbol": "MSTR",
+   "qty": 69,
+   "plan": {
+    "symbol": "MSTR",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-03",
+    "entry_time": "11:00 AM",
+    "entry": 73.89,
+    "stop": 72.45,
+    "target": 75.33,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "MSTR: the 10:55 bar closed at $73.89, above the 15-min opening range high $73.86 (range 71.05-73.86)",
+    "exit": "plan: entry $73.89, stop $72.45 (opening-range midpoint), target $75.33 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MSTR: 69 shares, bound by your $100 max loss per trade (69 x 1.44 = $99.36 at the stop) (limits: max loss 69; position cap 97; max order 108; cash 116)",
+    "risk": "trader-risk PASS: entry 73.89 (the plan's entry), stop 72.45, target 75.33: risk 1.44 a share; max loss $99.36 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $90.68 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1796313600,
+   "late": false
   },
-  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1161,11 +1183,28 @@
     "side": "buy",
     "kind": "entry",
     "qty": 12
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-03",
+    "symbol": "CAT",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 12
+   },
+   {
+    "status": "placed",
+    "date": "2026-12-03",
+    "symbol": "MSTR",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 99.36,
+    "at": "2026-12-03T11:00:00"
    }
   ],
-  "entries": 2,
+  "entries": 3,
   "skips": 0,
-  "triggers_seen": 122,
+  "triggers_seen": 126,
   "missed": [
    "AAL",
    "ADBE",
@@ -1375,7 +1414,11 @@
    "MU",
    "NVDA",
    "SHOP",
-   "STX"
+   "STX",
+   "COIN",
+   "MARA",
+   "MSTR",
+   "ORCL"
   ],
   "hits": [
    {
@@ -2353,6 +2396,38 @@
     "or_high": 583.03,
     "or_low": 561.34,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "COIN",
+    "at": "11:00",
+    "price": 100.6,
+    "or_high": 99.79,
+    "or_low": 95.43,
+    "pct_over": 0.81
+   },
+   {
+    "symbol": "MARA",
+    "at": "11:00",
+    "price": 6.06,
+    "or_high": 6.01,
+    "or_low": 5.66,
+    "pct_over": 0.75
+   },
+   {
+    "symbol": "MSTR",
+    "at": "11:00",
+    "price": 73.89,
+    "or_high": 73.86,
+    "or_low": 71.05,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "ORCL",
+    "at": "11:00",
+    "price": 106.68,
+    "or_high": 106.2,
+    "or_low": 104.65,
+    "pct_over": 0.46
    }
   ]
  },
@@ -2360,8 +2435,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 736.6300048828125,
-  "last_ts": 1796313300
+  "last": 736.7999877929688,
+  "last_ts": 1796313600
  },
  "seen_trades": 0,
  "daily": [

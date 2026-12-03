@@ -1,74 +1,52 @@
 {
- "updated": 1796313618,
- "updated_et": "2026-12-03 11:00 ET",
+ "updated": 1796313930,
+ "updated_et": "2026-12-03 11:05 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2409.83,
-  "equity": 9597.59,
-  "return": -0.04024099999999997,
+  "cash": 9604.79,
+  "equity": 9604.79,
+  "return": -0.03952099999999992,
   "started": 1793559735
  },
  "spy": {
-  "value": 9695.26,
-  "return": -0.030474,
+  "value": 9697.49,
+  "return": -0.030251000000000028,
   "start_price": 759.47998046875,
-  "last": 736.6300048828125
+  "last": 736.7999877929688
  },
- "position": {
-  "symbol": "CAT",
-  "qty": 12,
-  "entry": 595.6191,
-  "entry_et": "10:00",
-  "stop": 591.0,
-  "target": 599.58,
-  "last": null,
+ "position": null,
+ "pending": {
+  "symbol": "MSTR",
+  "qty": 69,
+  "plan": {
+   "symbol": "MSTR",
+   "side": "buy",
+   "setup": "orb",
+   "date": "2026-12-03",
+   "entry_time": "11:00 AM",
+   "entry": 73.89,
+   "stop": 72.45,
+   "target": 75.33,
+   "stop_label": "opening-range midpoint",
+   "target_label": "1R (one times the risk)",
+   "flat_by": "15:55"
+  },
   "why": {
-   "scanner": "CAT: the 09:55 bar closed at $595.29, above the 15-min opening range high $595.00 (range 587.00-595.00)",
-   "exit": "plan: entry $595.29, stop $591.00 (opening-range midpoint), target $599.58 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on CAT: 12 shares, bound by your position cap (12 x 4.29 = $51.48 at the stop) (limits: max loss 23; position cap 12; max order 13; cash 14)",
-   "risk": "trader-risk PASS: entry 595.29 (the plan's entry), stop 591.00, target 599.58: risk 4.29 a share; max loss $51.48 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $39.20 of $300 daily loss",
+   "scanner": "MSTR: the 10:55 bar closed at $73.89, above the 15-min opening range high $73.86 (range 71.05-73.86)",
+   "exit": "plan: entry $73.89, stop $72.45 (opening-range midpoint), target $75.33 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on MSTR: 69 shares, bound by your $100 max loss per trade (69 x 1.44 = $99.36 at the stop) (limits: max loss 69; position cap 97; max order 108; cash 116)",
+   "risk": "trader-risk PASS: entry 73.89 (the plan's entry), stop 72.45, target 75.33: risk 1.44 a share; max loss $99.36 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $90.68 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
+  },
+  "decided_ts": 1796313600,
+  "late": false
  },
- "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "ASML",
-    "at": "10:05",
-    "price": 1350.24,
-    "or_high": 1348.8,
-    "or_low": 1327.8,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "C",
-    "at": "10:05",
-    "price": 117.93,
-    "or_high": 117.78,
-    "or_low": 115.79,
-    "pct_over": 0.13
-   },
-   {
-    "symbol": "CDNS",
-    "at": "10:05",
-    "price": 307.59,
-    "or_high": 307.25,
-    "or_low": 302.57,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "CLSK",
-    "at": "10:05",
-    "price": 5.51,
-    "or_high": 5.47,
-    "or_low": 5.27,
-    "pct_over": 0.55
-   },
    {
     "symbol": "DG",
     "at": "10:05",
@@ -516,28 +494,60 @@
     "or_high": 583.03,
     "or_low": 561.34,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "COIN",
+    "at": "11:00",
+    "price": 100.6,
+    "or_high": 99.79,
+    "or_low": 95.43,
+    "pct_over": 0.81
+   },
+   {
+    "symbol": "MARA",
+    "at": "11:00",
+    "price": 6.06,
+    "or_high": 6.01,
+    "or_low": 5.66,
+    "pct_over": 0.75
+   },
+   {
+    "symbol": "MSTR",
+    "at": "11:00",
+    "price": 73.89,
+    "or_high": 73.86,
+    "or_low": 71.05,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "ORCL",
+    "at": "11:00",
+    "price": 106.68,
+    "or_high": 106.2,
+    "or_low": 104.65,
+    "pct_over": 0.46
    }
   ],
-  "n_hits": 122,
-  "entries": 2,
+  "n_hits": 126,
+  "entries": 3,
   "max_trades": 3
  },
- "next_move": "Holding 12 CAT bought at $595.62. It sells at the stop $591.00, the target $599.58, or at 15:55 ET, whichever comes first.",
+ "next_move": "Buying 69 MSTR at the next bar's open (signal at 11:00 ET). Then: stop $72.45, target $75.33.",
  "stats": {
-  "trades": 45,
-  "wins": 22,
-  "win_rate": 0.4888888888888889,
-  "avg_r": -0.06955555555555559,
-  "t_stat_r": -0.5269288704952111,
-  "net_pnl": -442.77,
-  "profit_factor": 0.7147817236648009,
-  "expectancy_usd": -9.84,
-  "avg_win": 50.44,
+  "trades": 46,
+  "wins": 23,
+  "win_rate": 0.5,
+  "avg_r": -0.047978260869565255,
+  "t_stat_r": -0.3665511173813138,
+  "net_pnl": -395.24,
+  "profit_factor": 0.7453990298829548,
+  "expectancy_usd": -8.59,
+  "avg_win": 50.31,
   "avg_loss": -67.5,
-  "costs_usd": 92.93,
+  "costs_usd": 94.36,
   "exits": {
    "stop": 17,
-   "target": 14,
+   "target": 15,
    "flat-by": 14
   }
  },
@@ -557,6 +567,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-12-03",
+   "symbol": "CAT",
+   "qty": 12,
+   "entry_et": "10:00",
+   "entry_fill": 595.6191,
+   "exit_et": "11:00",
+   "exit_fill": 599.58,
+   "exit_reason": "target $599.58 hit (1R)",
+   "stop": 591.0,
+   "target": 599.58,
+   "pnl": 47.53,
+   "r": 0.923,
+   "risk_usd": 51.48,
+   "cost_usd": 1.43,
+   "why": {
+    "scanner": "CAT: the 09:55 bar closed at $595.29, above the 15-min opening range high $595.00 (range 587.00-595.00)",
+    "exit": "plan: entry $595.29, stop $591.00 (opening-range midpoint), target $599.58 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on CAT: 12 shares, bound by your position cap (12 x 4.29 = $51.48 at the stop) (limits: max loss 23; position cap 12; max order 13; cash 14)",
+    "risk": "trader-risk PASS: entry 595.29 (the plan's entry), stop 591.00, target 599.58: risk 4.29 a share; max loss $51.48 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $39.20 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-03",
    "symbol": "TSLA",
@@ -1640,6 +1674,32 @@
  ],
  "decisions": [
   {
+   "ts": 1796313600,
+   "et": "2026-12-03 11:00",
+   "kind": "order",
+   "text": "BUY 69 MSTR at market (decided on the 11:00 close). opening-range breakout on MSTR: 69 shares, bound by your $100 max loss per trade (69 x 1.44 = $99.36 at the stop) (limits: max loss 69; position cap 97; max order 108; cash 116)",
+   "symbol": "MSTR",
+   "why": {
+    "scanner": "MSTR: the 10:55 bar closed at $73.89, above the 15-min opening range high $73.86 (range 71.05-73.86)",
+    "exit": "plan: entry $73.89, stop $72.45 (opening-range midpoint), target $75.33 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MSTR: 69 shares, bound by your $100 max loss per trade (69 x 1.44 = $99.36 at the stop) (limits: max loss 69; position cap 97; max order 108; cash 116)",
+    "risk": "trader-risk PASS: entry 73.89 (the plan's entry), stop 72.45, target 75.33: risk 1.44 a share; max loss $99.36 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $90.68 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": [
+    "COIN",
+    "ORCL",
+    "MARA"
+   ]
+  },
+  {
+   "ts": 1796313600,
+   "et": "2026-12-03 11:00",
+   "kind": "exit",
+   "text": "SELL 12 CAT at $599.58: target $599.58 hit (1R). P&L $+47.53 (+0.92R)",
+   "symbol": "CAT"
+  },
+  {
    "ts": 1796313300,
    "et": "2026-12-03 10:55",
    "kind": "busy",
@@ -2601,30 +2661,6 @@
     "DASH",
     "GE",
     "MMM"
-   ]
-  },
-  {
-   "ts": 1796140200,
-   "et": "2026-12-01 10:50",
-   "kind": "busy",
-   "text": "6 more breakouts (CAT, ETSY, GS, RKT, SHOP, UBER) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "CAT",
-    "ETSY",
-    "GS",
-    "RKT",
-    "SHOP",
-    "UBER"
-   ]
-  },
-  {
-   "ts": 1796139900,
-   "et": "2026-12-01 10:45",
-   "kind": "busy",
-   "text": "2 more breakouts (EXPE, FANG) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "EXPE",
-    "FANG"
    ]
   }
  ],
@@ -10178,6 +10214,11 @@
    "ts": 1796313618,
    "equity": 9597.59,
    "spy": 9695.26
+  },
+  {
+   "ts": 1796313930,
+   "equity": 9604.79,
+   "spy": 9697.49
   }
  ],
  "daily": [
@@ -10315,6 +10356,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796313930,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 41.2,
+   "errors": [],
+   "run_id": "47146375834",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796313618,
    "phase": "open",
@@ -10704,29 +10755,19 @@
    "errors": [],
    "run_id": "46957160140",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796240918,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.7,
-   "errors": [],
-   "run_id": "46956157631",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796313618,
+  "tick_at": 1796313930,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796313631,
-  "candidates": 39,
-  "charts_fetched": 41,
+  "yahoo_time": 1796313969,
+  "candidates": 34,
+  "charts_fetched": 36,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.7,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
