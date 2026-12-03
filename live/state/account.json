@@ -1089,7 +1089,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796311200,
+  "last_bar_end": 1796311500,
   "position": {
    "symbol": "CAT",
    "qty": 12,
@@ -1165,7 +1165,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 98,
+  "triggers_seen": 104,
   "missed": [
    "AAL",
    "ADBE",
@@ -1227,7 +1227,13 @@
    "ON",
    "QBTS",
    "RGTI",
-   "TER"
+   "TER",
+   "CHTR",
+   "QCOM",
+   "SEDG",
+   "VLO",
+   "VZ",
+   "YUM"
   ],
   "triggered": [
    "ABNB",
@@ -1327,7 +1333,13 @@
    "ON",
    "QBTS",
    "RGTI",
-   "TER"
+   "TER",
+   "CHTR",
+   "QCOM",
+   "SEDG",
+   "VLO",
+   "VZ",
+   "YUM"
   ],
   "hits": [
    {
@@ -2113,6 +2125,54 @@
     "or_high": 246.93,
     "or_low": 241.03,
     "pct_over": 1.41
+   },
+   {
+    "symbol": "CHTR",
+    "at": "10:25",
+    "price": 149.72,
+    "or_high": 149.5,
+    "or_low": 146.83,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "QCOM",
+    "at": "10:25",
+    "price": 166.54,
+    "or_high": 166.48,
+    "or_low": 164.0,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "SEDG",
+    "at": "10:25",
+    "price": 21.52,
+    "or_high": 21.49,
+    "or_low": 20.91,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "VLO",
+    "at": "10:25",
+    "price": 356.48,
+    "or_high": 356.4,
+    "or_low": 350.52,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "VZ",
+    "at": "10:25",
+    "price": 47.67,
+    "or_high": 47.62,
+    "or_low": 47.29,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "YUM",
+    "at": "10:25",
+    "price": 165.32,
+    "or_high": 165.23,
+    "or_low": 163.34,
+    "pct_over": 0.05
    }
   ]
  },
@@ -2120,8 +2180,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 736.0800170898438,
-  "last_ts": 1796311200
+  "last": 735.4600219726562,
+  "last_ts": 1796311500
  },
  "seen_trades": 0,
  "daily": [
