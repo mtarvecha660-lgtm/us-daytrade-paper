@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796317500,
+  "last_bar_end": 1796317800,
   "position": null,
   "pending": null,
   "orders": [
@@ -1218,8 +1218,8 @@
    }
   ],
   "entries": 3,
-  "skips": 13,
-  "triggers_seen": 143,
+  "skips": 14,
+  "triggers_seen": 144,
   "missed": [
    "AAL",
    "ADBE",
@@ -1454,7 +1454,8 @@
    "NU",
    "PLTR",
    "ZTS",
-   "ANET"
+   "ANET",
+   "LYFT"
   ],
   "hits": [
    {
@@ -2600,6 +2601,14 @@
     "or_high": 201.82,
     "or_low": 192.51,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "LYFT",
+    "at": "12:10",
+    "price": 17.18,
+    "or_high": 17.18,
+    "or_low": 16.73,
+    "pct_over": 0.03
    }
   ]
  },
@@ -2607,8 +2616,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 739.6505126953125,
-  "last_ts": 1796317500
+  "last": 739.719970703125,
+  "last_ts": 1796317800
  },
  "seen_trades": 0,
  "daily": [

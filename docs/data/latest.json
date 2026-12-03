@@ -1,6 +1,6 @@
 {
- "updated": 1796317724,
- "updated_et": "2026-12-03 12:08 ET",
+ "updated": 1796318036,
+ "updated_et": "2026-12-03 12:13 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9735.01,
-  "return": -0.02649899999999994,
+  "value": 9735.93,
+  "return": -0.02640699999999996,
   "start_price": 759.47998046875,
-  "last": 739.6505126953125
+  "last": 739.719970703125
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "T",
-    "at": "10:10",
-    "price": 23.08,
-    "or_high": 23.06,
-    "or_low": 22.82,
-    "pct_over": 0.09
-   },
    {
     "symbol": "CPNG",
     "at": "10:15",
@@ -501,9 +493,17 @@
     "or_high": 201.82,
     "or_low": 192.51,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "LYFT",
+    "at": "12:10",
+    "price": 17.18,
+    "or_high": 17.18,
+    "or_low": 16.73,
+    "pct_over": 0.03
    }
   ],
-  "n_hits": 143,
+  "n_hits": 144,
   "entries": 3,
   "max_trades": 3
  },
@@ -1673,6 +1673,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796317800,
+   "et": "2026-12-03 12:10",
+   "kind": "skip",
+   "text": "LYFT triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "LYFT",
+   "why": {
+    "scanner": "LYFT: the 12:05 bar closed at $17.18, above the 15-min opening range high $17.18 (range 16.73-17.18)",
+    "exit": "plan: entry $17.18, stop $16.95 (opening-range midpoint), target $17.41 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on LYFT: 423 shares, bound by your position cap (423 x 0.23 = $97.29 at the stop) (limits: max loss 434; position cap 423; max order 465; cash 508)"
+   }
+  },
+  {
    "ts": 1796316600,
    "et": "2026-12-03 11:50",
    "kind": "skip",
@@ -2676,21 +2688,6 @@
    "kind": "fill",
    "text": "BUY 7 STX filled at $583.34 (next bar's open $583.22 + slippage). Stop $569.66, target $597.26",
    "symbol": "STX"
-  },
-  {
-   "ts": 1796147400,
-   "et": "2026-12-01 12:50",
-   "kind": "order",
-   "text": "BUY 7 STX at market (decided on the 12:50 close). opening-range breakout on STX: 7 shares, bound by your $100 max loss per trade (7 x 13.80 = $96.60 at the stop) (limits: max loss 7; position cap 12; max order 13; cash 14)",
-   "symbol": "STX",
-   "why": {
-    "scanner": "STX: the 12:45 bar closed at $583.46, above the 15-min opening range high $582.00 (range 557.32-582.00)",
-    "exit": "plan: entry $583.46, stop $569.66 (opening-range midpoint), target $597.26 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on STX: 7 shares, bound by your $100 max loss per trade (7 x 13.80 = $96.60 at the stop) (limits: max loss 7; position cap 12; max order 13; cash 14)",
-    "risk": "trader-risk PASS: entry 583.46 (the plan's entry), stop 569.66, target 597.26: risk 13.80 a share; max loss $96.60 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $79.92 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": []
   }
  ],
  "equity": [
@@ -10308,6 +10305,11 @@
    "ts": 1796317724,
    "equity": 9705.89,
    "spy": 9735.01
+  },
+  {
+   "ts": 1796318036,
+   "equity": 9705.89,
+   "spy": 9735.93
   }
  ],
  "daily": [
@@ -10445,6 +10447,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796318036,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 18.5,
+   "errors": [],
+   "run_id": "47159943016",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796317724,
    "phase": "open",
@@ -10834,29 +10846,19 @@
    "errors": [],
    "run_id": "46969938301",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796245035,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.0,
-   "errors": [],
-   "run_id": "46968957473",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796317724,
+  "tick_at": 1796318036,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796317733,
-  "candidates": 30,
-  "charts_fetched": 31,
+  "yahoo_time": 1796318052,
+  "candidates": 34,
+  "charts_fetched": 35,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
