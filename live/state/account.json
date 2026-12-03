@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796320500,
+  "last_bar_end": 1796320800,
   "position": null,
   "pending": null,
   "orders": [
@@ -1218,8 +1218,8 @@
    }
   ],
   "entries": 3,
-  "skips": 20,
-  "triggers_seen": 150,
+  "skips": 21,
+  "triggers_seen": 151,
   "missed": [
    "AAL",
    "ADBE",
@@ -1461,7 +1461,8 @@
    "DOCU",
    "AVGO",
    "DLTR",
-   "MPC"
+   "MPC",
+   "GE"
   ],
   "hits": [
    {
@@ -2663,6 +2664,14 @@
     "or_high": 379.77,
     "or_low": 373.5,
     "pct_over": 0.12
+   },
+   {
+    "symbol": "GE",
+    "at": "13:00",
+    "price": 340.38,
+    "or_high": 340.13,
+    "or_low": 336.22,
+    "pct_over": 0.07
    }
   ]
  },
@@ -2670,8 +2679,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 740.0599975585938,
-  "last_ts": 1796320500
+  "last": 739.6300048828125,
+  "last_ts": 1796320800
  },
  "seen_trades": 0,
  "daily": [

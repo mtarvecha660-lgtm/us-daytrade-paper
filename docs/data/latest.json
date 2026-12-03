@@ -1,6 +1,6 @@
 {
- "updated": 1796320566,
- "updated_et": "2026-12-03 12:56 ET",
+ "updated": 1796320885,
+ "updated_et": "2026-12-03 13:01 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9740.4,
-  "return": -0.025959999999999983,
+  "value": 9734.74,
+  "return": -0.02652600000000005,
   "start_price": 759.47998046875,
-  "last": 740.0599975585938
+  "last": 739.6300048828125
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "ENPH",
-    "at": "10:20",
-    "price": 22.42,
-    "or_high": 22.34,
-    "or_low": 22.0,
-    "pct_over": 0.34
-   },
    {
     "symbol": "INTC",
     "at": "10:20",
@@ -501,9 +493,17 @@
     "or_high": 379.77,
     "or_low": 373.5,
     "pct_over": 0.12
+   },
+   {
+    "symbol": "GE",
+    "at": "13:00",
+    "price": 340.38,
+    "or_high": 340.13,
+    "or_low": 336.22,
+    "pct_over": 0.07
    }
   ],
-  "n_hits": 150,
+  "n_hits": 151,
   "entries": 3,
   "max_trades": 3
  },
@@ -1673,6 +1673,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796320800,
+   "et": "2026-12-03 13:00",
+   "kind": "skip",
+   "text": "GE triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "GE",
+   "why": {
+    "scanner": "GE: the 12:55 bar closed at $340.38, above the 15-min opening range high $340.13 (range 336.22-340.13)",
+    "exit": "plan: entry $340.38, stop $338.17 (opening-range midpoint), target $342.59 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on GE: 21 shares, bound by your position cap (21 x 2.21 = $46.41 at the stop) (limits: max loss 45; position cap 21; max order 23; cash 25)"
+   }
+  },
+  {
    "ts": 1796320200,
    "et": "2026-12-03 12:50",
    "kind": "skip",
@@ -2698,15 +2710,6 @@
    "text": "1 more breakout (ENPH) not taken: already in STX (one trade at a time)",
    "symbols": [
     "ENPH"
-   ]
-  },
-  {
-   "ts": 1796152800,
-   "et": "2026-12-01 14:20",
-   "kind": "busy",
-   "text": "1 more breakout (SE) not taken: already in STX (one trade at a time)",
-   "symbols": [
-    "SE"
    ]
   }
  ],
@@ -10370,6 +10373,11 @@
    "ts": 1796320566,
    "equity": 9705.89,
    "spy": 9740.4
+  },
+  {
+   "ts": 1796320885,
+   "equity": 9705.89,
+   "spy": 9734.74
   }
  ],
  "daily": [
@@ -10507,6 +10515,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796320885,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.3,
+   "errors": [],
+   "run_id": "47168999435",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796320566,
    "phase": "open",
@@ -10896,29 +10914,19 @@
    "errors": [],
    "run_id": "47128454107",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796308239,
-   "phase": "open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 4.6,
-   "errors": [],
-   "run_id": "47127440397",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796320566,
+  "tick_at": 1796320885,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796320577,
-  "candidates": 35,
-  "charts_fetched": 36,
+  "yahoo_time": 1796320894,
+  "candidates": 23,
+  "charts_fetched": 24,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
