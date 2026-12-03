@@ -1,6 +1,6 @@
 {
- "updated": 1796318350,
- "updated_et": "2026-12-03 12:19 ET",
+ "updated": 1796318667,
+ "updated_et": "2026-12-03 12:24 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9734.48,
-  "return": -0.02655200000000002,
+  "value": 9729.08,
+  "return": -0.027092000000000005,
   "start_price": 759.47998046875,
-  "last": 739.6099853515625
+  "last": 739.2000122070312
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "TMO",
-    "at": "10:15",
-    "price": 702.81,
-    "or_high": 702.19,
-    "or_low": 695.0,
-    "pct_over": 0.09
-   },
    {
     "symbol": "UPST",
     "at": "10:15",
@@ -501,9 +493,17 @@
     "or_high": 5.72,
     "or_low": 5.55,
     "pct_over": 0.17
+   },
+   {
+    "symbol": "SPOT",
+    "at": "12:20",
+    "price": 630.31,
+    "or_high": 629.33,
+    "or_low": 618.26,
+    "pct_over": 0.16
    }
   ],
-  "n_hits": 145,
+  "n_hits": 146,
   "entries": 3,
   "max_trades": 3
  },
@@ -1673,6 +1673,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796318400,
+   "et": "2026-12-03 12:20",
+   "kind": "skip",
+   "text": "SPOT triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "SPOT",
+   "why": {
+    "scanner": "SPOT: the 12:15 bar closed at $630.31, above the 15-min opening range high $629.33 (range 618.26-629.33)",
+    "exit": "plan: entry $630.31, stop $623.79 (opening-range midpoint), target $636.83 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on SPOT: 11 shares, bound by your position cap (11 x 6.52 = $71.72 at the stop) (limits: max loss 15; position cap 11; max order 12; cash 13)"
+   }
+  },
+  {
    "ts": 1796318100,
    "et": "2026-12-03 12:15",
    "kind": "skip",
@@ -2683,15 +2695,6 @@
    "text": "1 more breakout (DE) not taken: already in STX (one trade at a time)",
    "symbols": [
     "DE"
-   ]
-  },
-  {
-   "ts": 1796148000,
-   "et": "2026-12-01 13:00",
-   "kind": "busy",
-   "text": "1 more breakout (SEDG) not taken: already in STX (one trade at a time)",
-   "symbols": [
-    "SEDG"
    ]
   }
  ],
@@ -10320,6 +10323,11 @@
    "ts": 1796318350,
    "equity": 9705.89,
    "spy": 9734.48
+  },
+  {
+   "ts": 1796318667,
+   "equity": 9705.89,
+   "spy": 9729.08
   }
  ],
  "daily": [
@@ -10457,6 +10465,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796318667,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.4,
+   "errors": [],
+   "run_id": "47161964799",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796318350,
    "phase": "open",
@@ -10846,25 +10864,15 @@
    "errors": [],
    "run_id": "46971879423",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796245670,
-   "phase": "after-close",
-   "status": "ok",
-   "bars": 0,
-   "secs": 5.3,
-   "errors": [],
-   "run_id": "46970906445",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796318350,
+  "tick_at": 1796318667,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796318361,
-  "candidates": 33,
-  "charts_fetched": 34,
+  "yahoo_time": 1796318678,
+  "candidates": 32,
+  "charts_fetched": 33,
   "ok": true,
   "errors": [],
   "stale_data": false,

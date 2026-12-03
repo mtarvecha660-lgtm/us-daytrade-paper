@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796318100,
+  "last_bar_end": 1796318400,
   "position": null,
   "pending": null,
   "orders": [
@@ -1218,8 +1218,8 @@
    }
   ],
   "entries": 3,
-  "skips": 15,
-  "triggers_seen": 145,
+  "skips": 16,
+  "triggers_seen": 146,
   "missed": [
    "AAL",
    "ADBE",
@@ -1456,7 +1456,8 @@
    "ZTS",
    "ANET",
    "LYFT",
-   "SNAP"
+   "SNAP",
+   "SPOT"
   ],
   "hits": [
    {
@@ -2618,6 +2619,14 @@
     "or_high": 5.72,
     "or_low": 5.55,
     "pct_over": 0.17
+   },
+   {
+    "symbol": "SPOT",
+    "at": "12:20",
+    "price": 630.31,
+    "or_high": 629.33,
+    "or_low": 618.26,
+    "pct_over": 0.16
    }
   ]
  },
@@ -2625,8 +2634,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 739.6099853515625,
-  "last_ts": 1796318100
+  "last": 739.2000122070312,
+  "last_ts": 1796318400
  },
  "seen_trades": 0,
  "daily": [
