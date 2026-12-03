@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796315700,
+  "last_bar_end": 1796316000,
   "position": null,
   "pending": null,
   "orders": [
@@ -1218,8 +1218,8 @@
    }
   ],
   "entries": 3,
-  "skips": 7,
-  "triggers_seen": 137,
+  "skips": 8,
+  "triggers_seen": 138,
   "missed": [
    "AAL",
    "ADBE",
@@ -1448,7 +1448,8 @@
    "JPM",
    "EXPE",
    "MA",
-   "GD"
+   "GD",
+   "RDDT"
   ],
   "hits": [
    {
@@ -2546,6 +2547,14 @@
     "or_high": 374.17,
     "or_low": 371.46,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "RDDT",
+    "at": "11:40",
+    "price": 96.36,
+    "or_high": 96.24,
+    "or_low": 94.68,
+    "pct_over": 0.12
    }
   ]
  },
@@ -2553,8 +2562,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.6300048828125,
-  "last_ts": 1796315700
+  "last": 738.7449951171875,
+  "last_ts": 1796316000
  },
  "seen_trades": 0,
  "daily": [
