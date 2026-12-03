@@ -1089,7 +1089,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796310300,
+  "last_bar_end": 1796310600,
   "position": {
    "symbol": "CAT",
    "qty": 12,
@@ -1165,7 +1165,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 81,
+  "triggers_seen": 84,
   "missed": [
    "AAL",
    "ADBE",
@@ -1210,7 +1210,10 @@
    "TM",
    "TTD",
    "V",
-   "WFC"
+   "WFC",
+   "BIIB",
+   "PG",
+   "T"
   ],
   "triggered": [
    "ABNB",
@@ -1293,7 +1296,10 @@
    "TM",
    "TTD",
    "V",
-   "WFC"
+   "WFC",
+   "BIIB",
+   "PG",
+   "T"
   ],
   "hits": [
    {
@@ -1943,6 +1949,30 @@
     "or_high": 80.44,
     "or_low": 79.24,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "BIIB",
+    "at": "10:10",
+    "price": 296.78,
+    "or_high": 295.98,
+    "or_low": 271.0,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "PG",
+    "at": "10:10",
+    "price": 174.19,
+    "or_high": 174.16,
+    "or_low": 173.21,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "T",
+    "at": "10:10",
+    "price": 23.08,
+    "or_high": 23.06,
+    "or_low": 22.82,
+    "pct_over": 0.09
    }
   ]
  },
@@ -1950,8 +1980,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 735.780029296875,
-  "last_ts": 1796310300
+  "last": 735.8300170898438,
+  "last_ts": 1796310600
  },
  "seen_trades": 0,
  "daily": [
