@@ -1,6 +1,6 @@
 {
- "updated": 1796321214,
- "updated_et": "2026-12-03 13:06 ET",
+ "updated": 1796321521,
+ "updated_et": "2026-12-03 13:12 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9742.51,
-  "return": -0.025749000000000022,
+  "value": 9733.82,
+  "return": -0.02661800000000003,
   "start_price": 759.47998046875,
-  "last": 740.219970703125
+  "last": 739.5598754882812
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "MCHP",
-    "at": "10:20",
-    "price": 64.75,
-    "or_high": 64.73,
-    "or_low": 62.9,
-    "pct_over": 0.03
-   },
    {
     "symbol": "MRVL",
     "at": "10:20",
@@ -501,9 +493,17 @@
     "or_high": 253.91,
     "or_low": 249.15,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "ELV",
+    "at": "13:10",
+    "price": 386.08,
+    "or_high": 386.0,
+    "or_low": 380.93,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 152,
+  "n_hits": 153,
   "entries": 3,
   "max_trades": 3
  },
@@ -1673,6 +1673,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796321400,
+   "et": "2026-12-03 13:10",
+   "kind": "skip",
+   "text": "ELV triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "ELV",
+   "why": {
+    "scanner": "ELV: the 13:05 bar closed at $386.08, above the 15-min opening range high $386.00 (range 380.93-386.00)",
+    "exit": "plan: entry $386.08, stop $383.46 (opening-range midpoint), target $388.70 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on ELV: 18 shares, bound by your position cap (18 x 2.62 = $47.16 at the stop) (limits: max loss 38; position cap 18; max order 20; cash 22)"
+   }
+  },
+  {
    "ts": 1796321100,
    "et": "2026-12-03 13:05",
    "kind": "skip",
@@ -2704,15 +2716,6 @@
    "text": "1 more breakout (WDC) not taken: already in STX (one trade at a time)",
    "symbols": [
     "WDC"
-   ]
-  },
-  {
-   "ts": 1796154600,
-   "et": "2026-12-01 14:50",
-   "kind": "busy",
-   "text": "1 more breakout (NEE) not taken: already in STX (one trade at a time)",
-   "symbols": [
-    "NEE"
    ]
   }
  ],
@@ -10386,6 +10389,11 @@
    "ts": 1796321214,
    "equity": 9705.89,
    "spy": 9742.51
+  },
+  {
+   "ts": 1796321521,
+   "equity": 9705.89,
+   "spy": 9733.82
   }
  ],
  "daily": [
@@ -10523,6 +10531,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796321521,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.3,
+   "errors": [],
+   "run_id": "47171018022",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796321214,
    "phase": "open",
@@ -10912,29 +10930,19 @@
    "errors": [],
    "run_id": "47130512879",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796308879,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 5.3,
-   "errors": [],
-   "run_id": "47129483655",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796321214,
+  "tick_at": 1796321521,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796321223,
-  "candidates": 28,
-  "charts_fetched": 29,
+  "yahoo_time": 1796321531,
+  "candidates": 29,
+  "charts_fetched": 30,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

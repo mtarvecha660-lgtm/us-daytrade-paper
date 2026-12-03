@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796321100,
+  "last_bar_end": 1796321400,
   "position": null,
   "pending": null,
   "orders": [
@@ -1218,8 +1218,8 @@
    }
   ],
   "entries": 3,
-  "skips": 22,
-  "triggers_seen": 152,
+  "skips": 23,
+  "triggers_seen": 153,
   "missed": [
    "AAL",
    "ADBE",
@@ -1463,7 +1463,8 @@
    "DLTR",
    "MPC",
    "GE",
-   "PSX"
+   "PSX",
+   "ELV"
   ],
   "hits": [
    {
@@ -2681,6 +2682,14 @@
     "or_high": 253.91,
     "or_low": 249.15,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "ELV",
+    "at": "13:10",
+    "price": 386.08,
+    "or_high": 386.0,
+    "or_low": 380.93,
+    "pct_over": 0.02
    }
   ]
  },
@@ -2688,8 +2697,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 740.219970703125,
-  "last_ts": 1796321100
+  "last": 739.5598754882812,
+  "last_ts": 1796321400
  },
  "seen_trades": 0,
  "daily": [
