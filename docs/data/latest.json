@@ -1,6 +1,6 @@
 {
- "updated": 1796316454,
- "updated_et": "2026-12-03 11:47 ET",
+ "updated": 1796316768,
+ "updated_et": "2026-12-03 11:52 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9732.11,
-  "return": -0.026788999999999952,
+  "value": 9731.19,
+  "return": -0.026880999999999933,
   "start_price": 759.47998046875,
-  "last": 739.4299926757812
+  "last": 739.3599853515625
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "PG",
-    "at": "10:10",
-    "price": 174.19,
-    "or_high": 174.16,
-    "or_low": 173.21,
-    "pct_over": 0.02
-   },
    {
     "symbol": "T",
     "at": "10:10",
@@ -501,9 +493,17 @@
     "or_high": 77.61,
     "or_low": 76.4,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "ANET",
+    "at": "11:50",
+    "price": 201.88,
+    "or_high": 201.82,
+    "or_low": 192.51,
+    "pct_over": 0.03
    }
   ],
-  "n_hits": 142,
+  "n_hits": 143,
   "entries": 3,
   "max_trades": 3
  },
@@ -1673,6 +1673,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796316600,
+   "et": "2026-12-03 11:50",
+   "kind": "skip",
+   "text": "ANET triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "ANET",
+   "why": {
+    "scanner": "ANET: the 11:45 bar closed at $201.88, above the 15-min opening range high $201.82 (range 192.51-201.82)",
+    "exit": "plan: entry $201.88, stop $197.16 (opening-range midpoint), target $206.60 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on ANET: 21 shares, bound by your $100 max loss per trade (21 x 4.72 = $99.12 at the stop) (limits: max loss 21; position cap 36; max order 39; cash 43)"
+   }
+  },
+  {
    "ts": 1796316300,
    "et": "2026-12-03 11:45",
    "kind": "skip",
@@ -2679,13 +2691,6 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "others": []
-  },
-  {
-   "ts": 1796147400,
-   "et": "2026-12-01 12:50",
-   "kind": "exit",
-   "text": "SELL 27 AMZN at $259.65: target $259.65 hit (1R). P&L $+78.94 (+0.99R)",
-   "symbol": "AMZN"
   }
  ],
  "equity": [
@@ -10283,6 +10288,11 @@
    "ts": 1796316454,
    "equity": 9705.89,
    "spy": 9732.11
+  },
+  {
+   "ts": 1796316768,
+   "equity": 9705.89,
+   "spy": 9731.19
   }
  ],
  "daily": [
@@ -10420,6 +10430,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796316768,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.4,
+   "errors": [],
+   "run_id": "47155794844",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796316454,
    "phase": "open",
@@ -10809,25 +10829,15 @@
    "errors": [],
    "run_id": "46966057647",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796243763,
-   "phase": "open",
-   "status": "ok",
-   "bars": 2,
-   "secs": 12.3,
-   "errors": [],
-   "run_id": "46965086603",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796316454,
+  "tick_at": 1796316768,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796316468,
-  "candidates": 36,
-  "charts_fetched": 37,
+  "yahoo_time": 1796316781,
+  "candidates": 32,
+  "charts_fetched": 33,
   "ok": true,
   "errors": [],
   "stale_data": false,
