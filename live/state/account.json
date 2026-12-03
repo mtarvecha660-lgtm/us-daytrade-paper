@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796322900,
+  "last_bar_end": 1796323200,
   "position": null,
   "pending": null,
   "orders": [
@@ -1218,8 +1218,8 @@
    }
   ],
   "entries": 3,
-  "skips": 25,
-  "triggers_seen": 155,
+  "skips": 27,
+  "triggers_seen": 157,
   "missed": [
    "AAL",
    "ADBE",
@@ -1466,7 +1466,9 @@
    "PSX",
    "ELV",
    "GM",
-   "MMM"
+   "MMM",
+   "BKNG",
+   "Z"
   ],
   "hits": [
    {
@@ -2708,6 +2710,22 @@
     "or_high": 191.9,
     "or_low": 190.08,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "BKNG",
+    "at": "13:40",
+    "price": 148.62,
+    "or_high": 148.62,
+    "or_low": 146.89,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "Z",
+    "at": "13:40",
+    "price": 29.18,
+    "or_high": 29.12,
+    "or_low": 28.55,
+    "pct_over": 0.21
    }
   ]
  },
@@ -2715,8 +2733,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.4296875,
-  "last_ts": 1796322900
+  "last": 738.280029296875,
+  "last_ts": 1796323200
  },
  "seen_trades": 0,
  "daily": [
