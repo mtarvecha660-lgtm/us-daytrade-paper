@@ -1,6 +1,6 @@
 {
- "updated": 1796326945,
- "updated_et": "2026-12-03 14:42 ET",
+ "updated": 1796327259,
+ "updated_et": "2026-12-03 14:47 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9715.53,
-  "return": -0.02844699999999989,
+  "value": 9715.66,
+  "return": -0.02843399999999996,
   "start_price": 759.47998046875,
-  "last": 738.1699829101562
+  "last": 738.1799926757812
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "CHTR",
-    "at": "10:25",
-    "price": 149.72,
-    "or_high": 149.5,
-    "or_low": 146.83,
-    "pct_over": 0.15
-   },
    {
     "symbol": "QCOM",
     "at": "10:25",
@@ -501,9 +493,17 @@
     "or_high": 173.29,
     "or_low": 171.8,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "RTX",
+    "at": "14:45",
+    "price": 206.14,
+    "or_high": 206.04,
+    "or_low": 203.2,
+    "pct_over": 0.05
    }
   ],
-  "n_hits": 158,
+  "n_hits": 159,
   "entries": 3,
   "max_trades": 3
  },
@@ -1673,6 +1673,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796327100,
+   "et": "2026-12-03 14:45",
+   "kind": "skip",
+   "text": "RTX triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "RTX",
+   "why": {
+    "scanner": "RTX: the 14:40 bar closed at $206.14, above the 15-min opening range high $206.04 (range 203.20-206.04)",
+    "exit": "plan: entry $206.14, stop $204.62 (opening-range midpoint), target $207.66 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on RTX: 35 shares, bound by your position cap (35 x 1.52 = $53.20 at the stop) (limits: max loss 65; position cap 35; max order 38; cash 42)"
+   }
+  },
+  {
    "ts": 1796325900,
    "et": "2026-12-03 14:25",
    "kind": "skip",
@@ -2632,37 +2644,6 @@
     "TM",
     "VLO",
     "Z"
-   ]
-  },
-  {
-   "ts": 1796223300,
-   "et": "2026-12-02 09:55",
-   "kind": "busy",
-   "text": "23 more breakouts (AI, ANET, BAC, BBY, BLK, BX, C, CDNS ...) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "AI",
-    "ANET",
-    "BAC",
-    "BBY",
-    "BLK",
-    "BX",
-    "C",
-    "CDNS",
-    "DAL",
-    "ENPH",
-    "ETSY",
-    "FSLR",
-    "GE",
-    "HAL",
-    "LUV",
-    "MELI",
-    "MSTR",
-    "PYPL",
-    "RIVN",
-    "SE",
-    "UAL",
-    "UPST",
-    "WFC"
    ]
   }
  ],
@@ -10426,6 +10407,11 @@
    "ts": 1796326945,
    "equity": 9705.89,
    "spy": 9715.53
+  },
+  {
+   "ts": 1796327259,
+   "equity": 9705.89,
+   "spy": 9715.66
   }
  ],
  "daily": [
@@ -10563,6 +10549,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796327259,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.8,
+   "errors": [],
+   "run_id": "47188861274",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796326945,
    "phase": "open",
@@ -10952,25 +10948,15 @@
    "errors": [],
    "run_id": "47149530837",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796314566,
-   "phase": "open",
-   "status": "ok",
-   "bars": 2,
-   "secs": 17.7,
-   "errors": [],
-   "run_id": "47148488151",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796326945,
+  "tick_at": 1796327259,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796326953,
-  "candidates": 26,
-  "charts_fetched": 27,
+  "yahoo_time": 1796327268,
+  "candidates": 28,
+  "charts_fetched": 29,
   "ok": true,
   "errors": [],
   "stale_data": false,

@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796326800,
+  "last_bar_end": 1796327100,
   "position": null,
   "pending": null,
   "orders": [
@@ -1218,8 +1218,8 @@
    }
   ],
   "entries": 3,
-  "skips": 28,
-  "triggers_seen": 158,
+  "skips": 29,
+  "triggers_seen": 159,
   "missed": [
    "AAL",
    "ADBE",
@@ -1469,7 +1469,8 @@
    "MMM",
    "BKNG",
    "Z",
-   "BA"
+   "BA",
+   "RTX"
   ],
   "hits": [
    {
@@ -2735,6 +2736,14 @@
     "or_high": 173.29,
     "or_low": 171.8,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "RTX",
+    "at": "14:45",
+    "price": 206.14,
+    "or_high": 206.04,
+    "or_low": 203.2,
+    "pct_over": 0.05
    }
   ]
  },
@@ -2742,8 +2751,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.1699829101562,
-  "last_ts": 1796326800
+  "last": 738.1799926757812,
+  "last_ts": 1796327100
  },
  "seen_trades": 0,
  "daily": [
