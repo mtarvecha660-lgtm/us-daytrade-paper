@@ -1065,21 +1065,312 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796309100,
+  "last_bar_end": 1796309400,
   "position": null,
-  "pending": null,
-  "orders": [],
-  "entries": 0,
+  "pending": {
+   "symbol": "TSLA",
+   "qty": 16,
+   "plan": {
+    "symbol": "TSLA",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-03",
+    "entry_time": "9:50 AM",
+    "entry": 422.95,
+    "stop": 420.5,
+    "target": 425.4,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "TSLA: the 09:45 bar closed at $422.95, above the 15-min opening range high $422.92 (range 418.08-422.92)",
+    "exit": "plan: entry $422.95, stop $420.50 (opening-range midpoint), target $425.40 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on TSLA: 16 shares, bound by your position cap (16 x 2.45 = $39.20 at the stop) (limits: max loss 40; position cap 16; max order 18; cash 20)",
+    "risk": "trader-risk PASS: entry 422.95 (the latest price), stop 420.50, target 425.40: risk 2.45 a share; max loss $39.20 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1796309400,
+   "late": false
+  },
+  "orders": [
+   {
+    "status": "placed",
+    "date": "2026-12-03",
+    "symbol": "TSLA",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 39.2,
+    "at": "2026-12-03T09:50:00"
+   }
+  ],
+  "entries": 1,
   "skips": 0,
-  "triggers_seen": 0,
-  "missed": []
+  "triggers_seen": 28,
+  "missed": [],
+  "triggered": [
+   "ABNB",
+   "BX",
+   "CCL",
+   "CHWY",
+   "CI",
+   "COST",
+   "CSCO",
+   "DAL",
+   "DASH",
+   "DE",
+   "GME",
+   "HD",
+   "HON",
+   "IDXX",
+   "ISRG",
+   "KO",
+   "LI",
+   "LOW",
+   "LUV",
+   "MAR",
+   "NKE",
+   "RCL",
+   "SBUX",
+   "SYK",
+   "TJX",
+   "TMUS",
+   "TSLA",
+   "UPS"
+  ],
+  "hits": [
+   {
+    "symbol": "ABNB",
+    "at": "09:50",
+    "price": 182.43,
+    "or_high": 182.27,
+    "or_low": 179.2,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "BX",
+    "at": "09:50",
+    "price": 120.89,
+    "or_high": 120.68,
+    "or_low": 119.66,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "CCL",
+    "at": "09:50",
+    "price": 29.09,
+    "or_high": 29.07,
+    "or_low": 28.75,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "CHWY",
+    "at": "09:50",
+    "price": 20.06,
+    "or_high": 19.95,
+    "or_low": 19.45,
+    "pct_over": 0.51
+   },
+   {
+    "symbol": "CI",
+    "at": "09:50",
+    "price": 269.51,
+    "or_high": 268.87,
+    "or_low": 265.48,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "COST",
+    "at": "09:50",
+    "price": 1102.47,
+    "or_high": 1101.43,
+    "or_low": 1083.96,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "CSCO",
+    "at": "09:50",
+    "price": 108.31,
+    "or_high": 108.3,
+    "or_low": 104.93,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "DAL",
+    "at": "09:50",
+    "price": 83.39,
+    "or_high": 83.2,
+    "or_low": 82.41,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "DASH",
+    "at": "09:50",
+    "price": 174.01,
+    "or_high": 172.92,
+    "or_low": 170.56,
+    "pct_over": 0.63
+   },
+   {
+    "symbol": "DE",
+    "at": "09:50",
+    "price": 658.29,
+    "or_high": 657.22,
+    "or_low": 642.74,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "GME",
+    "at": "09:50",
+    "price": 25.32,
+    "or_high": 25.26,
+    "or_low": 24.93,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "HD",
+    "at": "09:50",
+    "price": 353.2,
+    "or_high": 353.16,
+    "or_low": 350.5,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "HON",
+    "at": "09:50",
+    "price": 234.86,
+    "or_high": 234.07,
+    "or_low": 232.0,
+    "pct_over": 0.34
+   },
+   {
+    "symbol": "IDXX",
+    "at": "09:50",
+    "price": 709.03,
+    "or_high": 705.22,
+    "or_low": 700.02,
+    "pct_over": 0.54
+   },
+   {
+    "symbol": "ISRG",
+    "at": "09:50",
+    "price": 417.12,
+    "or_high": 414.37,
+    "or_low": 408.71,
+    "pct_over": 0.66
+   },
+   {
+    "symbol": "KO",
+    "at": "09:50",
+    "price": 94.44,
+    "or_high": 94.22,
+    "or_low": 93.61,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "LI",
+    "at": "09:50",
+    "price": 11.56,
+    "or_high": 11.48,
+    "or_low": 11.36,
+    "pct_over": 0.65
+   },
+   {
+    "symbol": "LOW",
+    "at": "09:50",
+    "price": 237.34,
+    "or_high": 235.9,
+    "or_low": 233.93,
+    "pct_over": 0.61
+   },
+   {
+    "symbol": "LUV",
+    "at": "09:50",
+    "price": 46.52,
+    "or_high": 46.4,
+    "or_low": 46.0,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "MAR",
+    "at": "09:50",
+    "price": 425.5,
+    "or_high": 424.69,
+    "or_low": 422.86,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "NKE",
+    "at": "09:50",
+    "price": 35.05,
+    "or_high": 35.0,
+    "or_low": 34.59,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "RCL",
+    "at": "09:50",
+    "price": 330.32,
+    "or_high": 329.92,
+    "or_low": 326.0,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "SBUX",
+    "at": "09:50",
+    "price": 109.9,
+    "or_high": 109.67,
+    "or_low": 108.28,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "SYK",
+    "at": "09:50",
+    "price": 314.7,
+    "or_high": 313.92,
+    "or_low": 311.2,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "TJX",
+    "at": "09:50",
+    "price": 136.46,
+    "or_high": 136.18,
+    "or_low": 134.76,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "TMUS",
+    "at": "09:50",
+    "price": 171.0,
+    "or_high": 170.65,
+    "or_low": 167.81,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "TSLA",
+    "at": "09:50",
+    "price": 422.95,
+    "or_high": 422.92,
+    "or_low": 418.08,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "UPS",
+    "at": "09:50",
+    "price": 117.96,
+    "or_high": 117.9,
+    "or_low": 116.93,
+    "pct_over": 0.05
+   }
+  ]
  },
  "spy": {
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 734.39501953125,
-  "last_ts": 1796309100
+  "last": 734.35498046875,
+  "last_ts": 1796309400
  },
  "seen_trades": 0,
  "daily": [
