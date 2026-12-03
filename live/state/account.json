@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796319900,
+  "last_bar_end": 1796320500,
   "position": null,
   "pending": null,
   "orders": [
@@ -1218,8 +1218,8 @@
    }
   ],
   "entries": 3,
-  "skips": 17,
-  "triggers_seen": 147,
+  "skips": 20,
+  "triggers_seen": 150,
   "missed": [
    "AAL",
    "ADBE",
@@ -1458,7 +1458,10 @@
    "LYFT",
    "SNAP",
    "SPOT",
-   "DOCU"
+   "DOCU",
+   "AVGO",
+   "DLTR",
+   "MPC"
   ],
   "hits": [
    {
@@ -2636,6 +2639,30 @@
     "or_high": 79.23,
     "or_low": 77.85,
     "pct_over": 0.18
+   },
+   {
+    "symbol": "AVGO",
+    "at": "12:50",
+    "price": 345.39,
+    "or_high": 345.32,
+    "or_low": 339.2,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "DLTR",
+    "at": "12:50",
+    "price": 146.79,
+    "or_high": 146.67,
+    "or_low": 144.25,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "MPC",
+    "at": "12:50",
+    "price": 380.23,
+    "or_high": 379.77,
+    "or_low": 373.5,
+    "pct_over": 0.12
    }
   ]
  },
@@ -2643,8 +2670,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 740.0,
-  "last_ts": 1796319900
+  "last": 740.0599975585938,
+  "last_ts": 1796320500
  },
  "seen_trades": 0,
  "daily": [

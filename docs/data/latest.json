@@ -1,6 +1,6 @@
 {
- "updated": 1796320251,
- "updated_et": "2026-12-03 12:50 ET",
+ "updated": 1796320566,
+ "updated_et": "2026-12-03 12:56 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,40 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9739.61,
-  "return": -0.026038999999999923,
+  "value": 9740.4,
+  "return": -0.025959999999999983,
   "start_price": 759.47998046875,
-  "last": 740.0
+  "last": 740.0599975585938
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "WMT",
-    "at": "10:15",
-    "price": 126.11,
-    "or_high": 126.06,
-    "or_low": 125.06,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "AMD",
-    "at": "10:20",
-    "price": 478.16,
-    "or_high": 477.99,
-    "or_low": 465.02,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "DHR",
-    "at": "10:20",
-    "price": 228.35,
-    "or_high": 228.03,
-    "or_low": 225.86,
-    "pct_over": 0.14
-   },
    {
     "symbol": "ENPH",
     "at": "10:20",
@@ -501,9 +477,33 @@
     "or_high": 79.23,
     "or_low": 77.85,
     "pct_over": 0.18
+   },
+   {
+    "symbol": "AVGO",
+    "at": "12:50",
+    "price": 345.39,
+    "or_high": 345.32,
+    "or_low": 339.2,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "DLTR",
+    "at": "12:50",
+    "price": 146.79,
+    "or_high": 146.67,
+    "or_low": 144.25,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "MPC",
+    "at": "12:50",
+    "price": 380.23,
+    "or_high": 379.77,
+    "or_low": 373.5,
+    "pct_over": 0.12
    }
   ],
-  "n_hits": 147,
+  "n_hits": 150,
   "entries": 3,
   "max_trades": 3
  },
@@ -1673,6 +1673,42 @@
  ],
  "decisions": [
   {
+   "ts": 1796320200,
+   "et": "2026-12-03 12:50",
+   "kind": "skip",
+   "text": "DLTR triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "DLTR",
+   "why": {
+    "scanner": "DLTR: the 12:45 bar closed at $146.79, above the 15-min opening range high $146.67 (range 144.25-146.67)",
+    "exit": "plan: entry $146.79, stop $145.46 (opening-range midpoint), target $148.12 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on DLTR: 49 shares, bound by your position cap (49 x 1.33 = $65.17 at the stop) (limits: max loss 75; position cap 49; max order 54; cash 59)"
+   }
+  },
+  {
+   "ts": 1796320200,
+   "et": "2026-12-03 12:50",
+   "kind": "skip",
+   "text": "MPC triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "MPC",
+   "why": {
+    "scanner": "MPC: the 12:45 bar closed at $380.23, above the 15-min opening range high $379.77 (range 373.50-379.77)",
+    "exit": "plan: entry $380.23, stop $376.63 (opening-range midpoint), target $383.83 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MPC: 19 shares, bound by your position cap (19 x 3.60 = $68.40 at the stop) (limits: max loss 27; position cap 19; max order 21; cash 22)"
+   }
+  },
+  {
+   "ts": 1796320200,
+   "et": "2026-12-03 12:50",
+   "kind": "skip",
+   "text": "AVGO triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "AVGO",
+   "why": {
+    "scanner": "AVGO: the 12:45 bar closed at $345.39, above the 15-min opening range high $345.32 (range 339.20-345.32)",
+    "exit": "plan: entry $345.39, stop $342.26 (opening-range midpoint), target $348.52 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AVGO: 21 shares, bound by your position cap (21 x 3.13 = $65.73 at the stop) (limits: max loss 31; position cap 21; max order 23; cash 25)"
+   }
+  },
+  {
    "ts": 1796318700,
    "et": "2026-12-03 12:25",
    "kind": "skip",
@@ -2671,33 +2707,6 @@
    "text": "1 more breakout (SE) not taken: already in STX (one trade at a time)",
    "symbols": [
     "SE"
-   ]
-  },
-  {
-   "ts": 1796151000,
-   "et": "2026-12-01 13:50",
-   "kind": "busy",
-   "text": "1 more breakout (CHPT) not taken: already in STX (one trade at a time)",
-   "symbols": [
-    "CHPT"
-   ]
-  },
-  {
-   "ts": 1796150700,
-   "et": "2026-12-01 13:45",
-   "kind": "busy",
-   "text": "1 more breakout (JPM) not taken: already in STX (one trade at a time)",
-   "symbols": [
-    "JPM"
-   ]
-  },
-  {
-   "ts": 1796149800,
-   "et": "2026-12-01 13:30",
-   "kind": "busy",
-   "text": "1 more breakout (SBUX) not taken: already in STX (one trade at a time)",
-   "symbols": [
-    "SBUX"
    ]
   }
  ],
@@ -10356,6 +10365,11 @@
    "ts": 1796320251,
    "equity": 9705.89,
    "spy": 9739.61
+  },
+  {
+   "ts": 1796320566,
+   "equity": 9705.89,
+   "spy": 9740.4
   }
  ],
  "daily": [
@@ -10493,6 +10507,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796320566,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 11.9,
+   "errors": [],
+   "run_id": "47167993412",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796320251,
    "phase": "open",
@@ -10882,29 +10906,19 @@
    "errors": [],
    "run_id": "47127440397",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796307924,
-   "phase": "pre-open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "47126428488",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796320251,
+  "tick_at": 1796320566,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796320260,
-  "candidates": 29,
-  "charts_fetched": 30,
+  "yahoo_time": 1796320577,
+  "candidates": 35,
+  "charts_fetched": 36,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
