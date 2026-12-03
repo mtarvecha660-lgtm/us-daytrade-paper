@@ -1089,7 +1089,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796312400,
+  "last_bar_end": 1796312700,
   "position": {
    "symbol": "CAT",
    "qty": 12,
@@ -1165,7 +1165,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 114,
+  "triggers_seen": 117,
   "missed": [
    "AAL",
    "ADBE",
@@ -1243,7 +1243,10 @@
    "TSM",
    "CRM",
    "CRWD",
-   "DUOL"
+   "DUOL",
+   "ARM",
+   "OKTA",
+   "ZS"
   ],
   "triggered": [
    "ABNB",
@@ -1359,7 +1362,10 @@
    "TSM",
    "CRM",
    "CRWD",
-   "DUOL"
+   "DUOL",
+   "ARM",
+   "OKTA",
+   "ZS"
   ],
   "hits": [
    {
@@ -2273,6 +2279,30 @@
     "or_high": 149.32,
     "or_low": 146.1,
     "pct_over": 0.18
+   },
+   {
+    "symbol": "ARM",
+    "at": "10:45",
+    "price": 179.91,
+    "or_high": 179.68,
+    "or_low": 174.11,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "OKTA",
+    "at": "10:45",
+    "price": 242.36,
+    "or_high": 242.27,
+    "or_low": 228.56,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "ZS",
+    "at": "10:45",
+    "price": 304.87,
+    "or_high": 304.47,
+    "or_low": 288.1,
+    "pct_over": 0.13
    }
   ]
  },
@@ -2280,8 +2310,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 735.6500244140625,
-  "last_ts": 1796312400
+  "last": 735.8800048828125,
+  "last_ts": 1796312700
  },
  "seen_trades": 0,
  "daily": [
