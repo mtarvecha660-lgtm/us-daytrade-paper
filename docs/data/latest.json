@@ -1,6 +1,6 @@
 {
- "updated": 1796316140,
- "updated_et": "2026-12-03 11:42 ET",
+ "updated": 1796316454,
+ "updated_et": "2026-12-03 11:47 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,48 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9723.09,
-  "return": -0.02769100000000002,
+  "value": 9732.11,
+  "return": -0.026788999999999952,
   "start_price": 759.47998046875,
-  "last": 738.7449951171875
+  "last": 739.4299926757812
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "TTD",
-    "at": "10:05",
-    "price": 14.59,
-    "or_high": 14.57,
-    "or_low": 14.29,
-    "pct_over": 0.12
-   },
-   {
-    "symbol": "V",
-    "at": "10:05",
-    "price": 427.7,
-    "or_high": 427.39,
-    "or_low": 423.37,
-    "pct_over": 0.07
-   },
-   {
-    "symbol": "WFC",
-    "at": "10:05",
-    "price": 80.5,
-    "or_high": 80.44,
-    "or_low": 79.24,
-    "pct_over": 0.07
-   },
-   {
-    "symbol": "BIIB",
-    "at": "10:10",
-    "price": 296.78,
-    "or_high": 295.98,
-    "or_low": 271.0,
-    "pct_over": 0.27
-   },
    {
     "symbol": "PG",
     "at": "10:10",
@@ -501,9 +469,41 @@
     "or_high": 96.24,
     "or_low": 94.68,
     "pct_over": 0.12
+   },
+   {
+    "symbol": "DDOG",
+    "at": "11:45",
+    "price": 196.25,
+    "or_high": 196.24,
+    "or_low": 186.12,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "NU",
+    "at": "11:45",
+    "price": 12.31,
+    "or_high": 12.28,
+    "or_low": 12.18,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "PLTR",
+    "at": "11:45",
+    "price": 184.42,
+    "or_high": 183.86,
+    "or_low": 180.96,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "ZTS",
+    "at": "11:45",
+    "price": 77.63,
+    "or_high": 77.61,
+    "or_low": 76.4,
+    "pct_over": 0.03
    }
   ],
-  "n_hits": 138,
+  "n_hits": 142,
   "entries": 3,
   "max_trades": 3
  },
@@ -1673,6 +1673,54 @@
  ],
  "decisions": [
   {
+   "ts": 1796316300,
+   "et": "2026-12-03 11:45",
+   "kind": "skip",
+   "text": "ZTS triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "ZTS",
+   "why": {
+    "scanner": "ZTS: the 11:40 bar closed at $77.63, above the 15-min opening range high $77.61 (range 76.40-77.61)",
+    "exit": "plan: entry $77.63, stop $77.00 (opening-range midpoint), target $78.26 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on ZTS: 93 shares, bound by your position cap (93 x 0.63 = $58.59 at the stop) (limits: max loss 158; position cap 93; max order 103; cash 112)"
+   }
+  },
+  {
+   "ts": 1796316300,
+   "et": "2026-12-03 11:45",
+   "kind": "skip",
+   "text": "NU triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "NU",
+   "why": {
+    "scanner": "NU: the 11:40 bar closed at $12.31, above the 15-min opening range high $12.28 (range 12.18-12.28)",
+    "exit": "plan: entry $12.31, stop $12.23 (opening-range midpoint), target $12.39 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on NU: 591 shares, bound by your position cap (591 x 0.08 = $47.28 at the stop) (limits: max loss 1250; position cap 591; max order 649; cash 709)"
+   }
+  },
+  {
+   "ts": 1796316300,
+   "et": "2026-12-03 11:45",
+   "kind": "skip",
+   "text": "DDOG triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "DDOG",
+   "why": {
+    "scanner": "DDOG: the 11:40 bar closed at $196.25, above the 15-min opening range high $196.24 (range 186.12-196.24)",
+    "exit": "plan: entry $196.25, stop $191.18 (opening-range midpoint), target $201.32 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on DDOG: 19 shares, bound by your $100 max loss per trade (19 x 5.07 = $96.33 at the stop) (limits: max loss 19; position cap 37; max order 40; cash 44)"
+   }
+  },
+  {
+   "ts": 1796316300,
+   "et": "2026-12-03 11:45",
+   "kind": "skip",
+   "text": "PLTR triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "PLTR",
+   "why": {
+    "scanner": "PLTR: the 11:40 bar closed at $184.42, above the 15-min opening range high $183.86 (range 180.96-183.86)",
+    "exit": "plan: entry $184.42, stop $182.41 (opening-range midpoint), target $186.43 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on PLTR: 39 shares, bound by your position cap (39 x 2.01 = $78.39 at the stop) (limits: max loss 49; position cap 39; max order 43; cash 47)"
+   }
+  },
+  {
    "ts": 1796316000,
    "et": "2026-12-03 11:40",
    "kind": "skip",
@@ -2638,43 +2686,6 @@
    "kind": "exit",
    "text": "SELL 27 AMZN at $259.65: target $259.65 hit (1R). P&L $+78.94 (+0.99R)",
    "symbol": "AMZN"
-  },
-  {
-   "ts": 1796147100,
-   "et": "2026-12-01 12:45",
-   "kind": "busy",
-   "text": "2 more breakouts (FSLR, TMUS) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "FSLR",
-    "TMUS"
-   ]
-  },
-  {
-   "ts": 1796146500,
-   "et": "2026-12-01 12:35",
-   "kind": "busy",
-   "text": "1 more breakout (ASML) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "ASML"
-   ]
-  },
-  {
-   "ts": 1796146200,
-   "et": "2026-12-01 12:30",
-   "kind": "busy",
-   "text": "1 more breakout (APO) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "APO"
-   ]
-  },
-  {
-   "ts": 1796145300,
-   "et": "2026-12-01 12:15",
-   "kind": "busy",
-   "text": "1 more breakout (Z) not taken: already in AMZN (one trade at a time)",
-   "symbols": [
-    "Z"
-   ]
   }
  ],
  "equity": [
@@ -10267,6 +10278,11 @@
    "ts": 1796316140,
    "equity": 9705.89,
    "spy": 9723.09
+  },
+  {
+   "ts": 1796316454,
+   "equity": 9705.89,
+   "spy": 9732.11
   }
  ],
  "daily": [
@@ -10404,6 +10420,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796316454,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.0,
+   "errors": [],
+   "run_id": "47154752492",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796316140,
    "phase": "open",
@@ -10793,25 +10819,15 @@
    "errors": [],
    "run_id": "46965086603",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796243448,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.5,
-   "errors": [],
-   "run_id": "46964098426",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796316140,
+  "tick_at": 1796316454,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796316151,
-  "candidates": 35,
-  "charts_fetched": 36,
+  "yahoo_time": 1796316468,
+  "candidates": 36,
+  "charts_fetched": 37,
   "ok": true,
   "errors": [],
   "stale_data": false,

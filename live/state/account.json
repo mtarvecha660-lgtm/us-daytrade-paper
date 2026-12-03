@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796316000,
+  "last_bar_end": 1796316300,
   "position": null,
   "pending": null,
   "orders": [
@@ -1218,8 +1218,8 @@
    }
   ],
   "entries": 3,
-  "skips": 8,
-  "triggers_seen": 138,
+  "skips": 12,
+  "triggers_seen": 142,
   "missed": [
    "AAL",
    "ADBE",
@@ -1449,7 +1449,11 @@
    "EXPE",
    "MA",
    "GD",
-   "RDDT"
+   "RDDT",
+   "DDOG",
+   "NU",
+   "PLTR",
+   "ZTS"
   ],
   "hits": [
    {
@@ -2555,6 +2559,38 @@
     "or_high": 96.24,
     "or_low": 94.68,
     "pct_over": 0.12
+   },
+   {
+    "symbol": "DDOG",
+    "at": "11:45",
+    "price": 196.25,
+    "or_high": 196.24,
+    "or_low": 186.12,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "NU",
+    "at": "11:45",
+    "price": 12.31,
+    "or_high": 12.28,
+    "or_low": 12.18,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "PLTR",
+    "at": "11:45",
+    "price": 184.42,
+    "or_high": 183.86,
+    "or_low": 180.96,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "ZTS",
+    "at": "11:45",
+    "price": 77.63,
+    "or_high": 77.61,
+    "or_low": 76.4,
+    "pct_over": 0.03
    }
   ]
  },
@@ -2562,8 +2598,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.7449951171875,
-  "last_ts": 1796316000
+  "last": 739.4299926757812,
+  "last_ts": 1796316300
  },
  "seen_trades": 0,
  "daily": [
