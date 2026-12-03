@@ -1,6 +1,6 @@
 {
- "updated": 1796285936,
- "updated_et": "2026-12-03 03:18 ET",
+ "updated": 1796305752,
+ "updated_et": "2026-12-03 08:49 ET",
  "phase": "pre-open",
  "paper": true,
  "version": "orb-v1",
@@ -9697,6 +9697,16 @@
  ],
  "runs": [
   {
+   "ts": 1796305752,
+   "phase": "pre-open",
+   "status": "ok",
+   "bars": 0,
+   "secs": 0.0,
+   "errors": [],
+   "run_id": "47119695123",
+   "event": "workflow_dispatch"
+  },
+  {
    "ts": 1796285936,
    "phase": "pre-open",
    "status": "ok",
@@ -10085,20 +10095,10 @@
    "errors": [],
    "run_id": "46935690528",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796234521,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.1,
-   "errors": [],
-   "run_id": "46935392712",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796285936,
+  "tick_at": 1796305752,
   "data_ok": null,
   "data_failed": 0,
   "yahoo_time": null,
