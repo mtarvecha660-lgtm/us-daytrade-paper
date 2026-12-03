@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796330700,
+  "last_bar_end": 1796331000,
   "position": null,
   "pending": null,
   "orders": [
@@ -2778,8 +2778,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.5,
-  "last_ts": 1796330700
+  "last": 738.0499877929688,
+  "last_ts": 1796331000
  },
  "seen_trades": 0,
  "daily": [
