@@ -1,6 +1,6 @@
 {
- "updated": 1796325687,
- "updated_et": "2026-12-03 14:21 ET",
+ "updated": 1796325996,
+ "updated_et": "2026-12-03 14:26 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9722.24,
-  "return": -0.027776000000000023,
+  "value": 9722.9,
+  "return": -0.027710000000000012,
   "start_price": 759.47998046875,
-  "last": 738.6799926757812
+  "last": 738.72998046875
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-03",
   "hits": [
-   {
-    "symbol": "TER",
-    "at": "10:20",
-    "price": 250.4,
-    "or_high": 246.93,
-    "or_low": 241.03,
-    "pct_over": 1.41
-   },
    {
     "symbol": "CHTR",
     "at": "10:25",
@@ -501,9 +493,17 @@
     "or_high": 29.12,
     "or_low": 28.55,
     "pct_over": 0.21
+   },
+   {
+    "symbol": "BA",
+    "at": "14:25",
+    "price": 173.36,
+    "or_high": 173.29,
+    "or_low": 171.8,
+    "pct_over": 0.04
    }
   ],
-  "n_hits": 157,
+  "n_hits": 158,
   "entries": 3,
   "max_trades": 3
  },
@@ -1673,6 +1673,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796325900,
+   "et": "2026-12-03 14:25",
+   "kind": "skip",
+   "text": "BA triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "BA",
+   "why": {
+    "scanner": "BA: the 14:20 bar closed at $173.36, above the 15-min opening range high $173.29 (range 171.80-173.29)",
+    "exit": "plan: entry $173.36, stop $172.54 (opening-range midpoint), target $174.18 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on BA: 41 shares, bound by your position cap (41 x 0.82 = $33.62 at the stop) (limits: max loss 121; position cap 41; max order 46; cash 50)"
+   }
+  },
+  {
    "ts": 1796323200,
    "et": "2026-12-03 13:40",
    "kind": "skip",
@@ -2652,13 +2664,6 @@
     "UPST",
     "WFC"
    ]
-  },
-  {
-   "ts": 1796223000,
-   "et": "2026-12-02 09:50",
-   "kind": "fill",
-   "text": "BUY 4 MU filled at $744.26 (next bar's open $744.11 + slippage). Stop $722.91, target $765.31",
-   "symbol": "MU"
   }
  ],
  "equity": [
@@ -10401,6 +10406,11 @@
    "ts": 1796325687,
    "equity": 9705.89,
    "spy": 9722.24
+  },
+  {
+   "ts": 1796325996,
+   "equity": 9705.89,
+   "spy": 9722.9
   }
  ],
  "daily": [
@@ -10538,6 +10548,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796325996,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.8,
+   "errors": [],
+   "run_id": "47184998288",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796325687,
    "phase": "open",
@@ -10927,23 +10947,13 @@
    "errors": [],
    "run_id": "47145289165",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796313295,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.9,
-   "errors": [],
-   "run_id": "47144242688",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796325687,
+  "tick_at": 1796325996,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796325694,
+  "yahoo_time": 1796326005,
   "candidates": 28,
   "charts_fetched": 29,
   "ok": true,

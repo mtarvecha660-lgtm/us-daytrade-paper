@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-03",
-  "last_bar_end": 1796325600,
+  "last_bar_end": 1796325900,
   "position": null,
   "pending": null,
   "orders": [
@@ -1218,8 +1218,8 @@
    }
   ],
   "entries": 3,
-  "skips": 27,
-  "triggers_seen": 157,
+  "skips": 28,
+  "triggers_seen": 158,
   "missed": [
    "AAL",
    "ADBE",
@@ -1468,7 +1468,8 @@
    "GM",
    "MMM",
    "BKNG",
-   "Z"
+   "Z",
+   "BA"
   ],
   "hits": [
    {
@@ -2726,6 +2727,14 @@
     "or_high": 29.12,
     "or_low": 28.55,
     "pct_over": 0.21
+   },
+   {
+    "symbol": "BA",
+    "at": "14:25",
+    "price": 173.36,
+    "or_high": 173.29,
+    "or_low": 171.8,
+    "pct_over": 0.04
    }
   ]
  },
@@ -2733,8 +2742,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 738.6799926757812,
-  "last_ts": 1796325600
+  "last": 738.72998046875,
+  "last_ts": 1796325900
  },
  "seen_trades": 0,
  "daily": [
