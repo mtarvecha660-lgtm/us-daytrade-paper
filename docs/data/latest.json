@@ -1,21 +1,21 @@
 {
- "updated": 1796404087,
- "updated_et": "2026-12-04 12:08 ET",
+ "updated": 1796404400,
+ "updated_et": "2026-12-04 12:13 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2978.4,
-  "equity": 9688.65,
-  "return": -0.031135000000000024,
+  "equity": 9690.95,
+  "return": -0.03090499999999996,
   "started": 1793559735
  },
  "spy": {
-  "value": 9632.94,
-  "return": -0.036705999999999905,
+  "value": 9626.03,
+  "return": -0.0373969999999999,
   "start_price": 759.47998046875,
-  "last": 731.89501953125
+  "last": 731.3699951171875
  },
  "position": {
   "symbol": "DE",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-04",
   "hits": [
-   {
-    "symbol": "PEP",
-    "at": "10:05",
-    "price": 140.18,
-    "or_high": 139.92,
-    "or_low": 139.12,
-    "pct_over": 0.19
-   },
    {
     "symbol": "SBUX",
     "at": "10:05",
@@ -516,9 +508,17 @@
     "or_high": 147.7,
     "or_low": 145.2,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "PFE",
+    "at": "12:10",
+    "price": 28.94,
+    "or_high": 28.94,
+    "or_low": 28.5,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 82,
+  "n_hits": 83,
   "entries": 1,
   "max_trades": 3
  },
@@ -1688,6 +1688,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796404200,
+   "et": "2026-12-04 12:10",
+   "kind": "busy",
+   "text": "1 more breakout (PFE) not taken: already in DE (one trade at a time)",
+   "symbols": [
+    "PFE"
+   ]
+  },
+  {
    "ts": 1796403600,
    "et": "2026-12-04 12:00",
    "kind": "busy",
@@ -2678,15 +2687,6 @@
    "text": "1 more breakout (ADBE) not taken: already in MU (one trade at a time)",
    "symbols": [
     "ADBE"
-   ]
-  },
-  {
-   "ts": 1796241000,
-   "et": "2026-12-02 14:50",
-   "kind": "busy",
-   "text": "1 more breakout (ORCL) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "ORCL"
    ]
   }
  ],
@@ -10680,6 +10680,11 @@
    "ts": 1796404087,
    "equity": 9688.65,
    "spy": 9632.94
+  },
+  {
+   "ts": 1796404400,
+   "equity": 9690.95,
+   "spy": 9626.03
   }
  ],
  "daily": [
@@ -10823,6 +10828,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796404400,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.4,
+   "errors": [],
+   "run_id": "47384587213",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796404087,
    "phase": "open",
@@ -11212,25 +11227,15 @@
    "errors": [],
    "run_id": "47202097699",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796331358,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.8,
-   "errors": [],
-   "run_id": "47201158162",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796404087,
+  "tick_at": 1796404400,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796404095,
-  "candidates": 24,
-  "charts_fetched": 26,
+  "yahoo_time": 1796404408,
+  "candidates": 25,
+  "charts_fetched": 27,
   "ok": true,
   "errors": [],
   "stale_data": false,
