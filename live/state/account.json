@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796401500,
+  "last_bar_end": 1796401800,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -1188,7 +1188,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 74,
+  "triggers_seen": 75,
   "missed": [
    "BB",
    "BLK",
@@ -1260,7 +1260,8 @@
    "RBLX",
    "WDC",
    "MU",
-   "TMO"
+   "TMO",
+   "ON"
   ],
   "triggered": [
    "DE",
@@ -1336,7 +1337,8 @@
    "RBLX",
    "WDC",
    "MU",
-   "TMO"
+   "TMO",
+   "ON"
   ],
   "hits": [
    {
@@ -1930,6 +1932,14 @@
     "or_high": 701.48,
     "or_low": 690.0,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "ON",
+    "at": "11:30",
+    "price": 68.42,
+    "or_high": 68.36,
+    "or_low": 67.44,
+    "pct_over": 0.1
    }
   ]
  },
@@ -1937,8 +1947,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 730.9600219726562,
-  "last_ts": 1796401500
+  "last": 731.4000244140625,
+  "last_ts": 1796401800
  },
  "seen_trades": 0,
  "daily": [
