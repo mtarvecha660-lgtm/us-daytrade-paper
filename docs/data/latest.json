@@ -1,6 +1,6 @@
 {
- "updated": 1796395580,
- "updated_et": "2026-12-04 09:46 ET",
+ "updated": 1796395896,
+ "updated_et": "2026-12-04 09:51 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,21 +12,71 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9660.51,
-  "return": -0.03394900000000001,
+  "value": 9617.82,
+  "return": -0.038217999999999974,
   "start_price": 759.47998046875,
-  "last": 733.9899291992188
+  "last": 730.7462768554688
  },
  "position": null,
- "pending": null,
+ "pending": {
+  "symbol": "DE",
+  "qty": 10,
+  "plan": {
+   "symbol": "DE",
+   "side": "buy",
+   "setup": "orb",
+   "date": "2026-12-04",
+   "entry_time": "9:50 AM",
+   "entry": 673.07,
+   "stop": 667.3,
+   "target": 678.84,
+   "stop_label": "opening-range midpoint",
+   "target_label": "1R (one times the risk)",
+   "flat_by": "15:55"
+  },
+  "why": {
+   "scanner": "DE: the 09:45 bar closed at $673.07, above the 15-min opening range high $672.37 (range 662.24-672.37)",
+   "exit": "plan: entry $673.07, stop $667.30 (opening-range midpoint), target $678.84 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on DE: 10 shares, bound by your position cap (10 x 5.77 = $57.70 at the stop) (limits: max loss 17; position cap 10; max order 11; cash 12)",
+   "risk": "trader-risk PASS: entry 673.07 (the latest price), stop 667.30, target 678.84: risk 5.77 a share; max loss $57.70 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+  },
+  "decided_ts": 1796395800,
+  "late": false
+ },
  "today": {
   "date": "2026-12-04",
-  "hits": [],
-  "n_hits": 0,
-  "entries": 0,
+  "hits": [
+   {
+    "symbol": "DE",
+    "at": "09:50",
+    "price": 673.07,
+    "or_high": 672.37,
+    "or_low": 662.24,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "RUN",
+    "at": "09:50",
+    "price": 7.34,
+    "or_high": 7.26,
+    "or_low": 7.03,
+    "pct_over": 1.17
+   },
+   {
+    "symbol": "SWKS",
+    "at": "09:50",
+    "price": 82.89,
+    "or_high": 82.71,
+    "or_low": 80.28,
+    "pct_over": 0.21
+   }
+  ],
+  "n_hits": 3,
+  "entries": 1,
   "max_trades": 3
  },
- "next_move": "Flat and watching 234 stocks for a 5-minute close above the opening-range high. 0 of 3 trades used today.",
+ "next_move": "Buying 10 DE at the next bar's open (signal at 09:50 ET). Then: stop $667.30, target $678.84.",
  "stats": {
   "trades": 47,
   "wins": 24,
@@ -1192,6 +1242,24 @@
  ],
  "decisions": [
   {
+   "ts": 1796395800,
+   "et": "2026-12-04 09:50",
+   "kind": "order",
+   "text": "BUY 10 DE at market (decided on the 09:50 close). opening-range breakout on DE: 10 shares, bound by your position cap (10 x 5.77 = $57.70 at the stop) (limits: max loss 17; position cap 10; max order 11; cash 12)",
+   "symbol": "DE",
+   "why": {
+    "scanner": "DE: the 09:45 bar closed at $673.07, above the 15-min opening range high $672.37 (range 662.24-672.37)",
+    "exit": "plan: entry $673.07, stop $667.30 (opening-range midpoint), target $678.84 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on DE: 10 shares, bound by your position cap (10 x 5.77 = $57.70 at the stop) (limits: max loss 17; position cap 10; max order 11; cash 12)",
+    "risk": "trader-risk PASS: entry 673.07 (the latest price), stop 667.30, target 678.84: risk 5.77 a share; max loss $57.70 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": [
+    "SWKS",
+    "RUN"
+   ]
+  },
+  {
    "ts": 1796329500,
    "et": "2026-12-03 15:25",
    "kind": "skip",
@@ -2131,18 +2199,6 @@
    "text": "1 more breakout (DUK) not taken: already in MU (one trade at a time)",
    "symbols": [
     "DUK"
-   ]
-  },
-  {
-   "ts": 1796224500,
-   "et": "2026-12-02 10:15",
-   "kind": "busy",
-   "text": "4 more breakouts (ABNB, DXCM, PINS, TSLA) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "ABNB",
-    "DXCM",
-    "PINS",
-    "TSLA"
    ]
   }
  ],
@@ -10001,6 +10057,11 @@
    "ts": 1796395580,
    "equity": 9705.89,
    "spy": 9660.51
+  },
+  {
+   "ts": 1796395896,
+   "equity": 9705.89,
+   "spy": 9617.82
   }
  ],
  "daily": [
@@ -10144,6 +10205,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796395896,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.0,
+   "errors": [],
+   "run_id": "47358387029",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796395580,
    "phase": "open",
@@ -10533,25 +10604,15 @@
    "errors": [],
    "run_id": "47175990361",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796322776,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.5,
-   "errors": [],
-   "run_id": "47175002320",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796395580,
+  "tick_at": 1796395896,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796395585,
-  "candidates": 2,
-  "charts_fetched": 3,
+  "yahoo_time": 1796395902,
+  "candidates": 21,
+  "charts_fetched": 22,
   "ok": true,
   "errors": [],
   "stale_data": false,

@@ -1137,21 +1137,87 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796395500,
+  "last_bar_end": 1796395800,
   "position": null,
-  "pending": null,
-  "orders": [],
-  "entries": 0,
+  "pending": {
+   "symbol": "DE",
+   "qty": 10,
+   "plan": {
+    "symbol": "DE",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-04",
+    "entry_time": "9:50 AM",
+    "entry": 673.07,
+    "stop": 667.3,
+    "target": 678.84,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "DE: the 09:45 bar closed at $673.07, above the 15-min opening range high $672.37 (range 662.24-672.37)",
+    "exit": "plan: entry $673.07, stop $667.30 (opening-range midpoint), target $678.84 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on DE: 10 shares, bound by your position cap (10 x 5.77 = $57.70 at the stop) (limits: max loss 17; position cap 10; max order 11; cash 12)",
+    "risk": "trader-risk PASS: entry 673.07 (the latest price), stop 667.30, target 678.84: risk 5.77 a share; max loss $57.70 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1796395800,
+   "late": false
+  },
+  "orders": [
+   {
+    "status": "placed",
+    "date": "2026-12-04",
+    "symbol": "DE",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 57.7,
+    "at": "2026-12-04T09:50:00"
+   }
+  ],
+  "entries": 1,
   "skips": 0,
-  "triggers_seen": 0,
-  "missed": []
+  "triggers_seen": 3,
+  "missed": [],
+  "triggered": [
+   "DE",
+   "RUN",
+   "SWKS"
+  ],
+  "hits": [
+   {
+    "symbol": "DE",
+    "at": "09:50",
+    "price": 673.07,
+    "or_high": 672.37,
+    "or_low": 662.24,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "RUN",
+    "at": "09:50",
+    "price": 7.34,
+    "or_high": 7.26,
+    "or_low": 7.03,
+    "pct_over": 1.17
+   },
+   {
+    "symbol": "SWKS",
+    "at": "09:50",
+    "price": 82.89,
+    "or_high": 82.71,
+    "or_low": 80.28,
+    "pct_over": 0.21
+   }
+  ]
  },
  "spy": {
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 733.9899291992188,
-  "last_ts": 1796395500
+  "last": 730.7462768554688,
+  "last_ts": 1796395800
  },
  "seen_trades": 0,
  "daily": [
