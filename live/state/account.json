@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796403600,
+  "last_bar_end": 1796403900,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -2017,8 +2017,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 732.22998046875,
-  "last_ts": 1796403600
+  "last": 731.89501953125,
+  "last_ts": 1796403900
  },
  "seen_trades": 0,
  "daily": [
