@@ -1,21 +1,21 @@
 {
- "updated": 1796398426,
- "updated_et": "2026-12-04 10:33 ET",
+ "updated": 1796398743,
+ "updated_et": "2026-12-04 10:39 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2978.4,
-  "equity": 9749.24,
-  "return": -0.025075999999999987,
+  "equity": 9744.94,
+  "return": -0.025505999999999918,
   "started": 1793559735
  },
  "spy": {
-  "value": 9608.79,
-  "return": -0.03912099999999996,
+  "value": 9604.57,
+  "return": -0.039542999999999995,
   "start_price": 759.47998046875,
-  "last": 730.0599975585938
+  "last": 729.739990234375
  },
  "position": {
   "symbol": "DE",
@@ -476,9 +476,25 @@
     "or_high": 320.97,
     "or_low": 317.25,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "GILD",
+    "at": "10:35",
+    "price": 176.07,
+    "or_high": 175.94,
+    "or_low": 173.06,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "IONQ",
+    "at": "10:35",
+    "price": 34.85,
+    "or_high": 34.81,
+    "or_low": 33.17,
+    "pct_over": 0.12
    }
   ],
-  "n_hits": 55,
+  "n_hits": 57,
   "entries": 1,
   "max_trades": 3
  },
@@ -1648,6 +1664,16 @@
  ],
  "decisions": [
   {
+   "ts": 1796398500,
+   "et": "2026-12-04 10:35",
+   "kind": "busy",
+   "text": "2 more breakouts (GILD, IONQ) not taken: already in DE (one trade at a time)",
+   "symbols": [
+    "GILD",
+    "IONQ"
+   ]
+  },
+  {
    "ts": 1796397900,
    "et": "2026-12-04 10:25",
    "kind": "busy",
@@ -2631,15 +2657,6 @@
    "text": "1 more breakout (BB) not taken: already in MU (one trade at a time)",
    "symbols": [
     "BB"
-   ]
-  },
-  {
-   "ts": 1796229600,
-   "et": "2026-12-02 11:40",
-   "kind": "busy",
-   "text": "1 more breakout (TOST) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "TOST"
    ]
   }
  ],
@@ -10543,6 +10560,11 @@
    "ts": 1796398426,
    "equity": 9749.24,
    "spy": 9608.79
+  },
+  {
+   "ts": 1796398743,
+   "equity": 9744.94,
+   "spy": 9604.57
   }
  ],
  "daily": [
@@ -10686,6 +10708,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796398743,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.0,
+   "errors": [],
+   "run_id": "47367117879",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796398426,
    "phase": "open",
@@ -11075,25 +11107,15 @@
    "errors": [],
    "run_id": "47184998288",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796325687,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.2,
-   "errors": [],
-   "run_id": "47184025288",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796398426,
+  "tick_at": 1796398743,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796398434,
-  "candidates": 25,
-  "charts_fetched": 27,
+  "yahoo_time": 1796398752,
+  "candidates": 22,
+  "charts_fetched": 24,
   "ok": true,
   "errors": [],
   "stale_data": false,

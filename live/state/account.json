@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796398200,
+  "last_bar_end": 1796398500,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -1188,7 +1188,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 55,
+  "triggers_seen": 57,
   "missed": [
    "BB",
    "BLK",
@@ -1241,7 +1241,9 @@
    "UPS",
    "W",
    "MCD",
-   "SYK"
+   "SYK",
+   "GILD",
+   "IONQ"
   ],
   "triggered": [
    "DE",
@@ -1298,7 +1300,9 @@
    "UPS",
    "W",
    "MCD",
-   "SYK"
+   "SYK",
+   "GILD",
+   "IONQ"
   ],
   "hits": [
    {
@@ -1740,6 +1744,22 @@
     "or_high": 320.97,
     "or_low": 317.25,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "GILD",
+    "at": "10:35",
+    "price": 176.07,
+    "or_high": 175.94,
+    "or_low": 173.06,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "IONQ",
+    "at": "10:35",
+    "price": 34.85,
+    "or_high": 34.81,
+    "or_low": 33.17,
+    "pct_over": 0.12
    }
   ]
  },
@@ -1747,8 +1767,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 730.0599975585938,
-  "last_ts": 1796398200
+  "last": 729.739990234375,
+  "last_ts": 1796398500
  },
  "seen_trades": 0,
  "daily": [
