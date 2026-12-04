@@ -1,21 +1,21 @@
 {
- "updated": 1796402213,
- "updated_et": "2026-12-04 11:36 ET",
+ "updated": 1796402522,
+ "updated_et": "2026-12-04 11:42 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2978.4,
-  "equity": 9665.16,
-  "return": -0.03348400000000007,
+  "equity": 9670.36,
+  "return": -0.03296399999999999,
   "started": 1793559735
  },
  "spy": {
-  "value": 9619.05,
-  "return": -0.0380950000000001,
+  "value": 9631.69,
+  "return": -0.03683099999999995,
   "start_price": 759.47998046875,
-  "last": 730.8400268554688
+  "last": 731.7999877929688
  },
  "position": {
   "symbol": "DE",
@@ -37,30 +37,6 @@
  "today": {
   "date": "2026-12-04",
   "hits": [
-   {
-    "symbol": "BKNG",
-    "at": "10:00",
-    "price": 150.06,
-    "or_high": 150.0,
-    "or_low": 148.35,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "DG",
-    "at": "10:00",
-    "price": 137.27,
-    "or_high": 136.27,
-    "or_low": 133.4,
-    "pct_over": 0.73
-   },
-   {
-    "symbol": "DXCM",
-    "at": "10:00",
-    "price": 71.63,
-    "or_high": 71.52,
-    "or_low": 70.12,
-    "pct_over": 0.15
-   },
    {
     "symbol": "GM",
     "at": "10:00",
@@ -516,9 +492,33 @@
     "or_high": 278.91,
     "or_low": 273.49,
     "pct_over": 0.39
+   },
+   {
+    "symbol": "ABNB",
+    "at": "11:40",
+    "price": 182.68,
+    "or_high": 182.46,
+    "or_low": 180.81,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "DVN",
+    "at": "11:40",
+    "price": 43.5,
+    "or_high": 43.48,
+    "or_low": 42.98,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "QBTS",
+    "at": "11:40",
+    "price": 10.84,
+    "or_high": 10.77,
+    "or_low": 10.17,
+    "pct_over": 0.65
    }
   ],
-  "n_hits": 76,
+  "n_hits": 79,
   "entries": 1,
   "max_trades": 3
  },
@@ -1688,6 +1688,17 @@
  ],
  "decisions": [
   {
+   "ts": 1796402400,
+   "et": "2026-12-04 11:40",
+   "kind": "busy",
+   "text": "3 more breakouts (ABNB, DVN, QBTS) not taken: already in DE (one trade at a time)",
+   "symbols": [
+    "ABNB",
+    "DVN",
+    "QBTS"
+   ]
+  },
+  {
    "ts": 1796402100,
    "et": "2026-12-04 11:35",
    "kind": "busy",
@@ -2676,15 +2687,6 @@
    "symbols": [
     "ISRG",
     "MA"
-   ]
-  },
-  {
-   "ts": 1796238900,
-   "et": "2026-12-02 14:15",
-   "kind": "busy",
-   "text": "1 more breakout (ELV) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "ELV"
    ]
   }
  ],
@@ -10648,6 +10650,11 @@
    "ts": 1796402213,
    "equity": 9665.16,
    "spy": 9619.05
+  },
+  {
+   "ts": 1796402522,
+   "equity": 9670.36,
+   "spy": 9631.69
   }
  ],
  "daily": [
@@ -10791,6 +10798,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796402522,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.1,
+   "errors": [],
+   "run_id": "47378851249",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796402213,
    "phase": "open",
@@ -11180,25 +11197,15 @@
    "errors": [],
    "run_id": "47196470098",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796329461,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.0,
-   "errors": [],
-   "run_id": "47195542675",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796402213,
+  "tick_at": 1796402522,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796402221,
-  "candidates": 21,
-  "charts_fetched": 23,
+  "yahoo_time": 1796402529,
+  "candidates": 24,
+  "charts_fetched": 26,
   "ok": true,
   "errors": [],
   "stale_data": false,

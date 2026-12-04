@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796402100,
+  "last_bar_end": 1796402400,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -1188,7 +1188,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 76,
+  "triggers_seen": 79,
   "missed": [
    "BB",
    "BLK",
@@ -1262,7 +1262,10 @@
    "MU",
    "TMO",
    "ON",
-   "IBM"
+   "IBM",
+   "ABNB",
+   "DVN",
+   "QBTS"
   ],
   "triggered": [
    "DE",
@@ -1340,7 +1343,10 @@
    "MU",
    "TMO",
    "ON",
-   "IBM"
+   "IBM",
+   "ABNB",
+   "DVN",
+   "QBTS"
   ],
   "hits": [
    {
@@ -1950,6 +1956,30 @@
     "or_high": 278.91,
     "or_low": 273.49,
     "pct_over": 0.39
+   },
+   {
+    "symbol": "ABNB",
+    "at": "11:40",
+    "price": 182.68,
+    "or_high": 182.46,
+    "or_low": 180.81,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "DVN",
+    "at": "11:40",
+    "price": 43.5,
+    "or_high": 43.48,
+    "or_low": 42.98,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "QBTS",
+    "at": "11:40",
+    "price": 10.84,
+    "or_high": 10.77,
+    "or_low": 10.17,
+    "pct_over": 0.65
    }
   ]
  },
@@ -1957,8 +1987,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 730.8400268554688,
-  "last_ts": 1796402100
+  "last": 731.7999877929688,
+  "last_ts": 1796402400
  },
  "seen_trades": 0,
  "daily": [
