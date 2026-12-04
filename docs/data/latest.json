@@ -1,21 +1,21 @@
 {
- "updated": 1796399055,
- "updated_et": "2026-12-04 10:44 ET",
+ "updated": 1796399367,
+ "updated_et": "2026-12-04 10:49 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2978.4,
-  "equity": 9744.34,
-  "return": -0.025565999999999978,
+  "equity": 9754.94,
+  "return": -0.024505999999999917,
   "started": 1793559735
  },
  "spy": {
-  "value": 9617.08,
-  "return": -0.03829199999999999,
+  "value": 9625.76,
+  "return": -0.03742400000000001,
   "start_price": 759.47998046875,
-  "last": 730.6900024414062
+  "last": 731.3499755859375
  },
  "position": {
   "symbol": "DE",
@@ -37,30 +37,6 @@
  "today": {
   "date": "2026-12-04",
   "hits": [
-   {
-    "symbol": "DE",
-    "at": "09:50",
-    "price": 673.07,
-    "or_high": 672.37,
-    "or_low": 662.24,
-    "pct_over": 0.1
-   },
-   {
-    "symbol": "RUN",
-    "at": "09:50",
-    "price": 7.34,
-    "or_high": 7.26,
-    "or_low": 7.03,
-    "pct_over": 1.17
-   },
-   {
-    "symbol": "SWKS",
-    "at": "09:50",
-    "price": 82.89,
-    "or_high": 82.71,
-    "or_low": 80.28,
-    "pct_over": 0.21
-   },
    {
     "symbol": "BB",
     "at": "09:55",
@@ -516,9 +492,33 @@
     "or_high": 21.47,
     "or_low": 20.71,
     "pct_over": 0.19
+   },
+   {
+    "symbol": "RGTI",
+    "at": "10:45",
+    "price": 11.92,
+    "or_high": 11.9,
+    "or_low": 11.46,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "RKT",
+    "at": "10:45",
+    "price": 15.3,
+    "or_high": 15.28,
+    "or_low": 14.93,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "YUM",
+    "at": "10:45",
+    "price": 170.09,
+    "or_high": 169.98,
+    "or_low": 168.53,
+    "pct_over": 0.06
    }
   ],
-  "n_hits": 60,
+  "n_hits": 63,
   "entries": 1,
   "max_trades": 3
  },
@@ -1688,6 +1688,17 @@
  ],
  "decisions": [
   {
+   "ts": 1796399100,
+   "et": "2026-12-04 10:45",
+   "kind": "busy",
+   "text": "3 more breakouts (RGTI, RKT, YUM) not taken: already in DE (one trade at a time)",
+   "symbols": [
+    "RGTI",
+    "RKT",
+    "YUM"
+   ]
+  },
+  {
    "ts": 1796398800,
    "et": "2026-12-04 10:40",
    "kind": "busy",
@@ -2674,15 +2685,6 @@
    "symbols": [
     "CRWD",
     "ZS"
-   ]
-  },
-  {
-   "ts": 1796231400,
-   "et": "2026-12-02 12:10",
-   "kind": "busy",
-   "text": "1 more breakout (DDOG) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "DDOG"
    ]
   }
  ],
@@ -10596,6 +10598,11 @@
    "ts": 1796399055,
    "equity": 9744.34,
    "spy": 9617.08
+  },
+  {
+   "ts": 1796399367,
+   "equity": 9754.94,
+   "spy": 9625.76
   }
  ],
  "daily": [
@@ -10739,6 +10746,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796399367,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.2,
+   "errors": [],
+   "run_id": "47369033413",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796399055,
    "phase": "open",
@@ -11128,29 +11145,19 @@
    "errors": [],
    "run_id": "47186930453",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796326310,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.6,
-   "errors": [],
-   "run_id": "47185971669",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796399055,
+  "tick_at": 1796399367,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796399062,
-  "candidates": 25,
-  "charts_fetched": 27,
+  "yahoo_time": 1796399378,
+  "candidates": 29,
+  "charts_fetched": 31,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
