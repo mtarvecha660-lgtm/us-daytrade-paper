@@ -1,21 +1,21 @@
 {
- "updated": 1796397154,
- "updated_et": "2026-12-04 10:12 ET",
+ "updated": 1796397481,
+ "updated_et": "2026-12-04 10:18 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2978.4,
-  "equity": 9738.34,
-  "return": -0.026166000000000023,
+  "equity": 9729.15,
+  "return": -0.027085000000000026,
   "started": 1793559735
  },
  "spy": {
-  "value": 9602.47,
-  "return": -0.03975300000000004,
+  "value": 9617.21,
+  "return": -0.03827900000000006,
   "start_price": 759.47998046875,
-  "last": 729.5800170898438
+  "last": 730.7001953125
  },
  "position": {
   "symbol": "DE",
@@ -276,9 +276,81 @@
     "or_high": 128.13,
     "or_low": 127.19,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "CI",
+    "at": "10:15",
+    "price": 273.79,
+    "or_high": 273.76,
+    "or_low": 271.69,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "COST",
+    "at": "10:15",
+    "price": 1112.83,
+    "or_high": 1112.0,
+    "or_low": 1106.46,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "DHR",
+    "at": "10:15",
+    "price": 231.29,
+    "or_high": 231.14,
+    "or_low": 228.26,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "DLTR",
+    "at": "10:15",
+    "price": 152.73,
+    "or_high": 152.43,
+    "or_low": 150.6,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "GD",
+    "at": "10:15",
+    "price": 381.66,
+    "or_high": 381.29,
+    "or_low": 375.22,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "IDXX",
+    "at": "10:15",
+    "price": 729.7,
+    "or_high": 728.67,
+    "or_low": 721.3,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "MDT",
+    "at": "10:15",
+    "price": 95.14,
+    "or_high": 94.93,
+    "or_low": 93.8,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "TMUS",
+    "at": "10:15",
+    "price": 172.57,
+    "or_high": 172.24,
+    "or_low": 170.0,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "ZTS",
+    "at": "10:15",
+    "price": 81.71,
+    "or_high": 81.51,
+    "or_low": 79.16,
+    "pct_over": 0.25
    }
   ],
-  "n_hits": 30,
+  "n_hits": 39,
   "entries": 1,
   "max_trades": 3
  },
@@ -1448,6 +1520,23 @@
  ],
  "decisions": [
   {
+   "ts": 1796397300,
+   "et": "2026-12-04 10:15",
+   "kind": "busy",
+   "text": "9 more breakouts (CI, COST, DHR, DLTR, GD, IDXX, MDT, TMUS ...) not taken: already in DE (one trade at a time)",
+   "symbols": [
+    "CI",
+    "COST",
+    "DHR",
+    "DLTR",
+    "GD",
+    "IDXX",
+    "MDT",
+    "TMUS",
+    "ZTS"
+   ]
+  },
+  {
    "ts": 1796397000,
    "et": "2026-12-04 10:10",
    "kind": "busy",
@@ -2412,15 +2501,6 @@
     "PEP",
     "SPOT",
     "V"
-   ]
-  },
-  {
-   "ts": 1796228400,
-   "et": "2026-12-02 11:20",
-   "kind": "busy",
-   "text": "1 more breakout (GILD) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "GILD"
    ]
   }
  ],
@@ -10304,6 +10384,11 @@
    "ts": 1796397154,
    "equity": 9738.34,
    "spy": 9602.47
+  },
+  {
+   "ts": 1796397481,
+   "equity": 9729.15,
+   "spy": 9617.21
   }
  ],
  "daily": [
@@ -10447,6 +10532,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796397481,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.9,
+   "errors": [],
+   "run_id": "47363202667",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796397154,
    "phase": "open",
@@ -10836,25 +10931,15 @@
    "errors": [],
    "run_id": "47181083452",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796324416,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 14.6,
-   "errors": [],
-   "run_id": "47179924967",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796397154,
+  "tick_at": 1796397481,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796397166,
-  "candidates": 30,
-  "charts_fetched": 32,
+  "yahoo_time": 1796397496,
+  "candidates": 40,
+  "charts_fetched": 42,
   "ok": true,
   "errors": [],
   "stale_data": false,
