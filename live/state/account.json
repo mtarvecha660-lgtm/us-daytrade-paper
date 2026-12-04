@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796403300,
+  "last_bar_end": 1796403600,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -1188,7 +1188,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 81,
+  "triggers_seen": 82,
   "missed": [
    "BB",
    "BLK",
@@ -1267,7 +1267,8 @@
    "DVN",
    "QBTS",
    "ADI",
-   "TER"
+   "TER",
+   "KLAC"
   ],
   "triggered": [
    "DE",
@@ -1350,7 +1351,8 @@
    "DVN",
    "QBTS",
    "ADI",
-   "TER"
+   "TER",
+   "KLAC"
   ],
   "hits": [
    {
@@ -2000,6 +2002,14 @@
     "or_high": 240.01,
     "or_low": 233.22,
     "pct_over": 0.25
+   },
+   {
+    "symbol": "KLAC",
+    "at": "12:00",
+    "price": 147.84,
+    "or_high": 147.7,
+    "or_low": 145.2,
+    "pct_over": 0.09
    }
   ]
  },
@@ -2007,8 +2017,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 731.7100219726562,
-  "last_ts": 1796403300
+  "last": 732.22998046875,
+  "last_ts": 1796403600
  },
  "seen_trades": 0,
  "daily": [
