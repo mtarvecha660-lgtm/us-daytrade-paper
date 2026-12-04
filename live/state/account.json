@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796407200,
+  "last_bar_end": 1796407800,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -1188,7 +1188,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 87,
+  "triggers_seen": 88,
   "missed": [
    "BB",
    "BLK",
@@ -1273,7 +1273,8 @@
    "BBY",
    "LRCX",
    "RDDT",
-   "DELL"
+   "DELL",
+   "FANG"
   ],
   "triggered": [
    "DE",
@@ -1362,7 +1363,8 @@
    "BBY",
    "LRCX",
    "RDDT",
-   "DELL"
+   "DELL",
+   "FANG"
   ],
   "hits": [
    {
@@ -2060,6 +2062,14 @@
     "or_high": 364.6,
     "or_low": 353.0,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "FANG",
+    "at": "13:05",
+    "price": 181.96,
+    "or_high": 181.89,
+    "or_low": 179.72,
+    "pct_over": 0.04
    }
   ]
  },
@@ -2067,8 +2077,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 728.8300170898438,
-  "last_ts": 1796407200
+  "last": 728.14501953125,
+  "last_ts": 1796407800
  },
  "seen_trades": 0,
  "daily": [

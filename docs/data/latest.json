@@ -1,21 +1,21 @@
 {
- "updated": 1796407546,
- "updated_et": "2026-12-04 13:05 ET",
+ "updated": 1796407861,
+ "updated_et": "2026-12-04 13:11 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2978.4,
-  "equity": 9689.05,
-  "return": -0.031095000000000095,
+  "equity": 9686.85,
+  "return": -0.03131499999999998,
   "started": 1793559735
  },
  "spy": {
-  "value": 9592.6,
-  "return": -0.04074,
+  "value": 9583.58,
+  "return": -0.04164199999999996,
   "start_price": 759.47998046875,
-  "last": 728.8300170898438
+  "last": 728.14501953125
  },
  "position": {
   "symbol": "DE",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-04",
   "hits": [
-   {
-    "symbol": "KO",
-    "at": "10:10",
-    "price": 95.69,
-    "or_high": 95.6,
-    "or_low": 94.81,
-    "pct_over": 0.09
-   },
    {
     "symbol": "LUV",
     "at": "10:10",
@@ -516,9 +508,17 @@
     "or_high": 364.6,
     "or_low": 353.0,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "FANG",
+    "at": "13:05",
+    "price": 181.96,
+    "or_high": 181.89,
+    "or_low": 179.72,
+    "pct_over": 0.04
    }
   ],
-  "n_hits": 87,
+  "n_hits": 88,
   "entries": 1,
   "max_trades": 3
  },
@@ -1688,6 +1688,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796407500,
+   "et": "2026-12-04 13:05",
+   "kind": "busy",
+   "text": "1 more breakout (FANG) not taken: already in DE (one trade at a time)",
+   "symbols": [
+    "FANG"
+   ]
+  },
+  {
    "ts": 1796405400,
    "et": "2026-12-04 12:30",
    "kind": "busy",
@@ -2649,49 +2658,6 @@
    "kind": "fill",
    "text": "BUY 16 TSLA filled at $422.98 (next bar's open $422.90 + slippage). Stop $420.50, target $425.40",
    "symbol": "TSLA"
-  },
-  {
-   "ts": 1796309400,
-   "et": "2026-12-03 09:50",
-   "kind": "order",
-   "text": "BUY 16 TSLA at market (decided on the 09:50 close). opening-range breakout on TSLA: 16 shares, bound by your position cap (16 x 2.45 = $39.20 at the stop) (limits: max loss 40; position cap 16; max order 18; cash 20)",
-   "symbol": "TSLA",
-   "why": {
-    "scanner": "TSLA: the 09:45 bar closed at $422.95, above the 15-min opening range high $422.92 (range 418.08-422.92)",
-    "exit": "plan: entry $422.95, stop $420.50 (opening-range midpoint), target $425.40 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on TSLA: 16 shares, bound by your position cap (16 x 2.45 = $39.20 at the stop) (limits: max loss 40; position cap 16; max order 18; cash 20)",
-    "risk": "trader-risk PASS: entry 422.95 (the latest price), stop 420.50, target 425.40: risk 2.45 a share; max loss $39.20 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": [
-    "CSCO",
-    "COST",
-    "KO",
-    "ABNB",
-    "ISRG",
-    "HD",
-    "UPS",
-    "NKE",
-    "HON",
-    "TMUS",
-    "SYK",
-    "TJX",
-    "SBUX",
-    "CCL",
-    "DASH",
-    "LOW",
-    "DE",
-    "IDXX",
-    "GME",
-    "BX",
-    "MAR",
-    "DAL",
-    "CI",
-    "RCL",
-    "CHWY",
-    "LUV",
-    "LI"
-   ]
   }
  ],
  "equity": [
@@ -10739,6 +10705,11 @@
    "ts": 1796407546,
    "equity": 9689.05,
    "spy": 9592.6
+  },
+  {
+   "ts": 1796407861,
+   "equity": 9686.85,
+   "spy": 9583.58
   }
  ],
  "daily": [
@@ -10882,6 +10853,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796407861,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 9.7,
+   "errors": [],
+   "run_id": "47394933704",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796407546,
    "phase": "open",
@@ -11271,23 +11252,13 @@
    "errors": [],
    "run_id": "47357441331",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796395268,
-   "phase": "open",
-   "status": "ok",
-   "bars": 2,
-   "secs": 5.1,
-   "errors": [],
-   "run_id": "47356506400",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796407546,
+  "tick_at": 1796407861,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796407555,
+  "yahoo_time": 1796407869,
   "candidates": 17,
   "charts_fetched": 19,
   "ok": true,
