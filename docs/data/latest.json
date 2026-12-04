@@ -1,49 +1,39 @@
 {
- "updated": 1796395896,
- "updated_et": "2026-12-04 09:51 ET",
+ "updated": 1796396210,
+ "updated_et": "2026-12-04 09:56 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9705.89,
-  "equity": 9705.89,
-  "return": -0.029411000000000076,
+  "cash": 2978.4,
+  "equity": 9712.4,
+  "return": -0.028760000000000008,
   "started": 1793559735
  },
  "spy": {
-  "value": 9617.82,
-  "return": -0.038217999999999974,
+  "value": 9646.3,
+  "return": -0.035370000000000124,
   "start_price": 759.47998046875,
-  "last": 730.7462768554688
+  "last": 732.9099731445312
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "DE",
   "qty": 10,
-  "plan": {
-   "symbol": "DE",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-04",
-   "entry_time": "9:50 AM",
-   "entry": 673.07,
-   "stop": 667.3,
-   "target": 678.84,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 672.7495,
+  "entry_et": "09:50",
+  "stop": 667.3,
+  "target": 678.84,
+  "last": null,
   "why": {
    "scanner": "DE: the 09:45 bar closed at $673.07, above the 15-min opening range high $672.37 (range 662.24-672.37)",
    "exit": "plan: entry $673.07, stop $667.30 (opening-range midpoint), target $678.84 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on DE: 10 shares, bound by your position cap (10 x 5.77 = $57.70 at the stop) (limits: max loss 17; position cap 10; max order 11; cash 12)",
    "risk": "trader-risk PASS: entry 673.07 (the latest price), stop 667.30, target 678.84: risk 5.77 a share; max loss $57.70 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1796395800,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-04",
   "hits": [
@@ -70,13 +60,117 @@
     "or_high": 82.71,
     "or_low": 80.28,
     "pct_over": 0.21
+   },
+   {
+    "symbol": "BB",
+    "at": "09:55",
+    "price": 10.87,
+    "or_high": 10.86,
+    "or_low": 10.55,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "BLK",
+    "at": "09:55",
+    "price": 1160.46,
+    "or_high": 1160.04,
+    "or_low": 1149.61,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "CAT",
+    "at": "09:55",
+    "price": 589.8,
+    "or_high": 589.79,
+    "or_low": 581.07,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "EXPE",
+    "at": "09:55",
+    "price": 256.95,
+    "or_high": 256.87,
+    "or_low": 254.6,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "FSLR",
+    "at": "09:55",
+    "price": 152.69,
+    "or_high": 152.52,
+    "or_low": 149.5,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "HMC",
+    "at": "09:55",
+    "price": 34.58,
+    "or_high": 34.57,
+    "or_low": 34.31,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "HPQ",
+    "at": "09:55",
+    "price": 32.76,
+    "or_high": 32.74,
+    "or_low": 31.5,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "LYFT",
+    "at": "09:55",
+    "price": 17.34,
+    "or_high": 17.32,
+    "or_low": 17.07,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "MMM",
+    "at": "09:55",
+    "price": 193.57,
+    "or_high": 193.43,
+    "or_low": 190.92,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "RIVN",
+    "at": "09:55",
+    "price": 12.64,
+    "or_high": 12.63,
+    "or_low": 12.29,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "SNPS",
+    "at": "09:55",
+    "price": 416.56,
+    "or_high": 416.5,
+    "or_low": 404.33,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "Z",
+    "at": "09:55",
+    "price": 30.7,
+    "or_high": 30.66,
+    "or_low": 29.55,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "ZM",
+    "at": "09:55",
+    "price": 92.6,
+    "or_high": 92.58,
+    "or_low": 89.97,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 3,
+  "n_hits": 16,
   "entries": 1,
   "max_trades": 3
  },
- "next_move": "Buying 10 DE at the next bar's open (signal at 09:50 ET). Then: stop $667.30, target $678.84.",
+ "next_move": "Holding 10 DE bought at $672.75. It sells at the stop $667.30, the target $678.84, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 47,
   "wins": 24,
@@ -1242,6 +1336,34 @@
  ],
  "decisions": [
   {
+   "ts": 1796396100,
+   "et": "2026-12-04 09:55",
+   "kind": "busy",
+   "text": "13 more breakouts (BB, BLK, CAT, EXPE, FSLR, HMC, HPQ, LYFT ...) not taken: already in DE (one trade at a time)",
+   "symbols": [
+    "BB",
+    "BLK",
+    "CAT",
+    "EXPE",
+    "FSLR",
+    "HMC",
+    "HPQ",
+    "LYFT",
+    "MMM",
+    "RIVN",
+    "SNPS",
+    "Z",
+    "ZM"
+   ]
+  },
+  {
+   "ts": 1796395800,
+   "et": "2026-12-04 09:50",
+   "kind": "fill",
+   "text": "BUY 10 DE filled at $672.75 (next bar's open $672.61 + slippage). Stop $667.30, target $678.84",
+   "symbol": "DE"
+  },
+  {
    "ts": 1796395800,
    "et": "2026-12-04 09:50",
    "kind": "order",
@@ -2177,28 +2299,6 @@
    "symbols": [
     "DOCU",
     "KO"
-   ]
-  },
-  {
-   "ts": 1796225100,
-   "et": "2026-12-02 10:25",
-   "kind": "busy",
-   "text": "5 more breakouts (CPNG, PDD, SONY, T, VZ) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "CPNG",
-    "PDD",
-    "SONY",
-    "T",
-    "VZ"
-   ]
-  },
-  {
-   "ts": 1796224800,
-   "et": "2026-12-02 10:20",
-   "kind": "busy",
-   "text": "1 more breakout (DUK) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "DUK"
    ]
   }
  ],
@@ -10062,6 +10162,11 @@
    "ts": 1796395896,
    "equity": 9705.89,
    "spy": 9617.82
+  },
+  {
+   "ts": 1796396210,
+   "equity": 9712.4,
+   "spy": 9646.3
   }
  ],
  "daily": [
@@ -10205,6 +10310,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796396210,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.9,
+   "errors": [],
+   "run_id": "47359317956",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796395896,
    "phase": "open",
@@ -10594,29 +10709,19 @@
    "errors": [],
    "run_id": "47176968418",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796323091,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.1,
-   "errors": [],
-   "run_id": "47175990361",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796395896,
+  "tick_at": 1796396210,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796395902,
-  "candidates": 21,
-  "charts_fetched": 22,
+  "yahoo_time": 1796396222,
+  "candidates": 48,
+  "charts_fetched": 50,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

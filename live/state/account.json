@@ -1,5 +1,5 @@
 {
- "cash": 9705.8902,
+ "cash": 2978.3952,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1137,11 +1137,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796395800,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1796396100,
+  "position": {
    "symbol": "DE",
    "qty": 10,
+   "entry_fill": 672.7495,
+   "entry_ts": 1796395800,
    "plan": {
     "symbol": "DE",
     "side": "buy",
@@ -1153,7 +1154,8 @@
     "target": 678.84,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 672.614990234375
    },
    "why": {
     "scanner": "DE: the 09:45 bar closed at $673.07, above the 15-min opening range high $672.37 (range 662.24-672.37)",
@@ -1162,9 +1164,9 @@
     "risk": "trader-risk PASS: entry 673.07 (the latest price), stop 667.30, target 678.84: risk 5.77 a share; max loss $57.70 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1796395800,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1174,16 +1176,51 @@
     "kind": "entry",
     "max_loss": 57.7,
     "at": "2026-12-04T09:50:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-04",
+    "symbol": "DE",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 10
    }
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 3,
-  "missed": [],
+  "triggers_seen": 16,
+  "missed": [
+   "BB",
+   "BLK",
+   "CAT",
+   "EXPE",
+   "FSLR",
+   "HMC",
+   "HPQ",
+   "LYFT",
+   "MMM",
+   "RIVN",
+   "SNPS",
+   "Z",
+   "ZM"
+  ],
   "triggered": [
    "DE",
    "RUN",
-   "SWKS"
+   "SWKS",
+   "BB",
+   "BLK",
+   "CAT",
+   "EXPE",
+   "FSLR",
+   "HMC",
+   "HPQ",
+   "LYFT",
+   "MMM",
+   "RIVN",
+   "SNPS",
+   "Z",
+   "ZM"
   ],
   "hits": [
    {
@@ -1209,6 +1246,110 @@
     "or_high": 82.71,
     "or_low": 80.28,
     "pct_over": 0.21
+   },
+   {
+    "symbol": "BB",
+    "at": "09:55",
+    "price": 10.87,
+    "or_high": 10.86,
+    "or_low": 10.55,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "BLK",
+    "at": "09:55",
+    "price": 1160.46,
+    "or_high": 1160.04,
+    "or_low": 1149.61,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "CAT",
+    "at": "09:55",
+    "price": 589.8,
+    "or_high": 589.79,
+    "or_low": 581.07,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "EXPE",
+    "at": "09:55",
+    "price": 256.95,
+    "or_high": 256.87,
+    "or_low": 254.6,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "FSLR",
+    "at": "09:55",
+    "price": 152.69,
+    "or_high": 152.52,
+    "or_low": 149.5,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "HMC",
+    "at": "09:55",
+    "price": 34.58,
+    "or_high": 34.57,
+    "or_low": 34.31,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "HPQ",
+    "at": "09:55",
+    "price": 32.76,
+    "or_high": 32.74,
+    "or_low": 31.5,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "LYFT",
+    "at": "09:55",
+    "price": 17.34,
+    "or_high": 17.32,
+    "or_low": 17.07,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "MMM",
+    "at": "09:55",
+    "price": 193.57,
+    "or_high": 193.43,
+    "or_low": 190.92,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "RIVN",
+    "at": "09:55",
+    "price": 12.64,
+    "or_high": 12.63,
+    "or_low": 12.29,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "SNPS",
+    "at": "09:55",
+    "price": 416.56,
+    "or_high": 416.5,
+    "or_low": 404.33,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "Z",
+    "at": "09:55",
+    "price": 30.7,
+    "or_high": 30.66,
+    "or_low": 29.55,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "ZM",
+    "at": "09:55",
+    "price": 92.6,
+    "or_high": 92.58,
+    "or_low": 89.97,
+    "pct_over": 0.02
    }
   ]
  },
@@ -1216,8 +1357,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 730.7462768554688,
-  "last_ts": 1796395800
+  "last": 732.9099731445312,
+  "last_ts": 1796396100
  },
  "seen_trades": 0,
  "daily": [
