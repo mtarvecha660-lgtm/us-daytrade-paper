@@ -1,21 +1,21 @@
 {
- "updated": 1796413204,
- "updated_et": "2026-12-04 14:40 ET",
+ "updated": 1796413517,
+ "updated_et": "2026-12-04 14:45 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2978.4,
-  "equity": 9661.86,
-  "return": -0.0338139999999999,
+  "equity": 9664.76,
+  "return": -0.033524,
   "started": 1793559735
  },
  "spy": {
-  "value": 9602.86,
-  "return": -0.039713999999999916,
+  "value": 9608.13,
+  "return": -0.03918700000000008,
   "start_price": 759.47998046875,
-  "last": 729.6099853515625
+  "last": 730.010009765625
  },
  "position": {
   "symbol": "DE",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-04",
   "hits": [
-   {
-    "symbol": "WMT",
-    "at": "10:10",
-    "price": 128.2,
-    "or_high": 128.13,
-    "or_low": 127.19,
-    "pct_over": 0.05
-   },
    {
     "symbol": "CI",
     "at": "10:15",
@@ -516,9 +508,17 @@
     "or_high": 59.83,
     "or_low": 58.52,
     "pct_over": 0.17
+   },
+   {
+    "symbol": "MRVL",
+    "at": "14:40",
+    "price": 155.01,
+    "or_high": 155.0,
+    "or_low": 151.24,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 89,
+  "n_hits": 90,
   "entries": 1,
   "max_trades": 3
  },
@@ -1688,6 +1688,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796413200,
+   "et": "2026-12-04 14:40",
+   "kind": "busy",
+   "text": "1 more breakout (MRVL) not taken: already in DE (one trade at a time)",
+   "symbols": [
+    "MRVL"
+   ]
+  },
+  {
    "ts": 1796409300,
    "et": "2026-12-04 13:35",
    "kind": "busy",
@@ -2627,39 +2636,6 @@
    "kind": "exit",
    "text": "SELL 16 TSLA at $425.40: target $425.40 hit (1R). P&L $+38.65 (+0.99R)",
    "symbol": "TSLA"
-  },
-  {
-   "ts": 1796309700,
-   "et": "2026-12-03 09:55",
-   "kind": "busy",
-   "text": "25 more breakouts (AAL, ADBE, ADI, AEP, APO, AXP, BAC, BBY ...) not taken: already in TSLA (one trade at a time)",
-   "symbols": [
-    "AAL",
-    "ADBE",
-    "ADI",
-    "AEP",
-    "APO",
-    "AXP",
-    "BAC",
-    "BBY",
-    "HLT",
-    "HOOD",
-    "IBM",
-    "KKR",
-    "LRCX",
-    "MDB",
-    "NCLH",
-    "PYPL",
-    "RIVN",
-    "ROST",
-    "SE",
-    "SMCI",
-    "SOFI",
-    "TXN",
-    "UAL",
-    "W",
-    "XPEV"
-   ]
   }
  ],
  "equity": [
@@ -10797,6 +10773,11 @@
    "ts": 1796413204,
    "equity": 9661.86,
    "spy": 9602.86
+  },
+  {
+   "ts": 1796413517,
+   "equity": 9664.76,
+   "spy": 9608.13
   }
  ],
  "daily": [
@@ -10940,6 +10921,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796413517,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.6,
+   "errors": [],
+   "run_id": "47411533414",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796413204,
    "phase": "open",
@@ -11329,23 +11320,13 @@
    "errors": [],
    "run_id": "47374878063",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796400942,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.4,
-   "errors": [],
-   "run_id": "47373899893",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796413204,
+  "tick_at": 1796413517,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796413213,
+  "yahoo_time": 1796413526,
   "candidates": 14,
   "charts_fetched": 16,
   "ok": true,
