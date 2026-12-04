@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796404200,
+  "last_bar_end": 1796404500,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -1188,7 +1188,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 83,
+  "triggers_seen": 86,
   "missed": [
    "BB",
    "BLK",
@@ -1269,7 +1269,10 @@
    "ADI",
    "TER",
    "KLAC",
-   "PFE"
+   "PFE",
+   "BBY",
+   "LRCX",
+   "RDDT"
   ],
   "triggered": [
    "DE",
@@ -1354,7 +1357,10 @@
    "ADI",
    "TER",
    "KLAC",
-   "PFE"
+   "PFE",
+   "BBY",
+   "LRCX",
+   "RDDT"
   ],
   "hits": [
    {
@@ -2020,6 +2026,30 @@
     "or_high": 28.94,
     "or_low": 28.5,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "BBY",
+    "at": "12:15",
+    "price": 106.3,
+    "or_high": 106.26,
+    "or_low": 104.34,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "LRCX",
+    "at": "12:15",
+    "price": 200.06,
+    "or_high": 200.0,
+    "or_low": 194.1,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "RDDT",
+    "at": "12:15",
+    "price": 98.79,
+    "or_high": 98.7,
+    "or_low": 96.18,
+    "pct_over": 0.09
    }
   ]
  },
@@ -2027,8 +2057,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 731.3699951171875,
-  "last_ts": 1796404200
+  "last": 731.6099853515625,
+  "last_ts": 1796404500
  },
  "seen_trades": 0,
  "daily": [

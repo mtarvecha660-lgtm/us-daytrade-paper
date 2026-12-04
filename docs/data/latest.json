@@ -1,21 +1,21 @@
 {
- "updated": 1796404400,
- "updated_et": "2026-12-04 12:13 ET",
+ "updated": 1796404718,
+ "updated_et": "2026-12-04 12:18 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2978.4,
-  "equity": 9690.95,
-  "return": -0.03090499999999996,
+  "equity": 9691.65,
+  "return": -0.030835000000000057,
   "started": 1793559735
  },
  "spy": {
-  "value": 9626.03,
-  "return": -0.0373969999999999,
+  "value": 9629.19,
+  "return": -0.03708099999999992,
   "start_price": 759.47998046875,
-  "last": 731.3699951171875
+  "last": 731.6099853515625
  },
  "position": {
   "symbol": "DE",
@@ -37,30 +37,6 @@
  "today": {
   "date": "2026-12-04",
   "hits": [
-   {
-    "symbol": "SBUX",
-    "at": "10:05",
-    "price": 111.04,
-    "or_high": 110.84,
-    "or_low": 109.32,
-    "pct_over": 0.19
-   },
-   {
-    "symbol": "T",
-    "at": "10:05",
-    "price": 23.39,
-    "or_high": 23.35,
-    "or_low": 23.15,
-    "pct_over": 0.17
-   },
-   {
-    "symbol": "VZ",
-    "at": "10:05",
-    "price": 48.94,
-    "or_high": 48.8,
-    "or_low": 48.0,
-    "pct_over": 0.28
-   },
    {
     "symbol": "JNJ",
     "at": "10:10",
@@ -516,9 +492,33 @@
     "or_high": 28.94,
     "or_low": 28.5,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "BBY",
+    "at": "12:15",
+    "price": 106.3,
+    "or_high": 106.26,
+    "or_low": 104.34,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "LRCX",
+    "at": "12:15",
+    "price": 200.06,
+    "or_high": 200.0,
+    "or_low": 194.1,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "RDDT",
+    "at": "12:15",
+    "price": 98.79,
+    "or_high": 98.7,
+    "or_low": 96.18,
+    "pct_over": 0.09
    }
   ],
-  "n_hits": 83,
+  "n_hits": 86,
   "entries": 1,
   "max_trades": 3
  },
@@ -1688,6 +1688,17 @@
  ],
  "decisions": [
   {
+   "ts": 1796404500,
+   "et": "2026-12-04 12:15",
+   "kind": "busy",
+   "text": "3 more breakouts (BBY, LRCX, RDDT) not taken: already in DE (one trade at a time)",
+   "symbols": [
+    "BBY",
+    "LRCX",
+    "RDDT"
+   ]
+  },
+  {
    "ts": 1796404200,
    "et": "2026-12-04 12:10",
    "kind": "busy",
@@ -2679,15 +2690,6 @@
    "kind": "exit",
    "text": "SELL 4 MU at $726.13: flat by 15:55 ET (the skill's flat-by rule). P&L $-72.50 (-0.85R)",
    "symbol": "MU"
-  },
-  {
-   "ts": 1796242500,
-   "et": "2026-12-02 15:15",
-   "kind": "busy",
-   "text": "1 more breakout (ADBE) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "ADBE"
-   ]
   }
  ],
  "equity": [
@@ -10685,6 +10687,11 @@
    "ts": 1796404400,
    "equity": 9690.95,
    "spy": 9626.03
+  },
+  {
+   "ts": 1796404718,
+   "equity": 9691.65,
+   "spy": 9629.19
   }
  ],
  "daily": [
@@ -10828,6 +10835,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796404718,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 13.6,
+   "errors": [],
+   "run_id": "47385549747",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796404400,
    "phase": "open",
@@ -11217,29 +11234,19 @@
    "errors": [],
    "run_id": "47203057119",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796331685,
-   "phase": "after-close",
-   "status": "ok",
-   "bars": 2,
-   "secs": 11.2,
-   "errors": [],
-   "run_id": "47202097699",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796404400,
+  "tick_at": 1796404718,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796404408,
+  "yahoo_time": 1796404729,
   "candidates": 25,
   "charts_fetched": 27,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
