@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796397600,
+  "last_bar_end": 1796397900,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -1188,7 +1188,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 53,
+  "triggers_seen": 55,
   "missed": [
    "BB",
    "BLK",
@@ -1239,7 +1239,9 @@
    "TGT",
    "UBER",
    "UPS",
-   "W"
+   "W",
+   "MCD",
+   "SYK"
   ],
   "triggered": [
    "DE",
@@ -1294,7 +1296,9 @@
    "TGT",
    "UBER",
    "UPS",
-   "W"
+   "W",
+   "MCD",
+   "SYK"
   ],
   "hits": [
    {
@@ -1720,6 +1724,22 @@
     "or_high": 100.06,
     "or_low": 98.12,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "MCD",
+    "at": "10:25",
+    "price": 285.74,
+    "or_high": 285.59,
+    "or_low": 283.95,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "SYK",
+    "at": "10:25",
+    "price": 321.03,
+    "or_high": 320.97,
+    "or_low": 317.25,
+    "pct_over": 0.02
    }
   ]
  },
@@ -1727,8 +1747,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 731.3150024414062,
-  "last_ts": 1796397600
+  "last": 729.8699951171875,
+  "last_ts": 1796397900
  },
  "seen_trades": 0,
  "daily": [
