@@ -1,21 +1,21 @@
 {
- "updated": 1796400942,
- "updated_et": "2026-12-04 11:15 ET",
+ "updated": 1796401258,
+ "updated_et": "2026-12-04 11:20 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2978.4,
-  "equity": 9699.88,
-  "return": -0.03001200000000004,
+  "equity": 9708.85,
+  "return": -0.029115000000000002,
   "started": 1793559735
  },
  "spy": {
-  "value": 9613.0,
-  "return": -0.03869999999999996,
+  "value": 9621.03,
+  "return": -0.03789699999999996,
   "start_price": 759.47998046875,
-  "last": 730.3800048828125
+  "last": 730.989990234375
  },
  "position": {
   "symbol": "DE",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-04",
   "hits": [
-   {
-    "symbol": "FSLR",
-    "at": "09:55",
-    "price": 152.69,
-    "or_high": 152.52,
-    "or_low": 149.5,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "HMC",
-    "at": "09:55",
-    "price": 34.58,
-    "or_high": 34.57,
-    "or_low": 34.31,
-    "pct_over": 0.01
-   },
    {
     "symbol": "HPQ",
     "at": "09:55",
@@ -516,9 +500,25 @@
     "or_high": 258.7,
     "or_low": 240.5,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "LLY",
+    "at": "11:15",
+    "price": 1429.68,
+    "or_high": 1427.01,
+    "or_low": 1410.85,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "SNOW",
+    "at": "11:15",
+    "price": 297.67,
+    "or_high": 297.5,
+    "or_low": 279.25,
+    "pct_over": 0.06
    }
   ],
-  "n_hits": 67,
+  "n_hits": 69,
   "entries": 1,
   "max_trades": 3
  },
@@ -1688,6 +1688,16 @@
  ],
  "decisions": [
   {
+   "ts": 1796400900,
+   "et": "2026-12-04 11:15",
+   "kind": "busy",
+   "text": "2 more breakouts (LLY, SNOW) not taken: already in DE (one trade at a time)",
+   "symbols": [
+    "LLY",
+    "SNOW"
+   ]
+  },
+  {
    "ts": 1796400600,
    "et": "2026-12-04 11:10",
    "kind": "busy",
@@ -2673,17 +2683,6 @@
    "text": "1 more breakout (GD) not taken: already in MU (one trade at a time)",
    "symbols": [
     "GD"
-   ]
-  },
-  {
-   "ts": 1796233200,
-   "et": "2026-12-02 12:40",
-   "kind": "busy",
-   "text": "3 more breakouts (CSCO, NXPI, PLTR) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "CSCO",
-    "NXPI",
-    "PLTR"
    ]
   }
  ],
@@ -10627,6 +10626,11 @@
    "ts": 1796400942,
    "equity": 9699.88,
    "spy": 9613.0
+  },
+  {
+   "ts": 1796401258,
+   "equity": 9708.85,
+   "spy": 9621.03
   }
  ],
  "daily": [
@@ -10770,6 +10774,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796401258,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.3,
+   "errors": [],
+   "run_id": "47374878063",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796400942,
    "phase": "open",
@@ -11159,29 +11173,19 @@
    "errors": [],
    "run_id": "47192674872",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796328202,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.1,
-   "errors": [],
-   "run_id": "47191717354",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796400942,
+  "tick_at": 1796401258,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796400951,
-  "candidates": 17,
-  "charts_fetched": 19,
+  "yahoo_time": 1796401268,
+  "candidates": 23,
+  "charts_fetched": 25,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

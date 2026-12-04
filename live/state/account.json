@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796400600,
+  "last_bar_end": 1796400900,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -1188,7 +1188,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 67,
+  "triggers_seen": 69,
   "missed": [
    "BB",
    "BLK",
@@ -1253,7 +1253,9 @@
    "DUOL",
    "VRTX",
    "XOM",
-   "MRNA"
+   "MRNA",
+   "LLY",
+   "SNOW"
   ],
   "triggered": [
    "DE",
@@ -1322,7 +1324,9 @@
    "DUOL",
    "VRTX",
    "XOM",
-   "MRNA"
+   "MRNA",
+   "LLY",
+   "SNOW"
   ],
   "hits": [
    {
@@ -1860,6 +1864,22 @@
     "or_high": 258.7,
     "or_low": 240.5,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "LLY",
+    "at": "11:15",
+    "price": 1429.68,
+    "or_high": 1427.01,
+    "or_low": 1410.85,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "SNOW",
+    "at": "11:15",
+    "price": 297.67,
+    "or_high": 297.5,
+    "or_low": 279.25,
+    "pct_over": 0.06
    }
   ]
  },
@@ -1867,8 +1887,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 730.3800048828125,
-  "last_ts": 1796400600
+  "last": 730.989990234375,
+  "last_ts": 1796400900
  },
  "seen_trades": 0,
  "daily": [
