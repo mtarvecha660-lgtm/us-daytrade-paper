@@ -1,38 +1,23 @@
 {
- "updated": 1796417593,
- "updated_et": "2026-12-04 15:53 ET",
+ "updated": 1796417911,
+ "updated_et": "2026-12-04 15:58 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2978.4,
-  "equity": 9696.55,
-  "return": -0.030345000000000066,
+  "cash": 9686.1,
+  "equity": 9686.1,
+  "return": -0.03138999999999992,
   "started": 1793559735
  },
  "spy": {
-  "value": 9586.67,
-  "return": -0.04133299999999995,
+  "value": 9586.18,
+  "return": -0.04138199999999992,
   "start_price": 759.47998046875,
-  "last": 728.3800048828125
+  "last": 728.342529296875
  },
- "position": {
-  "symbol": "DE",
-  "qty": 10,
-  "entry": 672.7495,
-  "entry_et": "09:50",
-  "stop": 667.3,
-  "target": 678.84,
-  "last": null,
-  "why": {
-   "scanner": "DE: the 09:45 bar closed at $673.07, above the 15-min opening range high $672.37 (range 662.24-672.37)",
-   "exit": "plan: entry $673.07, stop $667.30 (opening-range midpoint), target $678.84 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on DE: 10 shares, bound by your position cap (10 x 5.77 = $57.70 at the stop) (limits: max loss 17; position cap 10; max order 11; cash 12)",
-   "risk": "trader-risk PASS: entry 673.07 (the latest price), stop 667.30, target 678.84: risk 5.77 a share; max loss $57.70 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
-   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
- },
+ "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-04",
@@ -522,23 +507,23 @@
   "entries": 1,
   "max_trades": 3
  },
- "next_move": "Holding 10 DE bought at $672.75. It sells at the stop $667.30, the target $678.84, or at 15:55 ET, whichever comes first.",
+ "next_move": "No new entries after 15:30 ET (the skill's rule). Flat, waiting for tomorrow.",
  "stats": {
-  "trades": 47,
+  "trades": 48,
   "wins": 24,
-  "win_rate": 0.5106382978723404,
-  "avg_r": -0.025297872340425565,
-  "t_stat_r": -0.19449646824417413,
-  "net_pnl": -294.14,
-  "profit_factor": 0.8105244171889796,
-  "expectancy_usd": -6.26,
+  "win_rate": 0.5,
+  "avg_r": -0.0319166666666667,
+  "t_stat_r": -0.2503231400224502,
+  "net_pnl": -313.93,
+  "profit_factor": 0.8003218460990472,
+  "expectancy_usd": -6.54,
   "avg_win": 52.43,
-  "avg_loss": -67.5,
-  "costs_usd": 95.38,
+  "avg_loss": -65.51,
+  "costs_usd": 98.07,
   "exits": {
    "stop": 17,
    "target": 16,
-   "flat-by": 14
+   "flat-by": 15
   }
  },
  "curve": {
@@ -557,6 +542,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-12-04",
+   "symbol": "DE",
+   "qty": 10,
+   "entry_et": "09:50",
+   "entry_fill": 672.7495,
+   "exit_et": "15:55",
+   "exit_fill": 670.7708,
+   "exit_reason": "flat by 15:55 ET (the skill's flat-by rule)",
+   "stop": 667.3,
+   "target": 678.84,
+   "pnl": -19.79,
+   "r": -0.343,
+   "risk_usd": 57.7,
+   "cost_usd": 2.69,
+   "why": {
+    "scanner": "DE: the 09:45 bar closed at $673.07, above the 15-min opening range high $672.37 (range 662.24-672.37)",
+    "exit": "plan: entry $673.07, stop $667.30 (opening-range midpoint), target $678.84 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on DE: 10 shares, bound by your position cap (10 x 5.77 = $57.70 at the stop) (limits: max loss 17; position cap 10; max order 11; cash 12)",
+    "risk": "trader-risk PASS: entry 673.07 (the latest price), stop 667.30, target 678.84: risk 5.77 a share; max loss $57.70 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-03",
    "symbol": "MSTR",
@@ -1688,6 +1697,13 @@
  ],
  "decisions": [
   {
+   "ts": 1796417700,
+   "et": "2026-12-04 15:55",
+   "kind": "exit",
+   "text": "SELL 10 DE at $670.77: flat by 15:55 ET (the skill's flat-by rule). P&L $-19.79 (-0.34R)",
+   "symbol": "DE"
+  },
+  {
    "ts": 1796413200,
    "et": "2026-12-04 14:40",
    "kind": "busy",
@@ -2629,13 +2645,6 @@
     "CMG",
     "ZM"
    ]
-  },
-  {
-   "ts": 1796310000,
-   "et": "2026-12-03 10:00",
-   "kind": "exit",
-   "text": "SELL 16 TSLA at $425.40: target $425.40 hit (1R). P&L $+38.65 (+0.99R)",
-   "symbol": "TSLA"
   }
  ],
  "equity": [
@@ -10843,6 +10852,11 @@
    "ts": 1796417593,
    "equity": 9696.55,
    "spy": 9586.67
+  },
+  {
+   "ts": 1796417911,
+   "equity": 9686.1,
+   "spy": 9586.18
   }
  ],
  "daily": [
@@ -10986,6 +11000,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796417911,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.4,
+   "errors": [],
+   "run_id": "47423911294",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796417593,
    "phase": "open",
@@ -11375,29 +11399,19 @@
    "errors": [],
    "run_id": "47388396378",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796405348,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.2,
-   "errors": [],
-   "run_id": "47387451853",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796417593,
+  "tick_at": 1796417911,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796417603,
-  "candidates": 20,
-  "charts_fetched": 22,
+  "yahoo_time": 1796417919,
+  "candidates": 19,
+  "charts_fetched": 21,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
