@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796398500,
+  "last_bar_end": 1796398800,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -1188,7 +1188,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 57,
+  "triggers_seen": 60,
   "missed": [
    "BB",
    "BLK",
@@ -1243,7 +1243,10 @@
    "MCD",
    "SYK",
    "GILD",
-   "IONQ"
+   "IONQ",
+   "ENPH",
+   "QCOM",
+   "SEDG"
   ],
   "triggered": [
    "DE",
@@ -1302,7 +1305,10 @@
    "MCD",
    "SYK",
    "GILD",
-   "IONQ"
+   "IONQ",
+   "ENPH",
+   "QCOM",
+   "SEDG"
   ],
   "hits": [
    {
@@ -1760,6 +1766,30 @@
     "or_high": 34.81,
     "or_low": 33.17,
     "pct_over": 0.12
+   },
+   {
+    "symbol": "ENPH",
+    "at": "10:40",
+    "price": 22.73,
+    "or_high": 22.68,
+    "or_low": 22.32,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "QCOM",
+    "at": "10:40",
+    "price": 165.33,
+    "or_high": 165.24,
+    "or_low": 161.94,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "SEDG",
+    "at": "10:40",
+    "price": 21.51,
+    "or_high": 21.47,
+    "or_low": 20.71,
+    "pct_over": 0.19
    }
   ]
  },
@@ -1767,8 +1797,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 729.739990234375,
-  "last_ts": 1796398500
+  "last": 730.6900024414062,
+  "last_ts": 1796398800
  },
  "seen_trades": 0,
  "daily": [
