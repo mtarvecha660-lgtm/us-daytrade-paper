@@ -1,21 +1,21 @@
 {
- "updated": 1796400628,
- "updated_et": "2026-12-04 11:10 ET",
+ "updated": 1796400942,
+ "updated_et": "2026-12-04 11:15 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2978.4,
-  "equity": 9717.25,
-  "return": -0.02827500000000005,
+  "equity": 9699.88,
+  "return": -0.03001200000000004,
   "started": 1793559735
  },
  "spy": {
-  "value": 9609.84,
-  "return": -0.03901599999999994,
+  "value": 9613.0,
+  "return": -0.03869999999999996,
   "start_price": 759.47998046875,
-  "last": 730.1400146484375
+  "last": 730.3800048828125
  },
  "position": {
   "symbol": "DE",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-04",
   "hits": [
-   {
-    "symbol": "EXPE",
-    "at": "09:55",
-    "price": 256.95,
-    "or_high": 256.87,
-    "or_low": 254.6,
-    "pct_over": 0.03
-   },
    {
     "symbol": "FSLR",
     "at": "09:55",
@@ -516,9 +508,17 @@
     "or_high": 162.16,
     "or_low": 160.68,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "MRNA",
+    "at": "11:10",
+    "price": 258.89,
+    "or_high": 258.7,
+    "or_low": 240.5,
+    "pct_over": 0.07
    }
   ],
-  "n_hits": 66,
+  "n_hits": 67,
   "entries": 1,
   "max_trades": 3
  },
@@ -1688,6 +1688,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796400600,
+   "et": "2026-12-04 11:10",
+   "kind": "busy",
+   "text": "1 more breakout (MRNA) not taken: already in DE (one trade at a time)",
+   "symbols": [
+    "MRNA"
+   ]
+  },
+  {
    "ts": 1796400000,
    "et": "2026-12-04 11:00",
    "kind": "busy",
@@ -2675,16 +2684,6 @@
     "CSCO",
     "NXPI",
     "PLTR"
-   ]
-  },
-  {
-   "ts": 1796232900,
-   "et": "2026-12-02 12:35",
-   "kind": "busy",
-   "text": "2 more breakouts (ASML, AVGO) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "ASML",
-    "AVGO"
    ]
   }
  ],
@@ -10623,6 +10622,11 @@
    "ts": 1796400628,
    "equity": 9717.25,
    "spy": 9609.84
+  },
+  {
+   "ts": 1796400942,
+   "equity": 9699.88,
+   "spy": 9613.0
   }
  ],
  "daily": [
@@ -10766,6 +10770,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796400942,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.4,
+   "errors": [],
+   "run_id": "47373899893",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796400628,
    "phase": "open",
@@ -11155,25 +11169,15 @@
    "errors": [],
    "run_id": "47191717354",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796327888,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.1,
-   "errors": [],
-   "run_id": "47190754067",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796400628,
+  "tick_at": 1796400942,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796400634,
-  "candidates": 22,
-  "charts_fetched": 24,
+  "yahoo_time": 1796400951,
+  "candidates": 17,
+  "charts_fetched": 19,
   "ok": true,
   "errors": [],
   "stale_data": false,
