@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796401800,
+  "last_bar_end": 1796402100,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -1188,7 +1188,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 75,
+  "triggers_seen": 76,
   "missed": [
    "BB",
    "BLK",
@@ -1261,7 +1261,8 @@
    "WDC",
    "MU",
    "TMO",
-   "ON"
+   "ON",
+   "IBM"
   ],
   "triggered": [
    "DE",
@@ -1338,7 +1339,8 @@
    "WDC",
    "MU",
    "TMO",
-   "ON"
+   "ON",
+   "IBM"
   ],
   "hits": [
    {
@@ -1940,6 +1942,14 @@
     "or_high": 68.36,
     "or_low": 67.44,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "IBM",
+    "at": "11:35",
+    "price": 280.0,
+    "or_high": 278.91,
+    "or_low": 273.49,
+    "pct_over": 0.39
    }
   ]
  },
@@ -1947,8 +1957,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 731.4000244140625,
-  "last_ts": 1796401800
+  "last": 730.8400268554688,
+  "last_ts": 1796402100
  },
  "seen_trades": 0,
  "daily": [
