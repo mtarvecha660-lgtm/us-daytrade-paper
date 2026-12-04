@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796403000,
+  "last_bar_end": 1796403300,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -1188,7 +1188,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 79,
+  "triggers_seen": 81,
   "missed": [
    "BB",
    "BLK",
@@ -1265,7 +1265,9 @@
    "IBM",
    "ABNB",
    "DVN",
-   "QBTS"
+   "QBTS",
+   "ADI",
+   "TER"
   ],
   "triggered": [
    "DE",
@@ -1346,7 +1348,9 @@
    "IBM",
    "ABNB",
    "DVN",
-   "QBTS"
+   "QBTS",
+   "ADI",
+   "TER"
   ],
   "hits": [
    {
@@ -1980,6 +1984,22 @@
     "or_high": 10.77,
     "or_low": 10.17,
     "pct_over": 0.65
+   },
+   {
+    "symbol": "ADI",
+    "at": "11:55",
+    "price": 357.4,
+    "or_high": 357.25,
+    "or_low": 352.26,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "TER",
+    "at": "11:55",
+    "price": 240.6,
+    "or_high": 240.01,
+    "or_low": 233.22,
+    "pct_over": 0.25
    }
   ]
  },
@@ -1987,8 +2007,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 731.5399780273438,
-  "last_ts": 1796403000
+  "last": 731.7100219726562,
+  "last_ts": 1796403300
  },
  "seen_trades": 0,
  "daily": [
