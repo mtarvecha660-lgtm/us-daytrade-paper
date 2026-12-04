@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796397300,
+  "last_bar_end": 1796397600,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -1188,7 +1188,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 39,
+  "triggers_seen": 53,
   "missed": [
    "BB",
    "BLK",
@@ -1225,7 +1225,21 @@
    "IDXX",
    "MDT",
    "TMUS",
-   "ZTS"
+   "ZTS",
+   "AMGN",
+   "CHTR",
+   "CSCO",
+   "D",
+   "F",
+   "HD",
+   "ISRG",
+   "LMT",
+   "RCL",
+   "REGN",
+   "TGT",
+   "UBER",
+   "UPS",
+   "W"
   ],
   "triggered": [
    "DE",
@@ -1266,7 +1280,21 @@
    "IDXX",
    "MDT",
    "TMUS",
-   "ZTS"
+   "ZTS",
+   "AMGN",
+   "CHTR",
+   "CSCO",
+   "D",
+   "F",
+   "HD",
+   "ISRG",
+   "LMT",
+   "RCL",
+   "REGN",
+   "TGT",
+   "UBER",
+   "UPS",
+   "W"
   ],
   "hits": [
    {
@@ -1580,6 +1608,118 @@
     "or_high": 81.51,
     "or_low": 79.16,
     "pct_over": 0.25
+   },
+   {
+    "symbol": "AMGN",
+    "at": "10:20",
+    "price": 488.4,
+    "or_high": 487.79,
+    "or_low": 482.5,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "CHTR",
+    "at": "10:20",
+    "price": 155.33,
+    "or_high": 155.2,
+    "or_low": 152.36,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "CSCO",
+    "at": "10:20",
+    "price": 108.8,
+    "or_high": 108.57,
+    "or_low": 107.63,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "D",
+    "at": "10:20",
+    "price": 70.01,
+    "or_high": 70.01,
+    "or_low": 69.61,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "F",
+    "at": "10:20",
+    "price": 11.72,
+    "or_high": 11.7,
+    "or_low": 11.54,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "HD",
+    "at": "10:20",
+    "price": 363.16,
+    "or_high": 362.4,
+    "or_low": 357.65,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "ISRG",
+    "at": "10:20",
+    "price": 428.95,
+    "or_high": 428.67,
+    "or_low": 418.0,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "LMT",
+    "at": "10:20",
+    "price": 627.89,
+    "or_high": 627.51,
+    "or_low": 620.41,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "RCL",
+    "at": "10:20",
+    "price": 334.94,
+    "or_high": 334.5,
+    "or_low": 330.63,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "REGN",
+    "at": "10:20",
+    "price": 1017.39,
+    "or_high": 1017.0,
+    "or_low": 1002.0,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "TGT",
+    "at": "10:20",
+    "price": 180.57,
+    "or_high": 180.41,
+    "or_low": 177.38,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "UBER",
+    "at": "10:20",
+    "price": 66.05,
+    "or_high": 65.88,
+    "or_low": 65.24,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "UPS",
+    "at": "10:20",
+    "price": 120.77,
+    "or_high": 120.28,
+    "or_low": 119.55,
+    "pct_over": 0.41
+   },
+   {
+    "symbol": "W",
+    "at": "10:20",
+    "price": 100.13,
+    "or_high": 100.06,
+    "or_low": 98.12,
+    "pct_over": 0.07
    }
   ]
  },
@@ -1587,8 +1727,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 730.7001953125,
-  "last_ts": 1796397300
+  "last": 731.3150024414062,
+  "last_ts": 1796397600
  },
  "seen_trades": 0,
  "daily": [
