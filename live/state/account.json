@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796400900,
+  "last_bar_end": 1796401500,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -1188,7 +1188,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 69,
+  "triggers_seen": 74,
   "missed": [
    "BB",
    "BLK",
@@ -1255,7 +1255,12 @@
    "XOM",
    "MRNA",
    "LLY",
-   "SNOW"
+   "SNOW",
+   "CDNS",
+   "RBLX",
+   "WDC",
+   "MU",
+   "TMO"
   ],
   "triggered": [
    "DE",
@@ -1326,7 +1331,12 @@
    "XOM",
    "MRNA",
    "LLY",
-   "SNOW"
+   "SNOW",
+   "CDNS",
+   "RBLX",
+   "WDC",
+   "MU",
+   "TMO"
   ],
   "hits": [
    {
@@ -1880,6 +1890,46 @@
     "or_high": 297.5,
     "or_low": 279.25,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "CDNS",
+    "at": "11:20",
+    "price": 298.02,
+    "or_high": 297.5,
+    "or_low": 289.47,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "RBLX",
+    "at": "11:20",
+    "price": 58.67,
+    "or_high": 58.59,
+    "or_low": 57.03,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "WDC",
+    "at": "11:20",
+    "price": 316.22,
+    "or_high": 315.68,
+    "or_low": 307.47,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "MU",
+    "at": "11:25",
+    "price": 729.87,
+    "or_high": 726.2,
+    "or_low": 714.5,
+    "pct_over": 0.51
+   },
+   {
+    "symbol": "TMO",
+    "at": "11:25",
+    "price": 701.6,
+    "or_high": 701.48,
+    "or_low": 690.0,
+    "pct_over": 0.02
    }
   ]
  },
@@ -1887,8 +1937,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 730.989990234375,
-  "last_ts": 1796400900
+  "last": 730.9600219726562,
+  "last_ts": 1796401500
  },
  "seen_trades": 0,
  "daily": [

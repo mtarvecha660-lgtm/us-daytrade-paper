@@ -1,21 +1,21 @@
 {
- "updated": 1796401258,
- "updated_et": "2026-12-04 11:20 ET",
+ "updated": 1796401580,
+ "updated_et": "2026-12-04 11:26 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2978.4,
-  "equity": 9708.85,
-  "return": -0.029115000000000002,
+  "equity": 9680.25,
+  "return": -0.031974999999999976,
   "started": 1793559735
  },
  "spy": {
-  "value": 9621.03,
-  "return": -0.03789699999999996,
+  "value": 9620.63,
+  "return": -0.03793700000000011,
   "start_price": 759.47998046875,
-  "last": 730.989990234375
+  "last": 730.9600219726562
  },
  "position": {
   "symbol": "DE",
@@ -37,46 +37,6 @@
  "today": {
   "date": "2026-12-04",
   "hits": [
-   {
-    "symbol": "HPQ",
-    "at": "09:55",
-    "price": 32.76,
-    "or_high": 32.74,
-    "or_low": 31.5,
-    "pct_over": 0.06
-   },
-   {
-    "symbol": "LYFT",
-    "at": "09:55",
-    "price": 17.34,
-    "or_high": 17.32,
-    "or_low": 17.07,
-    "pct_over": 0.12
-   },
-   {
-    "symbol": "MMM",
-    "at": "09:55",
-    "price": 193.57,
-    "or_high": 193.43,
-    "or_low": 190.92,
-    "pct_over": 0.07
-   },
-   {
-    "symbol": "RIVN",
-    "at": "09:55",
-    "price": 12.64,
-    "or_high": 12.63,
-    "or_low": 12.29,
-    "pct_over": 0.08
-   },
-   {
-    "symbol": "SNPS",
-    "at": "09:55",
-    "price": 416.56,
-    "or_high": 416.5,
-    "or_low": 404.33,
-    "pct_over": 0.01
-   },
    {
     "symbol": "Z",
     "at": "09:55",
@@ -516,9 +476,49 @@
     "or_high": 297.5,
     "or_low": 279.25,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "CDNS",
+    "at": "11:20",
+    "price": 298.02,
+    "or_high": 297.5,
+    "or_low": 289.47,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "RBLX",
+    "at": "11:20",
+    "price": 58.67,
+    "or_high": 58.59,
+    "or_low": 57.03,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "WDC",
+    "at": "11:20",
+    "price": 316.22,
+    "or_high": 315.68,
+    "or_low": 307.47,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "MU",
+    "at": "11:25",
+    "price": 729.87,
+    "or_high": 726.2,
+    "or_low": 714.5,
+    "pct_over": 0.51
+   },
+   {
+    "symbol": "TMO",
+    "at": "11:25",
+    "price": 701.6,
+    "or_high": 701.48,
+    "or_low": 690.0,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 69,
+  "n_hits": 74,
   "entries": 1,
   "max_trades": 3
  },
@@ -1688,6 +1688,27 @@
  ],
  "decisions": [
   {
+   "ts": 1796401500,
+   "et": "2026-12-04 11:25",
+   "kind": "busy",
+   "text": "2 more breakouts (MU, TMO) not taken: already in DE (one trade at a time)",
+   "symbols": [
+    "MU",
+    "TMO"
+   ]
+  },
+  {
+   "ts": 1796401200,
+   "et": "2026-12-04 11:20",
+   "kind": "busy",
+   "text": "3 more breakouts (CDNS, RBLX, WDC) not taken: already in DE (one trade at a time)",
+   "symbols": [
+    "CDNS",
+    "RBLX",
+    "WDC"
+   ]
+  },
+  {
    "ts": 1796400900,
    "et": "2026-12-04 11:15",
    "kind": "busy",
@@ -2665,24 +2686,6 @@
    "text": "1 more breakout (BKNG) not taken: already in MU (one trade at a time)",
    "symbols": [
     "BKNG"
-   ]
-  },
-  {
-   "ts": 1796233800,
-   "et": "2026-12-02 12:50",
-   "kind": "busy",
-   "text": "1 more breakout (DIS) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "DIS"
-   ]
-  },
-  {
-   "ts": 1796233500,
-   "et": "2026-12-02 12:45",
-   "kind": "busy",
-   "text": "1 more breakout (GD) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "GD"
    ]
   }
  ],
@@ -10631,6 +10634,11 @@
    "ts": 1796401258,
    "equity": 9708.85,
    "spy": 9621.03
+  },
+  {
+   "ts": 1796401580,
+   "equity": 9680.25,
+   "spy": 9620.63
   }
  ],
  "daily": [
@@ -10774,6 +10782,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796401580,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 13.8,
+   "errors": [],
+   "run_id": "47375874437",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796401258,
    "phase": "open",
@@ -11163,25 +11181,15 @@
    "errors": [],
    "run_id": "47193642314",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796328519,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.7,
-   "errors": [],
-   "run_id": "47192674872",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796401258,
+  "tick_at": 1796401580,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796401268,
-  "candidates": 23,
-  "charts_fetched": 25,
+  "yahoo_time": 1796401591,
+  "candidates": 27,
+  "charts_fetched": 29,
   "ok": true,
   "errors": [],
   "stale_data": false,
