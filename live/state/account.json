@@ -1137,7 +1137,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-04",
-  "last_bar_end": 1796396400,
+  "last_bar_end": 1796396700,
   "position": {
    "symbol": "DE",
    "qty": 10,
@@ -1188,7 +1188,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 21,
+  "triggers_seen": 26,
   "missed": [
    "BB",
    "BLK",
@@ -1207,7 +1207,12 @@
    "DG",
    "DXCM",
    "GM",
-   "TJX"
+   "TJX",
+   "BMY",
+   "PEP",
+   "SBUX",
+   "T",
+   "VZ"
   ],
   "triggered": [
    "DE",
@@ -1230,7 +1235,12 @@
    "DG",
    "DXCM",
    "GM",
-   "TJX"
+   "TJX",
+   "BMY",
+   "PEP",
+   "SBUX",
+   "T",
+   "VZ"
   ],
   "hits": [
    {
@@ -1400,6 +1410,46 @@
     "or_high": 140.33,
     "or_low": 137.66,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "BMY",
+    "at": "10:05",
+    "price": 64.59,
+    "or_high": 64.57,
+    "or_low": 63.95,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "PEP",
+    "at": "10:05",
+    "price": 140.18,
+    "or_high": 139.92,
+    "or_low": 139.12,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "SBUX",
+    "at": "10:05",
+    "price": 111.04,
+    "or_high": 110.84,
+    "or_low": 109.32,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "T",
+    "at": "10:05",
+    "price": 23.39,
+    "or_high": 23.35,
+    "or_low": 23.15,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "VZ",
+    "at": "10:05",
+    "price": 48.94,
+    "or_high": 48.8,
+    "or_low": 48.0,
+    "pct_over": 0.28
    }
   ]
  },
@@ -1407,8 +1457,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 732.369873046875,
-  "last_ts": 1796396400
+  "last": 731.4400024414062,
+  "last_ts": 1796396700
  },
  "seen_trades": 0,
  "daily": [

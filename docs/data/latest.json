@@ -1,21 +1,21 @@
 {
- "updated": 1796396522,
- "updated_et": "2026-12-04 10:02 ET",
+ "updated": 1796396837,
+ "updated_et": "2026-12-04 10:07 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2978.4,
-  "equity": 9705.25,
-  "return": -0.02947500000000003,
+  "equity": 9721.75,
+  "return": -0.02782499999999999,
   "started": 1793559735
  },
  "spy": {
-  "value": 9639.19,
-  "return": -0.03608099999999992,
+  "value": 9626.95,
+  "return": -0.03730499999999992,
   "start_price": 759.47998046875,
-  "last": 732.369873046875
+  "last": 731.4400024414062
  },
  "position": {
   "symbol": "DE",
@@ -204,9 +204,49 @@
     "or_high": 140.33,
     "or_low": 137.66,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "BMY",
+    "at": "10:05",
+    "price": 64.59,
+    "or_high": 64.57,
+    "or_low": 63.95,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "PEP",
+    "at": "10:05",
+    "price": 140.18,
+    "or_high": 139.92,
+    "or_low": 139.12,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "SBUX",
+    "at": "10:05",
+    "price": 111.04,
+    "or_high": 110.84,
+    "or_low": 109.32,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "T",
+    "at": "10:05",
+    "price": 23.39,
+    "or_high": 23.35,
+    "or_low": 23.15,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "VZ",
+    "at": "10:05",
+    "price": 48.94,
+    "or_high": 48.8,
+    "or_low": 48.0,
+    "pct_over": 0.28
    }
   ],
-  "n_hits": 21,
+  "n_hits": 26,
   "entries": 1,
   "max_trades": 3
  },
@@ -1376,6 +1416,19 @@
  ],
  "decisions": [
   {
+   "ts": 1796396700,
+   "et": "2026-12-04 10:05",
+   "kind": "busy",
+   "text": "5 more breakouts (BMY, PEP, SBUX, T, VZ) not taken: already in DE (one trade at a time)",
+   "symbols": [
+    "BMY",
+    "PEP",
+    "SBUX",
+    "T",
+    "VZ"
+   ]
+  },
+  {
    "ts": 1796396400,
    "et": "2026-12-04 10:00",
    "kind": "busy",
@@ -2333,15 +2386,6 @@
    "text": "1 more breakout (TMUS) not taken: already in MU (one trade at a time)",
    "symbols": [
     "TMUS"
-   ]
-  },
-  {
-   "ts": 1796226300,
-   "et": "2026-12-02 10:45",
-   "kind": "busy",
-   "text": "1 more breakout (UNH) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "UNH"
    ]
   }
  ],
@@ -10215,6 +10259,11 @@
    "ts": 1796396522,
    "equity": 9705.25,
    "spy": 9639.19
+  },
+  {
+   "ts": 1796396837,
+   "equity": 9721.75,
+   "spy": 9626.95
   }
  ],
  "daily": [
@@ -10358,6 +10407,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796396837,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 13.6,
+   "errors": [],
+   "run_id": "47361234099",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796396522,
    "phase": "open",
@@ -10747,29 +10806,19 @@
    "errors": [],
    "run_id": "47178921009",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796323719,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.5,
-   "errors": [],
-   "run_id": "47177947370",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796396522,
+  "tick_at": 1796396837,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796396544,
-  "candidates": 41,
-  "charts_fetched": 43,
+  "yahoo_time": 1796396849,
+  "candidates": 42,
+  "charts_fetched": 44,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.4,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
