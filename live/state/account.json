@@ -1161,7 +1161,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-07",
-  "last_bar_end": 1796655600,
+  "last_bar_end": 1796655900,
   "position": {
    "symbol": "MA",
    "qty": 10,
@@ -1212,7 +1212,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 45,
+  "triggers_seen": 48,
   "missed": [
    "ABNB",
    "ABT",
@@ -1241,7 +1241,10 @@
    "MCD",
    "MELI",
    "OXY",
-   "YUM"
+   "YUM",
+   "CSCO",
+   "MSTR",
+   "PLTR"
   ],
   "triggered": [
    "AFRM",
@@ -1288,7 +1291,10 @@
    "MCD",
    "MELI",
    "OXY",
-   "YUM"
+   "YUM",
+   "CSCO",
+   "MSTR",
+   "PLTR"
   ],
   "hits": [
    {
@@ -1650,6 +1656,30 @@
     "or_high": 170.12,
     "or_low": 168.84,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "CSCO",
+    "at": "10:05",
+    "price": 113.22,
+    "or_high": 112.88,
+    "or_low": 108.64,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "MSTR",
+    "at": "10:05",
+    "price": 64.6,
+    "or_high": 64.31,
+    "or_low": 62.32,
+    "pct_over": 0.44
+   },
+   {
+    "symbol": "PLTR",
+    "at": "10:05",
+    "price": 180.4,
+    "or_high": 179.15,
+    "or_low": 174.36,
+    "pct_over": 0.7
    }
   ]
  },
@@ -1657,8 +1687,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 723.469970703125,
-  "last_ts": 1796655600
+  "last": 723.3200073242188,
+  "last_ts": 1796655900
  },
  "seen_trades": 0,
  "daily": [
