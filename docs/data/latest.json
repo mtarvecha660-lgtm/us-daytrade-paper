@@ -1,6 +1,6 @@
 {
- "updated": 1796666918,
- "updated_et": "2026-12-07 13:08 ET",
+ "updated": 1796667226,
+ "updated_et": "2026-12-07 13:13 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9469.93,
-  "return": -0.053007000000000026,
+  "value": 9476.38,
+  "return": -0.05236200000000013,
   "start_price": 759.47998046875,
-  "last": 719.510009765625
+  "last": 720.0
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-07",
   "hits": [
-   {
-    "symbol": "DXCM",
-    "at": "09:50",
-    "price": 74.72,
-    "or_high": 73.71,
-    "or_low": 70.66,
-    "pct_over": 1.37
-   },
    {
     "symbol": "ETSY",
     "at": "09:50",
@@ -501,9 +493,17 @@
     "or_high": 311.57,
     "or_low": 304.03,
     "pct_over": 0.15
+   },
+   {
+    "symbol": "SBUX",
+    "at": "13:10",
+    "price": 110.81,
+    "or_high": 110.79,
+    "or_low": 109.68,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 69,
+  "n_hits": 70,
   "entries": 3,
   "max_trades": 3
  },
@@ -1769,6 +1769,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796667000,
+   "et": "2026-12-07 13:10",
+   "kind": "skip",
+   "text": "SBUX triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "SBUX",
+   "why": {
+    "scanner": "SBUX: the 13:05 bar closed at $110.81, above the 15-min opening range high $110.79 (range 109.68-110.79)",
+    "exit": "plan: entry $110.81, stop $110.23 (opening-range midpoint), target $111.39 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on SBUX: 64 shares, bound by your position cap (64 x 0.58 = $37.12 at the stop) (limits: max loss 172; position cap 64; max order 72; cash 77)"
+   }
+  },
+  {
    "ts": 1796663400,
    "et": "2026-12-07 12:10",
    "kind": "skip",
@@ -2698,18 +2710,6 @@
     "scanner": "ETSY: the 11:05 bar closed at $81.05, above the 15-min opening range high $80.80 (range 79.81-80.80)",
     "exit": "plan: entry $81.05, stop $80.30 (opening-range midpoint), target $81.80 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on ETSY: 89 shares, bound by your position cap (89 x 0.75 = $66.75 at the stop) (limits: max loss 133; position cap 89; max order 98; cash 107)"
-   }
-  },
-  {
-   "ts": 1796314200,
-   "et": "2026-12-03 11:10",
-   "kind": "skip",
-   "text": "JPM triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "JPM",
-   "why": {
-    "scanner": "JPM: the 11:05 bar closed at $321.19, above the 15-min opening range high $320.98 (range 317.25-320.98)",
-    "exit": "plan: entry $321.19, stop $319.11 (opening-range midpoint), target $323.27 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on JPM: 22 shares, bound by your position cap (22 x 2.08 = $45.76 at the stop) (limits: max loss 48; position cap 22; max order 24; cash 27)"
    }
   }
  ],
@@ -11138,6 +11138,11 @@
    "ts": 1796666918,
    "equity": 9526.4,
    "spy": 9469.93
+  },
+  {
+   "ts": 1796667226,
+   "equity": 9526.4,
+   "spy": 9476.38
   }
  ],
  "daily": [
@@ -11287,6 +11292,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796667226,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 8.6,
+   "errors": [],
+   "run_id": "47888095149",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796666918,
    "phase": "open",
@@ -11676,25 +11691,15 @@
    "errors": [],
    "run_id": "47845807561",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796654463,
-   "phase": "open",
-   "status": "ok",
-   "bars": 2,
-   "secs": 5.5,
-   "errors": [],
-   "run_id": "47844766966",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796666918,
+  "tick_at": 1796667226,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796666923,
-  "candidates": 13,
-  "charts_fetched": 14,
+  "yahoo_time": 1796667233,
+  "candidates": 15,
+  "charts_fetched": 16,
   "ok": true,
   "errors": [],
   "stale_data": false,

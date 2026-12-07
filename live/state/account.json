@@ -1233,7 +1233,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-07",
-  "last_bar_end": 1796666700,
+  "last_bar_end": 1796667000,
   "position": null,
   "pending": null,
   "orders": [
@@ -1314,8 +1314,8 @@
    }
   ],
   "entries": 3,
-  "skips": 2,
-  "triggers_seen": 69,
+  "skips": 3,
+  "triggers_seen": 70,
   "missed": [
    "ABNB",
    "ABT",
@@ -1433,7 +1433,8 @@
    "SEDG",
    "MDB",
    "GME",
-   "AMAT"
+   "AMAT",
+   "SBUX"
   ],
   "hits": [
    {
@@ -1987,6 +1988,14 @@
     "or_high": 311.57,
     "or_low": 304.03,
     "pct_over": 0.15
+   },
+   {
+    "symbol": "SBUX",
+    "at": "13:10",
+    "price": 110.81,
+    "or_high": 110.79,
+    "or_low": 109.68,
+    "pct_over": 0.02
    }
   ]
  },
@@ -1994,8 +2003,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 719.510009765625,
-  "last_ts": 1796666700
+  "last": 720.0,
+  "last_ts": 1796667000
  },
  "seen_trades": 0,
  "daily": [
