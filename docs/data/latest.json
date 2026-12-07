@@ -1,14 +1,14 @@
 {
- "updated": 1796657930,
- "updated_et": "2026-12-07 10:38 ET",
+ "updated": 1796658243,
+ "updated_et": "2026-12-07 10:44 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 4111.81,
-  "equity": 9662.39,
-  "return": -0.03376100000000004,
+  "equity": 9658.22,
+  "return": -0.03417800000000004,
   "started": 1793559735
  },
  "spy": {
@@ -37,30 +37,6 @@
  "today": {
   "date": "2026-12-07",
   "hits": [
-   {
-    "symbol": "CDNS",
-    "at": "09:50",
-    "price": 290.76,
-    "or_high": 290.41,
-    "or_low": 285.55,
-    "pct_over": 0.12
-   },
-   {
-    "symbol": "CHTR",
-    "at": "09:50",
-    "price": 155.05,
-    "or_high": 154.49,
-    "or_low": 150.61,
-    "pct_over": 0.36
-   },
-   {
-    "symbol": "CPNG",
-    "at": "09:50",
-    "price": 16.39,
-    "or_high": 16.38,
-    "or_low": 16.1,
-    "pct_over": 0.12
-   },
    {
     "symbol": "DHR",
     "at": "09:50",
@@ -516,9 +492,33 @@
     "or_high": 18.02,
     "or_low": 17.38,
     "pct_over": 0.92
+   },
+   {
+    "symbol": "DELL",
+    "at": "10:40",
+    "price": 335.67,
+    "or_high": 334.8,
+    "or_low": 318.88,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "F",
+    "at": "10:40",
+    "price": 12.06,
+    "or_high": 12.05,
+    "or_low": 11.92,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "SEDG",
+    "at": "10:40",
+    "price": 20.98,
+    "or_high": 20.94,
+    "or_low": 20.38,
+    "pct_over": 0.19
    }
   ],
-  "n_hits": 63,
+  "n_hits": 66,
   "entries": 2,
   "max_trades": 3
  },
@@ -1736,6 +1736,17 @@
  ],
  "decisions": [
   {
+   "ts": 1796658000,
+   "et": "2026-12-07 10:40",
+   "kind": "busy",
+   "text": "3 more breakouts (DELL, F, SEDG) not taken: already in MRNA (one trade at a time)",
+   "symbols": [
+    "DELL",
+    "F",
+    "SEDG"
+   ]
+  },
+  {
    "ts": 1796657700,
    "et": "2026-12-07 10:35",
    "kind": "busy",
@@ -2676,13 +2687,6 @@
     "ORCL",
     "MARA"
    ]
-  },
-  {
-   "ts": 1796313600,
-   "et": "2026-12-03 11:00",
-   "kind": "exit",
-   "text": "SELL 12 CAT at $599.58: target $599.58 hit (1R). P&L $+47.53 (+0.92R)",
-   "symbol": "CAT"
   }
  ],
  "equity": [
@@ -10970,6 +10974,11 @@
    "ts": 1796657930,
    "equity": 9662.39,
    "spy": 9522.71
+  },
+  {
+   "ts": 1796658243,
+   "equity": 9658.22,
+   "spy": 9522.71
   }
  ],
  "daily": [
@@ -11119,6 +11128,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796658243,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.6,
+   "errors": [],
+   "run_id": "47857612881",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796657930,
    "phase": "open",
@@ -11508,25 +11527,15 @@
    "errors": [],
    "run_id": "47416902472",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796415087,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.1,
-   "errors": [],
-   "run_id": "47415994503",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796657930,
+  "tick_at": 1796658243,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796657940,
-  "candidates": 39,
-  "charts_fetched": 41,
+  "yahoo_time": 1796658258,
+  "candidates": 38,
+  "charts_fetched": 40,
   "ok": true,
   "errors": [],
   "stale_data": false,

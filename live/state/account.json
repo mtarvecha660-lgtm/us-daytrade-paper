@@ -1185,7 +1185,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-07",
-  "last_bar_end": 1796657700,
+  "last_bar_end": 1796658000,
   "position": {
    "symbol": "MRNA",
    "qty": 22,
@@ -1261,7 +1261,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 63,
+  "triggers_seen": 66,
   "missed": [
    "ABNB",
    "ABT",
@@ -1305,7 +1305,10 @@
    "RUN",
    "HOOD",
    "RDDT",
-   "RIOT"
+   "RIOT",
+   "DELL",
+   "F",
+   "SEDG"
   ],
   "triggered": [
    "AFRM",
@@ -1370,7 +1373,10 @@
    "RUN",
    "HOOD",
    "RDDT",
-   "RIOT"
+   "RIOT",
+   "DELL",
+   "F",
+   "SEDG"
   ],
   "hits": [
    {
@@ -1876,6 +1882,30 @@
     "or_high": 18.02,
     "or_low": 17.38,
     "pct_over": 0.92
+   },
+   {
+    "symbol": "DELL",
+    "at": "10:40",
+    "price": 335.67,
+    "or_high": 334.8,
+    "or_low": 318.88,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "F",
+    "at": "10:40",
+    "price": 12.06,
+    "or_high": 12.05,
+    "or_low": 11.92,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "SEDG",
+    "at": "10:40",
+    "price": 20.98,
+    "or_high": 20.94,
+    "or_low": 20.38,
+    "pct_over": 0.19
    }
   ]
  },
@@ -1884,7 +1914,7 @@
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
   "last": 723.52001953125,
-  "last_ts": 1796657700
+  "last_ts": 1796658000
  },
  "seen_trades": 0,
  "daily": [
