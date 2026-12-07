@@ -1,21 +1,21 @@
 {
- "updated": 1796657606,
- "updated_et": "2026-12-07 10:33 ET",
+ "updated": 1796657930,
+ "updated_et": "2026-12-07 10:38 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 4111.81,
-  "equity": 9672.51,
-  "return": -0.03274900000000003,
+  "equity": 9662.39,
+  "return": -0.03376100000000004,
   "started": 1793559735
  },
  "spy": {
-  "value": 9526.13,
-  "return": -0.04738700000000007,
+  "value": 9522.71,
+  "return": -0.04772900000000013,
   "start_price": 759.47998046875,
-  "last": 723.780029296875
+  "last": 723.52001953125
  },
  "position": {
   "symbol": "MRNA",
@@ -37,30 +37,6 @@
  "today": {
   "date": "2026-12-07",
   "hits": [
-   {
-    "symbol": "AFRM",
-    "at": "09:50",
-    "price": 63.08,
-    "or_high": 63.06,
-    "or_low": 61.52,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "ANET",
-    "at": "09:50",
-    "price": 190.49,
-    "or_high": 189.58,
-    "or_low": 186.32,
-    "pct_over": 0.48
-   },
-   {
-    "symbol": "BB",
-    "at": "09:50",
-    "price": 10.68,
-    "or_high": 10.65,
-    "or_low": 10.37,
-    "pct_over": 0.28
-   },
    {
     "symbol": "CDNS",
     "at": "09:50",
@@ -516,9 +492,33 @@
     "or_high": 6.98,
     "or_low": 6.78,
     "pct_over": 0.72
+   },
+   {
+    "symbol": "HOOD",
+    "at": "10:35",
+    "price": 69.21,
+    "or_high": 68.81,
+    "or_low": 66.6,
+    "pct_over": 0.59
+   },
+   {
+    "symbol": "RDDT",
+    "at": "10:35",
+    "price": 101.51,
+    "or_high": 101.43,
+    "or_low": 97.76,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "RIOT",
+    "at": "10:35",
+    "price": 18.19,
+    "or_high": 18.02,
+    "or_low": 17.38,
+    "pct_over": 0.92
    }
   ],
-  "n_hits": 60,
+  "n_hits": 63,
   "entries": 2,
   "max_trades": 3
  },
@@ -1736,6 +1736,17 @@
  ],
  "decisions": [
   {
+   "ts": 1796657700,
+   "et": "2026-12-07 10:35",
+   "kind": "busy",
+   "text": "3 more breakouts (HOOD, RDDT, RIOT) not taken: already in MRNA (one trade at a time)",
+   "symbols": [
+    "HOOD",
+    "RDDT",
+    "RIOT"
+   ]
+  },
+  {
    "ts": 1796657400,
    "et": "2026-12-07 10:30",
    "kind": "busy",
@@ -2672,18 +2683,6 @@
    "kind": "exit",
    "text": "SELL 12 CAT at $599.58: target $599.58 hit (1R). P&L $+47.53 (+0.92R)",
    "symbol": "CAT"
-  },
-  {
-   "ts": 1796313300,
-   "et": "2026-12-03 10:55",
-   "kind": "busy",
-   "text": "4 more breakouts (MU, NVDA, SHOP, STX) not taken: already in CAT (one trade at a time)",
-   "symbols": [
-    "MU",
-    "NVDA",
-    "SHOP",
-    "STX"
-   ]
   }
  ],
  "equity": [
@@ -10966,6 +10965,11 @@
    "ts": 1796657606,
    "equity": 9672.51,
    "spy": 9526.13
+  },
+  {
+   "ts": 1796657930,
+   "equity": 9662.39,
+   "spy": 9522.71
   }
  ],
  "daily": [
@@ -11115,6 +11119,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796657930,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.9,
+   "errors": [],
+   "run_id": "47856538349",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796657606,
    "phase": "open",
@@ -11504,25 +11518,15 @@
    "errors": [],
    "run_id": "47415994503",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796414774,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.5,
-   "errors": [],
-   "run_id": "47415097110",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796657606,
+  "tick_at": 1796657930,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796657617,
-  "candidates": 35,
-  "charts_fetched": 37,
+  "yahoo_time": 1796657940,
+  "candidates": 39,
+  "charts_fetched": 41,
   "ok": true,
   "errors": [],
   "stale_data": false,

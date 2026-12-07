@@ -1185,7 +1185,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-07",
-  "last_bar_end": 1796657400,
+  "last_bar_end": 1796657700,
   "position": {
    "symbol": "MRNA",
    "qty": 22,
@@ -1261,7 +1261,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 60,
+  "triggers_seen": 63,
   "missed": [
    "ABNB",
    "ABT",
@@ -1302,7 +1302,10 @@
    "HLT",
    "ORCL",
    "PDD",
-   "RUN"
+   "RUN",
+   "HOOD",
+   "RDDT",
+   "RIOT"
   ],
   "triggered": [
    "AFRM",
@@ -1364,7 +1367,10 @@
    "HLT",
    "ORCL",
    "PDD",
-   "RUN"
+   "RUN",
+   "HOOD",
+   "RDDT",
+   "RIOT"
   ],
   "hits": [
    {
@@ -1846,6 +1852,30 @@
     "or_high": 6.98,
     "or_low": 6.78,
     "pct_over": 0.72
+   },
+   {
+    "symbol": "HOOD",
+    "at": "10:35",
+    "price": 69.21,
+    "or_high": 68.81,
+    "or_low": 66.6,
+    "pct_over": 0.59
+   },
+   {
+    "symbol": "RDDT",
+    "at": "10:35",
+    "price": 101.51,
+    "or_high": 101.43,
+    "or_low": 97.76,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "RIOT",
+    "at": "10:35",
+    "price": 18.19,
+    "or_high": 18.02,
+    "or_low": 17.38,
+    "pct_over": 0.92
    }
   ]
  },
@@ -1853,8 +1883,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 723.780029296875,
-  "last_ts": 1796657400
+  "last": 723.52001953125,
+  "last_ts": 1796657700
  },
  "seen_trades": 0,
  "daily": [
