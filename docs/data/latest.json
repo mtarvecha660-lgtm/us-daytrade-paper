@@ -1,39 +1,49 @@
 {
- "updated": 1796656030,
- "updated_et": "2026-12-07 10:07 ET",
+ "updated": 1796656344,
+ "updated_et": "2026-12-07 10:12 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2892.95,
-  "equity": 9684.96,
-  "return": -0.03150400000000009,
+  "cash": 9705.55,
+  "equity": 9705.55,
+  "return": -0.029445000000000054,
   "started": 1793559735
  },
  "spy": {
-  "value": 9520.08,
-  "return": -0.047992000000000035,
+  "value": 9517.84,
+  "return": -0.04821600000000004,
   "start_price": 759.47998046875,
-  "last": 723.3200073242188
+  "last": 723.1500244140625
  },
- "position": {
-  "symbol": "MA",
-  "qty": 10,
-  "entry": 679.3158,
-  "entry_et": "09:50",
-  "stop": 676.74,
-  "target": 681.26,
-  "last": null,
+ "position": null,
+ "pending": {
+  "symbol": "MRNA",
+  "qty": 22,
+  "plan": {
+   "symbol": "MRNA",
+   "side": "buy",
+   "setup": "orb",
+   "date": "2026-12-07",
+   "entry_time": "10:10 AM",
+   "entry": 254.39,
+   "stop": 250.04,
+   "target": 258.74,
+   "stop_label": "opening-range midpoint",
+   "target_label": "1R (one times the risk)",
+   "flat_by": "15:55"
+  },
   "why": {
-   "scanner": "MA: the 09:45 bar closed at $679.00, above the 15-min opening range high $678.99 (range 674.49-678.99)",
-   "exit": "plan: entry $679.00, stop $676.74 (opening-range midpoint), target $681.26 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on MA: 10 shares, bound by your position cap (10 x 2.26 = $22.60 at the stop) (limits: max loss 44; position cap 10; max order 11; cash 12)",
-   "risk": "trader-risk PASS: entry 679.00 (the plan's entry), stop 676.74, target 681.26: risk 2.26 a share; max loss $22.60 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+   "scanner": "MRNA: the 10:05 bar closed at $254.39, above the 15-min opening range high $254.23 (range 245.85-254.23)",
+   "exit": "plan: entry $254.39, stop $250.04 (opening-range midpoint), target $258.74 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on MRNA: 22 shares, bound by your $100 max loss per trade (22 x 4.35 = $95.70 at the stop) (limits: max loss 22; position cap 28; max order 31; cash 34)",
+   "risk": "trader-risk PASS: entry 254.39 (the plan's entry), stop 250.04, target 258.74: risk 4.35 a share; max loss $95.70 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $22.60 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
+  },
+  "decided_ts": 1796656200,
+  "late": false
  },
- "pending": null,
  "today": {
   "date": "2026-12-07",
   "hits": [
@@ -420,28 +430,52 @@
     "or_high": 179.15,
     "or_low": 174.36,
     "pct_over": 0.7
+   },
+   {
+    "symbol": "MRNA",
+    "at": "10:10",
+    "price": 254.39,
+    "or_high": 254.23,
+    "or_low": 245.85,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "NFLX",
+    "at": "10:10",
+    "price": 59.07,
+    "or_high": 58.77,
+    "or_low": 58.02,
+    "pct_over": 0.51
+   },
+   {
+    "symbol": "V",
+    "at": "10:10",
+    "price": 437.61,
+    "or_high": 437.25,
+    "or_low": 434.52,
+    "pct_over": 0.08
    }
   ],
-  "n_hits": 48,
-  "entries": 1,
+  "n_hits": 51,
+  "entries": 2,
   "max_trades": 3
  },
- "next_move": "Holding 10 MA bought at $679.32. It sells at the stop $676.74, the target $681.26, or at 15:55 ET, whichever comes first.",
+ "next_move": "Buying 22 MRNA at the next bar's open (signal at 10:10 ET). Then: stop $250.04, target $258.74.",
  "stats": {
-  "trades": 48,
-  "wins": 24,
-  "win_rate": 0.5,
-  "avg_r": -0.0319166666666667,
-  "t_stat_r": -0.2503231400224502,
-  "net_pnl": -313.93,
-  "profit_factor": 0.8003218460990472,
-  "expectancy_usd": -6.54,
-  "avg_win": 52.43,
+  "trades": 49,
+  "wins": 25,
+  "win_rate": 0.5102040816326531,
+  "avg_r": -0.013714285714285747,
+  "t_stat_r": -0.1086776222882833,
+  "net_pnl": -294.49,
+  "profit_factor": 0.8126868424735082,
+  "expectancy_usd": -6.01,
+  "avg_win": 51.11,
   "avg_loss": -65.51,
-  "costs_usd": 98.07,
+  "costs_usd": 99.43,
   "exits": {
    "stop": 17,
-   "target": 16,
+   "target": 17,
    "flat-by": 15
   }
  },
@@ -461,6 +495,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-12-07",
+   "symbol": "MA",
+   "qty": 10,
+   "entry_et": "09:50",
+   "entry_fill": 679.3158,
+   "exit_et": "10:10",
+   "exit_fill": 681.26,
+   "exit_reason": "target $681.26 hit (1R)",
+   "stop": 676.74,
+   "target": 681.26,
+   "pnl": 19.44,
+   "r": 0.86,
+   "risk_usd": 22.6,
+   "cost_usd": 1.36,
+   "why": {
+    "scanner": "MA: the 09:45 bar closed at $679.00, above the 15-min opening range high $678.99 (range 674.49-678.99)",
+    "exit": "plan: entry $679.00, stop $676.74 (opening-range midpoint), target $681.26 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MA: 10 shares, bound by your position cap (10 x 2.26 = $22.60 at the stop) (limits: max loss 44; position cap 10; max order 11; cash 12)",
+    "risk": "trader-risk PASS: entry 679.00 (the plan's entry), stop 676.74, target 681.26: risk 2.26 a share; max loss $22.60 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-04",
    "symbol": "DE",
@@ -1616,6 +1674,31 @@
  ],
  "decisions": [
   {
+   "ts": 1796656200,
+   "et": "2026-12-07 10:10",
+   "kind": "order",
+   "text": "BUY 22 MRNA at market (decided on the 10:10 close). opening-range breakout on MRNA: 22 shares, bound by your $100 max loss per trade (22 x 4.35 = $95.70 at the stop) (limits: max loss 22; position cap 28; max order 31; cash 34)",
+   "symbol": "MRNA",
+   "why": {
+    "scanner": "MRNA: the 10:05 bar closed at $254.39, above the 15-min opening range high $254.23 (range 245.85-254.23)",
+    "exit": "plan: entry $254.39, stop $250.04 (opening-range midpoint), target $258.74 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MRNA: 22 shares, bound by your $100 max loss per trade (22 x 4.35 = $95.70 at the stop) (limits: max loss 22; position cap 28; max order 31; cash 34)",
+    "risk": "trader-risk PASS: entry 254.39 (the plan's entry), stop 250.04, target 258.74: risk 4.35 a share; max loss $95.70 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $22.60 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": [
+    "NFLX",
+    "V"
+   ]
+  },
+  {
+   "ts": 1796656200,
+   "et": "2026-12-07 10:10",
+   "kind": "exit",
+   "text": "SELL 10 MA at $681.26: target $681.26 hit (1R). P&L $+19.44 (+0.86R)",
+   "symbol": "MA"
+  },
+  {
    "ts": 1796655900,
    "et": "2026-12-07 10:05",
    "kind": "busy",
@@ -2544,38 +2627,6 @@
     "PANW",
     "PINS",
     "RIOT"
-   ]
-  },
-  {
-   "ts": 1796311500,
-   "et": "2026-12-03 10:25",
-   "kind": "busy",
-   "text": "6 more breakouts (CHTR, QCOM, SEDG, VLO, VZ, YUM) not taken: already in CAT (one trade at a time)",
-   "symbols": [
-    "CHTR",
-    "QCOM",
-    "SEDG",
-    "VLO",
-    "VZ",
-    "YUM"
-   ]
-  },
-  {
-   "ts": 1796311200,
-   "et": "2026-12-03 10:20",
-   "kind": "busy",
-   "text": "10 more breakouts (AMD, DHR, ENPH, INTC, MCHP, MRVL, ON, QBTS ...) not taken: already in CAT (one trade at a time)",
-   "symbols": [
-    "AMD",
-    "DHR",
-    "ENPH",
-    "INTC",
-    "MCHP",
-    "MRVL",
-    "ON",
-    "QBTS",
-    "RGTI",
-    "TER"
    ]
   }
  ],
@@ -10834,6 +10885,11 @@
    "ts": 1796656030,
    "equity": 9684.96,
    "spy": 9520.08
+  },
+  {
+   "ts": 1796656344,
+   "equity": 9705.55,
+   "spy": 9517.84
   }
  ],
  "daily": [
@@ -10983,6 +11039,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796656344,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.9,
+   "errors": [],
+   "run_id": "47851134182",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796656030,
    "phase": "open",
@@ -11372,29 +11438,19 @@
    "errors": [],
    "run_id": "47411533414",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796413204,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.7,
-   "errors": [],
-   "run_id": "47410624365",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796656030,
+  "tick_at": 1796656344,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796656047,
-  "candidates": 32,
-  "charts_fetched": 34,
+  "yahoo_time": 1796656355,
+  "candidates": 30,
+  "charts_fetched": 32,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.3,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

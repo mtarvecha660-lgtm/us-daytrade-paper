@@ -1,5 +1,5 @@
 {
- "cash": 2892.9452,
+ "cash": 9705.5452,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1155,32 +1155,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-07",
-  "last_bar_end": 1796655900,
-  "position": {
+  },
+  {
+   "date": "2026-12-07",
    "symbol": "MA",
    "qty": 10,
+   "entry_et": "09:50",
    "entry_fill": 679.3158,
-   "entry_ts": 1796655000,
-   "plan": {
-    "symbol": "MA",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-07",
-    "entry_time": "9:50 AM",
-    "entry": 679.0,
-    "stop": 676.74,
-    "target": 681.26,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 679.1799926757812
-   },
+   "exit_et": "10:10",
+   "exit_fill": 681.26,
+   "exit_reason": "target $681.26 hit (1R)",
+   "stop": 676.74,
+   "target": 681.26,
+   "pnl": 19.44,
+   "r": 0.86,
+   "risk_usd": 22.6,
+   "cost_usd": 1.36,
    "why": {
     "scanner": "MA: the 09:45 bar closed at $679.00, above the 15-min opening range high $678.99 (range 674.49-678.99)",
     "exit": "plan: entry $679.00, stop $676.74 (opening-range midpoint), target $681.26 (1R (one times the risk)), flat by 15:55 ET",
@@ -1189,8 +1179,40 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-07",
+  "last_bar_end": 1796656200,
+  "position": null,
+  "pending": {
+   "symbol": "MRNA",
+   "qty": 22,
+   "plan": {
+    "symbol": "MRNA",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-07",
+    "entry_time": "10:10 AM",
+    "entry": 254.39,
+    "stop": 250.04,
+    "target": 258.74,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "MRNA: the 10:05 bar closed at $254.39, above the 15-min opening range high $254.23 (range 245.85-254.23)",
+    "exit": "plan: entry $254.39, stop $250.04 (opening-range midpoint), target $258.74 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MRNA: 22 shares, bound by your $100 max loss per trade (22 x 4.35 = $95.70 at the stop) (limits: max loss 22; position cap 28; max order 31; cash 34)",
+    "risk": "trader-risk PASS: entry 254.39 (the plan's entry), stop 250.04, target 258.74: risk 4.35 a share; max loss $95.70 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $22.60 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1796656200,
+   "late": false
   },
-  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1208,11 +1230,28 @@
     "side": "buy",
     "kind": "entry",
     "qty": 10
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-07",
+    "symbol": "MA",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 10
+   },
+   {
+    "status": "placed",
+    "date": "2026-12-07",
+    "symbol": "MRNA",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 95.7,
+    "at": "2026-12-07T10:10:00"
    }
   ],
-  "entries": 1,
+  "entries": 2,
   "skips": 0,
-  "triggers_seen": 48,
+  "triggers_seen": 51,
   "missed": [
    "ABNB",
    "ABT",
@@ -1294,7 +1333,10 @@
    "YUM",
    "CSCO",
    "MSTR",
-   "PLTR"
+   "PLTR",
+   "MRNA",
+   "NFLX",
+   "V"
   ],
   "hits": [
    {
@@ -1680,6 +1722,30 @@
     "or_high": 179.15,
     "or_low": 174.36,
     "pct_over": 0.7
+   },
+   {
+    "symbol": "MRNA",
+    "at": "10:10",
+    "price": 254.39,
+    "or_high": 254.23,
+    "or_low": 245.85,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "NFLX",
+    "at": "10:10",
+    "price": 59.07,
+    "or_high": 58.77,
+    "or_low": 58.02,
+    "pct_over": 0.51
+   },
+   {
+    "symbol": "V",
+    "at": "10:10",
+    "price": 437.61,
+    "or_high": 437.25,
+    "or_low": 434.52,
+    "pct_over": 0.08
    }
   ]
  },
@@ -1687,8 +1753,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 723.3200073242188,
-  "last_ts": 1796655900
+  "last": 723.1500244140625,
+  "last_ts": 1796656200
  },
  "seen_trades": 0,
  "daily": [
