@@ -1233,7 +1233,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-07",
-  "last_bar_end": 1796663100,
+  "last_bar_end": 1796663400,
   "position": null,
   "pending": null,
   "orders": [
@@ -1314,8 +1314,8 @@
    }
   ],
   "entries": 3,
-  "skips": 1,
-  "triggers_seen": 68,
+  "skips": 2,
+  "triggers_seen": 69,
   "missed": [
    "ABNB",
    "ABT",
@@ -1432,7 +1432,8 @@
    "F",
    "SEDG",
    "MDB",
-   "GME"
+   "GME",
+   "AMAT"
   ],
   "hits": [
    {
@@ -1978,6 +1979,14 @@
     "or_high": 25.55,
     "or_low": 25.1,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "AMAT",
+    "at": "12:10",
+    "price": 312.04,
+    "or_high": 311.57,
+    "or_low": 304.03,
+    "pct_over": 0.15
    }
   ]
  },
@@ -1985,8 +1994,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 720.969970703125,
-  "last_ts": 1796663100
+  "last": 721.3200073242188,
+  "last_ts": 1796663400
  },
  "seen_trades": 0,
  "daily": [
