@@ -1,21 +1,21 @@
 {
- "updated": 1796656656,
- "updated_et": "2026-12-07 10:17 ET",
+ "updated": 1796656973,
+ "updated_et": "2026-12-07 10:22 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 4111.81,
-  "equity": 9664.59,
-  "return": -0.03354099999999993,
+  "equity": 9652.72,
+  "return": -0.03472800000000009,
   "started": 1793559735
  },
  "spy": {
-  "value": 9514.28,
-  "return": -0.04857199999999995,
+  "value": 9518.23,
+  "return": -0.048177000000000025,
   "start_price": 759.47998046875,
-  "last": 722.8800048828125
+  "last": 723.1799926757812
  },
  "position": {
   "symbol": "MRNA",
@@ -460,9 +460,25 @@
     "or_high": 144.62,
     "or_low": 138.97,
     "pct_over": 0.16
+   },
+   {
+    "symbol": "ARM",
+    "at": "10:20",
+    "price": 155.57,
+    "or_high": 155.0,
+    "or_low": 150.33,
+    "pct_over": 0.36
+   },
+   {
+    "symbol": "NVDA",
+    "at": "10:20",
+    "price": 130.41,
+    "or_high": 130.28,
+    "or_low": 126.54,
+    "pct_over": 0.1
    }
   ],
-  "n_hits": 53,
+  "n_hits": 55,
   "entries": 2,
   "max_trades": 3
  },
@@ -1680,6 +1696,16 @@
  ],
  "decisions": [
   {
+   "ts": 1796656800,
+   "et": "2026-12-07 10:20",
+   "kind": "busy",
+   "text": "2 more breakouts (ARM, NVDA) not taken: already in MRNA (one trade at a time)",
+   "symbols": [
+    "ARM",
+    "NVDA"
+   ]
+  },
+  {
    "ts": 1796656500,
    "et": "2026-12-07 10:15",
    "kind": "busy",
@@ -2616,17 +2642,6 @@
     "ARM",
     "OKTA",
     "ZS"
-   ]
-  },
-  {
-   "ts": 1796312400,
-   "et": "2026-12-03 10:40",
-   "kind": "busy",
-   "text": "3 more breakouts (CRM, CRWD, DUOL) not taken: already in CAT (one trade at a time)",
-   "symbols": [
-    "CRM",
-    "CRWD",
-    "DUOL"
    ]
   }
  ],
@@ -10895,6 +10910,11 @@
    "ts": 1796656656,
    "equity": 9664.59,
    "spy": 9514.28
+  },
+  {
+   "ts": 1796656973,
+   "equity": 9652.72,
+   "spy": 9518.23
   }
  ],
  "daily": [
@@ -11044,6 +11064,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796656973,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 14.6,
+   "errors": [],
+   "run_id": "47853293857",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796656656,
    "phase": "open",
@@ -11433,25 +11463,15 @@
    "errors": [],
    "run_id": "47413320728",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796413833,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.6,
-   "errors": [],
-   "run_id": "47412416857",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796656656,
+  "tick_at": 1796656973,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796656670,
-  "candidates": 34,
-  "charts_fetched": 36,
+  "yahoo_time": 1796656986,
+  "candidates": 32,
+  "charts_fetched": 34,
   "ok": true,
   "errors": [],
   "stale_data": false,

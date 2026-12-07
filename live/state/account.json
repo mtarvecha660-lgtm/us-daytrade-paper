@@ -1185,7 +1185,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-07",
-  "last_bar_end": 1796656500,
+  "last_bar_end": 1796656800,
   "position": {
    "symbol": "MRNA",
    "qty": 22,
@@ -1261,7 +1261,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 53,
+  "triggers_seen": 55,
   "missed": [
    "ABNB",
    "ABT",
@@ -1295,7 +1295,9 @@
    "MSTR",
    "PLTR",
    "AMD",
-   "MRVL"
+   "MRVL",
+   "ARM",
+   "NVDA"
   ],
   "triggered": [
    "AFRM",
@@ -1350,7 +1352,9 @@
    "NFLX",
    "V",
    "AMD",
-   "MRVL"
+   "MRVL",
+   "ARM",
+   "NVDA"
   ],
   "hits": [
    {
@@ -1776,6 +1780,22 @@
     "or_high": 144.62,
     "or_low": 138.97,
     "pct_over": 0.16
+   },
+   {
+    "symbol": "ARM",
+    "at": "10:20",
+    "price": 155.57,
+    "or_high": 155.0,
+    "or_low": 150.33,
+    "pct_over": 0.36
+   },
+   {
+    "symbol": "NVDA",
+    "at": "10:20",
+    "price": 130.41,
+    "or_high": 130.28,
+    "or_low": 126.54,
+    "pct_over": 0.1
    }
   ]
  },
@@ -1783,8 +1803,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 722.8800048828125,
-  "last_ts": 1796656500
+  "last": 723.1799926757812,
+  "last_ts": 1796656800
  },
  "seen_trades": 0,
  "daily": [
