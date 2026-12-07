@@ -1,6 +1,6 @@
 {
- "updated": 1796659503,
- "updated_et": "2026-12-07 11:05 ET",
+ "updated": 1796659817,
+ "updated_et": "2026-12-07 11:10 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,41 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9496.91,
-  "return": -0.05030900000000005,
+  "value": 9497.83,
+  "return": -0.050216999999999956,
   "start_price": 759.47998046875,
-  "last": 721.5599975585938
+  "last": 721.6300048828125
  },
  "position": null,
- "pending": null,
+ "pending": {
+  "symbol": "MDB",
+  "qty": 27,
+  "plan": {
+   "symbol": "MDB",
+   "side": "buy",
+   "setup": "orb",
+   "date": "2026-12-07",
+   "entry_time": "11:05 AM",
+   "entry": 264.45,
+   "stop": 260.99,
+   "target": 267.91,
+   "stop_label": "opening-range midpoint",
+   "target_label": "1R (one times the risk)",
+   "flat_by": "15:55"
+  },
+  "why": {
+   "scanner": "MDB: the 11:00 bar closed at $264.45, above the 15-min opening range high $264.44 (range 257.54-264.44)",
+   "exit": "plan: entry $264.45, stop $260.99 (opening-range midpoint), target $267.91 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on MDB: 27 shares, bound by your position cap (27 x 3.46 = $93.42 at the stop) (limits: max loss 28; position cap 27; max order 30; cash 32)",
+   "risk": "trader-risk PASS: entry 264.45 (the latest price), stop 260.99, target 267.91: risk 3.46 a share; max loss $93.42 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $118.30 of $300 daily loss",
+   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+  },
+  "decided_ts": 1796659500,
+  "late": false
+ },
  "today": {
   "date": "2026-12-07",
   "hits": [
-   {
-    "symbol": "DHR",
-    "at": "09:50",
-    "price": 233.48,
-    "or_high": 232.81,
-    "or_low": 230.79,
-    "pct_over": 0.29
-   },
    {
     "symbol": "DOCU",
     "at": "09:50",
@@ -501,13 +518,21 @@
     "or_high": 20.94,
     "or_low": 20.38,
     "pct_over": 0.19
+   },
+   {
+    "symbol": "MDB",
+    "at": "11:05",
+    "price": 264.45,
+    "or_high": 264.44,
+    "or_low": 257.54,
+    "pct_over": 0.0
    }
   ],
-  "n_hits": 66,
-  "entries": 2,
+  "n_hits": 67,
+  "entries": 3,
   "max_trades": 3
  },
- "next_move": "Flat and watching 234 stocks for a 5-minute close above the opening-range high. 2 of 3 trades used today.",
+ "next_move": "Buying 27 MDB at the next bar's open (signal at 11:05 ET). Then: stop $260.99, target $267.91.",
  "stats": {
   "trades": 50,
   "wins": 25,
@@ -1745,6 +1770,21 @@
  ],
  "decisions": [
   {
+   "ts": 1796659500,
+   "et": "2026-12-07 11:05",
+   "kind": "order",
+   "text": "BUY 27 MDB at market (decided on the 11:05 close). opening-range breakout on MDB: 27 shares, bound by your position cap (27 x 3.46 = $93.42 at the stop) (limits: max loss 28; position cap 27; max order 30; cash 32)",
+   "symbol": "MDB",
+   "why": {
+    "scanner": "MDB: the 11:00 bar closed at $264.45, above the 15-min opening range high $264.44 (range 257.54-264.44)",
+    "exit": "plan: entry $264.45, stop $260.99 (opening-range midpoint), target $267.91 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MDB: 27 shares, bound by your position cap (27 x 3.46 = $93.42 at the stop) (limits: max loss 28; position cap 27; max order 30; cash 32)",
+    "risk": "trader-risk PASS: entry 264.45 (the latest price), stop 260.99, target 267.91: risk 3.46 a share; max loss $93.42 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $118.30 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": []
+  },
+  {
    "ts": 1796658900,
    "et": "2026-12-07 10:55",
    "kind": "exit",
@@ -2677,13 +2717,6 @@
     "MS",
     "WDC"
    ]
-  },
-  {
-   "ts": 1796313600,
-   "et": "2026-12-03 11:00",
-   "kind": "fill",
-   "text": "BUY 69 MSTR filled at $73.86 (next bar's open $73.85 + slippage). Stop $72.45, target $75.33",
-   "symbol": "MSTR"
   }
  ],
  "equity": [
@@ -10996,6 +11029,11 @@
    "ts": 1796659503,
    "equity": 9611.59,
    "spy": 9496.91
+  },
+  {
+   "ts": 1796659817,
+   "equity": 9611.59,
+   "spy": 9497.83
   }
  ],
  "daily": [
@@ -11145,6 +11183,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796659817,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.4,
+   "errors": [],
+   "run_id": "47863022828",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796659503,
    "phase": "open",
@@ -11534,25 +11582,15 @@
    "errors": [],
    "run_id": "47421333438",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796416655,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.9,
-   "errors": [],
-   "run_id": "47420455226",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796659503,
+  "tick_at": 1796659817,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796659510,
-  "candidates": 20,
-  "charts_fetched": 21,
+  "yahoo_time": 1796659826,
+  "candidates": 17,
+  "charts_fetched": 18,
   "ok": true,
   "errors": [],
   "stale_data": false,

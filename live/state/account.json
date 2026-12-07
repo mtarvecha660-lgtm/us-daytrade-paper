@@ -1209,9 +1209,34 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-07",
-  "last_bar_end": 1796659200,
+  "last_bar_end": 1796659500,
   "position": null,
-  "pending": null,
+  "pending": {
+   "symbol": "MDB",
+   "qty": 27,
+   "plan": {
+    "symbol": "MDB",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-07",
+    "entry_time": "11:05 AM",
+    "entry": 264.45,
+    "stop": 260.99,
+    "target": 267.91,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "MDB: the 11:00 bar closed at $264.45, above the 15-min opening range high $264.44 (range 257.54-264.44)",
+    "exit": "plan: entry $264.45, stop $260.99 (opening-range midpoint), target $267.91 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MDB: 27 shares, bound by your position cap (27 x 3.46 = $93.42 at the stop) (limits: max loss 28; position cap 27; max order 30; cash 32)",
+    "risk": "trader-risk PASS: entry 264.45 (the latest price), stop 260.99, target 267.91: risk 3.46 a share; max loss $93.42 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $118.30 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1796659500,
+   "late": false
+  },
   "orders": [
    {
     "status": "placed",
@@ -1262,11 +1287,20 @@
     "side": "sell",
     "kind": "exit",
     "qty": 22
+   },
+   {
+    "status": "placed",
+    "date": "2026-12-07",
+    "symbol": "MDB",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 93.42,
+    "at": "2026-12-07T11:05:00"
    }
   ],
-  "entries": 2,
+  "entries": 3,
   "skips": 0,
-  "triggers_seen": 66,
+  "triggers_seen": 67,
   "missed": [
    "ABNB",
    "ABT",
@@ -1381,7 +1415,8 @@
    "RIOT",
    "DELL",
    "F",
-   "SEDG"
+   "SEDG",
+   "MDB"
   ],
   "hits": [
    {
@@ -1911,6 +1946,14 @@
     "or_high": 20.94,
     "or_low": 20.38,
     "pct_over": 0.19
+   },
+   {
+    "symbol": "MDB",
+    "at": "11:05",
+    "price": 264.45,
+    "or_high": 264.44,
+    "or_low": 257.54,
+    "pct_over": 0.0
    }
   ]
  },
@@ -1918,8 +1961,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 721.5599975585938,
-  "last_ts": 1796659200
+  "last": 721.6300048828125,
+  "last_ts": 1796659500
  },
  "seen_trades": 0,
  "daily": [
