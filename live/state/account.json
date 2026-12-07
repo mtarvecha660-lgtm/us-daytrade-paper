@@ -1,5 +1,5 @@
 {
- "cash": 9705.5452,
+ "cash": 4111.8054,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1185,11 +1185,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-07",
-  "last_bar_end": 1796656200,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1796656500,
+  "position": {
    "symbol": "MRNA",
    "qty": 22,
+   "entry_fill": 254.2609,
+   "entry_ts": 1796656200,
    "plan": {
     "symbol": "MRNA",
     "side": "buy",
@@ -1201,7 +1202,8 @@
     "target": 258.74,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 254.21009826660156
    },
    "why": {
     "scanner": "MRNA: the 10:05 bar closed at $254.39, above the 15-min opening range high $254.23 (range 245.85-254.23)",
@@ -1210,9 +1212,9 @@
     "risk": "trader-risk PASS: entry 254.39 (the plan's entry), stop 250.04, target 258.74: risk 4.35 a share; max loss $95.70 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $22.60 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1796656200,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1247,11 +1249,19 @@
     "kind": "entry",
     "max_loss": 95.7,
     "at": "2026-12-07T10:10:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-07",
+    "symbol": "MRNA",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 22
    }
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 51,
+  "triggers_seen": 53,
   "missed": [
    "ABNB",
    "ABT",
@@ -1283,7 +1293,9 @@
    "YUM",
    "CSCO",
    "MSTR",
-   "PLTR"
+   "PLTR",
+   "AMD",
+   "MRVL"
   ],
   "triggered": [
    "AFRM",
@@ -1336,7 +1348,9 @@
    "PLTR",
    "MRNA",
    "NFLX",
-   "V"
+   "V",
+   "AMD",
+   "MRVL"
   ],
   "hits": [
    {
@@ -1746,6 +1760,22 @@
     "or_high": 437.25,
     "or_low": 434.52,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "AMD",
+    "at": "10:15",
+    "price": 427.8,
+    "or_high": 427.3,
+    "or_low": 417.72,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "MRVL",
+    "at": "10:15",
+    "price": 144.85,
+    "or_high": 144.62,
+    "or_low": 138.97,
+    "pct_over": 0.16
    }
   ]
  },
@@ -1753,8 +1783,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 723.1500244140625,
-  "last_ts": 1796656200
+  "last": 722.8800048828125,
+  "last_ts": 1796656500
  },
  "seen_trades": 0,
  "daily": [

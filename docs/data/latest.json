@@ -1,49 +1,39 @@
 {
- "updated": 1796656344,
- "updated_et": "2026-12-07 10:12 ET",
+ "updated": 1796656656,
+ "updated_et": "2026-12-07 10:17 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9705.55,
-  "equity": 9705.55,
-  "return": -0.029445000000000054,
+  "cash": 4111.81,
+  "equity": 9664.59,
+  "return": -0.03354099999999993,
   "started": 1793559735
  },
  "spy": {
-  "value": 9517.84,
-  "return": -0.04821600000000004,
+  "value": 9514.28,
+  "return": -0.04857199999999995,
   "start_price": 759.47998046875,
-  "last": 723.1500244140625
+  "last": 722.8800048828125
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "MRNA",
   "qty": 22,
-  "plan": {
-   "symbol": "MRNA",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-07",
-   "entry_time": "10:10 AM",
-   "entry": 254.39,
-   "stop": 250.04,
-   "target": 258.74,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 254.2609,
+  "entry_et": "10:10",
+  "stop": 250.04,
+  "target": 258.74,
+  "last": null,
   "why": {
    "scanner": "MRNA: the 10:05 bar closed at $254.39, above the 15-min opening range high $254.23 (range 245.85-254.23)",
    "exit": "plan: entry $254.39, stop $250.04 (opening-range midpoint), target $258.74 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on MRNA: 22 shares, bound by your $100 max loss per trade (22 x 4.35 = $95.70 at the stop) (limits: max loss 22; position cap 28; max order 31; cash 34)",
    "risk": "trader-risk PASS: entry 254.39 (the plan's entry), stop 250.04, target 258.74: risk 4.35 a share; max loss $95.70 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $22.60 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1796656200,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-07",
   "hits": [
@@ -454,13 +444,29 @@
     "or_high": 437.25,
     "or_low": 434.52,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "AMD",
+    "at": "10:15",
+    "price": 427.8,
+    "or_high": 427.3,
+    "or_low": 417.72,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "MRVL",
+    "at": "10:15",
+    "price": 144.85,
+    "or_high": 144.62,
+    "or_low": 138.97,
+    "pct_over": 0.16
    }
   ],
-  "n_hits": 51,
+  "n_hits": 53,
   "entries": 2,
   "max_trades": 3
  },
- "next_move": "Buying 22 MRNA at the next bar's open (signal at 10:10 ET). Then: stop $250.04, target $258.74.",
+ "next_move": "Holding 22 MRNA bought at $254.26. It sells at the stop $250.04, the target $258.74, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 49,
   "wins": 25,
@@ -1674,6 +1680,23 @@
  ],
  "decisions": [
   {
+   "ts": 1796656500,
+   "et": "2026-12-07 10:15",
+   "kind": "busy",
+   "text": "2 more breakouts (AMD, MRVL) not taken: already in MRNA (one trade at a time)",
+   "symbols": [
+    "AMD",
+    "MRVL"
+   ]
+  },
+  {
+   "ts": 1796656200,
+   "et": "2026-12-07 10:10",
+   "kind": "fill",
+   "text": "BUY 22 MRNA filled at $254.26 (next bar's open $254.21 + slippage). Stop $250.04, target $258.74",
+   "symbol": "MRNA"
+  },
+  {
    "ts": 1796656200,
    "et": "2026-12-07 10:10",
    "kind": "order",
@@ -2604,29 +2627,6 @@
     "CRM",
     "CRWD",
     "DUOL"
-   ]
-  },
-  {
-   "ts": 1796312100,
-   "et": "2026-12-03 10:35",
-   "kind": "busy",
-   "text": "4 more breakouts (BIDU, PDD, TOST, TSM) not taken: already in CAT (one trade at a time)",
-   "symbols": [
-    "BIDU",
-    "PDD",
-    "TOST",
-    "TSM"
-   ]
-  },
-  {
-   "ts": 1796311800,
-   "et": "2026-12-03 10:30",
-   "kind": "busy",
-   "text": "3 more breakouts (PANW, PINS, RIOT) not taken: already in CAT (one trade at a time)",
-   "symbols": [
-    "PANW",
-    "PINS",
-    "RIOT"
    ]
   }
  ],
@@ -10890,6 +10890,11 @@
    "ts": 1796656344,
    "equity": 9705.55,
    "spy": 9517.84
+  },
+  {
+   "ts": 1796656656,
+   "equity": 9664.59,
+   "spy": 9514.28
   }
  ],
  "daily": [
@@ -11039,6 +11044,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796656656,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.7,
+   "errors": [],
+   "run_id": "47852220153",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796656344,
    "phase": "open",
@@ -11428,25 +11443,15 @@
    "errors": [],
    "run_id": "47412416857",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796413517,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.6,
-   "errors": [],
-   "run_id": "47411533414",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796656344,
+  "tick_at": 1796656656,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796656355,
-  "candidates": 30,
-  "charts_fetched": 32,
+  "yahoo_time": 1796656670,
+  "candidates": 34,
+  "charts_fetched": 36,
   "ok": true,
   "errors": [],
   "stale_data": false,
