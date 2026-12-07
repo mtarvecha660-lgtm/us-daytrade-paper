@@ -1,21 +1,21 @@
 {
- "updated": 1796656973,
- "updated_et": "2026-12-07 10:22 ET",
+ "updated": 1796657288,
+ "updated_et": "2026-12-07 10:28 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 4111.81,
-  "equity": 9652.72,
-  "return": -0.03472800000000009,
+  "equity": 9682.52,
+  "return": -0.031748,
   "started": 1793559735
  },
  "spy": {
-  "value": 9518.23,
-  "return": -0.048177000000000025,
+  "value": 9530.34,
+  "return": -0.04696599999999995,
   "start_price": 759.47998046875,
-  "last": 723.1799926757812
+  "last": 724.0999755859375
  },
  "position": {
   "symbol": "MRNA",
@@ -476,9 +476,41 @@
     "or_high": 130.28,
     "or_low": 126.54,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "AVGO",
+    "at": "10:25",
+    "price": 309.43,
+    "or_high": 308.5,
+    "or_low": 300.75,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "HLT",
+    "at": "10:25",
+    "price": 371.11,
+    "or_high": 371.01,
+    "or_low": 368.84,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "ORCL",
+    "at": "10:25",
+    "price": 94.91,
+    "or_high": 94.68,
+    "or_low": 92.27,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "PDD",
+    "at": "10:25",
+    "price": 87.43,
+    "or_high": 87.42,
+    "or_low": 84.66,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 55,
+  "n_hits": 59,
   "entries": 2,
   "max_trades": 3
  },
@@ -1696,6 +1728,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796657100,
+   "et": "2026-12-07 10:25",
+   "kind": "busy",
+   "text": "4 more breakouts (AVGO, HLT, ORCL, PDD) not taken: already in MRNA (one trade at a time)",
+   "symbols": [
+    "AVGO",
+    "HLT",
+    "ORCL",
+    "PDD"
+   ]
+  },
+  {
    "ts": 1796656800,
    "et": "2026-12-07 10:20",
    "kind": "busy",
@@ -2631,17 +2675,6 @@
    "text": "1 more breakout (NET) not taken: already in CAT (one trade at a time)",
    "symbols": [
     "NET"
-   ]
-  },
-  {
-   "ts": 1796312700,
-   "et": "2026-12-03 10:45",
-   "kind": "busy",
-   "text": "3 more breakouts (ARM, OKTA, ZS) not taken: already in CAT (one trade at a time)",
-   "symbols": [
-    "ARM",
-    "OKTA",
-    "ZS"
    ]
   }
  ],
@@ -10915,6 +10948,11 @@
    "ts": 1796656973,
    "equity": 9652.72,
    "spy": 9518.23
+  },
+  {
+   "ts": 1796657288,
+   "equity": 9682.52,
+   "spy": 9530.34
   }
  ],
  "daily": [
@@ -11064,6 +11102,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796657288,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 13.4,
+   "errors": [],
+   "run_id": "47854382562",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796656973,
    "phase": "open",
@@ -11453,25 +11501,15 @@
    "errors": [],
    "run_id": "47414192419",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796414148,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.2,
-   "errors": [],
-   "run_id": "47413320728",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796656973,
+  "tick_at": 1796657288,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796656986,
-  "candidates": 32,
-  "charts_fetched": 34,
+  "yahoo_time": 1796657300,
+  "candidates": 42,
+  "charts_fetched": 44,
   "ok": true,
   "errors": [],
   "stale_data": false,

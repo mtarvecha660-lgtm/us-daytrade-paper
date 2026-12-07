@@ -1185,7 +1185,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-07",
-  "last_bar_end": 1796656800,
+  "last_bar_end": 1796657100,
   "position": {
    "symbol": "MRNA",
    "qty": 22,
@@ -1261,7 +1261,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 55,
+  "triggers_seen": 59,
   "missed": [
    "ABNB",
    "ABT",
@@ -1297,7 +1297,11 @@
    "AMD",
    "MRVL",
    "ARM",
-   "NVDA"
+   "NVDA",
+   "AVGO",
+   "HLT",
+   "ORCL",
+   "PDD"
   ],
   "triggered": [
    "AFRM",
@@ -1354,7 +1358,11 @@
    "AMD",
    "MRVL",
    "ARM",
-   "NVDA"
+   "NVDA",
+   "AVGO",
+   "HLT",
+   "ORCL",
+   "PDD"
   ],
   "hits": [
    {
@@ -1796,6 +1804,38 @@
     "or_high": 130.28,
     "or_low": 126.54,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "AVGO",
+    "at": "10:25",
+    "price": 309.43,
+    "or_high": 308.5,
+    "or_low": 300.75,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "HLT",
+    "at": "10:25",
+    "price": 371.11,
+    "or_high": 371.01,
+    "or_low": 368.84,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "ORCL",
+    "at": "10:25",
+    "price": 94.91,
+    "or_high": 94.68,
+    "or_low": 92.27,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "PDD",
+    "at": "10:25",
+    "price": 87.43,
+    "or_high": 87.42,
+    "or_low": 84.66,
+    "pct_over": 0.01
    }
   ]
  },
@@ -1803,8 +1843,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 723.1799926757812,
-  "last_ts": 1796656800
+  "last": 724.0999755859375,
+  "last_ts": 1796657100
  },
  "seen_trades": 0,
  "daily": [
