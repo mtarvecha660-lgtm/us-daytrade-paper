@@ -822,3 +822,4 @@
 {"ts": 1796657400, "et": "2026-12-07 10:30", "kind": "busy", "text": "1 more breakout (RUN) not taken: already in MRNA (one trade at a time)", "symbols": ["RUN"]}
 {"ts": 1796657700, "et": "2026-12-07 10:35", "kind": "busy", "text": "3 more breakouts (HOOD, RDDT, RIOT) not taken: already in MRNA (one trade at a time)", "symbols": ["HOOD", "RDDT", "RIOT"]}
 {"ts": 1796658000, "et": "2026-12-07 10:40", "kind": "busy", "text": "3 more breakouts (DELL, F, SEDG) not taken: already in MRNA (one trade at a time)", "symbols": ["DELL", "F", "SEDG"]}
+{"ts": 1796658900, "et": "2026-12-07 10:55", "kind": "exit", "text": "SELL 22 MRNA at $249.99: stop $250.04 hit. P&L $-93.96 (-0.98R)", "symbol": "MRNA"}
