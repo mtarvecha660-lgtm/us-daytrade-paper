@@ -1185,7 +1185,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-07",
-  "last_bar_end": 1796657100,
+  "last_bar_end": 1796657400,
   "position": {
    "symbol": "MRNA",
    "qty": 22,
@@ -1261,7 +1261,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 59,
+  "triggers_seen": 60,
   "missed": [
    "ABNB",
    "ABT",
@@ -1301,7 +1301,8 @@
    "AVGO",
    "HLT",
    "ORCL",
-   "PDD"
+   "PDD",
+   "RUN"
   ],
   "triggered": [
    "AFRM",
@@ -1362,7 +1363,8 @@
    "AVGO",
    "HLT",
    "ORCL",
-   "PDD"
+   "PDD",
+   "RUN"
   ],
   "hits": [
    {
@@ -1836,6 +1838,14 @@
     "or_high": 87.42,
     "or_low": 84.66,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "RUN",
+    "at": "10:30",
+    "price": 7.03,
+    "or_high": 6.98,
+    "or_low": 6.78,
+    "pct_over": 0.72
    }
   ]
  },
@@ -1843,8 +1853,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 724.0999755859375,
-  "last_ts": 1796657100
+  "last": 723.780029296875,
+  "last_ts": 1796657400
  },
  "seen_trades": 0,
  "daily": [
