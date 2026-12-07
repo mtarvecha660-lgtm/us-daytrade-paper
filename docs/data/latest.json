@@ -1,21 +1,21 @@
 {
- "updated": 1796655406,
- "updated_et": "2026-12-07 09:56 ET",
+ "updated": 1796655717,
+ "updated_et": "2026-12-07 10:01 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2892.95,
-  "equity": 9686.49,
-  "return": -0.03135100000000002,
+  "equity": 9690.99,
+  "return": -0.030901000000000067,
   "started": 1793559735
  },
  "spy": {
-  "value": 9534.16,
-  "return": -0.04658400000000007,
+  "value": 9522.05,
+  "return": -0.04779500000000003,
   "start_price": 759.47998046875,
-  "last": 724.3900146484375
+  "last": 723.469970703125
  },
  "position": {
   "symbol": "MA",
@@ -324,9 +324,81 @@
     "or_high": 82.36,
     "or_low": 81.69,
     "pct_over": 0.27
+   },
+   {
+    "symbol": "APP",
+    "at": "10:00",
+    "price": 405.13,
+    "or_high": 402.47,
+    "or_low": 384.6,
+    "pct_over": 0.66
+   },
+   {
+    "symbol": "ASML",
+    "at": "10:00",
+    "price": 1319.76,
+    "or_high": 1319.5,
+    "or_low": 1305.16,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "CMG",
+    "at": "10:00",
+    "price": 39.17,
+    "or_high": 39.03,
+    "or_low": 38.16,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "CVNA",
+    "at": "10:00",
+    "price": 74.39,
+    "or_high": 74.33,
+    "or_low": 72.99,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "FANG",
+    "at": "10:00",
+    "price": 184.38,
+    "or_high": 184.21,
+    "or_low": 182.8,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "MCD",
+    "at": "10:00",
+    "price": 288.6,
+    "or_high": 288.26,
+    "or_low": 286.89,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "MELI",
+    "at": "10:00",
+    "price": 1498.85,
+    "or_high": 1494.33,
+    "or_low": 1471.99,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "OXY",
+    "at": "10:00",
+    "price": 55.12,
+    "or_high": 55.11,
+    "or_low": 54.59,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "YUM",
+    "at": "10:00",
+    "price": 170.22,
+    "or_high": 170.12,
+    "or_low": 168.84,
+    "pct_over": 0.06
    }
   ],
-  "n_hits": 36,
+  "n_hits": 45,
   "entries": 1,
   "max_trades": 3
  },
@@ -1520,6 +1592,23 @@
  ],
  "decisions": [
   {
+   "ts": 1796655600,
+   "et": "2026-12-07 10:00",
+   "kind": "busy",
+   "text": "9 more breakouts (APP, ASML, CMG, CVNA, FANG, MCD, MELI, OXY ...) not taken: already in MA (one trade at a time)",
+   "symbols": [
+    "APP",
+    "ASML",
+    "CMG",
+    "CVNA",
+    "FANG",
+    "MCD",
+    "MELI",
+    "OXY",
+    "YUM"
+   ]
+  },
+  {
    "ts": 1796655300,
    "et": "2026-12-07 09:55",
    "kind": "busy",
@@ -2464,17 +2553,6 @@
     "TMO",
     "UPST",
     "WMT"
-   ]
-  },
-  {
-   "ts": 1796310600,
-   "et": "2026-12-03 10:10",
-   "kind": "busy",
-   "text": "3 more breakouts (BIIB, PG, T) not taken: already in CAT (one trade at a time)",
-   "symbols": [
-    "BIIB",
-    "PG",
-    "T"
    ]
   }
  ],
@@ -10723,6 +10801,11 @@
    "ts": 1796655406,
    "equity": 9686.49,
    "spy": 9534.16
+  },
+  {
+   "ts": 1796655717,
+   "equity": 9690.99,
+   "spy": 9522.05
   }
  ],
  "daily": [
@@ -10872,6 +10955,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796655717,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.7,
+   "errors": [],
+   "run_id": "47848962514",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796655406,
    "phase": "open",
@@ -11261,29 +11354,19 @@
    "errors": [],
    "run_id": "47409722588",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796412574,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.4,
-   "errors": [],
-   "run_id": "47408792028",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796655406,
+  "tick_at": 1796655717,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796655428,
-  "candidates": 77,
-  "charts_fetched": 79,
+  "yahoo_time": 1796655731,
+  "candidates": 40,
+  "charts_fetched": 42,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.4,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
