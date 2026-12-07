@@ -1233,7 +1233,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-07",
-  "last_bar_end": 1796661600,
+  "last_bar_end": 1796661900,
   "position": null,
   "pending": null,
   "orders": [
@@ -1314,8 +1314,8 @@
    }
   ],
   "entries": 3,
-  "skips": 0,
-  "triggers_seen": 67,
+  "skips": 1,
+  "triggers_seen": 68,
   "missed": [
    "ABNB",
    "ABT",
@@ -1431,7 +1431,8 @@
    "DELL",
    "F",
    "SEDG",
-   "MDB"
+   "MDB",
+   "GME"
   ],
   "hits": [
    {
@@ -1969,6 +1970,14 @@
     "or_high": 264.44,
     "or_low": 257.54,
     "pct_over": 0.0
+   },
+   {
+    "symbol": "GME",
+    "at": "11:45",
+    "price": 25.58,
+    "or_high": 25.55,
+    "or_low": 25.1,
+    "pct_over": 0.1
    }
   ]
  },
@@ -1976,8 +1985,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 719.8499755859375,
-  "last_ts": 1796661600
+  "last": 720.4202880859375,
+  "last_ts": 1796661900
  },
  "seen_trades": 0,
  "daily": [
