@@ -1233,7 +1233,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-07",
-  "last_bar_end": 1796668500,
+  "last_bar_end": 1796668800,
   "position": null,
   "pending": null,
   "orders": [
@@ -1314,8 +1314,8 @@
    }
   ],
   "entries": 3,
-  "skips": 5,
-  "triggers_seen": 72,
+  "skips": 6,
+  "triggers_seen": 73,
   "missed": [
    "ABNB",
    "ABT",
@@ -1436,7 +1436,8 @@
    "AMAT",
    "SBUX",
    "NU",
-   "LRCX"
+   "LRCX",
+   "CMCSA"
   ],
   "hits": [
    {
@@ -2014,6 +2015,14 @@
     "or_high": 190.13,
     "or_low": 183.45,
     "pct_over": 0.18
+   },
+   {
+    "symbol": "CMCSA",
+    "at": "13:40",
+    "price": 25.36,
+    "or_high": 25.15,
+    "or_low": 24.75,
+    "pct_over": 0.83
    }
   ]
  },
@@ -2021,8 +2030,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 721.2249755859375,
-  "last_ts": 1796668500
+  "last": 721.4199829101562,
+  "last_ts": 1796668800
  },
  "seen_trades": 0,
  "daily": [
