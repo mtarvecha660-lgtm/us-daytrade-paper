@@ -1233,7 +1233,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-07",
-  "last_bar_end": 1796668200,
+  "last_bar_end": 1796668500,
   "position": null,
   "pending": null,
   "orders": [
@@ -1314,8 +1314,8 @@
    }
   ],
   "entries": 3,
-  "skips": 4,
-  "triggers_seen": 71,
+  "skips": 5,
+  "triggers_seen": 72,
   "missed": [
    "ABNB",
    "ABT",
@@ -1435,7 +1435,8 @@
    "GME",
    "AMAT",
    "SBUX",
-   "NU"
+   "NU",
+   "LRCX"
   ],
   "hits": [
    {
@@ -2005,6 +2006,14 @@
     "or_high": 12.26,
     "or_low": 11.99,
     "pct_over": 0.0
+   },
+   {
+    "symbol": "LRCX",
+    "at": "13:35",
+    "price": 190.48,
+    "or_high": 190.13,
+    "or_low": 183.45,
+    "pct_over": 0.18
    }
   ]
  },
@@ -2012,8 +2021,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 720.719970703125,
-  "last_ts": 1796668200
+  "last": 721.2249755859375,
+  "last_ts": 1796668500
  },
  "seen_trades": 0,
  "daily": [

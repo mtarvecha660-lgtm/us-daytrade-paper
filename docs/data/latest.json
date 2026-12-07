@@ -1,6 +1,6 @@
 {
- "updated": 1796668498,
- "updated_et": "2026-12-07 13:34 ET",
+ "updated": 1796668823,
+ "updated_et": "2026-12-07 13:40 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9485.85,
-  "return": -0.05141499999999999,
+  "value": 9492.5,
+  "return": -0.05074999999999996,
   "start_price": 759.47998046875,
-  "last": 720.719970703125
+  "last": 721.2249755859375
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-07",
   "hits": [
-   {
-    "symbol": "HPQ",
-    "at": "09:50",
-    "price": 32.63,
-    "or_high": 32.52,
-    "or_low": 31.64,
-    "pct_over": 0.34
-   },
    {
     "symbol": "IDXX",
     "at": "09:50",
@@ -501,9 +493,17 @@
     "or_high": 12.26,
     "or_low": 11.99,
     "pct_over": 0.0
+   },
+   {
+    "symbol": "LRCX",
+    "at": "13:35",
+    "price": 190.48,
+    "or_high": 190.13,
+    "or_low": 183.45,
+    "pct_over": 0.18
    }
   ],
-  "n_hits": 71,
+  "n_hits": 72,
   "entries": 3,
   "max_trades": 3
  },
@@ -1769,6 +1769,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796668500,
+   "et": "2026-12-07 13:35",
+   "kind": "skip",
+   "text": "LRCX triggered but skipped. trader-risk BLOCK: daily loss: $211.72 already at risk today plus $99.63 for this one = $311.35, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "LRCX",
+   "why": {
+    "scanner": "LRCX: the 13:30 bar closed at $190.48, above the 15-min opening range high $190.13 (range 183.45-190.13)",
+    "exit": "plan: entry $190.48, stop $186.79 (opening-range midpoint), target $194.17 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on LRCX: 27 shares, bound by your $100 max loss per trade (27 x 3.69 = $99.63 at the stop) (limits: max loss 27; position cap 37; max order 41; cash 45)"
+   }
+  },
+  {
    "ts": 1796668200,
    "et": "2026-12-07 13:30",
    "kind": "skip",
@@ -2698,18 +2710,6 @@
     "scanner": "EXPE: the 11:20 bar closed at $249.67, above the 15-min opening range high $249.59 (range 244.56-249.59)",
     "exit": "plan: entry $249.67, stop $247.07 (opening-range midpoint), target $252.27 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on EXPE: 29 shares, bound by your position cap (29 x 2.60 = $75.40 at the stop) (limits: max loss 38; position cap 29; max order 32; cash 34)"
-   }
-  },
-  {
-   "ts": 1796315100,
-   "et": "2026-12-03 11:25",
-   "kind": "skip",
-   "text": "MA triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "MA",
-   "why": {
-    "scanner": "MA: the 11:20 bar closed at $664.72, above the 15-min opening range high $664.48 (range 657.16-664.48)",
-    "exit": "plan: entry $664.72, stop $660.82 (opening-range midpoint), target $668.62 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on MA: 10 shares, bound by your position cap (10 x 3.90 = $39 at the stop) (limits: max loss 25; position cap 10; max order 12; cash 13)"
    }
   }
  ],
@@ -11163,6 +11163,11 @@
    "ts": 1796668498,
    "equity": 9526.4,
    "spy": 9485.85
+  },
+  {
+   "ts": 1796668823,
+   "equity": 9526.4,
+   "spy": 9492.5
   }
  ],
  "daily": [
@@ -11312,6 +11317,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796668823,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.2,
+   "errors": [],
+   "run_id": "47893318344",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796668498,
    "phase": "open",
@@ -11701,25 +11716,15 @@
    "errors": [],
    "run_id": "47851134182",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796656030,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 17.9,
-   "errors": [],
-   "run_id": "47850035696",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796668498,
+  "tick_at": 1796668823,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796668505,
-  "candidates": 18,
-  "charts_fetched": 19,
+  "yahoo_time": 1796668830,
+  "candidates": 21,
+  "charts_fetched": 22,
   "ok": true,
   "errors": [],
   "stale_data": false,
