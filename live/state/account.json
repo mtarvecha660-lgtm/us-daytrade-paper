@@ -1281,7 +1281,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796759400,
+  "last_bar_end": 1796760000,
   "position": {
    "symbol": "XOM",
    "qty": 43,
@@ -1382,7 +1382,7 @@
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 108,
+  "triggers_seen": 109,
   "missed": [
    "EXPE",
    "LMT",
@@ -1444,7 +1444,8 @@
    "MELI",
    "AXP",
    "BLK",
-   "GE"
+   "GE",
+   "MS"
   ],
   "triggered": [
    "ABNB",
@@ -1554,7 +1555,8 @@
    "MELI",
    "AXP",
    "BLK",
-   "GE"
+   "GE",
+   "MS"
   ],
   "hits": [
    {
@@ -2420,6 +2422,14 @@
     "or_high": 333.5,
     "or_low": 325.43,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "MS",
+    "at": "15:00",
+    "price": 168.65,
+    "or_high": 168.62,
+    "or_low": 166.25,
+    "pct_over": 0.01
    }
   ]
  },
@@ -2427,8 +2437,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 724.4600219726562,
-  "last_ts": 1796759400
+  "last": 724.5800170898438,
+  "last_ts": 1796760000
  },
  "seen_trades": 0,
  "daily": [
