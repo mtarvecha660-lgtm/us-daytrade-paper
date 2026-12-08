@@ -1,21 +1,21 @@
 {
- "updated": 1796746222,
- "updated_et": "2026-12-08 11:10 ET",
+ "updated": 1796746534,
+ "updated_et": "2026-12-08 11:15 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6239.71,
-  "equity": 9411.21,
-  "return": -0.058879000000000126,
+  "equity": 9433.26,
+  "return": -0.056674,
   "started": 1793559735
  },
  "spy": {
-  "value": 9470.85,
-  "return": -0.052914999999999934,
+  "value": 9481.97,
+  "return": -0.05180300000000004,
   "start_price": 759.47998046875,
-  "last": 719.5800170898438
+  "last": 720.4249877929688
  },
  "position": {
   "symbol": "CHTR",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-08",
   "hits": [
-   {
-    "symbol": "PANW",
-    "at": "09:50",
-    "price": 475.99,
-    "or_high": 470.3,
-    "or_low": 458.0,
-    "pct_over": 1.21
-   },
    {
     "symbol": "PATH",
     "at": "09:50",
@@ -516,9 +508,17 @@
     "or_high": 95.28,
     "or_low": 94.84,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "APP",
+    "at": "11:10",
+    "price": 409.56,
+    "or_high": 406.0,
+    "or_low": 387.01,
+    "pct_over": 0.88
    }
   ],
-  "n_hits": 86,
+  "n_hits": 87,
   "entries": 2,
   "max_trades": 3
  },
@@ -1808,6 +1808,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796746200,
+   "et": "2026-12-08 11:10",
+   "kind": "busy",
+   "text": "1 more breakout (APP) not taken: already in CHTR (one trade at a time)",
+   "symbols": [
+    "APP"
+   ]
+  },
+  {
    "ts": 1796745900,
    "et": "2026-12-08 11:05",
    "kind": "busy",
@@ -2770,18 +2779,6 @@
     "scanner": "MMM: the 13:30 bar closed at $192.00, above the 15-min opening range high $191.90 (range 190.08-191.90)",
     "exit": "plan: entry $192.00, stop $190.99 (opening-range midpoint), target $193.01 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on MMM: 37 shares, bound by your position cap (37 x 1.01 = $37.37 at the stop) (limits: max loss 99; position cap 37; max order 41; cash 45)"
-   }
-  },
-  {
-   "ts": 1796321400,
-   "et": "2026-12-03 13:10",
-   "kind": "skip",
-   "text": "ELV triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "ELV",
-   "why": {
-    "scanner": "ELV: the 13:05 bar closed at $386.08, above the 15-min opening range high $386.00 (range 380.93-386.00)",
-    "exit": "plan: entry $386.08, stop $383.46 (opening-range midpoint), target $388.70 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on ELV: 18 shares, bound by your position cap (18 x 2.62 = $47.16 at the stop) (limits: max loss 38; position cap 18; max order 20; cash 22)"
    }
   }
  ],
@@ -11465,6 +11462,11 @@
    "ts": 1796746222,
    "equity": 9411.21,
    "spy": 9470.85
+  },
+  {
+   "ts": 1796746534,
+   "equity": 9433.26,
+   "spy": 9481.97
   }
  ],
  "daily": [
@@ -11620,6 +11622,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796746534,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 7.8,
+   "errors": [],
+   "run_id": "48103637881",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796746222,
    "phase": "open",
@@ -12009,25 +12021,15 @@
    "errors": [],
    "run_id": "47907139449",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796673590,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 7.1,
-   "errors": [],
-   "run_id": "47906112862",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796746222,
+  "tick_at": 1796746534,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796746228,
-  "candidates": 11,
-  "charts_fetched": 13,
+  "yahoo_time": 1796746540,
+  "candidates": 15,
+  "charts_fetched": 17,
   "ok": true,
   "errors": [],
   "stale_data": false,
