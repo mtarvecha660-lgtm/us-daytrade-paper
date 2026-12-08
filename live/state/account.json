@@ -1233,7 +1233,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796742300,
+  "last_bar_end": 1796742600,
   "position": {
    "symbol": "MSFT",
    "qty": 14,
@@ -1284,7 +1284,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 65,
+  "triggers_seen": 68,
   "missed": [
    "EXPE",
    "LMT",
@@ -1310,7 +1310,10 @@
    "ISRG",
    "KO",
    "MDT",
-   "PEP"
+   "PEP",
+   "AMGN",
+   "BIIB",
+   "WMT"
   ],
   "triggered": [
    "ABNB",
@@ -1377,7 +1380,10 @@
    "ISRG",
    "KO",
    "MDT",
-   "PEP"
+   "PEP",
+   "AMGN",
+   "BIIB",
+   "WMT"
   ],
   "hits": [
    {
@@ -1899,6 +1905,30 @@
     "or_high": 137.01,
     "or_low": 136.23,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "AMGN",
+    "at": "10:10",
+    "price": 481.72,
+    "or_high": 481.5,
+    "or_low": 477.2,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "BIIB",
+    "at": "10:10",
+    "price": 296.27,
+    "or_high": 295.7,
+    "or_low": 293.03,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "WMT",
+    "at": "10:10",
+    "price": 126.23,
+    "or_high": 126.15,
+    "or_low": 124.87,
+    "pct_over": 0.06
    }
   ]
  },
@@ -1906,8 +1936,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 722.739990234375,
-  "last_ts": 1796742300
+  "last": 723.0999755859375,
+  "last_ts": 1796742600
  },
  "seen_trades": 0,
  "daily": [

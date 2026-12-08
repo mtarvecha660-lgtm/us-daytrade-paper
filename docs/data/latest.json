@@ -1,21 +1,21 @@
 {
- "updated": 1796742450,
- "updated_et": "2026-12-08 10:07 ET",
+ "updated": 1796742765,
+ "updated_et": "2026-12-08 10:12 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2888.79,
-  "equity": 9458.83,
-  "return": -0.05411699999999997,
+  "equity": 9458.66,
+  "return": -0.054134000000000015,
   "started": 1793559735
  },
  "spy": {
-  "value": 9512.44,
-  "return": -0.04875599999999991,
+  "value": 9517.18,
+  "return": -0.048281999999999936,
   "start_price": 759.47998046875,
-  "last": 722.739990234375
+  "last": 723.0999755859375
  },
  "position": {
   "symbol": "MSFT",
@@ -37,30 +37,6 @@
  "today": {
   "date": "2026-12-08",
   "hits": [
-   {
-    "symbol": "BB",
-    "at": "09:50",
-    "price": 10.82,
-    "or_high": 10.7,
-    "or_low": 10.4,
-    "pct_over": 1.12
-   },
-   {
-    "symbol": "BKNG",
-    "at": "09:50",
-    "price": 153.65,
-    "or_high": 153.5,
-    "or_low": 148.97,
-    "pct_over": 0.1
-   },
-   {
-    "symbol": "CDNS",
-    "at": "09:50",
-    "price": 304.65,
-    "or_high": 301.48,
-    "or_low": 290.14,
-    "pct_over": 1.05
-   },
    {
     "symbol": "CPNG",
     "at": "09:50",
@@ -516,9 +492,33 @@
     "or_high": 137.01,
     "or_low": 136.23,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "AMGN",
+    "at": "10:10",
+    "price": 481.72,
+    "or_high": 481.5,
+    "or_low": 477.2,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "BIIB",
+    "at": "10:10",
+    "price": 296.27,
+    "or_high": 295.7,
+    "or_low": 293.03,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "WMT",
+    "at": "10:10",
+    "price": 126.23,
+    "or_high": 126.15,
+    "or_low": 124.87,
+    "pct_over": 0.06
    }
   ],
-  "n_hits": 65,
+  "n_hits": 68,
   "entries": 1,
   "max_trades": 3
  },
@@ -1784,6 +1784,17 @@
  ],
  "decisions": [
   {
+   "ts": 1796742600,
+   "et": "2026-12-08 10:10",
+   "kind": "busy",
+   "text": "3 more breakouts (AMGN, BIIB, WMT) not taken: already in MSFT (one trade at a time)",
+   "symbols": [
+    "AMGN",
+    "BIIB",
+    "WMT"
+   ]
+  },
+  {
    "ts": 1796742300,
    "et": "2026-12-08 10:05",
    "kind": "busy",
@@ -2764,18 +2775,6 @@
     "scanner": "ANET: the 11:45 bar closed at $201.88, above the 15-min opening range high $201.82 (range 192.51-201.82)",
     "exit": "plan: entry $201.88, stop $197.16 (opening-range midpoint), target $206.60 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on ANET: 21 shares, bound by your $100 max loss per trade (21 x 4.72 = $99.12 at the stop) (limits: max loss 21; position cap 36; max order 39; cash 43)"
-   }
-  },
-  {
-   "ts": 1796316300,
-   "et": "2026-12-03 11:45",
-   "kind": "skip",
-   "text": "ZTS triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "ZTS",
-   "why": {
-    "scanner": "ZTS: the 11:40 bar closed at $77.63, above the 15-min opening range high $77.61 (range 76.40-77.61)",
-    "exit": "plan: entry $77.63, stop $77.00 (opening-range midpoint), target $78.26 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on ZTS: 93 shares, bound by your position cap (93 x 0.63 = $58.59 at the stop) (limits: max loss 158; position cap 93; max order 103; cash 112)"
    }
   }
  ],
@@ -11399,6 +11398,11 @@
    "ts": 1796742450,
    "equity": 9458.83,
    "spy": 9512.44
+  },
+  {
+   "ts": 1796742765,
+   "equity": 9458.66,
+   "spy": 9517.18
   }
  ],
  "daily": [
@@ -11554,6 +11558,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796742765,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 13.9,
+   "errors": [],
+   "run_id": "48090686389",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796742450,
    "phase": "open",
@@ -11943,29 +11957,19 @@
    "errors": [],
    "run_id": "47895407889",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796669144,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.6,
-   "errors": [],
-   "run_id": "47894356057",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796742450,
+  "tick_at": 1796742765,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796742458,
-  "candidates": 27,
-  "charts_fetched": 29,
+  "yahoo_time": 1796742778,
+  "candidates": 23,
+  "charts_fetched": 25,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
