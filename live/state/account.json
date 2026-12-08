@@ -1,5 +1,5 @@
 {
- "cash": 9424.3656,
+ "cash": 6239.7084,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1257,11 +1257,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796743200,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1796743500,
+  "position": {
    "symbol": "CHTR",
    "qty": 18,
+   "entry_fill": 176.9254,
+   "entry_ts": 1796743200,
    "plan": {
     "symbol": "CHTR",
     "side": "buy",
@@ -1273,7 +1274,8 @@
     "target": 182.38,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 176.88999938964844
    },
    "why": {
     "scanner": "CHTR: the 10:15 bar closed at $177.00, above the 15-min opening range high $176.58 (range 166.67-176.58)",
@@ -1282,9 +1284,9 @@
     "risk": "trader-risk PASS: entry 177.00 (the plan's entry), stop 171.62, target 182.38: risk 5.38 a share; max loss $96.84 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.40 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1796743200,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1319,11 +1321,19 @@
     "kind": "entry",
     "max_loss": 96.84,
     "at": "2026-12-08T10:20:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-08",
+    "symbol": "CHTR",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 18
    }
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 79,
+  "triggers_seen": 81,
   "missed": [
    "EXPE",
    "LMT",
@@ -1357,7 +1367,9 @@
    "MRK",
    "NKE",
    "PFE",
-   "ZTS"
+   "ZTS",
+   "CCL",
+   "NCLH"
   ],
   "triggered": [
    "ABNB",
@@ -1438,7 +1450,9 @@
    "RCL",
    "ROST",
    "SBUX",
-   "SNAP"
+   "SNAP",
+   "CCL",
+   "NCLH"
   ],
   "hits": [
    {
@@ -2072,6 +2086,22 @@
     "or_high": 5.35,
     "or_low": 5.25,
     "pct_over": 1.03
+   },
+   {
+    "symbol": "CCL",
+    "at": "10:25",
+    "price": 28.79,
+    "or_high": 28.77,
+    "or_low": 28.42,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "NCLH",
+    "at": "10:25",
+    "price": 18.4,
+    "or_high": 18.36,
+    "or_low": 18.14,
+    "pct_over": 0.19
    }
   ]
  },
@@ -2079,8 +2109,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 723.239990234375,
-  "last_ts": 1796743200
+  "last": 722.9600219726562,
+  "last_ts": 1796743500
  },
  "seen_trades": 0,
  "daily": [

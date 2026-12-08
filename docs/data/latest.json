@@ -1,68 +1,42 @@
 {
- "updated": 1796743397,
- "updated_et": "2026-12-08 10:23 ET",
+ "updated": 1796743708,
+ "updated_et": "2026-12-08 10:28 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9424.37,
-  "equity": 9424.37,
-  "return": -0.05756299999999992,
+  "cash": 6239.71,
+  "equity": 9409.25,
+  "return": -0.05907499999999999,
   "started": 1793559735
  },
  "spy": {
-  "value": 9519.02,
-  "return": -0.048097999999999974,
+  "value": 9515.34,
+  "return": -0.04846600000000001,
   "start_price": 759.47998046875,
-  "last": 723.239990234375
+  "last": 722.9600219726562
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "CHTR",
   "qty": 18,
-  "plan": {
-   "symbol": "CHTR",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-08",
-   "entry_time": "10:20 AM",
-   "entry": 177.0,
-   "stop": 171.62,
-   "target": 182.38,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 176.9254,
+  "entry_et": "10:20",
+  "stop": 171.62,
+  "target": 182.38,
+  "last": null,
   "why": {
    "scanner": "CHTR: the 10:15 bar closed at $177.00, above the 15-min opening range high $176.58 (range 166.67-176.58)",
    "exit": "plan: entry $177.00, stop $171.62 (opening-range midpoint), target $182.38 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on CHTR: 18 shares, bound by your $100 max loss per trade (18 x 5.38 = $96.84 at the stop) (limits: max loss 18; position cap 39; max order 45; cash 47)",
    "risk": "trader-risk PASS: entry 177.00 (the plan's entry), stop 171.62, target 182.38: risk 5.38 a share; max loss $96.84 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.40 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1796743200,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-08",
   "hits": [
-   {
-    "symbol": "IDXX",
-    "at": "09:50",
-    "price": 719.96,
-    "or_high": 719.39,
-    "or_low": 714.22,
-    "pct_over": 0.08
-   },
-   {
-    "symbol": "IONQ",
-    "at": "09:50",
-    "price": 30.62,
-    "or_high": 30.52,
-    "or_low": 28.91,
-    "pct_over": 0.34
-   },
    {
     "symbol": "MDB",
     "at": "09:50",
@@ -526,13 +500,29 @@
     "or_high": 5.35,
     "or_low": 5.25,
     "pct_over": 1.03
+   },
+   {
+    "symbol": "CCL",
+    "at": "10:25",
+    "price": 28.79,
+    "or_high": 28.77,
+    "or_low": 28.42,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "NCLH",
+    "at": "10:25",
+    "price": 18.4,
+    "or_high": 18.36,
+    "or_low": 18.14,
+    "pct_over": 0.19
    }
   ],
-  "n_hits": 79,
+  "n_hits": 81,
   "entries": 2,
   "max_trades": 3
  },
- "next_move": "Buying 18 CHTR at the next bar's open (signal at 10:20 ET). Then: stop $171.62, target $182.38.",
+ "next_move": "Holding 18 CHTR bought at $176.93. It sells at the stop $171.62, the target $182.38, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 52,
   "wins": 25,
@@ -1818,6 +1808,23 @@
  ],
  "decisions": [
   {
+   "ts": 1796743500,
+   "et": "2026-12-08 10:25",
+   "kind": "busy",
+   "text": "2 more breakouts (CCL, NCLH) not taken: already in CHTR (one trade at a time)",
+   "symbols": [
+    "CCL",
+    "NCLH"
+   ]
+  },
+  {
+   "ts": 1796743200,
+   "et": "2026-12-08 10:20",
+   "kind": "fill",
+   "text": "BUY 18 CHTR filled at $176.93 (next bar's open $176.89 + slippage). Stop $171.62, target $182.38",
+   "symbol": "CHTR"
+  },
+  {
    "ts": 1796743200,
    "et": "2026-12-08 10:20",
    "kind": "order",
@@ -2790,30 +2797,6 @@
     "scanner": "AVGO: the 12:45 bar closed at $345.39, above the 15-min opening range high $345.32 (range 339.20-345.32)",
     "exit": "plan: entry $345.39, stop $342.26 (opening-range midpoint), target $348.52 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on AVGO: 21 shares, bound by your position cap (21 x 3.13 = $65.73 at the stop) (limits: max loss 31; position cap 21; max order 23; cash 25)"
-   }
-  },
-  {
-   "ts": 1796318700,
-   "et": "2026-12-03 12:25",
-   "kind": "skip",
-   "text": "DOCU triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "DOCU",
-   "why": {
-    "scanner": "DOCU: the 12:20 bar closed at $79.37, above the 15-min opening range high $79.23 (range 77.85-79.23)",
-    "exit": "plan: entry $79.37, stop $78.54 (opening-range midpoint), target $80.20 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on DOCU: 91 shares, bound by your position cap (91 x 0.83 = $75.53 at the stop) (limits: max loss 120; position cap 91; max order 100; cash 110)"
-   }
-  },
-  {
-   "ts": 1796318400,
-   "et": "2026-12-03 12:20",
-   "kind": "skip",
-   "text": "SPOT triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "SPOT",
-   "why": {
-    "scanner": "SPOT: the 12:15 bar closed at $630.31, above the 15-min opening range high $629.33 (range 618.26-629.33)",
-    "exit": "plan: entry $630.31, stop $623.79 (opening-range midpoint), target $636.83 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on SPOT: 11 shares, bound by your position cap (11 x 6.52 = $71.72 at the stop) (limits: max loss 15; position cap 11; max order 12; cash 13)"
    }
   }
  ],
@@ -11452,6 +11435,11 @@
    "ts": 1796743397,
    "equity": 9424.37,
    "spy": 9519.02
+  },
+  {
+   "ts": 1796743708,
+   "equity": 9409.25,
+   "spy": 9515.34
   }
  ],
  "daily": [
@@ -11607,6 +11595,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796743708,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.4,
+   "errors": [],
+   "run_id": "48093949069",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796743397,
    "phase": "open",
@@ -11996,25 +11994,15 @@
    "errors": [],
    "run_id": "47898478139",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796670092,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.8,
-   "errors": [],
-   "run_id": "47897447178",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796743397,
+  "tick_at": 1796743708,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796743405,
-  "candidates": 28,
-  "charts_fetched": 30,
+  "yahoo_time": 1796743714,
+  "candidates": 22,
+  "charts_fetched": 24,
   "ok": true,
   "errors": [],
   "stale_data": false,
