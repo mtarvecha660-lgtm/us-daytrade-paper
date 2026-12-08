@@ -1,5 +1,5 @@
 {
- "cash": 9522.5484,
+ "cash": 2502.4673,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1281,11 +1281,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796752500,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1796752800,
+  "position": {
    "symbol": "XOM",
    "qty": 43,
+   "entry_fill": 163.2577,
+   "entry_ts": 1796752500,
    "plan": {
     "symbol": "XOM",
     "side": "buy",
@@ -1297,7 +1298,8 @@
     "target": 163.95,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 163.22500610351562
    },
    "why": {
     "scanner": "XOM: the 12:50 bar closed at $163.21, above the 15-min opening range high $163.19 (range 161.76-163.19)",
@@ -1306,9 +1308,9 @@
     "risk": "trader-risk PASS: entry 163.21 (the latest price), stop 162.47, target 163.95: risk 0.74 a share; max loss $31.82 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $196.24 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1796752500,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1368,6 +1370,14 @@
     "kind": "entry",
     "max_loss": 31.82,
     "at": "2026-12-08T12:55:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-08",
+    "symbol": "XOM",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 43
    }
   ],
   "entries": 3,
@@ -2307,8 +2317,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 723.4099731445312,
-  "last_ts": 1796752500
+  "last": 723.5999755859375,
+  "last_ts": 1796752800
  },
  "seen_trades": 0,
  "daily": [
