@@ -1,21 +1,21 @@
 {
- "updated": 1796742765,
- "updated_et": "2026-12-08 10:12 ET",
+ "updated": 1796743080,
+ "updated_et": "2026-12-08 10:18 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2888.79,
-  "equity": 9458.66,
-  "return": -0.054134000000000015,
+  "equity": 9439.62,
+  "return": -0.05603799999999992,
   "started": 1793559735
  },
  "spy": {
-  "value": 9517.18,
-  "return": -0.048281999999999936,
+  "value": 9503.49,
+  "return": -0.049651,
   "start_price": 759.47998046875,
-  "last": 723.0999755859375
+  "last": 722.0599975585938
  },
  "position": {
   "symbol": "MSFT",
@@ -37,46 +37,6 @@
  "today": {
   "date": "2026-12-08",
   "hits": [
-   {
-    "symbol": "CPNG",
-    "at": "09:50",
-    "price": 16.67,
-    "or_high": 16.66,
-    "or_low": 16.23,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "CRM",
-    "at": "09:50",
-    "price": 185.33,
-    "or_high": 184.96,
-    "or_low": 181.03,
-    "pct_over": 0.2
-   },
-   {
-    "symbol": "CRWD",
-    "at": "09:50",
-    "price": 261.34,
-    "or_high": 258.21,
-    "or_low": 246.73,
-    "pct_over": 1.21
-   },
-   {
-    "symbol": "CSCO",
-    "at": "09:50",
-    "price": 115.11,
-    "or_high": 114.34,
-    "or_low": 111.7,
-    "pct_over": 0.67
-   },
-   {
-    "symbol": "CVNA",
-    "at": "09:50",
-    "price": 76.12,
-    "or_high": 75.88,
-    "or_low": 74.49,
-    "pct_over": 0.32
-   },
    {
     "symbol": "DDOG",
     "at": "09:50",
@@ -516,9 +476,49 @@
     "or_high": 126.15,
     "or_low": 124.87,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "LULU",
+    "at": "10:15",
+    "price": 96.78,
+    "or_high": 96.75,
+    "or_low": 95.55,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "MRK",
+    "at": "10:15",
+    "price": 143.74,
+    "or_high": 143.52,
+    "or_low": 141.66,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "NKE",
+    "at": "10:15",
+    "price": 34.41,
+    "or_high": 34.4,
+    "or_low": 33.96,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "PFE",
+    "at": "10:15",
+    "price": 29.15,
+    "or_high": 29.04,
+    "or_low": 28.76,
+    "pct_over": 0.38
+   },
+   {
+    "symbol": "ZTS",
+    "at": "10:15",
+    "price": 83.48,
+    "or_high": 83.2,
+    "or_low": 82.38,
+    "pct_over": 0.34
    }
   ],
-  "n_hits": 68,
+  "n_hits": 73,
   "entries": 1,
   "max_trades": 3
  },
@@ -1784,6 +1784,19 @@
  ],
  "decisions": [
   {
+   "ts": 1796742900,
+   "et": "2026-12-08 10:15",
+   "kind": "busy",
+   "text": "5 more breakouts (LULU, MRK, NKE, PFE, ZTS) not taken: already in MSFT (one trade at a time)",
+   "symbols": [
+    "LULU",
+    "MRK",
+    "NKE",
+    "PFE",
+    "ZTS"
+   ]
+  },
+  {
    "ts": 1796742600,
    "et": "2026-12-08 10:10",
    "kind": "busy",
@@ -2763,18 +2776,6 @@
     "scanner": "LYFT: the 12:05 bar closed at $17.18, above the 15-min opening range high $17.18 (range 16.73-17.18)",
     "exit": "plan: entry $17.18, stop $16.95 (opening-range midpoint), target $17.41 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on LYFT: 423 shares, bound by your position cap (423 x 0.23 = $97.29 at the stop) (limits: max loss 434; position cap 423; max order 465; cash 508)"
-   }
-  },
-  {
-   "ts": 1796316600,
-   "et": "2026-12-03 11:50",
-   "kind": "skip",
-   "text": "ANET triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "ANET",
-   "why": {
-    "scanner": "ANET: the 11:45 bar closed at $201.88, above the 15-min opening range high $201.82 (range 192.51-201.82)",
-    "exit": "plan: entry $201.88, stop $197.16 (opening-range midpoint), target $206.60 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on ANET: 21 shares, bound by your $100 max loss per trade (21 x 4.72 = $99.12 at the stop) (limits: max loss 21; position cap 36; max order 39; cash 43)"
    }
   }
  ],
@@ -11403,6 +11404,11 @@
    "ts": 1796742765,
    "equity": 9458.66,
    "spy": 9517.18
+  },
+  {
+   "ts": 1796743080,
+   "equity": 9439.62,
+   "spy": 9503.49
   }
  ],
  "daily": [
@@ -11558,6 +11564,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796743080,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 13.0,
+   "errors": [],
+   "run_id": "48091782868",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796742765,
    "phase": "open",
@@ -11947,23 +11963,13 @@
    "errors": [],
    "run_id": "47896427442",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796669455,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.4,
-   "errors": [],
-   "run_id": "47895407889",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796742765,
+  "tick_at": 1796743080,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796742778,
+  "yahoo_time": 1796743091,
   "candidates": 23,
   "charts_fetched": 25,
   "ok": true,

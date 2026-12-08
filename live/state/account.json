@@ -1233,7 +1233,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796742600,
+  "last_bar_end": 1796742900,
   "position": {
    "symbol": "MSFT",
    "qty": 14,
@@ -1284,7 +1284,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 68,
+  "triggers_seen": 73,
   "missed": [
    "EXPE",
    "LMT",
@@ -1313,7 +1313,12 @@
    "PEP",
    "AMGN",
    "BIIB",
-   "WMT"
+   "WMT",
+   "LULU",
+   "MRK",
+   "NKE",
+   "PFE",
+   "ZTS"
   ],
   "triggered": [
    "ABNB",
@@ -1383,7 +1388,12 @@
    "PEP",
    "AMGN",
    "BIIB",
-   "WMT"
+   "WMT",
+   "LULU",
+   "MRK",
+   "NKE",
+   "PFE",
+   "ZTS"
   ],
   "hits": [
    {
@@ -1929,6 +1939,46 @@
     "or_high": 126.15,
     "or_low": 124.87,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "LULU",
+    "at": "10:15",
+    "price": 96.78,
+    "or_high": 96.75,
+    "or_low": 95.55,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "MRK",
+    "at": "10:15",
+    "price": 143.74,
+    "or_high": 143.52,
+    "or_low": 141.66,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "NKE",
+    "at": "10:15",
+    "price": 34.41,
+    "or_high": 34.4,
+    "or_low": 33.96,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "PFE",
+    "at": "10:15",
+    "price": 29.15,
+    "or_high": 29.04,
+    "or_low": 28.76,
+    "pct_over": 0.38
+   },
+   {
+    "symbol": "ZTS",
+    "at": "10:15",
+    "price": 83.48,
+    "or_high": 83.2,
+    "or_low": 82.38,
+    "pct_over": 0.34
    }
   ]
  },
@@ -1936,8 +1986,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 723.0999755859375,
-  "last_ts": 1796742600
+  "last": 722.0599975585938,
+  "last_ts": 1796742900
  },
  "seen_trades": 0,
  "daily": [
