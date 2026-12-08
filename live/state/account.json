@@ -1257,7 +1257,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796745600,
+  "last_bar_end": 1796745900,
   "position": {
    "symbol": "CHTR",
    "qty": 18,
@@ -1333,7 +1333,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 85,
+  "triggers_seen": 86,
   "missed": [
    "EXPE",
    "LMT",
@@ -1373,7 +1373,8 @@
    "DXCM",
    "Z",
    "TOST",
-   "ABBV"
+   "ABBV",
+   "SO"
   ],
   "triggered": [
    "ABNB",
@@ -1460,7 +1461,8 @@
    "DXCM",
    "Z",
    "TOST",
-   "ABBV"
+   "ABBV",
+   "SO"
   ],
   "hits": [
    {
@@ -2142,6 +2144,14 @@
     "or_high": 289.69,
     "or_low": 287.45,
     "pct_over": 0.27
+   },
+   {
+    "symbol": "SO",
+    "at": "11:05",
+    "price": 95.31,
+    "or_high": 95.28,
+    "or_low": 94.84,
+    "pct_over": 0.03
    }
   ]
  },
@@ -2149,8 +2159,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 719.97998046875,
-  "last_ts": 1796745600
+  "last": 719.5800170898438,
+  "last_ts": 1796745900
  },
  "seen_trades": 0,
  "daily": [
