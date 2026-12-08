@@ -1,5 +1,5 @@
 {
- "cash": 6239.7084,
+ "cash": 9522.5484,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1251,32 +1251,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-08",
-  "last_bar_end": 1796751600,
-  "position": {
+  },
+  {
+   "date": "2026-12-08",
    "symbol": "CHTR",
    "qty": 18,
+   "entry_et": "10:20",
    "entry_fill": 176.9254,
-   "entry_ts": 1796743200,
-   "plan": {
-    "symbol": "CHTR",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-08",
-    "entry_time": "10:20 AM",
-    "entry": 177.0,
-    "stop": 171.62,
-    "target": 182.38,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 176.88999938964844
-   },
+   "exit_et": "12:45",
+   "exit_fill": 182.38,
+   "exit_reason": "target $182.38 hit (1R)",
+   "stop": 171.62,
+   "target": 182.38,
+   "pnl": 98.18,
+   "r": 1.014,
+   "risk_usd": 96.84,
+   "cost_usd": 0.64,
    "why": {
     "scanner": "CHTR: the 10:15 bar closed at $177.00, above the 15-min opening range high $176.58 (range 166.67-176.58)",
     "exit": "plan: entry $177.00, stop $171.62 (opening-range midpoint), target $182.38 (1R (one times the risk)), flat by 15:55 ET",
@@ -1285,7 +1275,14 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  },
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-08",
+  "last_bar_end": 1796751900,
+  "position": null,
   "pending": null,
   "orders": [
    {
@@ -1328,6 +1325,14 @@
     "symbol": "CHTR",
     "side": "buy",
     "kind": "entry",
+    "qty": 18
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-08",
+    "symbol": "CHTR",
+    "side": "sell",
+    "kind": "exit",
     "qty": 18
    }
   ],
@@ -2259,8 +2264,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 722.4000244140625,
-  "last_ts": 1796751600
+  "last": 722.6500244140625,
+  "last_ts": 1796751900
  },
  "seen_trades": 0,
  "daily": [

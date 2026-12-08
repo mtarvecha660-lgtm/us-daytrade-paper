@@ -855,3 +855,4 @@
 {"ts": 1796750400, "et": "2026-12-08 12:20", "kind": "busy", "text": "1 more breakout (BMY) not taken: already in CHTR (one trade at a time)", "symbols": ["BMY"]}
 {"ts": 1796751000, "et": "2026-12-08 12:30", "kind": "busy", "text": "2 more breakouts (FANG, GME) not taken: already in CHTR (one trade at a time)", "symbols": ["FANG", "GME"]}
 {"ts": 1796751300, "et": "2026-12-08 12:35", "kind": "busy", "text": "2 more breakouts (CHWY, SE) not taken: already in CHTR (one trade at a time)", "symbols": ["CHWY", "SE"]}
+{"ts": 1796751900, "et": "2026-12-08 12:45", "kind": "exit", "text": "SELL 18 CHTR at $182.38: target $182.38 hit (1R). P&L $+98.18 (+1.01R)", "symbol": "CHTR"}
