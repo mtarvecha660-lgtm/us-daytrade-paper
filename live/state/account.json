@@ -1257,7 +1257,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796750100,
+  "last_bar_end": 1796750400,
   "position": {
    "symbol": "CHTR",
    "qty": 18,
@@ -1333,7 +1333,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 91,
+  "triggers_seen": 92,
   "missed": [
    "EXPE",
    "LMT",
@@ -1379,7 +1379,8 @@
    "PDD",
    "PINS",
    "DELL",
-   "RTX"
+   "RTX",
+   "BMY"
   ],
   "triggered": [
    "ABNB",
@@ -1472,7 +1473,8 @@
    "PDD",
    "PINS",
    "DELL",
-   "RTX"
+   "RTX",
+   "BMY"
   ],
   "hits": [
    {
@@ -2202,6 +2204,14 @@
     "or_high": 202.9,
     "or_low": 201.34,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "BMY",
+    "at": "12:20",
+    "price": 64.74,
+    "or_high": 64.73,
+    "or_low": 64.24,
+    "pct_over": 0.01
    }
   ]
  },
@@ -2209,8 +2219,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 722.3800048828125,
-  "last_ts": 1796750100
+  "last": 722.2849731445312,
+  "last_ts": 1796750400
  },
  "seen_trades": 0,
  "daily": [

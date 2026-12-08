@@ -1,21 +1,21 @@
 {
- "updated": 1796750316,
- "updated_et": "2026-12-08 12:18 ET",
+ "updated": 1796750629,
+ "updated_et": "2026-12-08 12:23 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6239.71,
-  "equity": 9504.53,
-  "return": -0.0495469999999999,
+  "equity": 9496.34,
+  "return": -0.05036600000000002,
   "started": 1793559735
  },
  "spy": {
-  "value": 9507.7,
-  "return": -0.049229999999999885,
+  "value": 9506.45,
+  "return": -0.04935499999999993,
   "start_price": 759.47998046875,
-  "last": 722.3800048828125
+  "last": 722.2849731445312
  },
  "position": {
   "symbol": "CHTR",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-08",
   "hits": [
-   {
-    "symbol": "SHOP",
-    "at": "09:50",
-    "price": 151.29,
-    "or_high": 151.25,
-    "or_low": 146.2,
-    "pct_over": 0.02
-   },
    {
     "symbol": "SNOW",
     "at": "09:50",
@@ -516,9 +508,17 @@
     "or_high": 202.9,
     "or_low": 201.34,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "BMY",
+    "at": "12:20",
+    "price": 64.74,
+    "or_high": 64.73,
+    "or_low": 64.24,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 91,
+  "n_hits": 92,
   "entries": 2,
   "max_trades": 3
  },
@@ -1808,6 +1808,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796750400,
+   "et": "2026-12-08 12:20",
+   "kind": "busy",
+   "text": "1 more breakout (BMY) not taken: already in CHTR (one trade at a time)",
+   "symbols": [
+    "BMY"
+   ]
+  },
+  {
    "ts": 1796749200,
    "et": "2026-12-08 12:00",
    "kind": "busy",
@@ -2759,18 +2768,6 @@
     "scanner": "BA: the 14:20 bar closed at $173.36, above the 15-min opening range high $173.29 (range 171.80-173.29)",
     "exit": "plan: entry $173.36, stop $172.54 (opening-range midpoint), target $174.18 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on BA: 41 shares, bound by your position cap (41 x 0.82 = $33.62 at the stop) (limits: max loss 121; position cap 41; max order 46; cash 50)"
-   }
-  },
-  {
-   "ts": 1796323200,
-   "et": "2026-12-03 13:40",
-   "kind": "skip",
-   "text": "Z triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "Z",
-   "why": {
-    "scanner": "Z: the 13:35 bar closed at $29.18, above the 15-min opening range high $29.12 (range 28.55-29.12)",
-    "exit": "plan: entry $29.18, stop $28.83 (opening-range midpoint), target $29.53 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on Z: 249 shares, bound by your position cap (249 x 0.35 = $87.15 at the stop) (limits: max loss 285; position cap 249; max order 274; cash 299)"
    }
   }
  ],
@@ -11519,6 +11516,11 @@
    "ts": 1796750316,
    "equity": 9504.53,
    "spy": 9507.7
+  },
+  {
+   "ts": 1796750629,
+   "equity": 9496.34,
+   "spy": 9506.45
   }
  ],
  "daily": [
@@ -11674,6 +11676,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796750629,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.4,
+   "errors": [],
+   "run_id": "48117724153",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796750316,
    "phase": "open",
@@ -12063,25 +12075,15 @@
    "errors": [],
    "run_id": "47920282441",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796677668,
-   "phase": "after-close",
-   "status": "ok",
-   "bars": 0,
-   "secs": 7.6,
-   "errors": [],
-   "run_id": "47919280730",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796750316,
+  "tick_at": 1796750629,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796750323,
-  "candidates": 18,
-  "charts_fetched": 20,
+  "yahoo_time": 1796750636,
+  "candidates": 22,
+  "charts_fetched": 24,
   "ok": true,
   "errors": [],
   "stale_data": false,
