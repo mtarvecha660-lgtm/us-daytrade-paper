@@ -1,6 +1,6 @@
 {
- "updated": 1796752523,
- "updated_et": "2026-12-08 12:55 ET",
+ "updated": 1796752835,
+ "updated_et": "2026-12-08 13:00 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,41 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9515.86,
-  "return": -0.04841399999999996,
+  "value": 9521.26,
+  "return": -0.04787399999999997,
   "start_price": 759.47998046875,
-  "last": 723.0
+  "last": 723.4099731445312
  },
  "position": null,
- "pending": null,
+ "pending": {
+  "symbol": "XOM",
+  "qty": 43,
+  "plan": {
+   "symbol": "XOM",
+   "side": "buy",
+   "setup": "orb",
+   "date": "2026-12-08",
+   "entry_time": "12:55 PM",
+   "entry": 163.21,
+   "stop": 162.47,
+   "target": 163.95,
+   "stop_label": "opening-range midpoint",
+   "target_label": "1R (one times the risk)",
+   "flat_by": "15:55"
+  },
+  "why": {
+   "scanner": "XOM: the 12:50 bar closed at $163.21, above the 15-min opening range high $163.19 (range 161.76-163.19)",
+   "exit": "plan: entry $163.21, stop $162.47 (opening-range midpoint), target $163.95 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on XOM: 43 shares, bound by your position cap (43 x 0.74 = $31.82 at the stop) (limits: max loss 135; position cap 43; max order 49; cash 52)",
+   "risk": "trader-risk PASS: entry 163.21 (the latest price), stop 162.47, target 163.95: risk 0.74 a share; max loss $31.82 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $196.24 of $300 daily loss",
+   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+  },
+  "decided_ts": 1796752500,
+  "late": false
+ },
  "today": {
   "date": "2026-12-08",
   "hits": [
-   {
-    "symbol": "UPST",
-    "at": "09:50",
-    "price": 17.11,
-    "or_high": 17.06,
-    "or_low": 16.88,
-    "pct_over": 0.32
-   },
    {
     "symbol": "YUM",
     "at": "09:50",
@@ -501,13 +518,21 @@
     "or_high": 72.54,
     "or_low": 70.0,
     "pct_over": 0.32
+   },
+   {
+    "symbol": "XOM",
+    "at": "12:55",
+    "price": 163.21,
+    "or_high": 163.19,
+    "or_low": 161.76,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 96,
-  "entries": 2,
+  "n_hits": 97,
+  "entries": 3,
   "max_trades": 3
  },
- "next_move": "Flat and watching 234 stocks for a 5-minute close above the opening-range high. 2 of 3 trades used today.",
+ "next_move": "Buying 43 XOM at the next bar's open (signal at 12:55 ET). Then: stop $162.47, target $163.95.",
  "stats": {
   "trades": 53,
   "wins": 26,
@@ -1817,6 +1842,21 @@
  ],
  "decisions": [
   {
+   "ts": 1796752500,
+   "et": "2026-12-08 12:55",
+   "kind": "order",
+   "text": "BUY 43 XOM at market (decided on the 12:55 close). opening-range breakout on XOM: 43 shares, bound by your position cap (43 x 0.74 = $31.82 at the stop) (limits: max loss 135; position cap 43; max order 49; cash 52)",
+   "symbol": "XOM",
+   "why": {
+    "scanner": "XOM: the 12:50 bar closed at $163.21, above the 15-min opening range high $163.19 (range 161.76-163.19)",
+    "exit": "plan: entry $163.21, stop $162.47 (opening-range midpoint), target $163.95 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on XOM: 43 shares, bound by your position cap (43 x 0.74 = $31.82 at the stop) (limits: max loss 135; position cap 43; max order 49; cash 52)",
+    "risk": "trader-risk PASS: entry 163.21 (the latest price), stop 162.47, target 163.95: risk 0.74 a share; max loss $31.82 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $196.24 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": []
+  },
+  {
    "ts": 1796751900,
    "et": "2026-12-08 12:45",
    "kind": "exit",
@@ -2756,18 +2796,6 @@
     "scanner": "REGN: the 15:20 bar closed at $1000.34, above the 15-min opening range high $999.00 (range 985.01-999.00)",
     "exit": "plan: entry $1000.34, stop $992.00 (opening-range midpoint), target $1008.68 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on REGN: 7 shares, bound by your position cap (7 x 8.34 = $58.38 at the stop) (limits: max loss 11; position cap 7; max order 7; cash 8)"
-   }
-  },
-  {
-   "ts": 1796329500,
-   "et": "2026-12-03 15:25",
-   "kind": "skip",
-   "text": "BABA triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "BABA",
-   "why": {
-    "scanner": "BABA: the 15:20 bar closed at $87.32, above the 15-min opening range high $87.30 (range 86.31-87.30)",
-    "exit": "plan: entry $87.32, stop $86.80 (opening-range midpoint), target $87.84 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on BABA: 83 shares, bound by your position cap (83 x 0.52 = $43.16 at the stop) (limits: max loss 192; position cap 83; max order 91; cash 100)"
    }
   }
  ],
@@ -11551,6 +11579,11 @@
    "ts": 1796752523,
    "equity": 9522.55,
    "spy": 9515.86
+  },
+  {
+   "ts": 1796752835,
+   "equity": 9522.55,
+   "spy": 9521.26
   }
  ],
  "daily": [
@@ -11706,6 +11739,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796752835,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.6,
+   "errors": [],
+   "run_id": "48125000551",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796752523,
    "phase": "open",
@@ -12095,25 +12138,15 @@
    "errors": [],
    "run_id": "48083234487",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796740231,
-   "phase": "open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 5.1,
-   "errors": [],
-   "run_id": "48082173909",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796752523,
+  "tick_at": 1796752835,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796752529,
-  "candidates": 15,
-  "charts_fetched": 16,
+  "yahoo_time": 1796752843,
+  "candidates": 16,
+  "charts_fetched": 17,
   "ok": true,
   "errors": [],
   "stale_data": false,
