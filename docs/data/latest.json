@@ -1,21 +1,21 @@
 {
- "updated": 1796744971,
- "updated_et": "2026-12-08 10:49 ET",
+ "updated": 1796745283,
+ "updated_et": "2026-12-08 10:54 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6239.71,
-  "equity": 9417.24,
-  "return": -0.058275999999999994,
+  "equity": 9404.91,
+  "return": -0.059509000000000034,
   "started": 1793559735
  },
  "spy": {
-  "value": 9477.86,
-  "return": -0.05221399999999998,
+  "value": 9487.17,
+  "return": -0.05128299999999997,
   "start_price": 759.47998046875,
-  "last": 720.1124877929688
+  "last": 720.8200073242188
  },
  "position": {
   "symbol": "CHTR",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-08",
   "hits": [
-   {
-    "symbol": "NET",
-    "at": "09:50",
-    "price": 383.19,
-    "or_high": 377.68,
-    "or_low": 362.31,
-    "pct_over": 1.46
-   },
    {
     "symbol": "NFLX",
     "at": "09:50",
@@ -516,9 +508,17 @@
     "or_high": 29.84,
     "or_low": 29.48,
     "pct_over": 0.17
+   },
+   {
+    "symbol": "TOST",
+    "at": "10:50",
+    "price": 35.02,
+    "or_high": 34.98,
+    "or_low": 34.35,
+    "pct_over": 0.11
    }
   ],
-  "n_hits": 83,
+  "n_hits": 84,
   "entries": 2,
   "max_trades": 3
  },
@@ -1808,6 +1808,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796745000,
+   "et": "2026-12-08 10:50",
+   "kind": "busy",
+   "text": "1 more breakout (TOST) not taken: already in CHTR (one trade at a time)",
+   "symbols": [
+    "TOST"
+   ]
+  },
+  {
    "ts": 1796744100,
    "et": "2026-12-08 10:35",
    "kind": "busy",
@@ -2779,18 +2788,6 @@
     "scanner": "GE: the 12:55 bar closed at $340.38, above the 15-min opening range high $340.13 (range 336.22-340.13)",
     "exit": "plan: entry $340.38, stop $338.17 (opening-range midpoint), target $342.59 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on GE: 21 shares, bound by your position cap (21 x 2.21 = $46.41 at the stop) (limits: max loss 45; position cap 21; max order 23; cash 25)"
-   }
-  },
-  {
-   "ts": 1796320200,
-   "et": "2026-12-03 12:50",
-   "kind": "skip",
-   "text": "DLTR triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "DLTR",
-   "why": {
-    "scanner": "DLTR: the 12:45 bar closed at $146.79, above the 15-min opening range high $146.67 (range 144.25-146.67)",
-    "exit": "plan: entry $146.79, stop $145.46 (opening-range midpoint), target $148.12 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on DLTR: 49 shares, bound by your position cap (49 x 1.33 = $65.17 at the stop) (limits: max loss 75; position cap 49; max order 54; cash 59)"
    }
   }
  ],
@@ -11454,6 +11451,11 @@
    "ts": 1796744971,
    "equity": 9417.24,
    "spy": 9477.86
+  },
+  {
+   "ts": 1796745283,
+   "equity": 9404.91,
+   "spy": 9487.17
   }
  ],
  "daily": [
@@ -11609,6 +11611,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796745283,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 8.4,
+   "errors": [],
+   "run_id": "48099321888",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796744971,
    "phase": "open",
@@ -11998,25 +12010,15 @@
    "errors": [],
    "run_id": "47902633898",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796672338,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.1,
-   "errors": [],
-   "run_id": "47901764033",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796744971,
+  "tick_at": 1796745283,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796744977,
-  "candidates": 14,
-  "charts_fetched": 16,
+  "yahoo_time": 1796745290,
+  "candidates": 13,
+  "charts_fetched": 15,
   "ok": true,
   "errors": [],
   "stale_data": false,
