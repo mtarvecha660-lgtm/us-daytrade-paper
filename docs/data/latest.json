@@ -1,21 +1,21 @@
 {
- "updated": 1796746851,
- "updated_et": "2026-12-08 11:20 ET",
+ "updated": 1796747168,
+ "updated_et": "2026-12-08 11:26 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6239.71,
-  "equity": 9444.69,
-  "return": -0.055531,
+  "equity": 9494.72,
+  "return": -0.05052800000000002,
   "started": 1793559735
  },
  "spy": {
-  "value": 9486.32,
-  "return": -0.05136800000000008,
+  "value": 9480.33,
+  "return": -0.051966999999999985,
   "start_price": 759.47998046875,
-  "last": 720.7554931640625
+  "last": 720.2999877929688
  },
  "position": {
   "symbol": "CHTR",
@@ -11469,6 +11469,11 @@
    "ts": 1796746851,
    "equity": 9444.69,
    "spy": 9486.32
+  },
+  {
+   "ts": 1796747168,
+   "equity": 9494.72,
+   "spy": 9480.33
   }
  ],
  "daily": [
@@ -11624,6 +11629,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796747168,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 12.6,
+   "errors": [],
+   "run_id": "48105832454",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796746851,
    "phase": "open",
@@ -12013,25 +12028,15 @@
    "errors": [],
    "run_id": "47909231081",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796674221,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.5,
-   "errors": [],
-   "run_id": "47908180270",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796746851,
+  "tick_at": 1796747168,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796746857,
-  "candidates": 16,
-  "charts_fetched": 18,
+  "yahoo_time": 1796747177,
+  "candidates": 18,
+  "charts_fetched": 20,
   "ok": true,
   "errors": [],
   "stale_data": false,
