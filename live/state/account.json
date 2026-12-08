@@ -1233,7 +1233,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796742000,
+  "last_bar_end": 1796742300,
   "position": {
    "symbol": "MSFT",
    "qty": 14,
@@ -1284,7 +1284,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 58,
+  "triggers_seen": 65,
   "missed": [
    "EXPE",
    "LMT",
@@ -1303,7 +1303,14 @@
    "REGN",
    "TJX",
    "TMO",
-   "VZ"
+   "VZ",
+   "ABT",
+   "GILD",
+   "HLT",
+   "ISRG",
+   "KO",
+   "MDT",
+   "PEP"
   ],
   "triggered": [
    "ABNB",
@@ -1363,7 +1370,14 @@
    "REGN",
    "TJX",
    "TMO",
-   "VZ"
+   "VZ",
+   "ABT",
+   "GILD",
+   "HLT",
+   "ISRG",
+   "KO",
+   "MDT",
+   "PEP"
   ],
   "hits": [
    {
@@ -1829,6 +1843,62 @@
     "or_high": 48.66,
     "or_low": 47.75,
     "pct_over": 0.22
+   },
+   {
+    "symbol": "ABT",
+    "at": "10:05",
+    "price": 107.27,
+    "or_high": 107.22,
+    "or_low": 106.22,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "GILD",
+    "at": "10:05",
+    "price": 173.34,
+    "or_high": 172.81,
+    "or_low": 171.34,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "HLT",
+    "at": "10:05",
+    "price": 374.28,
+    "or_high": 372.73,
+    "or_low": 370.85,
+    "pct_over": 0.42
+   },
+   {
+    "symbol": "ISRG",
+    "at": "10:05",
+    "price": 420.89,
+    "or_high": 420.27,
+    "or_low": 417.12,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "KO",
+    "at": "10:05",
+    "price": 96.57,
+    "or_high": 96.29,
+    "or_low": 95.66,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "MDT",
+    "at": "10:05",
+    "price": 94.02,
+    "or_high": 93.99,
+    "or_low": 92.91,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "PEP",
+    "at": "10:05",
+    "price": 137.08,
+    "or_high": 137.01,
+    "or_low": 136.23,
+    "pct_over": 0.05
    }
   ]
  },
@@ -1836,8 +1906,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 722.8599853515625,
-  "last_ts": 1796742000
+  "last": 722.739990234375,
+  "last_ts": 1796742300
  },
  "seen_trades": 0,
  "daily": [
