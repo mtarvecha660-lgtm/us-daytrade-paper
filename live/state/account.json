@@ -1281,7 +1281,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796756100,
+  "last_bar_end": 1796756400,
   "position": {
    "symbol": "XOM",
    "qty": 43,
@@ -1382,7 +1382,7 @@
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 99,
+  "triggers_seen": 101,
   "missed": [
    "EXPE",
    "LMT",
@@ -1435,7 +1435,9 @@
    "CHWY",
    "SE",
    "SOFI",
-   "COIN"
+   "COIN",
+   "COP",
+   "SLB"
   ],
   "triggered": [
    "ABNB",
@@ -1536,7 +1538,9 @@
    "SE",
    "XOM",
    "SOFI",
-   "COIN"
+   "COIN",
+   "COP",
+   "SLB"
   ],
   "hits": [
    {
@@ -2330,6 +2334,22 @@
     "or_high": 98.91,
     "or_low": 97.02,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "COP",
+    "at": "14:00",
+    "price": 137.06,
+    "or_high": 137.05,
+    "or_low": 135.87,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "SLB",
+    "at": "14:00",
+    "price": 48.1,
+    "or_high": 48.06,
+    "or_low": 47.51,
+    "pct_over": 0.09
    }
   ]
  },
@@ -2337,8 +2357,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 723.6699829101562,
-  "last_ts": 1796756100
+  "last": 723.6510009765625,
+  "last_ts": 1796756400
  },
  "seen_trades": 0,
  "daily": [
