@@ -1,5 +1,5 @@
 {
- "cash": 2888.7932,
+ "cash": 9424.3656,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1227,32 +1227,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-08",
-  "last_bar_end": 1796742900,
-  "position": {
+  },
+  {
+   "date": "2026-12-08",
    "symbol": "MSFT",
    "qty": 14,
+   "entry_et": "09:50",
    "entry_fill": 474.1148,
-   "entry_ts": 1796741400,
-   "plan": {
-    "symbol": "MSFT",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-08",
-    "entry_time": "9:50 AM",
-    "entry": 474.02,
-    "stop": 466.92,
-    "target": 481.12,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 474.0199890136719
-   },
+   "exit_et": "10:20",
+   "exit_fill": 466.8266,
+   "exit_reason": "stop $466.92 hit",
+   "stop": 466.92,
+   "target": 481.12,
+   "pnl": -102.03,
+   "r": -1.026,
+   "risk_usd": 99.4,
+   "cost_usd": 2.63,
    "why": {
     "scanner": "MSFT: the 09:45 bar closed at $474.02, above the 15-min opening range high $473.16 (range 460.69-473.16)",
     "exit": "plan: entry $474.02, stop $466.92 (opening-range midpoint), target $481.12 (1R (one times the risk)), flat by 15:55 ET",
@@ -1261,8 +1251,40 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-08",
+  "last_bar_end": 1796743200,
+  "position": null,
+  "pending": {
+   "symbol": "CHTR",
+   "qty": 18,
+   "plan": {
+    "symbol": "CHTR",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-08",
+    "entry_time": "10:20 AM",
+    "entry": 177.0,
+    "stop": 171.62,
+    "target": 182.38,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "CHTR: the 10:15 bar closed at $177.00, above the 15-min opening range high $176.58 (range 166.67-176.58)",
+    "exit": "plan: entry $177.00, stop $171.62 (opening-range midpoint), target $182.38 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on CHTR: 18 shares, bound by your $100 max loss per trade (18 x 5.38 = $96.84 at the stop) (limits: max loss 18; position cap 39; max order 45; cash 47)",
+    "risk": "trader-risk PASS: entry 177.00 (the plan's entry), stop 171.62, target 182.38: risk 5.38 a share; max loss $96.84 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.40 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1796743200,
+   "late": false
   },
-  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1280,11 +1302,28 @@
     "side": "buy",
     "kind": "entry",
     "qty": 14
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-08",
+    "symbol": "MSFT",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 14
+   },
+   {
+    "status": "placed",
+    "date": "2026-12-08",
+    "symbol": "CHTR",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 96.84,
+    "at": "2026-12-08T10:20:00"
    }
   ],
-  "entries": 1,
+  "entries": 2,
   "skips": 0,
-  "triggers_seen": 73,
+  "triggers_seen": 79,
   "missed": [
    "EXPE",
    "LMT",
@@ -1393,7 +1432,13 @@
    "MRK",
    "NKE",
    "PFE",
-   "ZTS"
+   "ZTS",
+   "CHTR",
+   "DHR",
+   "RCL",
+   "ROST",
+   "SBUX",
+   "SNAP"
   ],
   "hits": [
    {
@@ -1979,6 +2024,54 @@
     "or_high": 83.2,
     "or_low": 82.38,
     "pct_over": 0.34
+   },
+   {
+    "symbol": "CHTR",
+    "at": "10:20",
+    "price": 177.0,
+    "or_high": 176.58,
+    "or_low": 166.67,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "DHR",
+    "at": "10:20",
+    "price": 233.96,
+    "or_high": 233.57,
+    "or_low": 231.66,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "RCL",
+    "at": "10:20",
+    "price": 328.12,
+    "or_high": 327.81,
+    "or_low": 325.7,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "ROST",
+    "at": "10:20",
+    "price": 196.84,
+    "or_high": 196.76,
+    "or_low": 196.0,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "SBUX",
+    "at": "10:20",
+    "price": 109.0,
+    "or_high": 108.91,
+    "or_low": 107.81,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "SNAP",
+    "at": "10:20",
+    "price": 5.41,
+    "or_high": 5.35,
+    "or_low": 5.25,
+    "pct_over": 1.03
    }
   ]
  },
@@ -1986,8 +2079,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 722.0599975585938,
-  "last_ts": 1796742900
+  "last": 723.239990234375,
+  "last_ts": 1796743200
  },
  "seen_trades": 0,
  "daily": [
