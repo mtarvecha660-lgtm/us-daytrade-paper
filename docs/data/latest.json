@@ -1,21 +1,21 @@
 {
- "updated": 1796750629,
- "updated_et": "2026-12-08 12:23 ET",
+ "updated": 1796750944,
+ "updated_et": "2026-12-08 12:29 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6239.71,
-  "equity": 9496.34,
-  "return": -0.05036600000000002,
+  "equity": 9495.26,
+  "return": -0.05047400000000002,
   "started": 1793559735
  },
  "spy": {
-  "value": 9506.45,
-  "return": -0.04935499999999993,
+  "value": 9506.13,
+  "return": -0.04938700000000007,
   "start_price": 759.47998046875,
-  "last": 722.2849731445312
+  "last": 722.260009765625
  },
  "position": {
   "symbol": "CHTR",
@@ -11521,6 +11521,11 @@
    "ts": 1796750629,
    "equity": 9496.34,
    "spy": 9506.45
+  },
+  {
+   "ts": 1796750944,
+   "equity": 9495.26,
+   "spy": 9506.13
   }
  ],
  "daily": [
@@ -11676,6 +11681,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796750944,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.1,
+   "errors": [],
+   "run_id": "48118767778",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796750629,
    "phase": "open",
@@ -12065,29 +12080,19 @@
    "errors": [],
    "run_id": "47921295905",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796677981,
-   "phase": "after-close",
-   "status": "ok",
-   "bars": 0,
-   "secs": 7.0,
-   "errors": [],
-   "run_id": "47920282441",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796750629,
+  "tick_at": 1796750944,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796750636,
-  "candidates": 22,
-  "charts_fetched": 24,
+  "yahoo_time": 1796750954,
+  "candidates": 16,
+  "charts_fetched": 18,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
