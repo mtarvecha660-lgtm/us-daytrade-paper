@@ -1,21 +1,21 @@
 {
- "updated": 1796761952,
- "updated_et": "2026-12-08 15:32 ET",
+ "updated": 1796762271,
+ "updated_et": "2026-12-08 15:37 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2502.47,
-  "equity": 9521.31,
-  "return": -0.04786900000000005,
+  "equity": 9517.28,
+  "return": -0.04827199999999998,
   "started": 1793559735
  },
  "spy": {
-  "value": 9540.21,
-  "return": -0.0459790000000001,
+  "value": 9540.08,
+  "return": -0.04599200000000003,
   "start_price": 759.47998046875,
-  "last": 724.8499755859375
+  "last": 724.8400268554688
  },
  "position": {
   "symbol": "XOM",
@@ -11662,6 +11662,11 @@
    "ts": 1796761952,
    "equity": 9521.31,
    "spy": 9540.21
+  },
+  {
+   "ts": 1796762271,
+   "equity": 9517.28,
+   "spy": 9540.08
   }
  ],
  "daily": [
@@ -11817,6 +11822,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796762271,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.4,
+   "errors": [],
+   "run_id": "48155904776",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796761952,
    "phase": "open",
@@ -12206,25 +12221,15 @@
    "errors": [],
    "run_id": "48115599061",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796749691,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.0,
-   "errors": [],
-   "run_id": "48114526326",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796761952,
+  "tick_at": 1796762271,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796761960,
-  "candidates": 20,
-  "charts_fetched": 22,
+  "yahoo_time": 1796762280,
+  "candidates": 28,
+  "charts_fetched": 30,
   "ok": true,
   "errors": [],
   "stale_data": false,
