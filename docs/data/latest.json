@@ -1,21 +1,21 @@
 {
- "updated": 1796760378,
- "updated_et": "2026-12-08 15:06 ET",
+ "updated": 1796760702,
+ "updated_et": "2026-12-08 15:11 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2502.47,
-  "equity": 9512.65,
-  "return": -0.048735000000000084,
+  "equity": 9514.58,
+  "return": -0.048541999999999974,
   "started": 1793559735
  },
  "spy": {
-  "value": 9538.52,
-  "return": -0.04614799999999997,
+  "value": 9542.85,
+  "return": -0.04571499999999995,
   "start_price": 759.47998046875,
-  "last": 724.7210083007812
+  "last": 725.0499877929688
  },
  "position": {
   "symbol": "XOM",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-08",
   "hits": [
-   {
-    "symbol": "V",
-    "at": "09:55",
-    "price": 435.27,
-    "or_high": 434.57,
-    "or_low": 432.24,
-    "pct_over": 0.16
-   },
    {
     "symbol": "CMCSA",
     "at": "10:00",
@@ -516,9 +508,17 @@
     "or_high": 168.62,
     "or_low": 166.25,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "AAPL",
+    "at": "15:10",
+    "price": 352.96,
+    "or_high": 352.9,
+    "or_low": 348.16,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 109,
+  "n_hits": 110,
   "entries": 3,
   "max_trades": 3
  },
@@ -1832,6 +1832,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796760600,
+   "et": "2026-12-08 15:10",
+   "kind": "busy",
+   "text": "1 more breakout (AAPL) not taken: already in XOM (one trade at a time)",
+   "symbols": [
+    "AAPL"
+   ]
+  },
+  {
    "ts": 1796760000,
    "et": "2026-12-08 15:00",
    "kind": "busy",
@@ -2722,16 +2731,6 @@
     "ENPH",
     "QCOM",
     "SEDG"
-   ]
-  },
-  {
-   "ts": 1796398500,
-   "et": "2026-12-04 10:35",
-   "kind": "busy",
-   "text": "2 more breakouts (GILD, IONQ) not taken: already in DE (one trade at a time)",
-   "symbols": [
-    "GILD",
-    "IONQ"
    ]
   }
  ],
@@ -11640,6 +11639,11 @@
    "ts": 1796760378,
    "equity": 9512.65,
    "spy": 9538.52
+  },
+  {
+   "ts": 1796760702,
+   "equity": 9514.58,
+   "spy": 9542.85
   }
  ],
  "daily": [
@@ -11795,6 +11799,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796760702,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.6,
+   "errors": [],
+   "run_id": "48150829522",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796760378,
    "phase": "open",
@@ -12184,25 +12198,15 @@
    "errors": [],
    "run_id": "48110209449",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796748119,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.2,
-   "errors": [],
-   "run_id": "48109104287",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796760378,
+  "tick_at": 1796760702,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796760385,
-  "candidates": 26,
-  "charts_fetched": 28,
+  "yahoo_time": 1796760711,
+  "candidates": 31,
+  "charts_fetched": 33,
   "ok": true,
   "errors": [],
   "stale_data": false,
