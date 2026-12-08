@@ -1233,7 +1233,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796741700,
+  "last_bar_end": 1796742000,
   "position": {
    "symbol": "MSFT",
    "qty": 14,
@@ -1284,7 +1284,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 50,
+  "triggers_seen": 58,
   "missed": [
    "EXPE",
    "LMT",
@@ -1295,7 +1295,15 @@
    "QBTS",
    "SCHW",
    "T",
-   "V"
+   "V",
+   "CMCSA",
+   "EBAY",
+   "MAR",
+   "NOC",
+   "REGN",
+   "TJX",
+   "TMO",
+   "VZ"
   ],
   "triggered": [
    "ABNB",
@@ -1347,7 +1355,15 @@
    "QBTS",
    "SCHW",
    "T",
-   "V"
+   "V",
+   "CMCSA",
+   "EBAY",
+   "MAR",
+   "NOC",
+   "REGN",
+   "TJX",
+   "TMO",
+   "VZ"
   ],
   "hits": [
    {
@@ -1749,6 +1765,70 @@
     "or_high": 434.57,
     "or_low": 432.24,
     "pct_over": 0.16
+   },
+   {
+    "symbol": "CMCSA",
+    "at": "10:00",
+    "price": 27.11,
+    "or_high": 27.08,
+    "or_low": 26.12,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "EBAY",
+    "at": "10:00",
+    "price": 108.86,
+    "or_high": 108.8,
+    "or_low": 107.47,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "MAR",
+    "at": "10:00",
+    "price": 427.01,
+    "or_high": 426.89,
+    "or_low": 424.45,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "NOC",
+    "at": "10:00",
+    "price": 574.49,
+    "or_high": 573.99,
+    "or_low": 570.47,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "REGN",
+    "at": "10:00",
+    "price": 1038.96,
+    "or_high": 1036.76,
+    "or_low": 1024.34,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "TJX",
+    "at": "10:00",
+    "price": 137.93,
+    "or_high": 137.62,
+    "or_low": 136.2,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "TMO",
+    "at": "10:00",
+    "price": 710.82,
+    "or_high": 710.5,
+    "or_low": 705.65,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "VZ",
+    "at": "10:00",
+    "price": 48.76,
+    "or_high": 48.66,
+    "or_low": 47.75,
+    "pct_over": 0.22
    }
   ]
  },
@@ -1756,8 +1836,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 725.4000854492188,
-  "last_ts": 1796741700
+  "last": 722.8599853515625,
+  "last_ts": 1796742000
  },
  "seen_trades": 0,
  "daily": [

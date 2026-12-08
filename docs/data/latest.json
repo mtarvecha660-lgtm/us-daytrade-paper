@@ -1,21 +1,21 @@
 {
- "updated": 1796741823,
- "updated_et": "2026-12-08 09:57 ET",
+ "updated": 1796742134,
+ "updated_et": "2026-12-08 10:02 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2888.79,
-  "equity": 9520.53,
-  "return": -0.04794699999999996,
+  "equity": 9498.41,
+  "return": -0.050159000000000065,
   "started": 1793559735
  },
  "spy": {
-  "value": 9547.45,
-  "return": -0.045254999999999934,
+  "value": 9514.02,
+  "return": -0.04859799999999992,
   "start_price": 759.47998046875,
-  "last": 725.4000854492188
+  "last": 722.8599853515625
  },
  "position": {
   "symbol": "MSFT",
@@ -436,9 +436,73 @@
     "or_high": 434.57,
     "or_low": 432.24,
     "pct_over": 0.16
+   },
+   {
+    "symbol": "CMCSA",
+    "at": "10:00",
+    "price": 27.11,
+    "or_high": 27.08,
+    "or_low": 26.12,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "EBAY",
+    "at": "10:00",
+    "price": 108.86,
+    "or_high": 108.8,
+    "or_low": 107.47,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "MAR",
+    "at": "10:00",
+    "price": 427.01,
+    "or_high": 426.89,
+    "or_low": 424.45,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "NOC",
+    "at": "10:00",
+    "price": 574.49,
+    "or_high": 573.99,
+    "or_low": 570.47,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "REGN",
+    "at": "10:00",
+    "price": 1038.96,
+    "or_high": 1036.76,
+    "or_low": 1024.34,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "TJX",
+    "at": "10:00",
+    "price": 137.93,
+    "or_high": 137.62,
+    "or_low": 136.2,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "TMO",
+    "at": "10:00",
+    "price": 710.82,
+    "or_high": 710.5,
+    "or_low": 705.65,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "VZ",
+    "at": "10:00",
+    "price": 48.76,
+    "or_high": 48.66,
+    "or_low": 47.75,
+    "pct_over": 0.22
    }
   ],
-  "n_hits": 50,
+  "n_hits": 58,
   "entries": 1,
   "max_trades": 3
  },
@@ -1704,6 +1768,22 @@
  ],
  "decisions": [
   {
+   "ts": 1796742000,
+   "et": "2026-12-08 10:00",
+   "kind": "busy",
+   "text": "8 more breakouts (CMCSA, EBAY, MAR, NOC, REGN, TJX, TMO, VZ) not taken: already in MSFT (one trade at a time)",
+   "symbols": [
+    "CMCSA",
+    "EBAY",
+    "MAR",
+    "NOC",
+    "REGN",
+    "TJX",
+    "TMO",
+    "VZ"
+   ]
+  },
+  {
    "ts": 1796741700,
    "et": "2026-12-08 09:55",
    "kind": "busy",
@@ -2677,18 +2757,6 @@
     "scanner": "NU: the 11:40 bar closed at $12.31, above the 15-min opening range high $12.28 (range 12.18-12.28)",
     "exit": "plan: entry $12.31, stop $12.23 (opening-range midpoint), target $12.39 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on NU: 591 shares, bound by your position cap (591 x 0.08 = $47.28 at the stop) (limits: max loss 1250; position cap 591; max order 649; cash 709)"
-   }
-  },
-  {
-   "ts": 1796316300,
-   "et": "2026-12-03 11:45",
-   "kind": "skip",
-   "text": "DDOG triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "DDOG",
-   "why": {
-    "scanner": "DDOG: the 11:40 bar closed at $196.25, above the 15-min opening range high $196.24 (range 186.12-196.24)",
-    "exit": "plan: entry $196.25, stop $191.18 (opening-range midpoint), target $201.32 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on DDOG: 19 shares, bound by your $100 max loss per trade (19 x 5.07 = $96.33 at the stop) (limits: max loss 19; position cap 37; max order 40; cash 44)"
    }
   }
  ],
@@ -11302,6 +11370,11 @@
    "ts": 1796741823,
    "equity": 9520.53,
    "spy": 9547.45
+  },
+  {
+   "ts": 1796742134,
+   "equity": 9498.41,
+   "spy": 9514.02
   }
  ],
  "daily": [
@@ -11457,6 +11530,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796742134,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.2,
+   "errors": [],
+   "run_id": "48088532998",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796741823,
    "phase": "open",
@@ -11846,25 +11929,15 @@
    "errors": [],
    "run_id": "47893318344",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796668498,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.0,
-   "errors": [],
-   "run_id": "47892215404",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796741823,
+  "tick_at": 1796742134,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796741838,
-  "candidates": 54,
-  "charts_fetched": 56,
+  "yahoo_time": 1796742149,
+  "candidates": 31,
+  "charts_fetched": 33,
   "ok": true,
   "errors": [],
   "stale_data": false,
