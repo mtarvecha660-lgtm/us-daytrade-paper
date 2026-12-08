@@ -1257,7 +1257,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796751000,
+  "last_bar_end": 1796751300,
   "position": {
    "symbol": "CHTR",
    "qty": 18,
@@ -1333,7 +1333,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 94,
+  "triggers_seen": 96,
   "missed": [
    "EXPE",
    "LMT",
@@ -1382,7 +1382,9 @@
    "RTX",
    "BMY",
    "FANG",
-   "GME"
+   "GME",
+   "CHWY",
+   "SE"
   ],
   "triggered": [
    "ABNB",
@@ -1478,7 +1480,9 @@
    "RTX",
    "BMY",
    "FANG",
-   "GME"
+   "GME",
+   "CHWY",
+   "SE"
   ],
   "hits": [
    {
@@ -2232,6 +2236,22 @@
     "or_high": 25.9,
     "or_low": 25.34,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "CHWY",
+    "at": "12:35",
+    "price": 20.71,
+    "or_high": 20.69,
+    "or_low": 20.22,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "SE",
+    "at": "12:35",
+    "price": 72.77,
+    "or_high": 72.54,
+    "or_low": 70.0,
+    "pct_over": 0.32
    }
   ]
  },
@@ -2239,8 +2259,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 721.9500122070312,
-  "last_ts": 1796751000
+  "last": 722.0900268554688,
+  "last_ts": 1796751300
  },
  "seen_trades": 0,
  "daily": [
