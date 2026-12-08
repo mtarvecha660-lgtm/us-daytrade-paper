@@ -1,21 +1,21 @@
 {
- "updated": 1796745596,
- "updated_et": "2026-12-08 10:59 ET",
+ "updated": 1796745909,
+ "updated_et": "2026-12-08 11:05 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6239.71,
-  "equity": 9406.17,
-  "return": -0.059382999999999964,
+  "equity": 9416.07,
+  "return": -0.05839300000000003,
   "started": 1793559735
  },
  "spy": {
-  "value": 9488.62,
-  "return": -0.051137999999999906,
+  "value": 9476.12,
+  "return": -0.05238799999999988,
   "start_price": 759.47998046875,
-  "last": 720.9299926757812
+  "last": 719.97998046875
  },
  "position": {
   "symbol": "CHTR",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-08",
   "hits": [
-   {
-    "symbol": "NFLX",
-    "at": "09:50",
-    "price": 60.23,
-    "or_high": 60.2,
-    "or_low": 58.89,
-    "pct_over": 0.05
-   },
    {
     "symbol": "OKTA",
     "at": "09:50",
@@ -516,9 +508,17 @@
     "or_high": 34.98,
     "or_low": 34.35,
     "pct_over": 0.11
+   },
+   {
+    "symbol": "ABBV",
+    "at": "11:00",
+    "price": 290.46,
+    "or_high": 289.69,
+    "or_low": 287.45,
+    "pct_over": 0.27
    }
   ],
-  "n_hits": 84,
+  "n_hits": 85,
   "entries": 2,
   "max_trades": 3
  },
@@ -1808,6 +1808,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796745600,
+   "et": "2026-12-08 11:00",
+   "kind": "busy",
+   "text": "1 more breakout (ABBV) not taken: already in CHTR (one trade at a time)",
+   "symbols": [
+    "ABBV"
+   ]
+  },
+  {
    "ts": 1796745000,
    "et": "2026-12-08 10:50",
    "kind": "busy",
@@ -2776,18 +2785,6 @@
     "scanner": "PSX: the 13:00 bar closed at $254.00, above the 15-min opening range high $253.91 (range 249.15-253.91)",
     "exit": "plan: entry $254.00, stop $251.53 (opening-range midpoint), target $256.47 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on PSX: 28 shares, bound by your position cap (28 x 2.47 = $69.16 at the stop) (limits: max loss 40; position cap 28; max order 31; cash 34)"
-   }
-  },
-  {
-   "ts": 1796320800,
-   "et": "2026-12-03 13:00",
-   "kind": "skip",
-   "text": "GE triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "GE",
-   "why": {
-    "scanner": "GE: the 12:55 bar closed at $340.38, above the 15-min opening range high $340.13 (range 336.22-340.13)",
-    "exit": "plan: entry $340.38, stop $338.17 (opening-range midpoint), target $342.59 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on GE: 21 shares, bound by your position cap (21 x 2.21 = $46.41 at the stop) (limits: max loss 45; position cap 21; max order 23; cash 25)"
    }
   }
  ],
@@ -11461,6 +11458,11 @@
    "ts": 1796745596,
    "equity": 9406.17,
    "spy": 9488.62
+  },
+  {
+   "ts": 1796745909,
+   "equity": 9416.07,
+   "spy": 9476.12
   }
  ],
  "daily": [
@@ -11616,6 +11618,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796745909,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.4,
+   "errors": [],
+   "run_id": "48101446068",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796745596,
    "phase": "open",
@@ -12005,25 +12017,15 @@
    "errors": [],
    "run_id": "47905022626",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796672963,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.1,
-   "errors": [],
-   "run_id": "47903807855",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796745596,
+  "tick_at": 1796745909,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796745606,
-  "candidates": 15,
-  "charts_fetched": 17,
+  "yahoo_time": 1796745919,
+  "candidates": 18,
+  "charts_fetched": 20,
   "ok": true,
   "errors": [],
   "stale_data": false,
