@@ -1,21 +1,21 @@
 {
- "updated": 1796753459,
- "updated_et": "2026-12-08 13:10 ET",
+ "updated": 1796753774,
+ "updated_et": "2026-12-08 13:16 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2502.47,
-  "equity": 9518.67,
-  "return": -0.04813299999999998,
+  "equity": 9504.55,
+  "return": -0.04954500000000006,
   "started": 1793559735
  },
  "spy": {
-  "value": 9524.95,
-  "return": -0.04750499999999991,
+  "value": 9524.68,
+  "return": -0.04753200000000002,
   "start_price": 759.47998046875,
-  "last": 723.6901245117188
+  "last": 723.6699829101562
  },
  "position": {
   "symbol": "XOM",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-08",
   "hits": [
-   {
-    "symbol": "ZM",
-    "at": "09:50",
-    "price": 93.35,
-    "or_high": 92.3,
-    "or_low": 89.29,
-    "pct_over": 1.13
-   },
    {
     "symbol": "ZS",
     "at": "09:50",
@@ -516,9 +508,17 @@
     "or_high": 12.89,
     "or_low": 12.73,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "COIN",
+    "at": "13:15",
+    "price": 98.94,
+    "or_high": 98.91,
+    "or_low": 97.02,
+    "pct_over": 0.03
    }
   ],
-  "n_hits": 98,
+  "n_hits": 99,
   "entries": 3,
   "max_trades": 3
  },
@@ -1832,6 +1832,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796753700,
+   "et": "2026-12-08 13:15",
+   "kind": "busy",
+   "text": "1 more breakout (COIN) not taken: already in XOM (one trade at a time)",
+   "symbols": [
+    "COIN"
+   ]
+  },
+  {
    "ts": 1796753100,
    "et": "2026-12-08 13:05",
    "kind": "busy",
@@ -2766,13 +2775,6 @@
     "Z",
     "ZM"
    ]
-  },
-  {
-   "ts": 1796395800,
-   "et": "2026-12-04 09:50",
-   "kind": "fill",
-   "text": "BUY 10 DE filled at $672.75 (next bar's open $672.61 + slippage). Stop $667.30, target $678.84",
-   "symbol": "DE"
   }
  ],
  "equity": [
@@ -11570,6 +11572,11 @@
    "ts": 1796753459,
    "equity": 9518.67,
    "spy": 9524.95
+  },
+  {
+   "ts": 1796753774,
+   "equity": 9504.55,
+   "spy": 9524.68
   }
  ],
  "daily": [
@@ -11725,6 +11732,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796753774,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 9.1,
+   "errors": [],
+   "run_id": "48128124686",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796753459,
    "phase": "open",
@@ -12114,25 +12131,15 @@
    "errors": [],
    "run_id": "48086394370",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796741183,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 6.2,
-   "errors": [],
-   "run_id": "48085337675",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796753459,
+  "tick_at": 1796753774,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796753465,
-  "candidates": 14,
-  "charts_fetched": 16,
+  "yahoo_time": 1796753782,
+  "candidates": 20,
+  "charts_fetched": 22,
   "ok": true,
   "errors": [],
   "stale_data": false,
