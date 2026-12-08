@@ -1,6 +1,6 @@
 {
- "updated": 1796740866,
- "updated_et": "2026-12-08 09:41 ET",
+ "updated": 1796741183,
+ "updated_et": "2026-12-08 09:46 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,10 +12,10 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9533.76,
-  "return": -0.046624,
+  "value": 9534.42,
+  "return": -0.04655799999999999,
   "start_price": 759.47998046875,
-  "last": 724.3599853515625
+  "last": 724.4099731445312
  },
  "position": null,
  "pending": null,
@@ -26,7 +26,7 @@
   "entries": 0,
   "max_trades": 3
  },
- "next_move": "The opening range is still forming (9:30-9:45 AM ET). Watching from the 9:50 bar close.",
+ "next_move": "Flat and watching 234 stocks for a 5-minute close above the opening-range high. 0 of 3 trades used today.",
  "stats": {
   "trades": 51,
   "wins": 25,
@@ -10827,6 +10827,11 @@
    "ts": 1796740866,
    "equity": 9526.4,
    "spy": 9533.76
+  },
+  {
+   "ts": 1796741183,
+   "equity": 9526.4,
+   "spy": 9534.42
   }
  ],
  "daily": [
@@ -10982,6 +10987,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796741183,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 6.2,
+   "errors": [],
+   "run_id": "48085337675",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796740866,
    "phase": "open",
@@ -11371,29 +11386,19 @@
    "errors": [],
    "run_id": "47890148827",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796667538,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.7,
-   "errors": [],
-   "run_id": "47889127003",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796740866,
+  "tick_at": 1796741183,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796740864,
+  "yahoo_time": 1796741188,
   "candidates": 2,
   "charts_fetched": 3,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": 0.0,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
