@@ -1257,7 +1257,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796749500,
+  "last_bar_end": 1796749800,
   "position": {
    "symbol": "CHTR",
    "qty": 18,
@@ -2209,8 +2209,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 722.0499877929688,
-  "last_ts": 1796749500
+  "last": 721.9600219726562,
+  "last_ts": 1796749800
  },
  "seen_trades": 0,
  "daily": [
