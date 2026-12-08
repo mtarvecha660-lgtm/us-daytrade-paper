@@ -1,21 +1,21 @@
 {
- "updated": 1796759432,
- "updated_et": "2026-12-08 14:50 ET",
+ "updated": 1796759747,
+ "updated_et": "2026-12-08 14:55 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2502.47,
-  "equity": 9505.77,
-  "return": -0.049422999999999995,
+  "equity": 9504.05,
+  "return": -0.049595000000000056,
   "started": 1793559735
  },
  "spy": {
-  "value": 9529.95,
-  "return": -0.047004999999999963,
+  "value": 9535.08,
+  "return": -0.04649199999999998,
   "start_price": 759.47998046875,
-  "last": 724.0700073242188
+  "last": 724.4600219726562
  },
  "position": {
   "symbol": "XOM",
@@ -37,30 +37,6 @@
  "today": {
   "date": "2026-12-08",
   "hits": [
-   {
-    "symbol": "PYPL",
-    "at": "09:55",
-    "price": 58.42,
-    "or_high": 58.16,
-    "or_low": 57.47,
-    "pct_over": 0.44
-   },
-   {
-    "symbol": "QBTS",
-    "at": "09:55",
-    "price": 9.84,
-    "or_high": 9.74,
-    "or_low": 9.33,
-    "pct_over": 1.07
-   },
-   {
-    "symbol": "SCHW",
-    "at": "09:55",
-    "price": 92.48,
-    "or_high": 91.85,
-    "or_low": 90.68,
-    "pct_over": 0.69
-   },
    {
     "symbol": "T",
     "at": "09:55",
@@ -516,9 +492,33 @@
     "or_high": 1463.0,
     "or_low": 1417.41,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "AXP",
+    "at": "14:50",
+    "price": 310.51,
+    "or_high": 309.71,
+    "or_low": 306.6,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "BLK",
+    "at": "14:50",
+    "price": 1131.67,
+    "or_high": 1131.22,
+    "or_low": 1116.3,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "GE",
+    "at": "14:50",
+    "price": 333.79,
+    "or_high": 333.5,
+    "or_low": 325.43,
+    "pct_over": 0.09
    }
   ],
-  "n_hits": 105,
+  "n_hits": 108,
   "entries": 3,
   "max_trades": 3
  },
@@ -1832,6 +1832,17 @@
  ],
  "decisions": [
   {
+   "ts": 1796759400,
+   "et": "2026-12-08 14:50",
+   "kind": "busy",
+   "text": "3 more breakouts (AXP, BLK, GE) not taken: already in XOM (one trade at a time)",
+   "symbols": [
+    "AXP",
+    "BLK",
+    "GE"
+   ]
+  },
+  {
    "ts": 1796759100,
    "et": "2026-12-08 14:45",
    "kind": "busy",
@@ -2722,28 +2733,6 @@
    "symbols": [
     "MCD",
     "SYK"
-   ]
-  },
-  {
-   "ts": 1796397600,
-   "et": "2026-12-04 10:20",
-   "kind": "busy",
-   "text": "14 more breakouts (AMGN, CHTR, CSCO, D, F, HD, ISRG, LMT ...) not taken: already in DE (one trade at a time)",
-   "symbols": [
-    "AMGN",
-    "CHTR",
-    "CSCO",
-    "D",
-    "F",
-    "HD",
-    "ISRG",
-    "LMT",
-    "RCL",
-    "REGN",
-    "TGT",
-    "UBER",
-    "UPS",
-    "W"
    ]
   }
  ],
@@ -11637,6 +11626,11 @@
    "ts": 1796759432,
    "equity": 9505.77,
    "spy": 9529.95
+  },
+  {
+   "ts": 1796759747,
+   "equity": 9504.05,
+   "spy": 9535.08
   }
  ],
  "daily": [
@@ -11792,6 +11786,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796759747,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.7,
+   "errors": [],
+   "run_id": "48147770972",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796759432,
    "phase": "open",
@@ -12181,25 +12185,15 @@
    "errors": [],
    "run_id": "48106925015",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796747168,
-   "phase": "open",
-   "status": "ok",
-   "bars": 2,
-   "secs": 12.6,
-   "errors": [],
-   "run_id": "48105832454",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796759432,
+  "tick_at": 1796759747,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796759445,
-  "candidates": 27,
-  "charts_fetched": 29,
+  "yahoo_time": 1796759759,
+  "candidates": 29,
+  "charts_fetched": 31,
   "ok": true,
   "errors": [],
   "stale_data": false,

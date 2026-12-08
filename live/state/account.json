@@ -1281,7 +1281,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796759100,
+  "last_bar_end": 1796759400,
   "position": {
    "symbol": "XOM",
    "qty": 43,
@@ -1382,7 +1382,7 @@
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 105,
+  "triggers_seen": 108,
   "missed": [
    "EXPE",
    "LMT",
@@ -1441,7 +1441,10 @@
    "TSLA",
    "HAL",
    "RIVN",
-   "MELI"
+   "MELI",
+   "AXP",
+   "BLK",
+   "GE"
   ],
   "triggered": [
    "ABNB",
@@ -1548,7 +1551,10 @@
    "TSLA",
    "HAL",
    "RIVN",
-   "MELI"
+   "MELI",
+   "AXP",
+   "BLK",
+   "GE"
   ],
   "hits": [
    {
@@ -2390,6 +2396,30 @@
     "or_high": 1463.0,
     "or_low": 1417.41,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "AXP",
+    "at": "14:50",
+    "price": 310.51,
+    "or_high": 309.71,
+    "or_low": 306.6,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "BLK",
+    "at": "14:50",
+    "price": 1131.67,
+    "or_high": 1131.22,
+    "or_low": 1116.3,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "GE",
+    "at": "14:50",
+    "price": 333.79,
+    "or_high": 333.5,
+    "or_low": 325.43,
+    "pct_over": 0.09
    }
   ]
  },
@@ -2397,8 +2427,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 724.0700073242188,
-  "last_ts": 1796759100
+  "last": 724.4600219726562,
+  "last_ts": 1796759400
  },
  "seen_trades": 0,
  "daily": [
