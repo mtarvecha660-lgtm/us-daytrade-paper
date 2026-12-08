@@ -1,21 +1,21 @@
 {
- "updated": 1796750944,
- "updated_et": "2026-12-08 12:29 ET",
+ "updated": 1796751258,
+ "updated_et": "2026-12-08 12:34 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6239.71,
-  "equity": 9495.26,
-  "return": -0.05047400000000002,
+  "equity": 9501.19,
+  "return": -0.04988099999999995,
   "started": 1793559735
  },
  "spy": {
-  "value": 9506.13,
-  "return": -0.04938700000000007,
+  "value": 9502.04,
+  "return": -0.04979599999999995,
   "start_price": 759.47998046875,
-  "last": 722.260009765625
+  "last": 721.9500122070312
  },
  "position": {
   "symbol": "CHTR",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-08",
   "hits": [
-   {
-    "symbol": "SNOW",
-    "at": "09:50",
-    "price": 301.8,
-    "or_high": 294.59,
-    "or_low": 285.0,
-    "pct_over": 2.44
-   },
-   {
-    "symbol": "SNPS",
-    "at": "09:50",
-    "price": 413.5,
-    "or_high": 409.23,
-    "or_low": 399.0,
-    "pct_over": 1.04
-   },
    {
     "symbol": "TTD",
     "at": "09:50",
@@ -516,9 +500,25 @@
     "or_high": 64.73,
     "or_low": 64.24,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "FANG",
+    "at": "12:30",
+    "price": 181.14,
+    "or_high": 181.1,
+    "or_low": 180.07,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "GME",
+    "at": "12:30",
+    "price": 25.92,
+    "or_high": 25.9,
+    "or_low": 25.34,
+    "pct_over": 0.08
    }
   ],
-  "n_hits": 92,
+  "n_hits": 94,
   "entries": 2,
   "max_trades": 3
  },
@@ -1808,6 +1808,16 @@
  ],
  "decisions": [
   {
+   "ts": 1796751000,
+   "et": "2026-12-08 12:30",
+   "kind": "busy",
+   "text": "2 more breakouts (FANG, GME) not taken: already in CHTR (one trade at a time)",
+   "symbols": [
+    "FANG",
+    "GME"
+   ]
+  },
+  {
    "ts": 1796750400,
    "et": "2026-12-08 12:20",
    "kind": "busy",
@@ -2756,18 +2766,6 @@
     "scanner": "RTX: the 14:40 bar closed at $206.14, above the 15-min opening range high $206.04 (range 203.20-206.04)",
     "exit": "plan: entry $206.14, stop $204.62 (opening-range midpoint), target $207.66 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on RTX: 35 shares, bound by your position cap (35 x 1.52 = $53.20 at the stop) (limits: max loss 65; position cap 35; max order 38; cash 42)"
-   }
-  },
-  {
-   "ts": 1796325900,
-   "et": "2026-12-03 14:25",
-   "kind": "skip",
-   "text": "BA triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "BA",
-   "why": {
-    "scanner": "BA: the 14:20 bar closed at $173.36, above the 15-min opening range high $173.29 (range 171.80-173.29)",
-    "exit": "plan: entry $173.36, stop $172.54 (opening-range midpoint), target $174.18 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on BA: 41 shares, bound by your position cap (41 x 0.82 = $33.62 at the stop) (limits: max loss 121; position cap 41; max order 46; cash 50)"
    }
   }
  ],
@@ -11526,6 +11524,11 @@
    "ts": 1796750944,
    "equity": 9495.26,
    "spy": 9506.13
+  },
+  {
+   "ts": 1796751258,
+   "equity": 9501.19,
+   "spy": 9502.04
   }
  ],
  "daily": [
@@ -11681,6 +11684,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796751258,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 13.7,
+   "errors": [],
+   "run_id": "48119827598",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796750944,
    "phase": "open",
@@ -12070,25 +12083,15 @@
    "errors": [],
    "run_id": "47973383504",
    "event": "schedule"
-  },
-  {
-   "ts": 1796678292,
-   "phase": "after-close",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "47921295905",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796750944,
+  "tick_at": 1796751258,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796750954,
-  "candidates": 16,
-  "charts_fetched": 18,
+  "yahoo_time": 1796751269,
+  "candidates": 21,
+  "charts_fetched": 23,
   "ok": true,
   "errors": [],
   "stale_data": false,
