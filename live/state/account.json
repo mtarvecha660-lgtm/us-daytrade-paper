@@ -1,5 +1,5 @@
 {
- "cash": 9526.4004,
+ "cash": 2888.7932,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1233,11 +1233,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796741400,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1796741700,
+  "position": {
    "symbol": "MSFT",
    "qty": 14,
+   "entry_fill": 474.1148,
+   "entry_ts": 1796741400,
    "plan": {
     "symbol": "MSFT",
     "side": "buy",
@@ -1249,7 +1250,8 @@
     "target": 481.12,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 474.0199890136719
    },
    "why": {
     "scanner": "MSFT: the 09:45 bar closed at $474.02, above the 15-min opening range high $473.16 (range 460.69-473.16)",
@@ -1258,9 +1260,9 @@
     "risk": "trader-risk PASS: entry 474.02 (the plan's entry), stop 466.92, target 481.12: risk 7.10 a share; max loss $99.40 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1796741400,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1270,12 +1272,31 @@
     "kind": "entry",
     "max_loss": 99.4,
     "at": "2026-12-08T09:50:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-08",
+    "symbol": "MSFT",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 14
    }
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 40,
-  "missed": [],
+  "triggers_seen": 50,
+  "missed": [
+   "EXPE",
+   "LMT",
+   "MA",
+   "NU",
+   "PG",
+   "PYPL",
+   "QBTS",
+   "SCHW",
+   "T",
+   "V"
+  ],
   "triggered": [
    "ABNB",
    "ADBE",
@@ -1316,7 +1337,17 @@
    "UPST",
    "YUM",
    "ZM",
-   "ZS"
+   "ZS",
+   "EXPE",
+   "LMT",
+   "MA",
+   "NU",
+   "PG",
+   "PYPL",
+   "QBTS",
+   "SCHW",
+   "T",
+   "V"
   ],
   "hits": [
    {
@@ -1638,6 +1669,86 @@
     "or_high": 287.68,
     "or_low": 274.6,
     "pct_over": 1.33
+   },
+   {
+    "symbol": "EXPE",
+    "at": "09:55",
+    "price": 255.15,
+    "or_high": 254.89,
+    "or_low": 250.18,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "LMT",
+    "at": "09:55",
+    "price": 617.36,
+    "or_high": 617.0,
+    "or_low": 613.29,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "MA",
+    "at": "09:55",
+    "price": 675.54,
+    "or_high": 675.52,
+    "or_low": 672.0,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "NU",
+    "at": "09:55",
+    "price": 12.05,
+    "or_high": 12.02,
+    "or_low": 11.8,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "PG",
+    "at": "09:55",
+    "price": 176.62,
+    "or_high": 176.6,
+    "or_low": 175.13,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "PYPL",
+    "at": "09:55",
+    "price": 58.42,
+    "or_high": 58.16,
+    "or_low": 57.47,
+    "pct_over": 0.44
+   },
+   {
+    "symbol": "QBTS",
+    "at": "09:55",
+    "price": 9.84,
+    "or_high": 9.74,
+    "or_low": 9.33,
+    "pct_over": 1.07
+   },
+   {
+    "symbol": "SCHW",
+    "at": "09:55",
+    "price": 92.48,
+    "or_high": 91.85,
+    "or_low": 90.68,
+    "pct_over": 0.69
+   },
+   {
+    "symbol": "T",
+    "at": "09:55",
+    "price": 22.2,
+    "or_high": 22.18,
+    "or_low": 21.76,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "V",
+    "at": "09:55",
+    "price": 435.27,
+    "or_high": 434.57,
+    "or_low": 432.24,
+    "pct_over": 0.16
    }
   ]
  },
@@ -1645,8 +1756,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 725.0401000976562,
-  "last_ts": 1796741400
+  "last": 725.4000854492188,
+  "last_ts": 1796741700
  },
  "seen_trades": 0,
  "daily": [

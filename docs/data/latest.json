@@ -1,49 +1,39 @@
 {
- "updated": 1796741498,
- "updated_et": "2026-12-08 09:51 ET",
+ "updated": 1796741823,
+ "updated_et": "2026-12-08 09:57 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9526.4,
-  "equity": 9526.4,
-  "return": -0.04736000000000007,
+  "cash": 2888.79,
+  "equity": 9520.53,
+  "return": -0.04794699999999996,
   "started": 1793559735
  },
  "spy": {
-  "value": 9542.72,
-  "return": -0.0457280000000001,
+  "value": 9547.45,
+  "return": -0.045254999999999934,
   "start_price": 759.47998046875,
-  "last": 725.0401000976562
+  "last": 725.4000854492188
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "MSFT",
   "qty": 14,
-  "plan": {
-   "symbol": "MSFT",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-08",
-   "entry_time": "9:50 AM",
-   "entry": 474.02,
-   "stop": 466.92,
-   "target": 481.12,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 474.1148,
+  "entry_et": "09:50",
+  "stop": 466.92,
+  "target": 481.12,
+  "last": null,
   "why": {
    "scanner": "MSFT: the 09:45 bar closed at $474.02, above the 15-min opening range high $473.16 (range 460.69-473.16)",
    "exit": "plan: entry $474.02, stop $466.92 (opening-range midpoint), target $481.12 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on MSFT: 14 shares, bound by your $100 max loss per trade (14 x 7.10 = $99.40 at the stop) (limits: max loss 14; position cap 15; max order 16; cash 18)",
    "risk": "trader-risk PASS: entry 474.02 (the plan's entry), stop 466.92, target 481.12: risk 7.10 a share; max loss $99.40 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1796741400,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-08",
   "hits": [
@@ -366,13 +356,93 @@
     "or_high": 287.68,
     "or_low": 274.6,
     "pct_over": 1.33
+   },
+   {
+    "symbol": "EXPE",
+    "at": "09:55",
+    "price": 255.15,
+    "or_high": 254.89,
+    "or_low": 250.18,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "LMT",
+    "at": "09:55",
+    "price": 617.36,
+    "or_high": 617.0,
+    "or_low": 613.29,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "MA",
+    "at": "09:55",
+    "price": 675.54,
+    "or_high": 675.52,
+    "or_low": 672.0,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "NU",
+    "at": "09:55",
+    "price": 12.05,
+    "or_high": 12.02,
+    "or_low": 11.8,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "PG",
+    "at": "09:55",
+    "price": 176.62,
+    "or_high": 176.6,
+    "or_low": 175.13,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "PYPL",
+    "at": "09:55",
+    "price": 58.42,
+    "or_high": 58.16,
+    "or_low": 57.47,
+    "pct_over": 0.44
+   },
+   {
+    "symbol": "QBTS",
+    "at": "09:55",
+    "price": 9.84,
+    "or_high": 9.74,
+    "or_low": 9.33,
+    "pct_over": 1.07
+   },
+   {
+    "symbol": "SCHW",
+    "at": "09:55",
+    "price": 92.48,
+    "or_high": 91.85,
+    "or_low": 90.68,
+    "pct_over": 0.69
+   },
+   {
+    "symbol": "T",
+    "at": "09:55",
+    "price": 22.2,
+    "or_high": 22.18,
+    "or_low": 21.76,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "V",
+    "at": "09:55",
+    "price": 435.27,
+    "or_high": 434.57,
+    "or_low": 432.24,
+    "pct_over": 0.16
    }
   ],
-  "n_hits": 40,
+  "n_hits": 50,
   "entries": 1,
   "max_trades": 3
  },
- "next_move": "Buying 14 MSFT at the next bar's open (signal at 09:50 ET). Then: stop $466.92, target $481.12.",
+ "next_move": "Holding 14 MSFT bought at $474.11. It sells at the stop $466.92, the target $481.12, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 51,
   "wins": 25,
@@ -1634,6 +1704,31 @@
  ],
  "decisions": [
   {
+   "ts": 1796741700,
+   "et": "2026-12-08 09:55",
+   "kind": "busy",
+   "text": "10 more breakouts (EXPE, LMT, MA, NU, PG, PYPL, QBTS, SCHW ...) not taken: already in MSFT (one trade at a time)",
+   "symbols": [
+    "EXPE",
+    "LMT",
+    "MA",
+    "NU",
+    "PG",
+    "PYPL",
+    "QBTS",
+    "SCHW",
+    "T",
+    "V"
+   ]
+  },
+  {
+   "ts": 1796741400,
+   "et": "2026-12-08 09:50",
+   "kind": "fill",
+   "text": "BUY 14 MSFT filled at $474.11 (next bar's open $474.02 + slippage). Stop $466.92, target $481.12",
+   "symbol": "MSFT"
+  },
+  {
    "ts": 1796741400,
    "et": "2026-12-08 09:50",
    "kind": "order",
@@ -2594,30 +2689,6 @@
     "scanner": "DDOG: the 11:40 bar closed at $196.25, above the 15-min opening range high $196.24 (range 186.12-196.24)",
     "exit": "plan: entry $196.25, stop $191.18 (opening-range midpoint), target $201.32 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on DDOG: 19 shares, bound by your $100 max loss per trade (19 x 5.07 = $96.33 at the stop) (limits: max loss 19; position cap 37; max order 40; cash 44)"
-   }
-  },
-  {
-   "ts": 1796316300,
-   "et": "2026-12-03 11:45",
-   "kind": "skip",
-   "text": "PLTR triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "PLTR",
-   "why": {
-    "scanner": "PLTR: the 11:40 bar closed at $184.42, above the 15-min opening range high $183.86 (range 180.96-183.86)",
-    "exit": "plan: entry $184.42, stop $182.41 (opening-range midpoint), target $186.43 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on PLTR: 39 shares, bound by your position cap (39 x 2.01 = $78.39 at the stop) (limits: max loss 49; position cap 39; max order 43; cash 47)"
-   }
-  },
-  {
-   "ts": 1796316000,
-   "et": "2026-12-03 11:40",
-   "kind": "skip",
-   "text": "RDDT triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "RDDT",
-   "why": {
-    "scanner": "RDDT: the 11:35 bar closed at $96.36, above the 15-min opening range high $96.24 (range 94.68-96.24)",
-    "exit": "plan: entry $96.36, stop $95.46 (opening-range midpoint), target $97.26 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on RDDT: 75 shares, bound by your position cap (75 x 0.90 = $67.50 at the stop) (limits: max loss 111; position cap 75; max order 83; cash 90)"
    }
   }
  ],
@@ -11226,6 +11297,11 @@
    "ts": 1796741498,
    "equity": 9526.4,
    "spy": 9542.72
+  },
+  {
+   "ts": 1796741823,
+   "equity": 9520.53,
+   "spy": 9547.45
   }
  ],
  "daily": [
@@ -11381,6 +11457,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796741823,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.5,
+   "errors": [],
+   "run_id": "48087456717",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796741498,
    "phase": "open",
@@ -11770,29 +11856,19 @@
    "errors": [],
    "run_id": "47892215404",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796668163,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.1,
-   "errors": [],
-   "run_id": "47891176326",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796741498,
+  "tick_at": 1796741823,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796741525,
-  "candidates": 71,
-  "charts_fetched": 72,
+  "yahoo_time": 1796741838,
+  "candidates": 54,
+  "charts_fetched": 56,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.5,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
