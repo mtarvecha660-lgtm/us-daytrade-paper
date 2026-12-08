@@ -1,21 +1,21 @@
 {
- "updated": 1796743708,
- "updated_et": "2026-12-08 10:28 ET",
+ "updated": 1796744024,
+ "updated_et": "2026-12-08 10:33 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6239.71,
-  "equity": 9409.25,
-  "return": -0.05907499999999999,
+  "equity": 9415.17,
+  "return": -0.05848299999999995,
   "started": 1793559735
  },
  "spy": {
-  "value": 9515.34,
-  "return": -0.04846600000000001,
+  "value": 9507.97,
+  "return": -0.04920300000000011,
   "start_price": 759.47998046875,
-  "last": 722.9600219726562
+  "last": 722.4000854492188
  },
  "position": {
   "symbol": "CHTR",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-08",
   "hits": [
-   {
-    "symbol": "MDB",
-    "at": "09:50",
-    "price": 267.05,
-    "or_high": 262.5,
-    "or_low": 257.76,
-    "pct_over": 1.73
-   },
    {
     "symbol": "MSFT",
     "at": "09:50",
@@ -516,9 +508,17 @@
     "or_high": 18.36,
     "or_low": 18.14,
     "pct_over": 0.19
+   },
+   {
+    "symbol": "DXCM",
+    "at": "10:30",
+    "price": 77.35,
+    "or_high": 76.75,
+    "or_low": 75.87,
+    "pct_over": 0.77
    }
   ],
-  "n_hits": 81,
+  "n_hits": 82,
   "entries": 2,
   "max_trades": 3
  },
@@ -1808,6 +1808,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796743800,
+   "et": "2026-12-08 10:30",
+   "kind": "busy",
+   "text": "1 more breakout (DXCM) not taken: already in CHTR (one trade at a time)",
+   "symbols": [
+    "DXCM"
+   ]
+  },
+  {
    "ts": 1796743500,
    "et": "2026-12-08 10:25",
    "kind": "busy",
@@ -2785,18 +2794,6 @@
     "scanner": "MPC: the 12:45 bar closed at $380.23, above the 15-min opening range high $379.77 (range 373.50-379.77)",
     "exit": "plan: entry $380.23, stop $376.63 (opening-range midpoint), target $383.83 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on MPC: 19 shares, bound by your position cap (19 x 3.60 = $68.40 at the stop) (limits: max loss 27; position cap 19; max order 21; cash 22)"
-   }
-  },
-  {
-   "ts": 1796320200,
-   "et": "2026-12-03 12:50",
-   "kind": "skip",
-   "text": "AVGO triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "AVGO",
-   "why": {
-    "scanner": "AVGO: the 12:45 bar closed at $345.39, above the 15-min opening range high $345.32 (range 339.20-345.32)",
-    "exit": "plan: entry $345.39, stop $342.26 (opening-range midpoint), target $348.52 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on AVGO: 21 shares, bound by your position cap (21 x 3.13 = $65.73 at the stop) (limits: max loss 31; position cap 21; max order 23; cash 25)"
    }
   }
  ],
@@ -11440,6 +11437,11 @@
    "ts": 1796743708,
    "equity": 9409.25,
    "spy": 9515.34
+  },
+  {
+   "ts": 1796744024,
+   "equity": 9415.17,
+   "spy": 9507.97
   }
  ],
  "daily": [
@@ -11595,6 +11597,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796744024,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.3,
+   "errors": [],
+   "run_id": "48095022783",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796743708,
    "phase": "open",
@@ -11984,23 +11996,13 @@
    "errors": [],
    "run_id": "47899486263",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796670406,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.4,
-   "errors": [],
-   "run_id": "47898478139",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796743708,
+  "tick_at": 1796744024,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796743714,
+  "yahoo_time": 1796744031,
   "candidates": 22,
   "charts_fetched": 24,
   "ok": true,
