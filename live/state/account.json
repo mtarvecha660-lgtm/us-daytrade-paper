@@ -1281,7 +1281,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796760600,
+  "last_bar_end": 1796760900,
   "position": {
    "symbol": "XOM",
    "qty": 43,
@@ -1382,7 +1382,7 @@
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 110,
+  "triggers_seen": 111,
   "missed": [
    "EXPE",
    "LMT",
@@ -1446,7 +1446,8 @@
    "BLK",
    "GE",
    "MS",
-   "AAPL"
+   "AAPL",
+   "HON"
   ],
   "triggered": [
    "ABNB",
@@ -1558,7 +1559,8 @@
    "BLK",
    "GE",
    "MS",
-   "AAPL"
+   "AAPL",
+   "HON"
   ],
   "hits": [
    {
@@ -2440,6 +2442,14 @@
     "or_high": 352.9,
     "or_low": 348.16,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "HON",
+    "at": "15:15",
+    "price": 231.45,
+    "or_high": 231.23,
+    "or_low": 229.68,
+    "pct_over": 0.1
    }
   ]
  },
@@ -2447,8 +2457,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 725.0499877929688,
-  "last_ts": 1796760600
+  "last": 724.9600219726562,
+  "last_ts": 1796760900
  },
  "seen_trades": 0,
  "daily": [
