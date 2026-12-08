@@ -1,38 +1,23 @@
 {
- "updated": 1796763206,
- "updated_et": "2026-12-08 15:53 ET",
+ "updated": 1796763524,
+ "updated_et": "2026-12-08 15:58 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2502.47,
-  "equity": 9517.38,
-  "return": -0.04826200000000003,
+  "cash": 9520.82,
+  "equity": 9520.82,
+  "return": -0.047918000000000016,
   "started": 1793559735
  },
  "spy": {
-  "value": 9539.29,
-  "return": -0.04607099999999986,
+  "value": 9538.11,
+  "return": -0.046188999999999925,
   "start_price": 759.47998046875,
-  "last": 724.780029296875
+  "last": 724.6900024414062
  },
- "position": {
-  "symbol": "XOM",
-  "qty": 43,
-  "entry": 163.2577,
-  "entry_et": "12:55",
-  "stop": 162.47,
-  "target": 163.95,
-  "last": null,
-  "why": {
-   "scanner": "XOM: the 12:50 bar closed at $163.21, above the 15-min opening range high $163.19 (range 161.76-163.19)",
-   "exit": "plan: entry $163.21, stop $162.47 (opening-range midpoint), target $163.95 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on XOM: 43 shares, bound by your position cap (43 x 0.74 = $31.82 at the stop) (limits: max loss 135; position cap 43; max order 49; cash 52)",
-   "risk": "trader-risk PASS: entry 163.21 (the latest price), stop 162.47, target 163.95: risk 0.74 a share; max loss $31.82 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $196.24 of $300 daily loss",
-   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
- },
+ "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-08",
@@ -522,23 +507,23 @@
   "entries": 3,
   "max_trades": 3
  },
- "next_move": "Holding 43 XOM bought at $163.26. It sells at the stop $162.47, the target $163.95, or at 15:55 ET, whichever comes first.",
+ "next_move": "Done for today: 3 of 3 trades used (the skill's daily limit). Flat until tomorrow.",
  "stats": {
-  "trades": 53,
+  "trades": 54,
   "wins": 26,
-  "win_rate": 0.49056603773584906,
-  "avg_r": -0.04864150943396229,
-  "t_stat_r": -0.39775705416463925,
-  "net_pnl": -477.49,
-  "profit_factor": 0.742365217766651,
-  "expectancy_usd": -9.01,
+  "win_rate": 0.48148148148148145,
+  "avg_r": -0.04874074074074076,
+  "t_stat_r": -0.4061608243571023,
+  "net_pnl": -479.22,
+  "profit_factor": 0.7416729107482657,
+  "expectancy_usd": -8.87,
   "avg_win": 52.92,
-  "avg_loss": -68.64,
-  "costs_usd": 107.75,
+  "avg_loss": -66.25,
+  "costs_usd": 110.56,
   "exits": {
    "stop": 20,
    "target": 18,
-   "flat-by": 15
+   "flat-by": 16
   }
  },
  "curve": {
@@ -557,6 +542,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-12-08",
+   "symbol": "XOM",
+   "qty": 43,
+   "entry_et": "12:55",
+   "entry_fill": 163.2577,
+   "exit_et": "15:55",
+   "exit_fill": 163.2174,
+   "exit_reason": "flat by 15:55 ET (the skill's flat-by rule)",
+   "stop": 162.47,
+   "target": 163.95,
+   "pnl": -1.73,
+   "r": -0.054,
+   "risk_usd": 31.82,
+   "cost_usd": 2.81,
+   "why": {
+    "scanner": "XOM: the 12:50 bar closed at $163.21, above the 15-min opening range high $163.19 (range 161.76-163.19)",
+    "exit": "plan: entry $163.21, stop $162.47 (opening-range midpoint), target $163.95 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on XOM: 43 shares, bound by your position cap (43 x 0.74 = $31.82 at the stop) (limits: max loss 135; position cap 43; max order 49; cash 52)",
+    "risk": "trader-risk PASS: entry 163.21 (the latest price), stop 162.47, target 163.95: risk 0.74 a share; max loss $31.82 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $196.24 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-08",
    "symbol": "CHTR",
@@ -1832,6 +1841,13 @@
  ],
  "decisions": [
   {
+   "ts": 1796763300,
+   "et": "2026-12-08 15:55",
+   "kind": "exit",
+   "text": "SELL 43 XOM at $163.22: flat by 15:55 ET (the skill's flat-by rule). P&L $-1.73 (-0.05R)",
+   "symbol": "XOM"
+  },
+  {
    "ts": 1796760900,
    "et": "2026-12-08 15:15",
    "kind": "busy",
@@ -2718,17 +2734,6 @@
    "symbols": [
     "DUOL",
     "VRTX"
-   ]
-  },
-  {
-   "ts": 1796399100,
-   "et": "2026-12-04 10:45",
-   "kind": "busy",
-   "text": "3 more breakouts (RGTI, RKT, YUM) not taken: already in DE (one trade at a time)",
-   "symbols": [
-    "RGTI",
-    "RKT",
-    "YUM"
    ]
   }
  ],
@@ -11682,6 +11687,11 @@
    "ts": 1796763206,
    "equity": 9517.38,
    "spy": 9539.29
+  },
+  {
+   "ts": 1796763524,
+   "equity": 9520.82,
+   "spy": 9538.11
   }
  ],
  "daily": [
@@ -11837,6 +11847,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796763524,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.2,
+   "errors": [],
+   "run_id": "48159849856",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796763206,
    "phase": "open",
@@ -12226,29 +12246,19 @@
    "errors": [],
    "run_id": "48119827598",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796750944,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.1,
-   "errors": [],
-   "run_id": "48118767778",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796763206,
+  "tick_at": 1796763524,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796763215,
-  "candidates": 21,
-  "charts_fetched": 23,
+  "yahoo_time": 1796763534,
+  "candidates": 24,
+  "charts_fetched": 26,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

@@ -869,3 +869,4 @@
 {"ts": 1796760000, "et": "2026-12-08 15:00", "kind": "busy", "text": "1 more breakout (MS) not taken: already in XOM (one trade at a time)", "symbols": ["MS"]}
 {"ts": 1796760600, "et": "2026-12-08 15:10", "kind": "busy", "text": "1 more breakout (AAPL) not taken: already in XOM (one trade at a time)", "symbols": ["AAPL"]}
 {"ts": 1796760900, "et": "2026-12-08 15:15", "kind": "busy", "text": "1 more breakout (HON) not taken: already in XOM (one trade at a time)", "symbols": ["HON"]}
+{"ts": 1796763300, "et": "2026-12-08 15:55", "kind": "exit", "text": "SELL 43 XOM at $163.22: flat by 15:55 ET (the skill's flat-by rule). P&L $-1.73 (-0.05R)", "symbol": "XOM"}
