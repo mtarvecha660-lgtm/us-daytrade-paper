@@ -1281,7 +1281,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-08",
-  "last_bar_end": 1796757600,
+  "last_bar_end": 1796757900,
   "position": {
    "symbol": "XOM",
    "qty": 43,
@@ -1382,7 +1382,7 @@
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 102,
+  "triggers_seen": 103,
   "missed": [
    "EXPE",
    "LMT",
@@ -1438,7 +1438,8 @@
    "COIN",
    "COP",
    "SLB",
-   "TSLA"
+   "TSLA",
+   "HAL"
   ],
   "triggered": [
    "ABNB",
@@ -1542,7 +1543,8 @@
    "COIN",
    "COP",
    "SLB",
-   "TSLA"
+   "TSLA",
+   "HAL"
   ],
   "hits": [
    {
@@ -2360,6 +2362,14 @@
     "or_high": 361.18,
     "or_low": 351.94,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "HAL",
+    "at": "14:25",
+    "price": 31.75,
+    "or_high": 31.72,
+    "or_low": 31.37,
+    "pct_over": 0.09
    }
   ]
  },
@@ -2367,8 +2377,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 724.75,
-  "last_ts": 1796757600
+  "last": 724.625,
+  "last_ts": 1796757900
  },
  "seen_trades": 0,
  "daily": [
