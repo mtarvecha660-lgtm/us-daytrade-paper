@@ -1,21 +1,21 @@
 {
- "updated": 1796828212,
- "updated_et": "2026-12-09 09:56 ET",
+ "updated": 1796828527,
+ "updated_et": "2026-12-09 10:02 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 3605.33,
-  "equity": 9594.2,
-  "return": -0.04057999999999995,
+  "equity": 9557.54,
+  "return": -0.044245999999999897,
   "started": 1793559735
  },
  "spy": {
-  "value": 9570.09,
-  "return": -0.042991,
+  "value": 9568.77,
+  "return": -0.04312299999999991,
   "start_price": 759.47998046875,
-  "last": 727.1199951171875
+  "last": 727.02001953125
  },
  "position": {
   "symbol": "MSTR",
@@ -37,62 +37,6 @@
  "today": {
   "date": "2026-12-09",
   "hits": [
-   {
-    "symbol": "LUV",
-    "at": "09:50",
-    "price": 44.19,
-    "or_high": 44.09,
-    "or_low": 43.48,
-    "pct_over": 0.24
-   },
-   {
-    "symbol": "MA",
-    "at": "09:50",
-    "price": 679.86,
-    "or_high": 678.52,
-    "or_low": 672.96,
-    "pct_over": 0.2
-   },
-   {
-    "symbol": "MCD",
-    "at": "09:50",
-    "price": 283.77,
-    "or_high": 283.19,
-    "or_low": 281.83,
-    "pct_over": 0.2
-   },
-   {
-    "symbol": "MMM",
-    "at": "09:50",
-    "price": 193.57,
-    "or_high": 192.91,
-    "or_low": 190.23,
-    "pct_over": 0.34
-   },
-   {
-    "symbol": "MRK",
-    "at": "09:50",
-    "price": 143.76,
-    "or_high": 143.47,
-    "or_low": 141.54,
-    "pct_over": 0.2
-   },
-   {
-    "symbol": "MSTR",
-    "at": "09:50",
-    "price": 69.62,
-    "or_high": 69.31,
-    "or_low": 67.62,
-    "pct_over": 0.45
-   },
-   {
-    "symbol": "NCLH",
-    "at": "09:50",
-    "price": 18.47,
-    "or_high": 18.42,
-    "or_low": 18.07,
-    "pct_over": 0.3
-   },
    {
     "symbol": "NEE",
     "at": "09:50",
@@ -516,9 +460,65 @@
     "or_high": 361.83,
     "or_low": 356.0,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "ABNB",
+    "at": "10:00",
+    "price": 189.09,
+    "or_high": 187.99,
+    "or_low": 185.19,
+    "pct_over": 0.58
+   },
+   {
+    "symbol": "ETSY",
+    "at": "10:00",
+    "price": 82.04,
+    "or_high": 81.95,
+    "or_low": 80.76,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "ISRG",
+    "at": "10:00",
+    "price": 425.45,
+    "or_high": 425.0,
+    "or_low": 420.58,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "MPC",
+    "at": "10:00",
+    "price": 363.21,
+    "or_high": 363.0,
+    "or_low": 358.45,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "OKTA",
+    "at": "10:00",
+    "price": 219.88,
+    "or_high": 219.59,
+    "or_low": 214.35,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "PSX",
+    "at": "10:00",
+    "price": 249.12,
+    "or_high": 248.72,
+    "or_low": 245.4,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "SPOT",
+    "at": "10:00",
+    "price": 656.58,
+    "or_high": 655.99,
+    "or_low": 643.74,
+    "pct_over": 0.09
    }
   ],
-  "n_hits": 100,
+  "n_hits": 107,
   "entries": 1,
   "max_trades": 3
  },
@@ -1856,6 +1856,21 @@
  ],
  "decisions": [
   {
+   "ts": 1796828400,
+   "et": "2026-12-09 10:00",
+   "kind": "busy",
+   "text": "7 more breakouts (ABNB, ETSY, ISRG, MPC, OKTA, PSX, SPOT) not taken: already in MSTR (one trade at a time)",
+   "symbols": [
+    "ABNB",
+    "ETSY",
+    "ISRG",
+    "MPC",
+    "OKTA",
+    "PSX",
+    "SPOT"
+   ]
+  },
+  {
    "ts": 1796828100,
    "et": "2026-12-09 09:55",
    "kind": "busy",
@@ -2841,16 +2856,6 @@
     "CDNS",
     "RBLX",
     "WDC"
-   ]
-  },
-  {
-   "ts": 1796400900,
-   "et": "2026-12-04 11:15",
-   "kind": "busy",
-   "text": "2 more breakouts (LLY, SNOW) not taken: already in DE (one trade at a time)",
-   "symbols": [
-    "LLY",
-    "SNOW"
    ]
   }
  ],
@@ -11844,6 +11849,11 @@
    "ts": 1796828212,
    "equity": 9594.2,
    "spy": 9570.09
+  },
+  {
+   "ts": 1796828527,
+   "equity": 9557.54,
+   "spy": 9568.77
   }
  ],
  "daily": [
@@ -12005,6 +12015,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796828527,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 19.6,
+   "errors": [],
+   "run_id": "48331143171",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796828212,
    "phase": "open",
@@ -12394,29 +12414,19 @@
    "errors": [],
    "run_id": "48135435836",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796755664,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.6,
-   "errors": [],
-   "run_id": "48134411696",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796828212,
+  "tick_at": 1796828527,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796828246,
-  "candidates": 84,
-  "charts_fetched": 86,
+  "yahoo_time": 1796828544,
+  "candidates": 46,
+  "charts_fetched": 48,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.6,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

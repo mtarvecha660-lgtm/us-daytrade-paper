@@ -1305,7 +1305,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-09",
-  "last_bar_end": 1796828100,
+  "last_bar_end": 1796828400,
   "position": {
    "symbol": "MSTR",
    "qty": 85,
@@ -1356,7 +1356,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 100,
+  "triggers_seen": 107,
   "missed": [
    "APO",
    "BAC",
@@ -1385,7 +1385,14 @@
    "SMCI",
    "TWLO",
    "UBER",
-   "UNH"
+   "UNH",
+   "ABNB",
+   "ETSY",
+   "ISRG",
+   "MPC",
+   "OKTA",
+   "PSX",
+   "SPOT"
   ],
   "triggered": [
    "AAL",
@@ -1487,7 +1494,14 @@
    "SMCI",
    "TWLO",
    "UBER",
-   "UNH"
+   "UNH",
+   "ABNB",
+   "ETSY",
+   "ISRG",
+   "MPC",
+   "OKTA",
+   "PSX",
+   "SPOT"
   ],
   "hits": [
    {
@@ -2289,6 +2303,62 @@
     "or_high": 361.83,
     "or_low": 356.0,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "ABNB",
+    "at": "10:00",
+    "price": 189.09,
+    "or_high": 187.99,
+    "or_low": 185.19,
+    "pct_over": 0.58
+   },
+   {
+    "symbol": "ETSY",
+    "at": "10:00",
+    "price": 82.04,
+    "or_high": 81.95,
+    "or_low": 80.76,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "ISRG",
+    "at": "10:00",
+    "price": 425.45,
+    "or_high": 425.0,
+    "or_low": 420.58,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "MPC",
+    "at": "10:00",
+    "price": 363.21,
+    "or_high": 363.0,
+    "or_low": 358.45,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "OKTA",
+    "at": "10:00",
+    "price": 219.88,
+    "or_high": 219.59,
+    "or_low": 214.35,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "PSX",
+    "at": "10:00",
+    "price": 249.12,
+    "or_high": 248.72,
+    "or_low": 245.4,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "SPOT",
+    "at": "10:00",
+    "price": 656.58,
+    "or_high": 655.99,
+    "or_low": 643.74,
+    "pct_over": 0.09
    }
   ]
  },
@@ -2296,8 +2366,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 727.1199951171875,
-  "last_ts": 1796828100
+  "last": 727.02001953125,
+  "last_ts": 1796828400
  },
  "seen_trades": 0,
  "daily": [
