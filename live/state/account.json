@@ -1305,7 +1305,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-09",
-  "last_bar_end": 1796828400,
+  "last_bar_end": 1796828700,
   "position": {
    "symbol": "MSTR",
    "qty": 85,
@@ -1356,7 +1356,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 107,
+  "triggers_seen": 111,
   "missed": [
    "APO",
    "BAC",
@@ -1392,7 +1392,11 @@
    "MPC",
    "OKTA",
    "PSX",
-   "SPOT"
+   "SPOT",
+   "ADI",
+   "COP",
+   "KLAC",
+   "TXN"
   ],
   "triggered": [
    "AAL",
@@ -1501,7 +1505,11 @@
    "MPC",
    "OKTA",
    "PSX",
-   "SPOT"
+   "SPOT",
+   "ADI",
+   "COP",
+   "KLAC",
+   "TXN"
   ],
   "hits": [
    {
@@ -2359,6 +2367,38 @@
     "or_high": 655.99,
     "or_low": 643.74,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "ADI",
+    "at": "10:05",
+    "price": 343.9,
+    "or_high": 343.6,
+    "or_low": 335.56,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "COP",
+    "at": "10:05",
+    "price": 136.73,
+    "or_high": 136.67,
+    "or_low": 135.69,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "KLAC",
+    "at": "10:05",
+    "price": 141.03,
+    "or_high": 140.99,
+    "or_low": 138.0,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "TXN",
+    "at": "10:05",
+    "price": 282.7,
+    "or_high": 282.44,
+    "or_low": 275.01,
+    "pct_over": 0.09
    }
   ]
  },
@@ -2366,8 +2406,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 727.02001953125,
-  "last_ts": 1796828400
+  "last": 726.60498046875,
+  "last_ts": 1796828700
  },
  "seen_trades": 0,
  "daily": [

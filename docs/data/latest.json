@@ -1,21 +1,21 @@
 {
- "updated": 1796828527,
- "updated_et": "2026-12-09 10:02 ET",
+ "updated": 1796828842,
+ "updated_et": "2026-12-09 10:07 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 3605.33,
-  "equity": 9557.54,
-  "return": -0.044245999999999897,
+  "equity": 9577.09,
+  "return": -0.04229099999999997,
   "started": 1793559735
  },
  "spy": {
-  "value": 9568.77,
-  "return": -0.04312299999999991,
+  "value": 9563.31,
+  "return": -0.04366900000000007,
   "start_price": 759.47998046875,
-  "last": 727.02001953125
+  "last": 726.60498046875
  },
  "position": {
   "symbol": "MSTR",
@@ -37,38 +37,6 @@
  "today": {
   "date": "2026-12-09",
   "hits": [
-   {
-    "symbol": "NEE",
-    "at": "09:50",
-    "price": 85.68,
-    "or_high": 85.5,
-    "or_low": 84.96,
-    "pct_over": 0.21
-   },
-   {
-    "symbol": "NFLX",
-    "at": "09:50",
-    "price": 60.12,
-    "or_high": 60.1,
-    "or_low": 59.61,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "ORCL",
-    "at": "09:50",
-    "price": 100.05,
-    "or_high": 99.95,
-    "or_low": 97.22,
-    "pct_over": 0.1
-   },
-   {
-    "symbol": "PEP",
-    "at": "09:50",
-    "price": 137.29,
-    "or_high": 137.2,
-    "or_low": 136.4,
-    "pct_over": 0.07
-   },
    {
     "symbol": "PFE",
     "at": "09:50",
@@ -516,9 +484,41 @@
     "or_high": 655.99,
     "or_low": 643.74,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "ADI",
+    "at": "10:05",
+    "price": 343.9,
+    "or_high": 343.6,
+    "or_low": 335.56,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "COP",
+    "at": "10:05",
+    "price": 136.73,
+    "or_high": 136.67,
+    "or_low": 135.69,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "KLAC",
+    "at": "10:05",
+    "price": 141.03,
+    "or_high": 140.99,
+    "or_low": 138.0,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "TXN",
+    "at": "10:05",
+    "price": 282.7,
+    "or_high": 282.44,
+    "or_low": 275.01,
+    "pct_over": 0.09
    }
   ],
-  "n_hits": 107,
+  "n_hits": 111,
   "entries": 1,
   "max_trades": 3
  },
@@ -1856,6 +1856,18 @@
  ],
  "decisions": [
   {
+   "ts": 1796828700,
+   "et": "2026-12-09 10:05",
+   "kind": "busy",
+   "text": "4 more breakouts (ADI, COP, KLAC, TXN) not taken: already in MSTR (one trade at a time)",
+   "symbols": [
+    "ADI",
+    "COP",
+    "KLAC",
+    "TXN"
+   ]
+  },
+  {
    "ts": 1796828400,
    "et": "2026-12-09 10:00",
    "kind": "busy",
@@ -2845,17 +2857,6 @@
    "symbols": [
     "MU",
     "TMO"
-   ]
-  },
-  {
-   "ts": 1796401200,
-   "et": "2026-12-04 11:20",
-   "kind": "busy",
-   "text": "3 more breakouts (CDNS, RBLX, WDC) not taken: already in DE (one trade at a time)",
-   "symbols": [
-    "CDNS",
-    "RBLX",
-    "WDC"
    ]
   }
  ],
@@ -11854,6 +11855,11 @@
    "ts": 1796828527,
    "equity": 9557.54,
    "spy": 9568.77
+  },
+  {
+   "ts": 1796828842,
+   "equity": 9577.09,
+   "spy": 9563.31
   }
  ],
  "daily": [
@@ -12015,6 +12021,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796828842,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 20.4,
+   "errors": [],
+   "run_id": "48332251383",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796828527,
    "phase": "open",
@@ -12404,25 +12420,15 @@
    "errors": [],
    "run_id": "48136446905",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796755980,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.8,
-   "errors": [],
-   "run_id": "48135435836",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796828527,
+  "tick_at": 1796828842,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796828544,
-  "candidates": 46,
-  "charts_fetched": 48,
+  "yahoo_time": 1796828861,
+  "candidates": 44,
+  "charts_fetched": 46,
   "ok": true,
   "errors": [],
   "stale_data": false,
