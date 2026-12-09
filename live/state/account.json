@@ -1329,7 +1329,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-09",
-  "last_bar_end": 1796831400,
+  "last_bar_end": 1796831700,
   "position": {
    "symbol": "AMD",
    "qty": 8,
@@ -2627,8 +2627,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 725.75,
-  "last_ts": 1796831400
+  "last": 725.6599731445312,
+  "last_ts": 1796831700
  },
  "seen_trades": 0,
  "daily": [
