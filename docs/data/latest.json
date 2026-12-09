@@ -1,21 +1,21 @@
 {
- "updated": 1796840546,
- "updated_et": "2026-12-09 13:22 ET",
+ "updated": 1796840861,
+ "updated_et": "2026-12-09 13:27 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6157.04,
-  "equity": 9639.5,
-  "return": -0.036050000000000026,
+  "equity": 9631.95,
+  "return": -0.03680499999999998,
   "started": 1793559735
  },
  "spy": {
-  "value": 9513.36,
-  "return": -0.04866399999999993,
+  "value": 9509.68,
+  "return": -0.049031999999999965,
   "start_price": 759.47998046875,
-  "last": 722.8099975585938
+  "last": 722.530029296875
  },
  "position": {
   "symbol": "AMD",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-09",
   "hits": [
-   {
-    "symbol": "C",
-    "at": "09:55",
-    "price": 113.97,
-    "or_high": 113.94,
-    "or_low": 112.42,
-    "pct_over": 0.02
-   },
    {
     "symbol": "CHWY",
     "at": "09:55",
@@ -516,9 +508,17 @@
     "or_high": 98.0,
     "or_low": 91.44,
     "pct_over": 0.19
+   },
+   {
+    "symbol": "ROST",
+    "at": "13:25",
+    "price": 195.55,
+    "or_high": 194.81,
+    "or_low": 192.82,
+    "pct_over": 0.38
    }
   ],
-  "n_hits": 135,
+  "n_hits": 136,
   "entries": 2,
   "max_trades": 3
  },
@@ -1880,6 +1880,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796840700,
+   "et": "2026-12-09 13:25",
+   "kind": "busy",
+   "text": "1 more breakout (ROST) not taken: already in AMD (one trade at a time)",
+   "symbols": [
+    "ROST"
+   ]
+  },
+  {
    "ts": 1796840100,
    "et": "2026-12-09 13:15",
    "kind": "busy",
@@ -2862,38 +2871,6 @@
    "kind": "fill",
    "text": "BUY 10 MA filled at $679.32 (next bar's open $679.18 + slippage). Stop $676.74, target $681.26",
    "symbol": "MA"
-  },
-  {
-   "ts": 1796655000,
-   "et": "2026-12-07 09:50",
-   "kind": "order",
-   "text": "BUY 10 MA at market (decided on the 09:50 close). opening-range breakout on MA: 10 shares, bound by your position cap (10 x 2.26 = $22.60 at the stop) (limits: max loss 44; position cap 10; max order 11; cash 12)",
-   "symbol": "MA",
-   "why": {
-    "scanner": "MA: the 09:45 bar closed at $679.00, above the 15-min opening range high $678.99 (range 674.49-678.99)",
-    "exit": "plan: entry $679.00, stop $676.74 (opening-range midpoint), target $681.26 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on MA: 10 shares, bound by your position cap (10 x 2.26 = $22.60 at the stop) (limits: max loss 44; position cap 10; max order 11; cash 12)",
-    "risk": "trader-risk PASS: entry 679.00 (the plan's entry), stop 676.74, target 681.26: risk 2.26 a share; max loss $22.60 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": [
-    "ANET",
-    "DHR",
-    "DXCM",
-    "DOCU",
-    "TMO",
-    "CDNS",
-    "CHTR",
-    "HPQ",
-    "RKT",
-    "DVN",
-    "AFRM",
-    "IDXX",
-    "BB",
-    "CPNG",
-    "ZM",
-    "ETSY"
-   ]
   }
  ],
  "equity": [
@@ -12081,6 +12058,11 @@
    "ts": 1796840546,
    "equity": 9639.5,
    "spy": 9513.36
+  },
+  {
+   "ts": 1796840861,
+   "equity": 9631.95,
+   "spy": 9509.68
   }
  ],
  "daily": [
@@ -12242,6 +12224,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796840861,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.0,
+   "errors": [],
+   "run_id": "48374031026",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796840546,
    "phase": "open",
@@ -12631,25 +12623,15 @@
    "errors": [],
    "run_id": "48331143171",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796828212,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 35.8,
-   "errors": [],
-   "run_id": "48330061243",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796840546,
+  "tick_at": 1796840861,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796840552,
-  "candidates": 11,
-  "charts_fetched": 13,
+  "yahoo_time": 1796840870,
+  "candidates": 12,
+  "charts_fetched": 14,
   "ok": true,
   "errors": [],
   "stale_data": false,
