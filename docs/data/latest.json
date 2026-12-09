@@ -1,21 +1,21 @@
 {
- "updated": 1796838630,
- "updated_et": "2026-12-09 12:50 ET",
+ "updated": 1796838945,
+ "updated_et": "2026-12-09 12:55 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6157.04,
-  "equity": 9628.75,
-  "return": -0.037124999999999964,
+  "equity": 9624.83,
+  "return": -0.03751700000000002,
   "started": 1793559735
  },
  "spy": {
-  "value": 9517.71,
-  "return": -0.04822900000000008,
+  "value": 9515.4,
+  "return": -0.04846000000000006,
   "start_price": 759.47998046875,
-  "last": 723.1400146484375
+  "last": 722.9650268554688
  },
  "position": {
   "symbol": "AMD",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-09",
   "hits": [
-   {
-    "symbol": "BAC",
-    "at": "09:55",
-    "price": 46.97,
-    "or_high": 46.93,
-    "or_low": 46.31,
-    "pct_over": 0.09
-   },
    {
     "symbol": "BIDU",
     "at": "09:55",
@@ -516,9 +508,17 @@
     "or_high": 351.55,
     "or_low": 347.01,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "NKE",
+    "at": "12:50",
+    "price": 35.08,
+    "or_high": 35.04,
+    "or_low": 34.3,
+    "pct_over": 0.1
    }
   ],
-  "n_hits": 133,
+  "n_hits": 134,
   "entries": 2,
   "max_trades": 3
  },
@@ -1880,6 +1880,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796838600,
+   "et": "2026-12-09 12:50",
+   "kind": "busy",
+   "text": "1 more breakout (NKE) not taken: already in AMD (one trade at a time)",
+   "symbols": [
+    "NKE"
+   ]
+  },
+  {
    "ts": 1796838300,
    "et": "2026-12-09 12:45",
    "kind": "busy",
@@ -2883,15 +2892,6 @@
    "kind": "exit",
    "text": "SELL 10 DE at $670.77: flat by 15:55 ET (the skill's flat-by rule). P&L $-19.79 (-0.34R)",
    "symbol": "DE"
-  },
-  {
-   "ts": 1796413200,
-   "et": "2026-12-04 14:40",
-   "kind": "busy",
-   "text": "1 more breakout (MRVL) not taken: already in DE (one trade at a time)",
-   "symbols": [
-    "MRVL"
-   ]
   }
  ],
  "equity": [
@@ -12049,6 +12049,11 @@
    "ts": 1796838630,
    "equity": 9628.75,
    "spy": 9517.71
+  },
+  {
+   "ts": 1796838945,
+   "equity": 9624.83,
+   "spy": 9515.4
   }
  ],
  "daily": [
@@ -12210,6 +12215,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796838945,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.6,
+   "errors": [],
+   "run_id": "48367565317",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796838630,
    "phase": "open",
@@ -12599,29 +12614,19 @@
    "errors": [],
    "run_id": "48324654406",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796826322,
-   "phase": "pre-open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "48323571087",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796838630,
+  "tick_at": 1796838945,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796838636,
-  "candidates": 15,
-  "charts_fetched": 17,
+  "yahoo_time": 1796838955,
+  "candidates": 14,
+  "charts_fetched": 16,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
