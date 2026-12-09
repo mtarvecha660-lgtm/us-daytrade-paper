@@ -1,5 +1,5 @@
 {
- "cash": 6157.0404,
+ "cash": 9531.7252,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1323,32 +1323,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-09",
-  "last_bar_end": 1796847300,
-  "position": {
+  },
+  {
+   "date": "2026-12-09",
    "symbol": "AMD",
    "qty": 8,
+   "entry_et": "10:10",
    "entry_fill": 433.2867,
-   "entry_ts": 1796829000,
-   "plan": {
-    "symbol": "AMD",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-09",
-    "entry_time": "10:10 AM",
-    "entry": 433.54,
-    "stop": 421.92,
-    "target": 445.16,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 433.20001220703125
-   },
+   "exit_et": "15:20",
+   "exit_fill": 421.8356,
+   "exit_reason": "stop $421.92 hit",
+   "stop": 421.92,
+   "target": 445.16,
+   "pnl": -91.61,
+   "r": -0.985,
+   "risk_usd": 92.96,
+   "cost_usd": 1.37,
    "why": {
     "scanner": "AMD: the 10:05 bar closed at $433.54, above the 15-min opening range high $429.18 (range 414.67-429.18)",
     "exit": "plan: entry $433.54, stop $421.92 (opening-range midpoint), target $445.16 (1R (one times the risk)), flat by 15:55 ET",
@@ -1357,7 +1347,14 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  },
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-09",
+  "last_bar_end": 1796847600,
+  "position": null,
   "pending": null,
   "orders": [
    {
@@ -1400,6 +1397,14 @@
     "symbol": "AMD",
     "side": "buy",
     "kind": "entry",
+    "qty": 8
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-09",
+    "symbol": "AMD",
+    "side": "sell",
+    "kind": "exit",
     "qty": 8
    }
   ],
@@ -2697,8 +2702,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 720.2000122070312,
-  "last_ts": 1796847300
+  "last": 717.47998046875,
+  "last_ts": 1796847600
  },
  "seen_trades": 0,
  "daily": [

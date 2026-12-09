@@ -1,38 +1,23 @@
 {
- "updated": 1796847463,
- "updated_et": "2026-12-09 15:17 ET",
+ "updated": 1796847784,
+ "updated_et": "2026-12-09 15:23 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 6157.04,
-  "equity": 9575.2,
-  "return": -0.04247999999999996,
+  "cash": 9531.73,
+  "equity": 9531.73,
+  "return": -0.04682700000000006,
   "started": 1793559735
  },
  "spy": {
-  "value": 9479.01,
-  "return": -0.052099000000000006,
+  "value": 9443.21,
+  "return": -0.055679000000000034,
   "start_price": 759.47998046875,
-  "last": 720.2000122070312
+  "last": 717.47998046875
  },
- "position": {
-  "symbol": "AMD",
-  "qty": 8,
-  "entry": 433.2867,
-  "entry_et": "10:10",
-  "stop": 421.92,
-  "target": 445.16,
-  "last": null,
-  "why": {
-   "scanner": "AMD: the 10:05 bar closed at $433.54, above the 15-min opening range high $429.18 (range 414.67-429.18)",
-   "exit": "plan: entry $433.54, stop $421.92 (opening-range midpoint), target $445.16 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on AMD: 8 shares, bound by your $100 max loss per trade (8 x 11.62 = $92.96 at the stop) (limits: max loss 8; position cap 16; max order 18; cash 19)",
-   "risk": "trader-risk PASS: entry 433.54 (the latest price), stop 421.92, target 445.16: risk 11.62 a share; max loss $92.96 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.45 of $300 daily loss",
-   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
- },
+ "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-09",
@@ -522,21 +507,21 @@
   "entries": 2,
   "max_trades": 3
  },
- "next_move": "Holding 8 AMD bought at $433.29. It sells at the stop $421.92, the target $445.16, or at 15:55 ET, whichever comes first.",
+ "next_move": "Flat and watching 234 stocks for a 5-minute close above the opening-range high. 2 of 3 trades used today.",
  "stats": {
-  "trades": 55,
+  "trades": 56,
   "wins": 27,
-  "win_rate": 0.4909090909090909,
-  "avg_r": -0.029109090909090928,
-  "t_stat_r": -0.24374151130286148,
-  "net_pnl": -376.7,
-  "profit_factor": 0.7969370758292051,
-  "expectancy_usd": -6.85,
+  "win_rate": 0.48214285714285715,
+  "avg_r": -0.04617857142857145,
+  "t_stat_r": -0.38966032338857687,
+  "net_pnl": -468.31,
+  "profit_factor": 0.759433913802846,
+  "expectancy_usd": -8.36,
   "avg_win": 54.76,
-  "avg_loss": -66.25,
-  "costs_usd": 111.74,
+  "avg_loss": -67.13,
+  "costs_usd": 113.11,
   "exits": {
-   "stop": 20,
+   "stop": 21,
    "target": 19,
    "flat-by": 16
   }
@@ -557,6 +542,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-12-09",
+   "symbol": "AMD",
+   "qty": 8,
+   "entry_et": "10:10",
+   "entry_fill": 433.2867,
+   "exit_et": "15:20",
+   "exit_fill": 421.8356,
+   "exit_reason": "stop $421.92 hit",
+   "stop": 421.92,
+   "target": 445.16,
+   "pnl": -91.61,
+   "r": -0.985,
+   "risk_usd": 92.96,
+   "cost_usd": 1.37,
+   "why": {
+    "scanner": "AMD: the 10:05 bar closed at $433.54, above the 15-min opening range high $429.18 (range 414.67-429.18)",
+    "exit": "plan: entry $433.54, stop $421.92 (opening-range midpoint), target $445.16 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AMD: 8 shares, bound by your $100 max loss per trade (8 x 11.62 = $92.96 at the stop) (limits: max loss 8; position cap 16; max order 18; cash 19)",
+    "risk": "trader-risk PASS: entry 433.54 (the latest price), stop 421.92, target 445.16: risk 11.62 a share; max loss $92.96 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.45 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-09",
    "symbol": "MSTR",
@@ -1880,6 +1889,13 @@
  ],
  "decisions": [
   {
+   "ts": 1796847600,
+   "et": "2026-12-09 15:20",
+   "kind": "exit",
+   "text": "SELL 8 AMD at $421.84: stop $421.92 hit. P&L $-91.61 (-0.98R)",
+   "symbol": "AMD"
+  },
+  {
    "ts": 1796840700,
    "et": "2026-12-09 13:25",
    "kind": "busy",
@@ -2864,13 +2880,6 @@
     "XOM",
     "ZTS"
    ]
-  },
-  {
-   "ts": 1796655000,
-   "et": "2026-12-07 09:50",
-   "kind": "fill",
-   "text": "BUY 10 MA filled at $679.32 (next bar's open $679.18 + slippage). Stop $676.74, target $681.26",
-   "symbol": "MA"
   }
  ],
  "equity": [
@@ -12168,6 +12177,11 @@
    "ts": 1796847463,
    "equity": 9575.2,
    "spy": 9479.01
+  },
+  {
+   "ts": 1796847784,
+   "equity": 9531.73,
+   "spy": 9443.21
   }
  ],
  "daily": [
@@ -12329,6 +12343,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796847784,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 6.9,
+   "errors": [],
+   "run_id": "48396959733",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796847463,
    "phase": "open",
@@ -12718,25 +12742,15 @@
    "errors": [],
    "run_id": "48355617352",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796835159,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.0,
-   "errors": [],
-   "run_id": "48354537559",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796847463,
+  "tick_at": 1796847784,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796847470,
-  "candidates": 11,
-  "charts_fetched": 13,
+  "yahoo_time": 1796847789,
+  "candidates": 9,
+  "charts_fetched": 11,
   "ok": true,
   "errors": [],
   "stale_data": false,
