@@ -1329,7 +1329,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-09",
-  "last_bar_end": 1796839800,
+  "last_bar_end": 1796840100,
   "position": {
    "symbol": "AMD",
    "qty": 8,
@@ -1405,7 +1405,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 134,
+  "triggers_seen": 135,
   "missed": [
    "APO",
    "BAC",
@@ -1460,7 +1460,8 @@
    "XOM",
    "SWKS",
    "HD",
-   "NKE"
+   "NKE",
+   "LULU"
   ],
   "triggered": [
    "AAL",
@@ -1596,7 +1597,8 @@
    "XOM",
    "SWKS",
    "HD",
-   "NKE"
+   "NKE",
+   "LULU"
   ],
   "hits": [
    {
@@ -2670,6 +2672,14 @@
     "or_high": 35.04,
     "or_low": 34.3,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "LULU",
+    "at": "13:15",
+    "price": 98.19,
+    "or_high": 98.0,
+    "or_low": 91.44,
+    "pct_over": 0.19
    }
   ]
  },
@@ -2677,8 +2687,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 722.7100219726562,
-  "last_ts": 1796839800
+  "last": 722.6300048828125,
+  "last_ts": 1796840100
  },
  "seen_trades": 0,
  "daily": [

@@ -1,21 +1,21 @@
 {
- "updated": 1796839921,
- "updated_et": "2026-12-09 13:12 ET",
+ "updated": 1796840233,
+ "updated_et": "2026-12-09 13:17 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6157.04,
-  "equity": 9626.15,
-  "return": -0.037385,
+  "equity": 9625.95,
+  "return": -0.03740499999999991,
   "started": 1793559735
  },
  "spy": {
-  "value": 9512.05,
-  "return": -0.04879500000000003,
+  "value": 9510.99,
+  "return": -0.04890099999999997,
   "start_price": 759.47998046875,
-  "last": 722.7100219726562
+  "last": 722.6300048828125
  },
  "position": {
   "symbol": "AMD",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-09",
   "hits": [
-   {
-    "symbol": "BIDU",
-    "at": "09:55",
-    "price": 64.36,
-    "or_high": 64.32,
-    "or_low": 63.51,
-    "pct_over": 0.06
-   },
    {
     "symbol": "C",
     "at": "09:55",
@@ -516,9 +508,17 @@
     "or_high": 35.04,
     "or_low": 34.3,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "LULU",
+    "at": "13:15",
+    "price": 98.19,
+    "or_high": 98.0,
+    "or_low": 91.44,
+    "pct_over": 0.19
    }
   ],
-  "n_hits": 134,
+  "n_hits": 135,
   "entries": 2,
   "max_trades": 3
  },
@@ -1880,6 +1880,15 @@
  ],
  "decisions": [
   {
+   "ts": 1796840100,
+   "et": "2026-12-09 13:15",
+   "kind": "busy",
+   "text": "1 more breakout (LULU) not taken: already in AMD (one trade at a time)",
+   "symbols": [
+    "LULU"
+   ]
+  },
+  {
    "ts": 1796838600,
    "et": "2026-12-09 12:50",
    "kind": "busy",
@@ -2885,13 +2894,6 @@
     "ZM",
     "ETSY"
    ]
-  },
-  {
-   "ts": 1796417700,
-   "et": "2026-12-04 15:55",
-   "kind": "exit",
-   "text": "SELL 10 DE at $670.77: flat by 15:55 ET (the skill's flat-by rule). P&L $-19.79 (-0.34R)",
-   "symbol": "DE"
   }
  ],
  "equity": [
@@ -12069,6 +12071,11 @@
    "ts": 1796839921,
    "equity": 9626.15,
    "spy": 9512.05
+  },
+  {
+   "ts": 1796840233,
+   "equity": 9625.95,
+   "spy": 9510.99
   }
  ],
  "daily": [
@@ -12230,6 +12237,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796840233,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.4,
+   "errors": [],
+   "run_id": "48371920849",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796839921,
    "phase": "open",
@@ -12619,23 +12636,13 @@
    "errors": [],
    "run_id": "48328976049",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796827581,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 6.8,
-   "errors": [],
-   "run_id": "48327904223",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796839921,
+  "tick_at": 1796840233,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796839929,
+  "yahoo_time": 1796840241,
   "candidates": 13,
   "charts_fetched": 15,
   "ok": true,
