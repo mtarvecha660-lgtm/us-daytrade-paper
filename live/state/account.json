@@ -1,5 +1,5 @@
 {
- "cash": 9623.334,
+ "cash": 6157.0404,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1329,11 +1329,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-09",
-  "last_bar_end": 1796829000,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1796829300,
+  "position": {
    "symbol": "AMD",
    "qty": 8,
+   "entry_fill": 433.2867,
+   "entry_ts": 1796829000,
    "plan": {
     "symbol": "AMD",
     "side": "buy",
@@ -1345,7 +1346,8 @@
     "target": 445.16,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 433.20001220703125
    },
    "why": {
     "scanner": "AMD: the 10:05 bar closed at $433.54, above the 15-min opening range high $429.18 (range 414.67-429.18)",
@@ -1354,9 +1356,9 @@
     "risk": "trader-risk PASS: entry 433.54 (the latest price), stop 421.92, target 445.16: risk 11.62 a share; max loss $92.96 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.45 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1796829000,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1391,11 +1393,19 @@
     "kind": "entry",
     "max_loss": 92.96,
     "at": "2026-12-09T10:10:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-09",
+    "symbol": "AMD",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 8
    }
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 119,
+  "triggers_seen": 123,
   "missed": [
    "APO",
    "BAC",
@@ -1435,7 +1445,11 @@
    "ADI",
    "COP",
    "KLAC",
-   "TXN"
+   "TXN",
+   "CAT",
+   "RGTI",
+   "SNOW",
+   "WDC"
   ],
   "triggered": [
    "AAL",
@@ -1556,7 +1570,11 @@
    "LRCX",
    "LYFT",
    "MRVL",
-   "VLO"
+   "VLO",
+   "CAT",
+   "RGTI",
+   "SNOW",
+   "WDC"
   ],
   "hits": [
    {
@@ -2510,6 +2528,38 @@
     "or_high": 344.14,
     "or_low": 340.42,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "CAT",
+    "at": "10:15",
+    "price": 570.39,
+    "or_high": 570.0,
+    "or_low": 561.41,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "RGTI",
+    "at": "10:15",
+    "price": 11.43,
+    "or_high": 11.39,
+    "or_low": 10.9,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "SNOW",
+    "at": "10:15",
+    "price": 299.76,
+    "or_high": 299.2,
+    "or_low": 295.01,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "WDC",
+    "at": "10:15",
+    "price": 306.07,
+    "or_high": 305.68,
+    "or_low": 294.22,
+    "pct_over": 0.13
    }
   ]
  },
@@ -2517,8 +2567,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 727.385009765625,
-  "last_ts": 1796829000
+  "last": 727.0700073242188,
+  "last_ts": 1796829300
  },
  "seen_trades": 0,
  "daily": [

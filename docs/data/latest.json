@@ -1,84 +1,42 @@
 {
- "updated": 1796829153,
- "updated_et": "2026-12-09 10:12 ET",
+ "updated": 1796829468,
+ "updated_et": "2026-12-09 10:17 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9623.33,
-  "equity": 9623.33,
-  "return": -0.037667000000000006,
+  "cash": 6157.04,
+  "equity": 9609.23,
+  "return": -0.03907700000000003,
   "started": 1793559735
  },
  "spy": {
-  "value": 9573.58,
-  "return": -0.04264199999999996,
+  "value": 9569.43,
+  "return": -0.04305700000000001,
   "start_price": 759.47998046875,
-  "last": 727.385009765625
+  "last": 727.0700073242188
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "AMD",
   "qty": 8,
-  "plan": {
-   "symbol": "AMD",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-09",
-   "entry_time": "10:10 AM",
-   "entry": 433.54,
-   "stop": 421.92,
-   "target": 445.16,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 433.2867,
+  "entry_et": "10:10",
+  "stop": 421.92,
+  "target": 445.16,
+  "last": null,
   "why": {
    "scanner": "AMD: the 10:05 bar closed at $433.54, above the 15-min opening range high $429.18 (range 414.67-429.18)",
    "exit": "plan: entry $433.54, stop $421.92 (opening-range midpoint), target $445.16 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on AMD: 8 shares, bound by your $100 max loss per trade (8 x 11.62 = $92.96 at the stop) (limits: max loss 8; position cap 16; max order 18; cash 19)",
    "risk": "trader-risk PASS: entry 433.54 (the latest price), stop 421.92, target 445.16: risk 11.62 a share; max loss $92.96 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.45 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1796829000,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-09",
   "hits": [
-   {
-    "symbol": "RUN",
-    "at": "09:50",
-    "price": 7.32,
-    "or_high": 7.2,
-    "or_low": 6.85,
-    "pct_over": 1.6
-   },
-   {
-    "symbol": "SO",
-    "at": "09:50",
-    "price": 95.39,
-    "or_high": 95.19,
-    "or_low": 94.75,
-    "pct_over": 0.2
-   },
-   {
-    "symbol": "SOFI",
-    "at": "09:50",
-    "price": 13.44,
-    "or_high": 13.35,
-    "or_low": 13.17,
-    "pct_over": 0.75
-   },
-   {
-    "symbol": "TOST",
-    "at": "09:50",
-    "price": 35.41,
-    "or_high": 35.23,
-    "or_low": 34.58,
-    "pct_over": 0.52
-   },
    {
     "symbol": "TTD",
     "at": "09:50",
@@ -526,13 +484,45 @@
     "or_high": 344.14,
     "or_low": 340.42,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "CAT",
+    "at": "10:15",
+    "price": 570.39,
+    "or_high": 570.0,
+    "or_low": 561.41,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "RGTI",
+    "at": "10:15",
+    "price": 11.43,
+    "or_high": 11.39,
+    "or_low": 10.9,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "SNOW",
+    "at": "10:15",
+    "price": 299.76,
+    "or_high": 299.2,
+    "or_low": 295.01,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "WDC",
+    "at": "10:15",
+    "price": 306.07,
+    "or_high": 305.68,
+    "or_low": 294.22,
+    "pct_over": 0.13
    }
   ],
-  "n_hits": 119,
+  "n_hits": 123,
   "entries": 2,
   "max_trades": 3
  },
- "next_move": "Buying 8 AMD at the next bar's open (signal at 10:10 ET). Then: stop $421.92, target $445.16.",
+ "next_move": "Holding 8 AMD bought at $433.29. It sells at the stop $421.92, the target $445.16, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 55,
   "wins": 27,
@@ -1890,6 +1880,25 @@
  ],
  "decisions": [
   {
+   "ts": 1796829300,
+   "et": "2026-12-09 10:15",
+   "kind": "busy",
+   "text": "4 more breakouts (CAT, RGTI, SNOW, WDC) not taken: already in AMD (one trade at a time)",
+   "symbols": [
+    "CAT",
+    "RGTI",
+    "SNOW",
+    "WDC"
+   ]
+  },
+  {
+   "ts": 1796829000,
+   "et": "2026-12-09 10:10",
+   "kind": "fill",
+   "text": "BUY 8 AMD filled at $433.29 (next bar's open $433.20 + slippage). Stop $421.92, target $445.16",
+   "symbol": "AMD"
+  },
+  {
    "ts": 1796829000,
    "et": "2026-12-09 10:10",
    "kind": "order",
@@ -2882,26 +2891,6 @@
    "symbols": [
     "ADI",
     "TER"
-   ]
-  },
-  {
-   "ts": 1796402400,
-   "et": "2026-12-04 11:40",
-   "kind": "busy",
-   "text": "3 more breakouts (ABNB, DVN, QBTS) not taken: already in DE (one trade at a time)",
-   "symbols": [
-    "ABNB",
-    "DVN",
-    "QBTS"
-   ]
-  },
-  {
-   "ts": 1796402100,
-   "et": "2026-12-04 11:35",
-   "kind": "busy",
-   "text": "1 more breakout (IBM) not taken: already in DE (one trade at a time)",
-   "symbols": [
-    "IBM"
    ]
   }
  ],
@@ -11910,6 +11899,11 @@
    "ts": 1796829153,
    "equity": 9623.33,
    "spy": 9573.58
+  },
+  {
+   "ts": 1796829468,
+   "equity": 9609.23,
+   "spy": 9569.43
   }
  ],
  "daily": [
@@ -12071,6 +12065,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796829468,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 20.2,
+   "errors": [],
+   "run_id": "48334446279",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796829153,
    "phase": "open",
@@ -12460,25 +12464,15 @@
    "errors": [],
    "run_id": "48138508125",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796756605,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.5,
-   "errors": [],
-   "run_id": "48137478010",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796829153,
+  "tick_at": 1796829468,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796829169,
-  "candidates": 52,
-  "charts_fetched": 54,
+  "yahoo_time": 1796829487,
+  "candidates": 43,
+  "charts_fetched": 45,
   "ok": true,
   "errors": [],
   "stale_data": false,
