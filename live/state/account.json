@@ -1329,7 +1329,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-09",
-  "last_bar_end": 1796829300,
+  "last_bar_end": 1796829600,
   "position": {
    "symbol": "AMD",
    "qty": 8,
@@ -1405,7 +1405,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 123,
+  "triggers_seen": 124,
   "missed": [
    "APO",
    "BAC",
@@ -1449,7 +1449,8 @@
    "CAT",
    "RGTI",
    "SNOW",
-   "WDC"
+   "WDC",
+   "DE"
   ],
   "triggered": [
    "AAL",
@@ -1574,7 +1575,8 @@
    "CAT",
    "RGTI",
    "SNOW",
-   "WDC"
+   "WDC",
+   "DE"
   ],
   "hits": [
    {
@@ -2560,6 +2562,14 @@
     "or_high": 305.68,
     "or_low": 294.22,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "DE",
+    "at": "10:20",
+    "price": 659.78,
+    "or_high": 658.12,
+    "or_low": 647.09,
+    "pct_over": 0.25
    }
   ]
  },
@@ -2567,8 +2577,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 727.0700073242188,
-  "last_ts": 1796829300
+  "last": 725.719970703125,
+  "last_ts": 1796829600
  },
  "seen_trades": 0,
  "daily": [
