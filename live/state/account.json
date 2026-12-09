@@ -1,5 +1,5 @@
 {
- "cash": 9520.8155,
+ "cash": 3605.334,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1305,11 +1305,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-09",
-  "last_bar_end": 1796827800,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1796828100,
+  "position": {
    "symbol": "MSTR",
    "qty": 85,
+   "entry_fill": 69.5939,
+   "entry_ts": 1796827800,
    "plan": {
     "symbol": "MSTR",
     "side": "buy",
@@ -1321,7 +1322,8 @@
     "target": 70.8,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 69.58000183105469
    },
    "why": {
     "scanner": "MSTR: the 09:45 bar closed at $69.62, above the 15-min opening range high $69.31 (range 67.62-69.31)",
@@ -1330,9 +1332,9 @@
     "risk": "trader-risk PASS: entry 69.63 (the plan's entry), stop 68.46, target 70.80: risk 1.17 a share; max loss $99.45 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1796827800,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1342,12 +1344,49 @@
     "kind": "entry",
     "max_loss": 99.45,
     "at": "2026-12-09T09:50:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-09",
+    "symbol": "MSTR",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 85
    }
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 72,
-  "missed": [],
+  "triggers_seen": 100,
+  "missed": [
+   "APO",
+   "BAC",
+   "BIDU",
+   "C",
+   "CHWY",
+   "CMCSA",
+   "COF",
+   "DASH",
+   "EBAY",
+   "GME",
+   "HUM",
+   "INTC",
+   "JPM",
+   "LI",
+   "MCHP",
+   "MDB",
+   "MS",
+   "MU",
+   "NXPI",
+   "ON",
+   "QCOM",
+   "RBLX",
+   "RIOT",
+   "SHOP",
+   "SMCI",
+   "TWLO",
+   "UBER",
+   "UNH"
+  ],
   "triggered": [
    "AAL",
    "ABBV",
@@ -1420,7 +1459,35 @@
    "VRTX",
    "W",
    "YUM",
-   "ZTS"
+   "ZTS",
+   "APO",
+   "BAC",
+   "BIDU",
+   "C",
+   "CHWY",
+   "CMCSA",
+   "COF",
+   "DASH",
+   "EBAY",
+   "GME",
+   "HUM",
+   "INTC",
+   "JPM",
+   "LI",
+   "MCHP",
+   "MDB",
+   "MS",
+   "MU",
+   "NXPI",
+   "ON",
+   "QCOM",
+   "RBLX",
+   "RIOT",
+   "SHOP",
+   "SMCI",
+   "TWLO",
+   "UBER",
+   "UNH"
   ],
   "hits": [
    {
@@ -1998,6 +2065,230 @@
     "or_high": 84.34,
     "or_low": 83.58,
     "pct_over": 0.61
+   },
+   {
+    "symbol": "APO",
+    "at": "09:55",
+    "price": 121.64,
+    "or_high": 121.61,
+    "or_low": 116.63,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "BAC",
+    "at": "09:55",
+    "price": 46.97,
+    "or_high": 46.93,
+    "or_low": 46.31,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "BIDU",
+    "at": "09:55",
+    "price": 64.36,
+    "or_high": 64.32,
+    "or_low": 63.51,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "C",
+    "at": "09:55",
+    "price": 113.97,
+    "or_high": 113.94,
+    "or_low": 112.42,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "CHWY",
+    "at": "09:55",
+    "price": 26.16,
+    "or_high": 25.88,
+    "or_low": 24.4,
+    "pct_over": 1.08
+   },
+   {
+    "symbol": "CMCSA",
+    "at": "09:55",
+    "price": 27.47,
+    "or_high": 27.46,
+    "or_low": 26.97,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "COF",
+    "at": "09:55",
+    "price": 179.83,
+    "or_high": 179.54,
+    "or_low": 176.01,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "DASH",
+    "at": "09:55",
+    "price": 174.85,
+    "or_high": 174.57,
+    "or_low": 172.01,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "EBAY",
+    "at": "09:55",
+    "price": 108.44,
+    "or_high": 108.29,
+    "or_low": 106.29,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "GME",
+    "at": "09:55",
+    "price": 26.0,
+    "or_high": 25.99,
+    "or_low": 24.7,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "HUM",
+    "at": "09:55",
+    "price": 422.47,
+    "or_high": 421.29,
+    "or_low": 416.92,
+    "pct_over": 0.28
+   },
+   {
+    "symbol": "INTC",
+    "at": "09:55",
+    "price": 56.67,
+    "or_high": 56.53,
+    "or_low": 54.69,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "JPM",
+    "at": "09:55",
+    "price": 314.42,
+    "or_high": 313.68,
+    "or_low": 310.41,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "LI",
+    "at": "09:55",
+    "price": 10.74,
+    "or_high": 10.7,
+    "or_low": 10.62,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "MCHP",
+    "at": "09:55",
+    "price": 60.69,
+    "or_high": 60.42,
+    "or_low": 58.37,
+    "pct_over": 0.45
+   },
+   {
+    "symbol": "MDB",
+    "at": "09:55",
+    "price": 268.59,
+    "or_high": 267.95,
+    "or_low": 264.31,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "MS",
+    "at": "09:55",
+    "price": 170.62,
+    "or_high": 169.92,
+    "or_low": 168.04,
+    "pct_over": 0.41
+   },
+   {
+    "symbol": "MU",
+    "at": "09:55",
+    "price": 717.18,
+    "or_high": 712.13,
+    "or_low": 664.01,
+    "pct_over": 0.71
+   },
+   {
+    "symbol": "NXPI",
+    "at": "09:55",
+    "price": 259.98,
+    "or_high": 258.63,
+    "or_low": 252.13,
+    "pct_over": 0.52
+   },
+   {
+    "symbol": "ON",
+    "at": "09:55",
+    "price": 63.92,
+    "or_high": 63.48,
+    "or_low": 61.71,
+    "pct_over": 0.7
+   },
+   {
+    "symbol": "QCOM",
+    "at": "09:55",
+    "price": 159.53,
+    "or_high": 159.37,
+    "or_low": 155.62,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "RBLX",
+    "at": "09:55",
+    "price": 69.57,
+    "or_high": 69.17,
+    "or_low": 68.01,
+    "pct_over": 0.58
+   },
+   {
+    "symbol": "RIOT",
+    "at": "09:55",
+    "price": 18.07,
+    "or_high": 18.02,
+    "or_low": 17.3,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "SHOP",
+    "at": "09:55",
+    "price": 154.77,
+    "or_high": 154.65,
+    "or_low": 150.2,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "SMCI",
+    "at": "09:55",
+    "price": 23.61,
+    "or_high": 23.59,
+    "or_low": 22.61,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "TWLO",
+    "at": "09:55",
+    "price": 187.29,
+    "or_high": 186.28,
+    "or_low": 181.65,
+    "pct_over": 0.54
+   },
+   {
+    "symbol": "UBER",
+    "at": "09:55",
+    "price": 62.19,
+    "or_high": 62.05,
+    "or_low": 61.45,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "UNH",
+    "at": "09:55",
+    "price": 361.88,
+    "or_high": 361.83,
+    "or_low": 356.0,
+    "pct_over": 0.01
    }
   ]
  },
@@ -2005,8 +2296,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 726.52001953125,
-  "last_ts": 1796827800
+  "last": 727.1199951171875,
+  "last_ts": 1796828100
  },
  "seen_trades": 0,
  "daily": [
