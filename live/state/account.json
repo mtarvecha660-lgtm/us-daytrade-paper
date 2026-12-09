@@ -1329,7 +1329,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-09",
-  "last_bar_end": 1796829900,
+  "last_bar_end": 1796830200,
   "position": {
    "symbol": "AMD",
    "qty": 8,
@@ -1405,7 +1405,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 124,
+  "triggers_seen": 128,
   "missed": [
    "APO",
    "BAC",
@@ -1450,7 +1450,11 @@
    "RGTI",
    "SNOW",
    "WDC",
-   "DE"
+   "DE",
+   "ARM",
+   "DELL",
+   "STX",
+   "TJX"
   ],
   "triggered": [
    "AAL",
@@ -1576,7 +1580,11 @@
    "RGTI",
    "SNOW",
    "WDC",
-   "DE"
+   "DE",
+   "ARM",
+   "DELL",
+   "STX",
+   "TJX"
   ],
   "hits": [
    {
@@ -2570,6 +2578,38 @@
     "or_high": 658.12,
     "or_low": 647.09,
     "pct_over": 0.25
+   },
+   {
+    "symbol": "ARM",
+    "at": "10:30",
+    "price": 158.04,
+    "or_high": 158.01,
+    "or_low": 152.29,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "DELL",
+    "at": "10:30",
+    "price": 352.92,
+    "or_high": 352.9,
+    "or_low": 336.72,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "STX",
+    "at": "10:30",
+    "price": 526.42,
+    "or_high": 526.31,
+    "or_low": 507.03,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "TJX",
+    "at": "10:30",
+    "price": 137.11,
+    "or_high": 136.88,
+    "or_low": 135.16,
+    "pct_over": 0.17
    }
   ]
  },
@@ -2577,8 +2617,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 725.4400024414062,
-  "last_ts": 1796829900
+  "last": 724.75,
+  "last_ts": 1796830200
  },
  "seen_trades": 0,
  "daily": [
