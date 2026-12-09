@@ -1,5 +1,5 @@
 {
- "cash": 3605.334,
+ "cash": 9623.334,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1299,32 +1299,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-09",
-  "last_bar_end": 1796828700,
-  "position": {
+  },
+  {
+   "date": "2026-12-09",
    "symbol": "MSTR",
    "qty": 85,
+   "entry_et": "09:50",
    "entry_fill": 69.5939,
-   "entry_ts": 1796827800,
-   "plan": {
-    "symbol": "MSTR",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-09",
-    "entry_time": "9:50 AM",
-    "entry": 69.63,
-    "stop": 68.46,
-    "target": 70.8,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 69.58000183105469
-   },
+   "exit_et": "10:10",
+   "exit_fill": 70.8,
+   "exit_reason": "target $70.80 hit (1R)",
+   "stop": 68.46,
+   "target": 70.8,
+   "pnl": 102.52,
+   "r": 1.031,
+   "risk_usd": 99.45,
+   "cost_usd": 1.18,
    "why": {
     "scanner": "MSTR: the 09:45 bar closed at $69.62, above the 15-min opening range high $69.31 (range 67.62-69.31)",
     "exit": "plan: entry $69.63, stop $68.46 (opening-range midpoint), target $70.80 (1R (one times the risk)), flat by 15:55 ET",
@@ -1333,8 +1323,40 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-09",
+  "last_bar_end": 1796829000,
+  "position": null,
+  "pending": {
+   "symbol": "AMD",
+   "qty": 8,
+   "plan": {
+    "symbol": "AMD",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-09",
+    "entry_time": "10:10 AM",
+    "entry": 433.54,
+    "stop": 421.92,
+    "target": 445.16,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "AMD: the 10:05 bar closed at $433.54, above the 15-min opening range high $429.18 (range 414.67-429.18)",
+    "exit": "plan: entry $433.54, stop $421.92 (opening-range midpoint), target $445.16 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AMD: 8 shares, bound by your $100 max loss per trade (8 x 11.62 = $92.96 at the stop) (limits: max loss 8; position cap 16; max order 18; cash 19)",
+    "risk": "trader-risk PASS: entry 433.54 (the latest price), stop 421.92, target 445.16: risk 11.62 a share; max loss $92.96 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.45 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1796829000,
+   "late": false
   },
-  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1352,11 +1374,28 @@
     "side": "buy",
     "kind": "entry",
     "qty": 85
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-09",
+    "symbol": "MSTR",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 85
+   },
+   {
+    "status": "placed",
+    "date": "2026-12-09",
+    "symbol": "AMD",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 92.96,
+    "at": "2026-12-09T10:10:00"
    }
   ],
-  "entries": 1,
+  "entries": 2,
   "skips": 0,
-  "triggers_seen": 111,
+  "triggers_seen": 119,
   "missed": [
    "APO",
    "BAC",
@@ -1509,7 +1548,15 @@
    "ADI",
    "COP",
    "KLAC",
-   "TXN"
+   "TXN",
+   "AMAT",
+   "AMD",
+   "ANET",
+   "IONQ",
+   "LRCX",
+   "LYFT",
+   "MRVL",
+   "VLO"
   ],
   "hits": [
    {
@@ -2399,6 +2446,70 @@
     "or_high": 282.44,
     "or_low": 275.01,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "AMAT",
+    "at": "10:10",
+    "price": 324.24,
+    "or_high": 323.15,
+    "or_low": 311.54,
+    "pct_over": 0.34
+   },
+   {
+    "symbol": "AMD",
+    "at": "10:10",
+    "price": 433.54,
+    "or_high": 429.18,
+    "or_low": 414.67,
+    "pct_over": 1.02
+   },
+   {
+    "symbol": "ANET",
+    "at": "10:10",
+    "price": 194.23,
+    "or_high": 194.23,
+    "or_low": 191.0,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "IONQ",
+    "at": "10:10",
+    "price": 32.81,
+    "or_high": 32.46,
+    "or_low": 30.8,
+    "pct_over": 1.08
+   },
+   {
+    "symbol": "LRCX",
+    "at": "10:10",
+    "price": 190.77,
+    "or_high": 190.4,
+    "or_low": 185.01,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "LYFT",
+    "at": "10:10",
+    "price": 15.52,
+    "or_high": 15.43,
+    "or_low": 15.22,
+    "pct_over": 0.62
+   },
+   {
+    "symbol": "MRVL",
+    "at": "10:10",
+    "price": 152.13,
+    "or_high": 151.98,
+    "or_low": 146.4,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "VLO",
+    "at": "10:10",
+    "price": 344.3,
+    "or_high": 344.14,
+    "or_low": 340.42,
+    "pct_over": 0.05
    }
   ]
  },
@@ -2406,8 +2517,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 726.60498046875,
-  "last_ts": 1796828700
+  "last": 727.385009765625,
+  "last_ts": 1796829000
  },
  "seen_trades": 0,
  "daily": [
