@@ -1,39 +1,49 @@
 {
- "updated": 1796915551,
- "updated_et": "2026-12-10 10:12 ET",
+ "updated": 1796915867,
+ "updated_et": "2026-12-10 10:17 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 6105.19,
-  "equity": 9440.56,
-  "return": -0.055944000000000105,
+  "cash": 9430.83,
+  "equity": 9430.83,
+  "return": -0.056916999999999995,
   "started": 1793559735
  },
  "spy": {
-  "value": 9461.37,
-  "return": -0.05386299999999988,
+  "value": 9448.72,
+  "return": -0.055128000000000066,
   "start_price": 759.47998046875,
-  "last": 718.8599853515625
+  "last": 717.8988037109375
  },
- "position": {
-  "symbol": "AVGO",
-  "qty": 10,
-  "entry": 342.6535,
-  "entry_et": "09:50",
-  "stop": 332.63,
-  "target": 352.47,
-  "last": null,
+ "position": null,
+ "pending": {
+  "symbol": "CCL",
+  "qty": 239,
+  "plan": {
+   "symbol": "CCL",
+   "side": "buy",
+   "setup": "orb",
+   "date": "2026-12-10",
+   "entry_time": "10:15 AM",
+   "entry": 29.58,
+   "stop": 29.33,
+   "target": 29.83,
+   "stop_label": "opening-range midpoint",
+   "target_label": "1R (one times the risk)",
+   "flat_by": "15:55"
+  },
   "why": {
-   "scanner": "AVGO: the 09:45 bar closed at $342.55, above the 15-min opening range high $341.77 (range 323.50-341.77)",
-   "exit": "plan: entry $342.55, stop $332.63 (opening-range midpoint), target $352.47 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on AVGO: 10 shares, bound by your $100 max loss per trade (10 x 9.92 = $99.20 at the stop) (limits: max loss 10; position cap 20; max order 23; cash 25)",
-   "risk": "trader-risk PASS: entry 342.55 (the latest price), stop 332.63, target 352.47: risk 9.92 a share; max loss $99.20 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+   "scanner": "CCL: the 10:10 bar closed at $29.58, above the 15-min opening range high $29.51 (range 29.15-29.51)",
+   "exit": "plan: entry $29.58, stop $29.33 (opening-range midpoint), target $29.83 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on CCL: 239 shares, bound by your position cap (239 x 0.25 = $59.75 at the stop) (limits: max loss 400; position cap 239; max order 270; cash 286)",
+   "risk": "trader-risk PASS: entry 29.58 (the plan's entry), stop 29.33, target 29.83: risk 0.25 a share; max loss $59.75 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.20 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
+  },
+  "decided_ts": 1796915700,
+  "late": false
  },
- "pending": null,
  "today": {
   "date": "2026-12-10",
   "hits": [
@@ -220,27 +230,59 @@
     "or_high": 205.0,
     "or_low": 197.42,
     "pct_over": 0.45
+   },
+   {
+    "symbol": "CCL",
+    "at": "10:15",
+    "price": 29.58,
+    "or_high": 29.51,
+    "or_low": 29.15,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "RCL",
+    "at": "10:15",
+    "price": 333.15,
+    "or_high": 332.65,
+    "or_low": 328.19,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "UAL",
+    "at": "10:15",
+    "price": 106.57,
+    "or_high": 106.22,
+    "or_low": 104.01,
+    "pct_over": 0.33
+   },
+   {
+    "symbol": "XPEV",
+    "at": "10:15",
+    "price": 8.61,
+    "or_high": 8.6,
+    "or_low": 8.43,
+    "pct_over": 0.17
    }
   ],
-  "n_hits": 23,
-  "entries": 1,
+  "n_hits": 27,
+  "entries": 2,
   "max_trades": 3
  },
- "next_move": "Holding 10 AVGO bought at $342.65. It sells at the stop $332.63, the target $352.47, or at 15:55 ET, whichever comes first.",
+ "next_move": "Buying 239 CCL at the next bar's open (signal at 10:15 ET). Then: stop $29.33, target $29.83.",
  "stats": {
-  "trades": 56,
+  "trades": 57,
   "wins": 27,
-  "win_rate": 0.48214285714285715,
-  "avg_r": -0.04617857142857145,
-  "t_stat_r": -0.38966032338857687,
-  "net_pnl": -468.31,
-  "profit_factor": 0.759433913802846,
-  "expectancy_usd": -8.36,
+  "win_rate": 0.47368421052631576,
+  "avg_r": -0.0632105263157895,
+  "t_stat_r": -0.5372692827893368,
+  "net_pnl": -569.21,
+  "profit_factor": 0.7220111349873023,
+  "expectancy_usd": -9.99,
   "avg_win": 54.76,
-  "avg_loss": -67.13,
-  "costs_usd": 113.11,
+  "avg_loss": -68.25,
+  "costs_usd": 114.46,
   "exits": {
-   "stop": 21,
+   "stop": 22,
    "target": 19,
    "flat-by": 16
   }
@@ -261,6 +303,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-12-10",
+   "symbol": "AVGO",
+   "qty": 10,
+   "entry_et": "09:50",
+   "entry_fill": 342.6535,
+   "exit_et": "10:15",
+   "exit_fill": 332.5635,
+   "exit_reason": "stop $332.63 hit",
+   "stop": 332.63,
+   "target": 352.47,
+   "pnl": -100.9,
+   "r": -1.017,
+   "risk_usd": 99.2,
+   "cost_usd": 1.35,
+   "why": {
+    "scanner": "AVGO: the 09:45 bar closed at $342.55, above the 15-min opening range high $341.77 (range 323.50-341.77)",
+    "exit": "plan: entry $342.55, stop $332.63 (opening-range midpoint), target $352.47 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AVGO: 10 shares, bound by your $100 max loss per trade (10 x 9.92 = $99.20 at the stop) (limits: max loss 10; position cap 20; max order 23; cash 25)",
+    "risk": "trader-risk PASS: entry 342.55 (the latest price), stop 332.63, target 352.47: risk 9.92 a share; max loss $99.20 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-09",
    "symbol": "AMD",
@@ -1608,6 +1674,32 @@
  ],
  "decisions": [
   {
+   "ts": 1796915700,
+   "et": "2026-12-10 10:15",
+   "kind": "order",
+   "text": "BUY 239 CCL at market (decided on the 10:15 close). opening-range breakout on CCL: 239 shares, bound by your position cap (239 x 0.25 = $59.75 at the stop) (limits: max loss 400; position cap 239; max order 270; cash 286)",
+   "symbol": "CCL",
+   "why": {
+    "scanner": "CCL: the 10:10 bar closed at $29.58, above the 15-min opening range high $29.51 (range 29.15-29.51)",
+    "exit": "plan: entry $29.58, stop $29.33 (opening-range midpoint), target $29.83 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on CCL: 239 shares, bound by your position cap (239 x 0.25 = $59.75 at the stop) (limits: max loss 400; position cap 239; max order 270; cash 286)",
+    "risk": "trader-risk PASS: entry 29.58 (the plan's entry), stop 29.33, target 29.83: risk 0.25 a share; max loss $59.75 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.20 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": [
+    "XPEV",
+    "RCL",
+    "UAL"
+   ]
+  },
+  {
+   "ts": 1796915700,
+   "et": "2026-12-10 10:15",
+   "kind": "exit",
+   "text": "SELL 10 AVGO at $332.56: stop $332.63 hit. P&L $-100.90 (-1.02R)",
+   "symbol": "AVGO"
+  },
+  {
    "ts": 1796915400,
    "et": "2026-12-10 10:10",
    "kind": "busy",
@@ -2571,23 +2663,6 @@
     "ARM",
     "NVDA"
    ]
-  },
-  {
-   "ts": 1796656500,
-   "et": "2026-12-07 10:15",
-   "kind": "busy",
-   "text": "2 more breakouts (AMD, MRVL) not taken: already in MRNA (one trade at a time)",
-   "symbols": [
-    "AMD",
-    "MRVL"
-   ]
-  },
-  {
-   "ts": 1796656200,
-   "et": "2026-12-07 10:10",
-   "kind": "fill",
-   "text": "BUY 22 MRNA filled at $254.26 (next bar's open $254.21 + slippage). Stop $250.04, target $258.74",
-   "symbol": "MRNA"
   }
  ],
  "equity": [
@@ -11975,6 +12050,11 @@
    "ts": 1796915551,
    "equity": 9440.56,
    "spy": 9461.37
+  },
+  {
+   "ts": 1796915867,
+   "equity": 9430.83,
+   "spy": 9448.72
   }
  ],
  "daily": [
@@ -12142,6 +12222,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796915867,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 13.1,
+   "errors": [],
+   "run_id": "48578434635",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796915551,
    "phase": "open",
@@ -12531,29 +12621,19 @@
    "errors": [],
    "run_id": "48381420288",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796842746,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.3,
-   "errors": [],
-   "run_id": "48380350363",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796915551,
+  "tick_at": 1796915867,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796915559,
-  "candidates": 21,
-  "charts_fetched": 23,
+  "yahoo_time": 1796915877,
+  "candidates": 18,
+  "charts_fetched": 20,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

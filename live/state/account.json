@@ -1,5 +1,5 @@
 {
- "cash": 6105.1902,
+ "cash": 9430.8252,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1347,32 +1347,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-10",
-  "last_bar_end": 1796915400,
-  "position": {
+  },
+  {
+   "date": "2026-12-10",
    "symbol": "AVGO",
    "qty": 10,
+   "entry_et": "09:50",
    "entry_fill": 342.6535,
-   "entry_ts": 1796914200,
-   "plan": {
-    "symbol": "AVGO",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-10",
-    "entry_time": "9:50 AM",
-    "entry": 342.55,
-    "stop": 332.63,
-    "target": 352.47,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 342.5849914550781
-   },
+   "exit_et": "10:15",
+   "exit_fill": 332.5635,
+   "exit_reason": "stop $332.63 hit",
+   "stop": 332.63,
+   "target": 352.47,
+   "pnl": -100.9,
+   "r": -1.017,
+   "risk_usd": 99.2,
+   "cost_usd": 1.35,
    "why": {
     "scanner": "AVGO: the 09:45 bar closed at $342.55, above the 15-min opening range high $341.77 (range 323.50-341.77)",
     "exit": "plan: entry $342.55, stop $332.63 (opening-range midpoint), target $352.47 (1R (one times the risk)), flat by 15:55 ET",
@@ -1381,8 +1371,40 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-10",
+  "last_bar_end": 1796915700,
+  "position": null,
+  "pending": {
+   "symbol": "CCL",
+   "qty": 239,
+   "plan": {
+    "symbol": "CCL",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-10",
+    "entry_time": "10:15 AM",
+    "entry": 29.58,
+    "stop": 29.33,
+    "target": 29.83,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "CCL: the 10:10 bar closed at $29.58, above the 15-min opening range high $29.51 (range 29.15-29.51)",
+    "exit": "plan: entry $29.58, stop $29.33 (opening-range midpoint), target $29.83 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on CCL: 239 shares, bound by your position cap (239 x 0.25 = $59.75 at the stop) (limits: max loss 400; position cap 239; max order 270; cash 286)",
+    "risk": "trader-risk PASS: entry 29.58 (the plan's entry), stop 29.33, target 29.83: risk 0.25 a share; max loss $59.75 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.20 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1796915700,
+   "late": false
   },
-  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1400,11 +1422,28 @@
     "side": "buy",
     "kind": "entry",
     "qty": 10
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-10",
+    "symbol": "AVGO",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 10
+   },
+   {
+    "status": "placed",
+    "date": "2026-12-10",
+    "symbol": "CCL",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 59.75,
+    "at": "2026-12-10T10:15:00"
    }
   ],
-  "entries": 1,
+  "entries": 2,
   "skips": 0,
-  "triggers_seen": 23,
+  "triggers_seen": 27,
   "missed": [
    "AAL",
    "ANET",
@@ -1446,7 +1485,11 @@
    "DDOG",
    "IONQ",
    "TWLO",
-   "ADBE"
+   "ADBE",
+   "CCL",
+   "RCL",
+   "UAL",
+   "XPEV"
   ],
   "hits": [
    {
@@ -1632,6 +1675,38 @@
     "or_high": 205.0,
     "or_low": 197.42,
     "pct_over": 0.45
+   },
+   {
+    "symbol": "CCL",
+    "at": "10:15",
+    "price": 29.58,
+    "or_high": 29.51,
+    "or_low": 29.15,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "RCL",
+    "at": "10:15",
+    "price": 333.15,
+    "or_high": 332.65,
+    "or_low": 328.19,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "UAL",
+    "at": "10:15",
+    "price": 106.57,
+    "or_high": 106.22,
+    "or_low": 104.01,
+    "pct_over": 0.33
+   },
+   {
+    "symbol": "XPEV",
+    "at": "10:15",
+    "price": 8.61,
+    "or_high": 8.6,
+    "or_low": 8.43,
+    "pct_over": 0.17
    }
   ]
  },
@@ -1639,8 +1714,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 718.8599853515625,
-  "last_ts": 1796915400
+  "last": 717.8988037109375,
+  "last_ts": 1796915700
  },
  "seen_trades": 0,
  "daily": [
