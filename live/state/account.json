@@ -1,5 +1,5 @@
 {
- "cash": 9430.8252,
+ "cash": 2357.6202,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1377,11 +1377,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-10",
-  "last_bar_end": 1796915700,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1796916000,
+  "position": {
    "symbol": "CCL",
    "qty": 239,
+   "entry_fill": 29.595,
+   "entry_ts": 1796915700,
    "plan": {
     "symbol": "CCL",
     "side": "buy",
@@ -1393,7 +1394,8 @@
     "target": 29.83,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 29.584999084472656
    },
    "why": {
     "scanner": "CCL: the 10:10 bar closed at $29.58, above the 15-min opening range high $29.51 (range 29.15-29.51)",
@@ -1402,9 +1404,9 @@
     "risk": "trader-risk PASS: entry 29.58 (the plan's entry), stop 29.33, target 29.83: risk 0.25 a share; max loss $59.75 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.20 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1796915700,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1439,11 +1441,19 @@
     "kind": "entry",
     "max_loss": 59.75,
     "at": "2026-12-10T10:15:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-10",
+    "symbol": "CCL",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 239
    }
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 27,
+  "triggers_seen": 28,
   "missed": [
    "AAL",
    "ANET",
@@ -1460,7 +1470,8 @@
    "DDOG",
    "IONQ",
    "TWLO",
-   "ADBE"
+   "ADBE",
+   "HUM"
   ],
   "triggered": [
    "AVGO",
@@ -1489,7 +1500,8 @@
    "CCL",
    "RCL",
    "UAL",
-   "XPEV"
+   "XPEV",
+   "HUM"
   ],
   "hits": [
    {
@@ -1707,6 +1719,14 @@
     "or_high": 8.6,
     "or_low": 8.43,
     "pct_over": 0.17
+   },
+   {
+    "symbol": "HUM",
+    "at": "10:20",
+    "price": 432.5,
+    "or_high": 428.19,
+    "or_low": 417.36,
+    "pct_over": 1.01
    }
   ]
  },
@@ -1714,8 +1734,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 717.8988037109375,
-  "last_ts": 1796915700
+  "last": 716.1300048828125,
+  "last_ts": 1796916000
  },
  "seen_trades": 0,
  "daily": [

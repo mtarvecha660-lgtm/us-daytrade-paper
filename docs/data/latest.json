@@ -1,49 +1,39 @@
 {
- "updated": 1796915867,
- "updated_et": "2026-12-10 10:17 ET",
+ "updated": 1796916183,
+ "updated_et": "2026-12-10 10:23 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9430.83,
-  "equity": 9430.83,
-  "return": -0.056916999999999995,
+  "cash": 2357.62,
+  "equity": 9392.59,
+  "return": -0.060740999999999934,
   "started": 1793559735
  },
  "spy": {
-  "value": 9448.72,
-  "return": -0.055128000000000066,
+  "value": 9425.44,
+  "return": -0.05745599999999995,
   "start_price": 759.47998046875,
-  "last": 717.8988037109375
+  "last": 716.1300048828125
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "CCL",
   "qty": 239,
-  "plan": {
-   "symbol": "CCL",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-10",
-   "entry_time": "10:15 AM",
-   "entry": 29.58,
-   "stop": 29.33,
-   "target": 29.83,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 29.595,
+  "entry_et": "10:15",
+  "stop": 29.33,
+  "target": 29.83,
+  "last": null,
   "why": {
    "scanner": "CCL: the 10:10 bar closed at $29.58, above the 15-min opening range high $29.51 (range 29.15-29.51)",
    "exit": "plan: entry $29.58, stop $29.33 (opening-range midpoint), target $29.83 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on CCL: 239 shares, bound by your position cap (239 x 0.25 = $59.75 at the stop) (limits: max loss 400; position cap 239; max order 270; cash 286)",
    "risk": "trader-risk PASS: entry 29.58 (the plan's entry), stop 29.33, target 29.83: risk 0.25 a share; max loss $59.75 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.20 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1796915700,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-10",
   "hits": [
@@ -262,13 +252,21 @@
     "or_high": 8.6,
     "or_low": 8.43,
     "pct_over": 0.17
+   },
+   {
+    "symbol": "HUM",
+    "at": "10:20",
+    "price": 432.5,
+    "or_high": 428.19,
+    "or_low": 417.36,
+    "pct_over": 1.01
    }
   ],
-  "n_hits": 27,
+  "n_hits": 28,
   "entries": 2,
   "max_trades": 3
  },
- "next_move": "Buying 239 CCL at the next bar's open (signal at 10:15 ET). Then: stop $29.33, target $29.83.",
+ "next_move": "Holding 239 CCL bought at $29.59. It sells at the stop $29.33, the target $29.83, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 57,
   "wins": 27,
@@ -1674,6 +1672,22 @@
  ],
  "decisions": [
   {
+   "ts": 1796916000,
+   "et": "2026-12-10 10:20",
+   "kind": "busy",
+   "text": "1 more breakout (HUM) not taken: already in CCL (one trade at a time)",
+   "symbols": [
+    "HUM"
+   ]
+  },
+  {
+   "ts": 1796915700,
+   "et": "2026-12-10 10:15",
+   "kind": "fill",
+   "text": "BUY 239 CCL filled at $29.59 (next bar's open $29.58 + slippage). Stop $29.33, target $29.83",
+   "symbol": "CCL"
+  },
+  {
    "ts": 1796915700,
    "et": "2026-12-10 10:15",
    "kind": "order",
@@ -2640,28 +2654,6 @@
    "text": "1 more breakout (RUN) not taken: already in MRNA (one trade at a time)",
    "symbols": [
     "RUN"
-   ]
-  },
-  {
-   "ts": 1796657100,
-   "et": "2026-12-07 10:25",
-   "kind": "busy",
-   "text": "4 more breakouts (AVGO, HLT, ORCL, PDD) not taken: already in MRNA (one trade at a time)",
-   "symbols": [
-    "AVGO",
-    "HLT",
-    "ORCL",
-    "PDD"
-   ]
-  },
-  {
-   "ts": 1796656800,
-   "et": "2026-12-07 10:20",
-   "kind": "busy",
-   "text": "2 more breakouts (ARM, NVDA) not taken: already in MRNA (one trade at a time)",
-   "symbols": [
-    "ARM",
-    "NVDA"
    ]
   }
  ],
@@ -12055,6 +12047,11 @@
    "ts": 1796915867,
    "equity": 9430.83,
    "spy": 9448.72
+  },
+  {
+   "ts": 1796916183,
+   "equity": 9392.59,
+   "spy": 9425.44
   }
  ],
  "daily": [
@@ -12222,6 +12219,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796916183,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 6.4,
+   "errors": [],
+   "run_id": "48579559248",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796915867,
    "phase": "open",
@@ -12611,29 +12618,19 @@
    "errors": [],
    "run_id": "48382468969",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796843059,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 28.9,
-   "errors": [],
-   "run_id": "48381420288",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796915867,
+  "tick_at": 1796916183,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796915877,
-  "candidates": 18,
-  "charts_fetched": 20,
+  "yahoo_time": 1796916188,
+  "candidates": 8,
+  "charts_fetched": 10,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
