@@ -1,38 +1,23 @@
 {
- "updated": 1796916183,
- "updated_et": "2026-12-10 10:23 ET",
+ "updated": 1796916496,
+ "updated_et": "2026-12-10 10:28 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2357.62,
-  "equity": 9392.59,
-  "return": -0.060740999999999934,
+  "cash": 9365.1,
+  "equity": 9365.1,
+  "return": -0.06348999999999994,
   "started": 1793559735
  },
  "spy": {
-  "value": 9425.44,
-  "return": -0.05745599999999995,
+  "value": 9397.01,
+  "return": -0.06029899999999999,
   "start_price": 759.47998046875,
-  "last": 716.1300048828125
+  "last": 713.969970703125
  },
- "position": {
-  "symbol": "CCL",
-  "qty": 239,
-  "entry": 29.595,
-  "entry_et": "10:15",
-  "stop": 29.33,
-  "target": 29.83,
-  "last": null,
-  "why": {
-   "scanner": "CCL: the 10:10 bar closed at $29.58, above the 15-min opening range high $29.51 (range 29.15-29.51)",
-   "exit": "plan: entry $29.58, stop $29.33 (opening-range midpoint), target $29.83 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on CCL: 239 shares, bound by your position cap (239 x 0.25 = $59.75 at the stop) (limits: max loss 400; position cap 239; max order 270; cash 286)",
-   "risk": "trader-risk PASS: entry 29.58 (the plan's entry), stop 29.33, target 29.83: risk 0.25 a share; max loss $59.75 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.20 of $300 daily loss",
-   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
- },
+ "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-10",
@@ -266,21 +251,21 @@
   "entries": 2,
   "max_trades": 3
  },
- "next_move": "Holding 239 CCL bought at $29.59. It sells at the stop $29.33, the target $29.83, or at 15:55 ET, whichever comes first.",
+ "next_move": "Flat and watching 234 stocks for a 5-minute close above the opening-range high. 2 of 3 trades used today.",
  "stats": {
-  "trades": 57,
+  "trades": 58,
   "wins": 27,
-  "win_rate": 0.47368421052631576,
-  "avg_r": -0.0632105263157895,
-  "t_stat_r": -0.5372692827893368,
-  "net_pnl": -569.21,
-  "profit_factor": 0.7220111349873023,
-  "expectancy_usd": -9.99,
+  "win_rate": 0.46551724137931033,
+  "avg_r": -0.08108620689655174,
+  "t_stat_r": -0.69316845256789,
+  "net_pnl": -634.93,
+  "profit_factor": 0.6995580413756555,
+  "expectancy_usd": -10.95,
   "avg_win": 54.76,
-  "avg_loss": -68.25,
-  "costs_usd": 114.46,
+  "avg_loss": -68.17,
+  "costs_usd": 119.24,
   "exits": {
-   "stop": 22,
+   "stop": 23,
    "target": 19,
    "flat-by": 16
   }
@@ -301,6 +286,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-12-10",
+   "symbol": "CCL",
+   "qty": 239,
+   "entry_et": "10:15",
+   "entry_fill": 29.595,
+   "exit_et": "10:25",
+   "exit_fill": 29.32,
+   "exit_reason": "stop $29.33 hit",
+   "stop": 29.33,
+   "target": 29.83,
+   "pnl": -65.72,
+   "r": -1.1,
+   "risk_usd": 59.75,
+   "cost_usd": 4.78,
+   "why": {
+    "scanner": "CCL: the 10:10 bar closed at $29.58, above the 15-min opening range high $29.51 (range 29.15-29.51)",
+    "exit": "plan: entry $29.58, stop $29.33 (opening-range midpoint), target $29.83 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on CCL: 239 shares, bound by your position cap (239 x 0.25 = $59.75 at the stop) (limits: max loss 400; position cap 239; max order 270; cash 286)",
+    "risk": "trader-risk PASS: entry 29.58 (the plan's entry), stop 29.33, target 29.83: risk 0.25 a share; max loss $59.75 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.20 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-10",
    "symbol": "AVGO",
@@ -1672,6 +1681,13 @@
  ],
  "decisions": [
   {
+   "ts": 1796916300,
+   "et": "2026-12-10 10:25",
+   "kind": "exit",
+   "text": "SELL 239 CCL at $29.32: stop $29.33 hit. P&L $-65.72 (-1.10R)",
+   "symbol": "CCL"
+  },
+  {
    "ts": 1796916000,
    "et": "2026-12-10 10:20",
    "kind": "busy",
@@ -2645,15 +2661,6 @@
     "HOOD",
     "RDDT",
     "RIOT"
-   ]
-  },
-  {
-   "ts": 1796657400,
-   "et": "2026-12-07 10:30",
-   "kind": "busy",
-   "text": "1 more breakout (RUN) not taken: already in MRNA (one trade at a time)",
-   "symbols": [
-    "RUN"
    ]
   }
  ],
@@ -12052,6 +12059,11 @@
    "ts": 1796916183,
    "equity": 9392.59,
    "spy": 9425.44
+  },
+  {
+   "ts": 1796916496,
+   "equity": 9365.1,
+   "spy": 9397.01
   }
  ],
  "daily": [
@@ -12219,6 +12231,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796916496,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.0,
+   "errors": [],
+   "run_id": "48580684632",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796916183,
    "phase": "open",
@@ -12608,25 +12630,15 @@
    "errors": [],
    "run_id": "48383521554",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796843372,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 7.2,
-   "errors": [],
-   "run_id": "48382468969",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796916183,
+  "tick_at": 1796916496,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796916188,
-  "candidates": 8,
-  "charts_fetched": 10,
+  "yahoo_time": 1796916501,
+  "candidates": 5,
+  "charts_fetched": 7,
   "ok": true,
   "errors": [],
   "stale_data": false,
