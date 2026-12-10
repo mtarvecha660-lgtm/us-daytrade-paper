@@ -1353,7 +1353,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-10",
-  "last_bar_end": 1796915100,
+  "last_bar_end": 1796915400,
   "position": {
    "symbol": "AVGO",
    "qty": 10,
@@ -1404,7 +1404,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 22,
+  "triggers_seen": 23,
   "missed": [
    "AAL",
    "ANET",
@@ -1420,7 +1420,8 @@
    "DAL",
    "DDOG",
    "IONQ",
-   "TWLO"
+   "TWLO",
+   "ADBE"
   ],
   "triggered": [
    "AVGO",
@@ -1444,7 +1445,8 @@
    "DAL",
    "DDOG",
    "IONQ",
-   "TWLO"
+   "TWLO",
+   "ADBE"
   ],
   "hits": [
    {
@@ -1622,6 +1624,14 @@
     "or_high": 184.49,
     "or_low": 179.71,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "ADBE",
+    "at": "10:10",
+    "price": 205.93,
+    "or_high": 205.0,
+    "or_low": 197.42,
+    "pct_over": 0.45
    }
   ]
  },
@@ -1629,8 +1639,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 718.4099731445312,
-  "last_ts": 1796915100
+  "last": 718.8599853515625,
+  "last_ts": 1796915400
  },
  "seen_trades": 0,
  "daily": [
