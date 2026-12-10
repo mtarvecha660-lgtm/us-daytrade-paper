@@ -1,49 +1,39 @@
 {
- "updated": 1796914289,
- "updated_et": "2026-12-10 09:51 ET",
+ "updated": 1796914606,
+ "updated_et": "2026-12-10 09:56 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9531.73,
-  "equity": 9531.73,
-  "return": -0.04682700000000006,
+  "cash": 6105.19,
+  "equity": 9536.2,
+  "return": -0.04637999999999998,
   "started": 1793559735
  },
  "spy": {
-  "value": 9506.06,
-  "return": -0.04939400000000005,
+  "value": 9508.76,
+  "return": -0.049123999999999945,
   "start_price": 759.47998046875,
-  "last": 722.2550048828125
+  "last": 722.4600219726562
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "AVGO",
   "qty": 10,
-  "plan": {
-   "symbol": "AVGO",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-10",
-   "entry_time": "9:50 AM",
-   "entry": 342.55,
-   "stop": 332.63,
-   "target": 352.47,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 342.6535,
+  "entry_et": "09:50",
+  "stop": 332.63,
+  "target": 352.47,
+  "last": null,
   "why": {
    "scanner": "AVGO: the 09:45 bar closed at $342.55, above the 15-min opening range high $341.77 (range 323.50-341.77)",
    "exit": "plan: entry $342.55, stop $332.63 (opening-range midpoint), target $352.47 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on AVGO: 10 shares, bound by your $100 max loss per trade (10 x 9.92 = $99.20 at the stop) (limits: max loss 10; position cap 20; max order 23; cash 25)",
    "risk": "trader-risk PASS: entry 342.55 (the latest price), stop 332.63, target 352.47: risk 9.92 a share; max loss $99.20 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1796914200,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-10",
   "hits": [
@@ -102,13 +92,93 @@
     "or_high": 357.18,
     "or_low": 348.86,
     "pct_over": 0.16
+   },
+   {
+    "symbol": "AAL",
+    "at": "09:55",
+    "price": 12.16,
+    "or_high": 12.13,
+    "or_low": 11.82,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "ANET",
+    "at": "09:55",
+    "price": 200.71,
+    "or_high": 200.2,
+    "or_low": 192.35,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "CHPT",
+    "at": "09:55",
+    "price": 8.1,
+    "or_high": 8.03,
+    "or_low": 7.75,
+    "pct_over": 0.87
+   },
+   {
+    "symbol": "CHTR",
+    "at": "09:55",
+    "price": 182.27,
+    "or_high": 181.63,
+    "or_low": 179.5,
+    "pct_over": 0.35
+   },
+   {
+    "symbol": "CLSK",
+    "at": "09:55",
+    "price": 5.35,
+    "or_high": 5.33,
+    "or_low": 5.07,
+    "pct_over": 0.38
+   },
+   {
+    "symbol": "LI",
+    "at": "09:55",
+    "price": 10.81,
+    "or_high": 10.78,
+    "or_low": 10.59,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "ON",
+    "at": "09:55",
+    "price": 63.97,
+    "or_high": 63.88,
+    "or_low": 62.68,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "QBTS",
+    "at": "09:55",
+    "price": 10.08,
+    "or_high": 9.99,
+    "or_low": 9.65,
+    "pct_over": 0.9
+   },
+   {
+    "symbol": "RGTI",
+    "at": "09:55",
+    "price": 11.46,
+    "or_high": 11.43,
+    "or_low": 10.98,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "RIOT",
+    "at": "09:55",
+    "price": 18.72,
+    "or_high": 18.65,
+    "or_low": 18.07,
+    "pct_over": 0.38
    }
   ],
-  "n_hits": 7,
+  "n_hits": 17,
   "entries": 1,
   "max_trades": 3
  },
- "next_move": "Buying 10 AVGO at the next bar's open (signal at 09:50 ET). Then: stop $332.63, target $352.47.",
+ "next_move": "Holding 10 AVGO bought at $342.65. It sells at the stop $332.63, the target $352.47, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 56,
   "wins": 27,
@@ -1490,6 +1560,31 @@
  ],
  "decisions": [
   {
+   "ts": 1796914500,
+   "et": "2026-12-10 09:55",
+   "kind": "busy",
+   "text": "10 more breakouts (AAL, ANET, CHPT, CHTR, CLSK, LI, ON, QBTS ...) not taken: already in AVGO (one trade at a time)",
+   "symbols": [
+    "AAL",
+    "ANET",
+    "CHPT",
+    "CHTR",
+    "CLSK",
+    "LI",
+    "ON",
+    "QBTS",
+    "RGTI",
+    "RIOT"
+   ]
+  },
+  {
+   "ts": 1796914200,
+   "et": "2026-12-10 09:50",
+   "kind": "fill",
+   "text": "BUY 10 AVGO filled at $342.65 (next bar's open $342.58 + slippage). Stop $332.63, target $352.47",
+   "symbol": "AVGO"
+  },
+  {
    "ts": 1796914200,
    "et": "2026-12-10 09:50",
    "kind": "order",
@@ -2448,34 +2543,6 @@
    "kind": "exit",
    "text": "SELL 10 MA at $681.26: target $681.26 hit (1R). P&L $+19.44 (+0.86R)",
    "symbol": "MA"
-  },
-  {
-   "ts": 1796655900,
-   "et": "2026-12-07 10:05",
-   "kind": "busy",
-   "text": "3 more breakouts (CSCO, MSTR, PLTR) not taken: already in MA (one trade at a time)",
-   "symbols": [
-    "CSCO",
-    "MSTR",
-    "PLTR"
-   ]
-  },
-  {
-   "ts": 1796655600,
-   "et": "2026-12-07 10:00",
-   "kind": "busy",
-   "text": "9 more breakouts (APP, ASML, CMG, CVNA, FANG, MCD, MELI, OXY ...) not taken: already in MA (one trade at a time)",
-   "symbols": [
-    "APP",
-    "ASML",
-    "CMG",
-    "CVNA",
-    "FANG",
-    "MCD",
-    "MELI",
-    "OXY",
-    "YUM"
-   ]
   }
  ],
  "equity": [
@@ -11843,6 +11910,11 @@
    "ts": 1796914289,
    "equity": 9531.73,
    "spy": 9506.06
+  },
+  {
+   "ts": 1796914606,
+   "equity": 9536.2,
+   "spy": 9508.76
   }
  ],
  "daily": [
@@ -12010,6 +12082,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796914606,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 21.4,
+   "errors": [],
+   "run_id": "48573982734",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796914289,
    "phase": "open",
@@ -12399,29 +12481,19 @@
    "errors": [],
    "run_id": "48377216744",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796841488,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.7,
-   "errors": [],
-   "run_id": "48376171505",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796914289,
+  "tick_at": 1796914606,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796914304,
-  "candidates": 43,
-  "charts_fetched": 44,
+  "yahoo_time": 1796914626,
+  "candidates": 52,
+  "charts_fetched": 54,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
