@@ -1353,7 +1353,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-10",
-  "last_bar_end": 1796914800,
+  "last_bar_end": 1796915100,
   "position": {
    "symbol": "AVGO",
    "qty": 10,
@@ -1629,8 +1629,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 722.030029296875,
-  "last_ts": 1796914800
+  "last": 718.4099731445312,
+  "last_ts": 1796915100
  },
  "seen_trades": 0,
  "daily": [
