@@ -1353,21 +1353,123 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-10",
-  "last_bar_end": 1796913900,
+  "last_bar_end": 1796914200,
   "position": null,
-  "pending": null,
-  "orders": [],
-  "entries": 0,
+  "pending": {
+   "symbol": "AVGO",
+   "qty": 10,
+   "plan": {
+    "symbol": "AVGO",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-10",
+    "entry_time": "9:50 AM",
+    "entry": 342.55,
+    "stop": 332.63,
+    "target": 352.47,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "AVGO: the 09:45 bar closed at $342.55, above the 15-min opening range high $341.77 (range 323.50-341.77)",
+    "exit": "plan: entry $342.55, stop $332.63 (opening-range midpoint), target $352.47 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AVGO: 10 shares, bound by your $100 max loss per trade (10 x 9.92 = $99.20 at the stop) (limits: max loss 10; position cap 20; max order 23; cash 25)",
+    "risk": "trader-risk PASS: entry 342.55 (the latest price), stop 332.63, target 352.47: risk 9.92 a share; max loss $99.20 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1796914200,
+   "late": false
+  },
+  "orders": [
+   {
+    "status": "placed",
+    "date": "2026-12-10",
+    "symbol": "AVGO",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 99.2,
+    "at": "2026-12-10T09:50:00"
+   }
+  ],
+  "entries": 1,
   "skips": 0,
-  "triggers_seen": 0,
-  "missed": []
+  "triggers_seen": 7,
+  "missed": [],
+  "triggered": [
+   "AVGO",
+   "BBY",
+   "MARA",
+   "MDB",
+   "PINS",
+   "SNOW",
+   "TSLA"
+  ],
+  "hits": [
+   {
+    "symbol": "AVGO",
+    "at": "09:50",
+    "price": 342.55,
+    "or_high": 341.77,
+    "or_low": 323.5,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "BBY",
+    "at": "09:50",
+    "price": 101.25,
+    "or_high": 101.18,
+    "or_low": 99.05,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "MARA",
+    "at": "09:50",
+    "price": 5.53,
+    "or_high": 5.52,
+    "or_low": 5.3,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "MDB",
+    "at": "09:50",
+    "price": 275.49,
+    "or_high": 275.25,
+    "or_low": 266.52,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "PINS",
+    "at": "09:50",
+    "price": 20.06,
+    "or_high": 20.0,
+    "or_low": 19.55,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "SNOW",
+    "at": "09:50",
+    "price": 306.79,
+    "or_high": 306.36,
+    "or_low": 293.1,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "TSLA",
+    "at": "09:50",
+    "price": 357.75,
+    "or_high": 357.18,
+    "or_low": 348.86,
+    "pct_over": 0.16
+   }
+  ]
  },
  "spy": {
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 723.5,
-  "last_ts": 1796913900
+  "last": 722.2550048828125,
+  "last_ts": 1796914200
  },
  "seen_trades": 0,
  "daily": [
