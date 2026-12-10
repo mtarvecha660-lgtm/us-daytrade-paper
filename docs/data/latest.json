@@ -1,21 +1,21 @@
 {
- "updated": 1796914606,
- "updated_et": "2026-12-10 09:56 ET",
+ "updated": 1796914921,
+ "updated_et": "2026-12-10 10:02 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 6105.19,
-  "equity": 9536.2,
-  "return": -0.04637999999999998,
+  "equity": 9526.61,
+  "return": -0.04733899999999991,
   "started": 1793559735
  },
  "spy": {
-  "value": 9508.76,
-  "return": -0.049123999999999945,
+  "value": 9503.1,
+  "return": -0.04969000000000001,
   "start_price": 759.47998046875,
-  "last": 722.4600219726562
+  "last": 722.030029296875
  },
  "position": {
   "symbol": "AVGO",
@@ -172,9 +172,49 @@
     "or_high": 18.65,
     "or_low": 18.07,
     "pct_over": 0.38
+   },
+   {
+    "symbol": "APP",
+    "at": "10:00",
+    "price": 450.86,
+    "or_high": 448.7,
+    "or_low": 433.53,
+    "pct_over": 0.48
+   },
+   {
+    "symbol": "DAL",
+    "at": "10:00",
+    "price": 82.25,
+    "or_high": 82.17,
+    "or_low": 80.72,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "DDOG",
+    "at": "10:00",
+    "price": 187.96,
+    "or_high": 186.5,
+    "or_low": 183.32,
+    "pct_over": 0.78
+   },
+   {
+    "symbol": "IONQ",
+    "at": "10:00",
+    "price": 32.44,
+    "or_high": 32.38,
+    "or_low": 31.14,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "TWLO",
+    "at": "10:00",
+    "price": 184.61,
+    "or_high": 184.49,
+    "or_low": 179.71,
+    "pct_over": 0.07
    }
   ],
-  "n_hits": 17,
+  "n_hits": 22,
   "entries": 1,
   "max_trades": 3
  },
@@ -1560,6 +1600,19 @@
  ],
  "decisions": [
   {
+   "ts": 1796914800,
+   "et": "2026-12-10 10:00",
+   "kind": "busy",
+   "text": "5 more breakouts (APP, DAL, DDOG, IONQ, TWLO) not taken: already in AVGO (one trade at a time)",
+   "symbols": [
+    "APP",
+    "DAL",
+    "DDOG",
+    "IONQ",
+    "TWLO"
+   ]
+  },
+  {
    "ts": 1796914500,
    "et": "2026-12-10 09:55",
    "kind": "busy",
@@ -2536,13 +2589,6 @@
     "NFLX",
     "V"
    ]
-  },
-  {
-   "ts": 1796656200,
-   "et": "2026-12-07 10:10",
-   "kind": "exit",
-   "text": "SELL 10 MA at $681.26: target $681.26 hit (1R). P&L $+19.44 (+0.86R)",
-   "symbol": "MA"
   }
  ],
  "equity": [
@@ -11915,6 +11961,11 @@
    "ts": 1796914606,
    "equity": 9536.2,
    "spy": 9508.76
+  },
+  {
+   "ts": 1796914921,
+   "equity": 9526.61,
+   "spy": 9503.1
   }
  ],
  "daily": [
@@ -12082,6 +12133,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796914921,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.6,
+   "errors": [],
+   "run_id": "48575073986",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796914606,
    "phase": "open",
@@ -12471,29 +12532,19 @@
    "errors": [],
    "run_id": "48378277824",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796841802,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.6,
-   "errors": [],
-   "run_id": "48377216744",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796914606,
+  "tick_at": 1796914921,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796914626,
-  "candidates": 52,
-  "charts_fetched": 54,
+  "yahoo_time": 1796914931,
+  "candidates": 37,
+  "charts_fetched": 39,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.3,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

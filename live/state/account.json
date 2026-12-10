@@ -1353,7 +1353,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-10",
-  "last_bar_end": 1796914500,
+  "last_bar_end": 1796914800,
   "position": {
    "symbol": "AVGO",
    "qty": 10,
@@ -1404,7 +1404,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 17,
+  "triggers_seen": 22,
   "missed": [
    "AAL",
    "ANET",
@@ -1415,7 +1415,12 @@
    "ON",
    "QBTS",
    "RGTI",
-   "RIOT"
+   "RIOT",
+   "APP",
+   "DAL",
+   "DDOG",
+   "IONQ",
+   "TWLO"
   ],
   "triggered": [
    "AVGO",
@@ -1434,7 +1439,12 @@
    "ON",
    "QBTS",
    "RGTI",
-   "RIOT"
+   "RIOT",
+   "APP",
+   "DAL",
+   "DDOG",
+   "IONQ",
+   "TWLO"
   ],
   "hits": [
    {
@@ -1572,6 +1582,46 @@
     "or_high": 18.65,
     "or_low": 18.07,
     "pct_over": 0.38
+   },
+   {
+    "symbol": "APP",
+    "at": "10:00",
+    "price": 450.86,
+    "or_high": 448.7,
+    "or_low": 433.53,
+    "pct_over": 0.48
+   },
+   {
+    "symbol": "DAL",
+    "at": "10:00",
+    "price": 82.25,
+    "or_high": 82.17,
+    "or_low": 80.72,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "DDOG",
+    "at": "10:00",
+    "price": 187.96,
+    "or_high": 186.5,
+    "or_low": 183.32,
+    "pct_over": 0.78
+   },
+   {
+    "symbol": "IONQ",
+    "at": "10:00",
+    "price": 32.44,
+    "or_high": 32.38,
+    "or_low": 31.14,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "TWLO",
+    "at": "10:00",
+    "price": 184.61,
+    "or_high": 184.49,
+    "or_low": 179.71,
+    "pct_over": 0.07
    }
   ]
  },
@@ -1579,8 +1629,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 722.4600219726562,
-  "last_ts": 1796914500
+  "last": 722.030029296875,
+  "last_ts": 1796914800
  },
  "seen_trades": 0,
  "daily": [
