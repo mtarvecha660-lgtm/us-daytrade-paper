@@ -1,6 +1,6 @@
 {
- "updated": 1796913661,
- "updated_et": "2026-12-10 09:41 ET",
+ "updated": 1796913976,
+ "updated_et": "2026-12-10 09:46 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,10 +12,10 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9520.73,
-  "return": -0.04792700000000005,
+  "value": 9522.45,
+  "return": -0.04775499999999988,
   "start_price": 759.47998046875,
-  "last": 723.3699951171875
+  "last": 723.5
  },
  "position": null,
  "pending": null,
@@ -26,7 +26,7 @@
   "entries": 0,
   "max_trades": 3
  },
- "next_move": "The opening range is still forming (9:30-9:45 AM ET). Watching from the 9:50 bar close.",
+ "next_move": "Flat and watching 234 stocks for a 5-minute close above the opening-range high. 0 of 3 trades used today.",
  "stats": {
   "trades": 56,
   "wins": 27,
@@ -11756,6 +11756,11 @@
    "ts": 1796913661,
    "equity": 9531.73,
    "spy": 9520.73
+  },
+  {
+   "ts": 1796913976,
+   "equity": 9531.73,
+   "spy": 9522.45
   }
  ],
  "daily": [
@@ -11923,6 +11928,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1796913976,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 5.3,
+   "errors": [],
+   "run_id": "48571817855",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1796913661,
    "phase": "open",
@@ -12312,23 +12327,13 @@
    "errors": [],
    "run_id": "48375106514",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796840861,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.0,
-   "errors": [],
-   "run_id": "48374031026",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1796913661,
+  "tick_at": 1796913976,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1796913665,
+  "yahoo_time": 1796913980,
   "candidates": 2,
   "charts_fetched": 3,
   "ok": true,
