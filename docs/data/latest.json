@@ -1,21 +1,21 @@
 {
- "updated": 1797001623,
- "updated_et": "2026-12-11 10:07 ET",
+ "updated": 1797001938,
+ "updated_et": "2026-12-11 10:12 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2371.27,
-  "equity": 9287.23,
-  "return": -0.07127700000000003,
+  "equity": 9305.93,
+  "return": -0.069407,
   "started": 1793559735
  },
  "spy": {
-  "value": 9256.58,
-  "return": -0.07434200000000002,
+  "value": 9263.82,
+  "return": -0.07361800000000007,
   "start_price": 759.47998046875,
-  "last": 703.2999877929688
+  "last": 703.8499755859375
  },
  "position": {
   "symbol": "WMT",
@@ -37,78 +37,6 @@
  "today": {
   "date": "2026-12-11",
   "hits": [
-   {
-    "symbol": "ADBE",
-    "at": "09:50",
-    "price": 204.33,
-    "or_high": 203.21,
-    "or_low": 198.9,
-    "pct_over": 0.55
-   },
-   {
-    "symbol": "AMAT",
-    "at": "09:50",
-    "price": 303.19,
-    "or_high": 303.0,
-    "or_low": 299.1,
-    "pct_over": 0.06
-   },
-   {
-    "symbol": "AMD",
-    "at": "09:50",
-    "price": 409.98,
-    "or_high": 409.51,
-    "or_low": 402.71,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "ASML",
-    "at": "09:50",
-    "price": 1278.29,
-    "or_high": 1272.9,
-    "or_low": 1261.44,
-    "pct_over": 0.42
-   },
-   {
-    "symbol": "BSX",
-    "at": "09:50",
-    "price": 43.78,
-    "or_high": 43.71,
-    "or_low": 43.03,
-    "pct_over": 0.16
-   },
-   {
-    "symbol": "CRWD",
-    "at": "09:50",
-    "price": 234.26,
-    "or_high": 233.62,
-    "or_low": 229.8,
-    "pct_over": 0.27
-   },
-   {
-    "symbol": "DASH",
-    "at": "09:50",
-    "price": 171.35,
-    "or_high": 171.28,
-    "or_low": 168.89,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "INTC",
-    "at": "09:50",
-    "price": 53.94,
-    "or_high": 53.84,
-    "or_low": 52.9,
-    "pct_over": 0.19
-   },
-   {
-    "symbol": "KLAC",
-    "at": "09:50",
-    "price": 139.32,
-    "or_high": 139.29,
-    "or_low": 136.4,
-    "pct_over": 0.03
-   },
    {
     "symbol": "LRCX",
     "at": "09:50",
@@ -492,9 +420,105 @@
     "or_high": 29.17,
     "or_low": 28.42,
     "pct_over": 0.62
+   },
+   {
+    "symbol": "BIIB",
+    "at": "10:10",
+    "price": 303.1,
+    "or_high": 302.0,
+    "or_low": 298.44,
+    "pct_over": 0.36
+   },
+   {
+    "symbol": "CHTR",
+    "at": "10:10",
+    "price": 178.19,
+    "or_high": 177.91,
+    "or_low": 175.64,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "DXCM",
+    "at": "10:10",
+    "price": 77.0,
+    "or_high": 76.91,
+    "or_low": 76.42,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "GE",
+    "at": "10:10",
+    "price": 345.13,
+    "or_high": 344.65,
+    "or_low": 340.01,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "GME",
+    "at": "10:10",
+    "price": 22.69,
+    "or_high": 22.53,
+    "or_low": 21.62,
+    "pct_over": 0.71
+   },
+   {
+    "symbol": "HON",
+    "at": "10:10",
+    "price": 229.9,
+    "or_high": 229.88,
+    "or_low": 227.72,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "JPM",
+    "at": "10:10",
+    "price": 304.52,
+    "or_high": 304.06,
+    "or_low": 301.0,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "KKR",
+    "at": "10:10",
+    "price": 89.11,
+    "or_high": 89.07,
+    "or_low": 87.55,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "LLY",
+    "at": "10:10",
+    "price": 1378.4,
+    "or_high": 1378.0,
+    "or_low": 1361.0,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "MS",
+    "at": "10:10",
+    "price": 162.4,
+    "or_high": 161.89,
+    "or_low": 160.66,
+    "pct_over": 0.32
+   },
+   {
+    "symbol": "TGT",
+    "at": "10:10",
+    "price": 167.4,
+    "or_high": 167.03,
+    "or_low": 164.55,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "WDC",
+    "at": "10:10",
+    "price": 299.65,
+    "or_high": 299.45,
+    "or_low": 290.11,
+    "pct_over": 0.07
    }
   ],
-  "n_hits": 57,
+  "n_hits": 69,
   "entries": 3,
   "max_trades": 3
  },
@@ -1976,6 +2000,26 @@
  ],
  "decisions": [
   {
+   "ts": 1797001800,
+   "et": "2026-12-11 10:10",
+   "kind": "busy",
+   "text": "12 more breakouts (BIIB, CHTR, DXCM, GE, GME, HON, JPM, KKR ...) not taken: already in WMT (one trade at a time)",
+   "symbols": [
+    "BIIB",
+    "CHTR",
+    "DXCM",
+    "GE",
+    "GME",
+    "HON",
+    "JPM",
+    "KKR",
+    "LLY",
+    "MS",
+    "TGT",
+    "WDC"
+   ]
+  },
+  {
    "ts": 1797001500,
    "et": "2026-12-11 10:05",
    "kind": "busy",
@@ -2995,18 +3039,6 @@
     "scanner": "LRCX: the 13:30 bar closed at $190.48, above the 15-min opening range high $190.13 (range 183.45-190.13)",
     "exit": "plan: entry $190.48, stop $186.79 (opening-range midpoint), target $194.17 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on LRCX: 27 shares, bound by your $100 max loss per trade (27 x 3.69 = $99.63 at the stop) (limits: max loss 27; position cap 37; max order 41; cash 45)"
-   }
-  },
-  {
-   "ts": 1796668200,
-   "et": "2026-12-07 13:30",
-   "kind": "skip",
-   "text": "NU triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "NU",
-   "why": {
-    "scanner": "NU: the 13:25 bar closed at $12.26, above the 15-min opening range high $12.26 (range 11.99-12.26)",
-    "exit": "plan: entry $12.26, stop $12.12 (opening-range midpoint), target $12.40 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on NU: 582 shares, bound by your position cap (582 x 0.14 = $81.48 at the stop) (limits: max loss 714; position cap 582; max order 652; cash 699)"
    }
   }
  ],
@@ -12465,6 +12497,11 @@
    "ts": 1797001623,
    "equity": 9287.23,
    "spy": 9256.58
+  },
+  {
+   "ts": 1797001938,
+   "equity": 9305.93,
+   "spy": 9263.82
   }
  ],
  "daily": [
@@ -12632,6 +12669,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797001938,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 17.4,
+   "errors": [],
+   "run_id": "48810793804",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797001623,
    "phase": "open",
@@ -13021,25 +13068,15 @@
    "errors": [],
    "run_id": "48399000661",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796848097,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 7.4,
-   "errors": [],
-   "run_id": "48397973570",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797001623,
+  "tick_at": 1797001938,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797001636,
-  "candidates": 44,
-  "charts_fetched": 46,
+  "yahoo_time": 1797001953,
+  "candidates": 57,
+  "charts_fetched": 59,
   "ok": true,
   "errors": [],
   "stale_data": false,

@@ -1449,7 +1449,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-11",
-  "last_bar_end": 1797001500,
+  "last_bar_end": 1797001800,
   "position": {
    "symbol": "WMT",
    "qty": 55,
@@ -1550,7 +1550,7 @@
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 57,
+  "triggers_seen": 69,
   "missed": [
    "BAC",
    "CMCSA",
@@ -1560,7 +1560,19 @@
    "RIVN",
    "RTX",
    "SE",
-   "Z"
+   "Z",
+   "BIIB",
+   "CHTR",
+   "DXCM",
+   "GE",
+   "GME",
+   "HON",
+   "JPM",
+   "KKR",
+   "LLY",
+   "MS",
+   "TGT",
+   "WDC"
   ],
   "triggered": [
    "ADBE",
@@ -1619,7 +1631,19 @@
    "RIVN",
    "RTX",
    "SE",
-   "Z"
+   "Z",
+   "BIIB",
+   "CHTR",
+   "DXCM",
+   "GE",
+   "GME",
+   "HON",
+   "JPM",
+   "KKR",
+   "LLY",
+   "MS",
+   "TGT",
+   "WDC"
   ],
   "hits": [
    {
@@ -2077,6 +2101,102 @@
     "or_high": 29.17,
     "or_low": 28.42,
     "pct_over": 0.62
+   },
+   {
+    "symbol": "BIIB",
+    "at": "10:10",
+    "price": 303.1,
+    "or_high": 302.0,
+    "or_low": 298.44,
+    "pct_over": 0.36
+   },
+   {
+    "symbol": "CHTR",
+    "at": "10:10",
+    "price": 178.19,
+    "or_high": 177.91,
+    "or_low": 175.64,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "DXCM",
+    "at": "10:10",
+    "price": 77.0,
+    "or_high": 76.91,
+    "or_low": 76.42,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "GE",
+    "at": "10:10",
+    "price": 345.13,
+    "or_high": 344.65,
+    "or_low": 340.01,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "GME",
+    "at": "10:10",
+    "price": 22.69,
+    "or_high": 22.53,
+    "or_low": 21.62,
+    "pct_over": 0.71
+   },
+   {
+    "symbol": "HON",
+    "at": "10:10",
+    "price": 229.9,
+    "or_high": 229.88,
+    "or_low": 227.72,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "JPM",
+    "at": "10:10",
+    "price": 304.52,
+    "or_high": 304.06,
+    "or_low": 301.0,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "KKR",
+    "at": "10:10",
+    "price": 89.11,
+    "or_high": 89.07,
+    "or_low": 87.55,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "LLY",
+    "at": "10:10",
+    "price": 1378.4,
+    "or_high": 1378.0,
+    "or_low": 1361.0,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "MS",
+    "at": "10:10",
+    "price": 162.4,
+    "or_high": 161.89,
+    "or_low": 160.66,
+    "pct_over": 0.32
+   },
+   {
+    "symbol": "TGT",
+    "at": "10:10",
+    "price": 167.4,
+    "or_high": 167.03,
+    "or_low": 164.55,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "WDC",
+    "at": "10:10",
+    "price": 299.65,
+    "or_high": 299.45,
+    "or_low": 290.11,
+    "pct_over": 0.07
    }
   ]
  },
@@ -2084,8 +2204,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 703.2999877929688,
-  "last_ts": 1797001500
+  "last": 703.8499755859375,
+  "last_ts": 1797001800
  },
  "seen_trades": 0,
  "daily": [
