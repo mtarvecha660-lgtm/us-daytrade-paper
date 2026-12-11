@@ -1,21 +1,21 @@
 {
- "updated": 1797003191,
- "updated_et": "2026-12-11 10:33 ET",
+ "updated": 1797003504,
+ "updated_et": "2026-12-11 10:38 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2371.27,
-  "equity": 9272.39,
-  "return": -0.07276100000000008,
+  "equity": 9255.89,
+  "return": -0.074411,
   "started": 1793559735
  },
  "spy": {
-  "value": 9283.3,
-  "return": -0.07167000000000012,
+  "value": 9302.12,
+  "return": -0.06978799999999996,
   "start_price": 759.47998046875,
-  "last": 705.3300170898438
+  "last": 706.760009765625
  },
  "position": {
   "symbol": "WMT",
@@ -37,134 +37,6 @@
  "today": {
   "date": "2026-12-11",
   "hits": [
-   {
-    "symbol": "LULU",
-    "at": "10:00",
-    "price": 97.71,
-    "or_high": 97.39,
-    "or_low": 94.78,
-    "pct_over": 0.33
-   },
-   {
-    "symbol": "MCD",
-    "at": "10:00",
-    "price": 287.14,
-    "or_high": 286.51,
-    "or_low": 284.93,
-    "pct_over": 0.22
-   },
-   {
-    "symbol": "NKE",
-    "at": "10:00",
-    "price": 34.9,
-    "or_high": 34.82,
-    "or_low": 34.24,
-    "pct_over": 0.22
-   },
-   {
-    "symbol": "PEP",
-    "at": "10:00",
-    "price": 135.46,
-    "or_high": 135.3,
-    "or_low": 134.0,
-    "pct_over": 0.12
-   },
-   {
-    "symbol": "REGN",
-    "at": "10:00",
-    "price": 1045.0,
-    "or_high": 1044.87,
-    "or_low": 1031.74,
-    "pct_over": 0.01
-   },
-   {
-    "symbol": "TMUS",
-    "at": "10:00",
-    "price": 163.06,
-    "or_high": 162.73,
-    "or_low": 161.87,
-    "pct_over": 0.2
-   },
-   {
-    "symbol": "VRTX",
-    "at": "10:00",
-    "price": 528.33,
-    "or_high": 527.55,
-    "or_low": 523.37,
-    "pct_over": 0.15
-   },
-   {
-    "symbol": "WMT",
-    "at": "10:00",
-    "price": 126.47,
-    "or_high": 125.95,
-    "or_low": 124.34,
-    "pct_over": 0.42
-   },
-   {
-    "symbol": "BAC",
-    "at": "10:05",
-    "price": 45.44,
-    "or_high": 45.43,
-    "or_low": 45.03,
-    "pct_over": 0.03
-   },
-   {
-    "symbol": "CMCSA",
-    "at": "10:05",
-    "price": 26.42,
-    "or_high": 26.32,
-    "or_low": 26.16,
-    "pct_over": 0.36
-   },
-   {
-    "symbol": "CVNA",
-    "at": "10:05",
-    "price": 77.54,
-    "or_high": 77.49,
-    "or_low": 76.08,
-    "pct_over": 0.07
-   },
-   {
-    "symbol": "ISRG",
-    "at": "10:05",
-    "price": 400.65,
-    "or_high": 400.55,
-    "or_low": 396.99,
-    "pct_over": 0.03
-   },
-   {
-    "symbol": "MELI",
-    "at": "10:05",
-    "price": 1462.98,
-    "or_high": 1462.39,
-    "or_low": 1438.5,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "RIVN",
-    "at": "10:05",
-    "price": 11.55,
-    "or_high": 11.43,
-    "or_low": 11.03,
-    "pct_over": 1.01
-   },
-   {
-    "symbol": "RTX",
-    "at": "10:05",
-    "price": 207.46,
-    "or_high": 207.0,
-    "or_low": 204.89,
-    "pct_over": 0.22
-   },
-   {
-    "symbol": "SE",
-    "at": "10:05",
-    "price": 71.56,
-    "or_high": 71.31,
-    "or_low": 68.0,
-    "pct_over": 0.35
-   },
    {
     "symbol": "Z",
     "at": "10:05",
@@ -516,9 +388,137 @@
     "or_high": 88.04,
     "or_low": 87.21,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "ABNB",
+    "at": "10:35",
+    "price": 189.95,
+    "or_high": 189.89,
+    "or_low": 187.37,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "AMZN",
+    "at": "10:35",
+    "price": 254.56,
+    "or_high": 253.94,
+    "or_low": 250.77,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "AVGO",
+    "at": "10:35",
+    "price": 338.13,
+    "or_high": 337.86,
+    "or_low": 329.56,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "BIDU",
+    "at": "10:35",
+    "price": 65.9,
+    "or_high": 65.83,
+    "or_low": 63.9,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "BLK",
+    "at": "10:35",
+    "price": 1100.27,
+    "or_high": 1098.86,
+    "or_low": 1083.17,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "CPNG",
+    "at": "10:35",
+    "price": 17.63,
+    "or_high": 17.61,
+    "or_low": 17.14,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "DG",
+    "at": "10:35",
+    "price": 139.62,
+    "or_high": 139.4,
+    "or_low": 136.8,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "DIS",
+    "at": "10:35",
+    "price": 133.69,
+    "or_high": 133.55,
+    "or_low": 132.5,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "EXPE",
+    "at": "10:35",
+    "price": 257.18,
+    "or_high": 256.18,
+    "or_low": 250.04,
+    "pct_over": 0.39
+   },
+   {
+    "symbol": "GM",
+    "at": "10:35",
+    "price": 84.3,
+    "or_high": 84.2,
+    "or_low": 81.58,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "HOOD",
+    "at": "10:35",
+    "price": 68.43,
+    "or_high": 68.37,
+    "or_low": 67.22,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "META",
+    "at": "10:35",
+    "price": 678.11,
+    "or_high": 677.44,
+    "or_low": 660.53,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "ORCL",
+    "at": "10:35",
+    "price": 98.17,
+    "or_high": 98.16,
+    "or_low": 95.35,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "PYPL",
+    "at": "10:35",
+    "price": 55.02,
+    "or_high": 54.99,
+    "or_low": 54.51,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "SOFI",
+    "at": "10:35",
+    "price": 12.84,
+    "or_high": 12.76,
+    "or_low": 12.57,
+    "pct_over": 0.63
+   },
+   {
+    "symbol": "UPST",
+    "at": "10:35",
+    "price": 16.86,
+    "or_high": 16.8,
+    "or_low": 16.46,
+    "pct_over": 0.39
    }
   ],
-  "n_hits": 100,
+  "n_hits": 116,
   "entries": 3,
   "max_trades": 3
  },
@@ -2000,6 +2000,30 @@
  ],
  "decisions": [
   {
+   "ts": 1797003300,
+   "et": "2026-12-11 10:35",
+   "kind": "busy",
+   "text": "16 more breakouts (ABNB, AMZN, AVGO, BIDU, BLK, CPNG, DG, DIS ...) not taken: already in WMT (one trade at a time)",
+   "symbols": [
+    "ABNB",
+    "AMZN",
+    "AVGO",
+    "BIDU",
+    "BLK",
+    "CPNG",
+    "DG",
+    "DIS",
+    "EXPE",
+    "GM",
+    "HOOD",
+    "META",
+    "ORCL",
+    "PYPL",
+    "SOFI",
+    "UPST"
+   ]
+  },
+  {
    "ts": 1797003000,
    "et": "2026-12-11 10:30",
    "kind": "busy",
@@ -2998,24 +3022,6 @@
     "TJX",
     "TMO",
     "VZ"
-   ]
-  },
-  {
-   "ts": 1796741700,
-   "et": "2026-12-08 09:55",
-   "kind": "busy",
-   "text": "10 more breakouts (EXPE, LMT, MA, NU, PG, PYPL, QBTS, SCHW ...) not taken: already in MSFT (one trade at a time)",
-   "symbols": [
-    "EXPE",
-    "LMT",
-    "MA",
-    "NU",
-    "PG",
-    "PYPL",
-    "QBTS",
-    "SCHW",
-    "T",
-    "V"
    ]
   }
  ],
@@ -12499,6 +12505,11 @@
    "ts": 1797003191,
    "equity": 9272.39,
    "spy": 9283.3
+  },
+  {
+   "ts": 1797003504,
+   "equity": 9255.89,
+   "spy": 9302.12
   }
  ],
  "daily": [
@@ -12666,6 +12677,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797003504,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.3,
+   "errors": [],
+   "run_id": "48815792178",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797003191,
    "phase": "open",
@@ -13055,25 +13076,15 @@
    "errors": [],
    "run_id": "48403916666",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796849660,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 7.8,
-   "errors": [],
-   "run_id": "48402948494",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797003191,
+  "tick_at": 1797003504,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797003204,
-  "candidates": 46,
-  "charts_fetched": 48,
+  "yahoo_time": 1797003519,
+  "candidates": 49,
+  "charts_fetched": 51,
   "ok": true,
   "errors": [],
   "stale_data": false,

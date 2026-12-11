@@ -1449,7 +1449,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-11",
-  "last_bar_end": 1797003000,
+  "last_bar_end": 1797003300,
   "position": {
    "symbol": "WMT",
    "qty": 55,
@@ -1550,7 +1550,7 @@
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 100,
+  "triggers_seen": 116,
   "missed": [
    "BAC",
    "CMCSA",
@@ -1603,7 +1603,23 @@
    "MA",
    "SPOT",
    "TOST",
-   "ZM"
+   "ZM",
+   "ABNB",
+   "AMZN",
+   "AVGO",
+   "BIDU",
+   "BLK",
+   "CPNG",
+   "DG",
+   "DIS",
+   "EXPE",
+   "GM",
+   "HOOD",
+   "META",
+   "ORCL",
+   "PYPL",
+   "SOFI",
+   "UPST"
   ],
   "triggered": [
    "ADBE",
@@ -1705,7 +1721,23 @@
    "MA",
    "SPOT",
    "TOST",
-   "ZM"
+   "ZM",
+   "ABNB",
+   "AMZN",
+   "AVGO",
+   "BIDU",
+   "BLK",
+   "CPNG",
+   "DG",
+   "DIS",
+   "EXPE",
+   "GM",
+   "HOOD",
+   "META",
+   "ORCL",
+   "PYPL",
+   "SOFI",
+   "UPST"
   ],
   "hits": [
    {
@@ -2507,6 +2539,134 @@
     "or_high": 88.04,
     "or_low": 87.21,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "ABNB",
+    "at": "10:35",
+    "price": 189.95,
+    "or_high": 189.89,
+    "or_low": 187.37,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "AMZN",
+    "at": "10:35",
+    "price": 254.56,
+    "or_high": 253.94,
+    "or_low": 250.77,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "AVGO",
+    "at": "10:35",
+    "price": 338.13,
+    "or_high": 337.86,
+    "or_low": 329.56,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "BIDU",
+    "at": "10:35",
+    "price": 65.9,
+    "or_high": 65.83,
+    "or_low": 63.9,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "BLK",
+    "at": "10:35",
+    "price": 1100.27,
+    "or_high": 1098.86,
+    "or_low": 1083.17,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "CPNG",
+    "at": "10:35",
+    "price": 17.63,
+    "or_high": 17.61,
+    "or_low": 17.14,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "DG",
+    "at": "10:35",
+    "price": 139.62,
+    "or_high": 139.4,
+    "or_low": 136.8,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "DIS",
+    "at": "10:35",
+    "price": 133.69,
+    "or_high": 133.55,
+    "or_low": 132.5,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "EXPE",
+    "at": "10:35",
+    "price": 257.18,
+    "or_high": 256.18,
+    "or_low": 250.04,
+    "pct_over": 0.39
+   },
+   {
+    "symbol": "GM",
+    "at": "10:35",
+    "price": 84.3,
+    "or_high": 84.2,
+    "or_low": 81.58,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "HOOD",
+    "at": "10:35",
+    "price": 68.43,
+    "or_high": 68.37,
+    "or_low": 67.22,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "META",
+    "at": "10:35",
+    "price": 678.11,
+    "or_high": 677.44,
+    "or_low": 660.53,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "ORCL",
+    "at": "10:35",
+    "price": 98.17,
+    "or_high": 98.16,
+    "or_low": 95.35,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "PYPL",
+    "at": "10:35",
+    "price": 55.02,
+    "or_high": 54.99,
+    "or_low": 54.51,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "SOFI",
+    "at": "10:35",
+    "price": 12.84,
+    "or_high": 12.76,
+    "or_low": 12.57,
+    "pct_over": 0.63
+   },
+   {
+    "symbol": "UPST",
+    "at": "10:35",
+    "price": 16.86,
+    "or_high": 16.8,
+    "or_low": 16.46,
+    "pct_over": 0.39
    }
   ]
  },
@@ -2514,8 +2674,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 705.3300170898438,
-  "last_ts": 1797003000
+  "last": 706.760009765625,
+  "last_ts": 1797003300
  },
  "seen_trades": 0,
  "daily": [
