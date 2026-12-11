@@ -1,21 +1,21 @@
 {
- "updated": 1797002878,
- "updated_et": "2026-12-11 10:27 ET",
+ "updated": 1797003191,
+ "updated_et": "2026-12-11 10:33 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2371.27,
-  "equity": 9281.74,
-  "return": -0.07182600000000006,
+  "equity": 9272.39,
+  "return": -0.07276100000000008,
   "started": 1793559735
  },
  "spy": {
-  "value": 9284.75,
-  "return": -0.07152499999999995,
+  "value": 9283.3,
+  "return": -0.07167000000000012,
   "start_price": 759.47998046875,
-  "last": 705.4400024414062
+  "last": 705.3300170898438
  },
  "position": {
   "symbol": "WMT",
@@ -37,78 +37,6 @@
  "today": {
   "date": "2026-12-11",
   "hits": [
-   {
-    "symbol": "VZ",
-    "at": "09:55",
-    "price": 48.29,
-    "or_high": 48.25,
-    "or_low": 47.9,
-    "pct_over": 0.09
-   },
-   {
-    "symbol": "ZS",
-    "at": "09:55",
-    "price": 261.99,
-    "or_high": 261.89,
-    "or_low": 255.99,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "AAL",
-    "at": "10:00",
-    "price": 12.66,
-    "or_high": 12.65,
-    "or_low": 12.26,
-    "pct_over": 0.12
-   },
-   {
-    "symbol": "ABT",
-    "at": "10:00",
-    "price": 104.9,
-    "or_high": 104.39,
-    "or_low": 103.46,
-    "pct_over": 0.5
-   },
-   {
-    "symbol": "AMGN",
-    "at": "10:00",
-    "price": 474.12,
-    "or_high": 473.91,
-    "or_low": 470.89,
-    "pct_over": 0.05
-   },
-   {
-    "symbol": "BA",
-    "at": "10:00",
-    "price": 160.39,
-    "or_high": 160.15,
-    "or_low": 158.81,
-    "pct_over": 0.15
-   },
-   {
-    "symbol": "DLTR",
-    "at": "10:00",
-    "price": 149.39,
-    "or_high": 148.28,
-    "or_low": 145.5,
-    "pct_over": 0.75
-   },
-   {
-    "symbol": "GILD",
-    "at": "10:00",
-    "price": 169.44,
-    "or_high": 169.38,
-    "or_low": 168.39,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "JNJ",
-    "at": "10:00",
-    "price": 259.52,
-    "or_high": 259.36,
-    "or_low": 257.04,
-    "pct_over": 0.06
-   },
    {
     "symbol": "LULU",
     "at": "10:00",
@@ -516,9 +444,81 @@
     "or_high": 167.92,
     "or_low": 164.47,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "ADI",
+    "at": "10:30",
+    "price": 334.16,
+    "or_high": 333.4,
+    "or_low": 328.7,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "COF",
+    "at": "10:30",
+    "price": 172.28,
+    "or_high": 172.14,
+    "or_low": 169.48,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "F",
+    "at": "10:30",
+    "price": 11.81,
+    "or_high": 11.77,
+    "or_low": 11.49,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "HD",
+    "at": "10:30",
+    "price": 350.67,
+    "or_high": 350.08,
+    "or_low": 346.59,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "LOW",
+    "at": "10:30",
+    "price": 233.62,
+    "or_high": 233.5,
+    "or_low": 230.25,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "MA",
+    "at": "10:30",
+    "price": 665.46,
+    "or_high": 664.95,
+    "or_low": 656.56,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "SPOT",
+    "at": "10:30",
+    "price": 640.49,
+    "or_high": 639.39,
+    "or_low": 631.0,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "TOST",
+    "at": "10:30",
+    "price": 32.85,
+    "or_high": 32.82,
+    "or_low": 32.4,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "ZM",
+    "at": "10:30",
+    "price": 88.12,
+    "or_high": 88.04,
+    "or_low": 87.21,
+    "pct_over": 0.09
    }
   ],
-  "n_hits": 91,
+  "n_hits": 100,
   "entries": 3,
   "max_trades": 3
  },
@@ -2000,6 +2000,23 @@
  ],
  "decisions": [
   {
+   "ts": 1797003000,
+   "et": "2026-12-11 10:30",
+   "kind": "busy",
+   "text": "9 more breakouts (ADI, COF, F, HD, LOW, MA, SPOT, TOST ...) not taken: already in WMT (one trade at a time)",
+   "symbols": [
+    "ADI",
+    "COF",
+    "F",
+    "HD",
+    "LOW",
+    "MA",
+    "SPOT",
+    "TOST",
+    "ZM"
+   ]
+  },
+  {
    "ts": 1797002700,
    "et": "2026-12-11 10:25",
    "kind": "busy",
@@ -3000,13 +3017,6 @@
     "T",
     "V"
    ]
-  },
-  {
-   "ts": 1796741400,
-   "et": "2026-12-08 09:50",
-   "kind": "fill",
-   "text": "BUY 14 MSFT filled at $474.11 (next bar's open $474.02 + slippage). Stop $466.92, target $481.12",
-   "symbol": "MSFT"
   }
  ],
  "equity": [
@@ -12484,6 +12494,11 @@
    "ts": 1797002878,
    "equity": 9281.74,
    "spy": 9284.75
+  },
+  {
+   "ts": 1797003191,
+   "equity": 9272.39,
+   "spy": 9283.3
   }
  ],
  "daily": [
@@ -12651,6 +12666,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797003191,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.1,
+   "errors": [],
+   "run_id": "48814798852",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797002878,
    "phase": "open",
@@ -13040,29 +13065,19 @@
    "errors": [],
    "run_id": "48402948494",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796849346,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.4,
-   "errors": [],
-   "run_id": "48401952040",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797002878,
+  "tick_at": 1797003191,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797002902,
-  "candidates": 54,
-  "charts_fetched": 56,
+  "yahoo_time": 1797003204,
+  "candidates": 46,
+  "charts_fetched": 48,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.4,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
