@@ -1,21 +1,21 @@
 {
- "updated": 1797002250,
- "updated_et": "2026-12-11 10:17 ET",
+ "updated": 1797002563,
+ "updated_et": "2026-12-11 10:22 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2371.27,
-  "equity": 9308.96,
-  "return": -0.06910400000000005,
+  "equity": 9294.58,
+  "return": -0.070542,
   "started": 1793559735
  },
  "spy": {
-  "value": 9263.49,
-  "return": -0.07365100000000002,
+  "value": 9256.98,
+  "return": -0.07430200000000009,
   "start_price": 759.47998046875,
-  "last": 703.8250122070312
+  "last": 703.3300170898438
  },
  "position": {
   "symbol": "WMT",
@@ -37,78 +37,6 @@
  "today": {
   "date": "2026-12-11",
   "hits": [
-   {
-    "symbol": "SYK",
-    "at": "09:50",
-    "price": 300.98,
-    "or_high": 300.62,
-    "or_low": 295.77,
-    "pct_over": 0.12
-   },
-   {
-    "symbol": "TJX",
-    "at": "09:50",
-    "price": 135.61,
-    "or_high": 135.58,
-    "or_low": 133.64,
-    "pct_over": 0.02
-   },
-   {
-    "symbol": "TSM",
-    "at": "09:50",
-    "price": 325.05,
-    "or_high": 324.87,
-    "or_low": 321.81,
-    "pct_over": 0.06
-   },
-   {
-    "symbol": "TTD",
-    "at": "09:50",
-    "price": 14.71,
-    "or_high": 14.68,
-    "or_low": 14.44,
-    "pct_over": 0.2
-   },
-   {
-    "symbol": "ARM",
-    "at": "09:55",
-    "price": 154.36,
-    "or_high": 153.84,
-    "or_low": 150.48,
-    "pct_over": 0.34
-   },
-   {
-    "symbol": "BKNG",
-    "at": "09:55",
-    "price": 155.72,
-    "or_high": 155.45,
-    "or_low": 154.06,
-    "pct_over": 0.17
-   },
-   {
-    "symbol": "CHWY",
-    "at": "09:55",
-    "price": 25.98,
-    "or_high": 25.75,
-    "or_low": 24.8,
-    "pct_over": 0.86
-   },
-   {
-    "symbol": "DELL",
-    "at": "09:55",
-    "price": 308.36,
-    "or_high": 308.03,
-    "or_low": 295.01,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "GS",
-    "at": "09:55",
-    "price": 793.44,
-    "or_high": 791.89,
-    "or_low": 785.79,
-    "pct_over": 0.2
-   },
    {
     "symbol": "LUV",
     "at": "09:55",
@@ -516,9 +444,81 @@
     "or_high": 110.19,
     "or_low": 107.0,
     "pct_over": 0.2
+   },
+   {
+    "symbol": "APO",
+    "at": "10:20",
+    "price": 113.68,
+    "or_high": 113.61,
+    "or_low": 111.71,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "BX",
+    "at": "10:20",
+    "price": 114.11,
+    "or_high": 113.85,
+    "or_low": 112.21,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "DAL",
+    "at": "10:20",
+    "price": 85.0,
+    "or_high": 84.83,
+    "or_low": 83.06,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "MMM",
+    "at": "10:20",
+    "price": 188.14,
+    "or_high": 187.97,
+    "or_low": 184.41,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "PNC",
+    "at": "10:20",
+    "price": 200.8,
+    "or_high": 200.15,
+    "or_low": 198.33,
+    "pct_over": 0.33
+   },
+   {
+    "symbol": "UPS",
+    "at": "10:20",
+    "price": 110.27,
+    "or_high": 110.04,
+    "or_low": 108.5,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "USB",
+    "at": "10:20",
+    "price": 53.35,
+    "or_high": 53.28,
+    "or_low": 52.97,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "V",
+    "at": "10:20",
+    "price": 432.25,
+    "or_high": 432.05,
+    "or_low": 425.8,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "WFC",
+    "at": "10:20",
+    "price": 76.8,
+    "or_high": 76.73,
+    "or_low": 76.05,
+    "pct_over": 0.09
    }
   ],
-  "n_hits": 74,
+  "n_hits": 83,
   "entries": 3,
   "max_trades": 3
  },
@@ -2000,6 +2000,23 @@
  ],
  "decisions": [
   {
+   "ts": 1797002400,
+   "et": "2026-12-11 10:20",
+   "kind": "busy",
+   "text": "9 more breakouts (APO, BX, DAL, MMM, PNC, UPS, USB, V ...) not taken: already in WMT (one trade at a time)",
+   "symbols": [
+    "APO",
+    "BX",
+    "DAL",
+    "MMM",
+    "PNC",
+    "UPS",
+    "USB",
+    "V",
+    "WFC"
+   ]
+  },
+  {
    "ts": 1797002100,
    "et": "2026-12-11 10:15",
    "kind": "busy",
@@ -3029,18 +3046,6 @@
     "DUOL",
     "UPST"
    ]
-  },
-  {
-   "ts": 1796668800,
-   "et": "2026-12-07 13:40",
-   "kind": "skip",
-   "text": "CMCSA triggered but skipped. trader-risk BLOCK: daily loss: $211.72 already at risk today plus $99.63 for this one = $311.35, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "CMCSA",
-   "why": {
-    "scanner": "CMCSA: the 13:35 bar closed at $25.36, above the 15-min opening range high $25.15 (range 24.75-25.15)",
-    "exit": "plan: entry $25.36, stop $24.95 (opening-range midpoint), target $25.77 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on CMCSA: 243 shares, bound by your $100 max loss per trade (243 x 0.41 = $99.63 at the stop) (limits: max loss 243; position cap 281; max order 315; cash 338)"
-   }
   }
  ],
  "equity": [
@@ -12508,6 +12513,11 @@
    "ts": 1797002250,
    "equity": 9308.96,
    "spy": 9263.49
+  },
+  {
+   "ts": 1797002563,
+   "equity": 9294.58,
+   "spy": 9256.98
   }
  ],
  "daily": [
@@ -12675,6 +12685,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797002563,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 21.4,
+   "errors": [],
+   "run_id": "48812789997",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797002250,
    "phase": "open",
@@ -13064,29 +13084,19 @@
    "errors": [],
    "run_id": "48400971997",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796848720,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 7.5,
-   "errors": [],
-   "run_id": "48400000817",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797002250,
+  "tick_at": 1797002563,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797002264,
+  "yahoo_time": 1797002583,
   "candidates": 43,
   "charts_fetched": 45,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
