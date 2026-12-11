@@ -1449,7 +1449,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-11",
-  "last_bar_end": 1797001800,
+  "last_bar_end": 1797002100,
   "position": {
    "symbol": "WMT",
    "qty": 55,
@@ -1550,7 +1550,7 @@
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 69,
+  "triggers_seen": 74,
   "missed": [
    "BAC",
    "CMCSA",
@@ -1572,7 +1572,12 @@
    "LLY",
    "MS",
    "TGT",
-   "WDC"
+   "WDC",
+   "BMY",
+   "ENPH",
+   "GD",
+   "OKTA",
+   "UAL"
   ],
   "triggered": [
    "ADBE",
@@ -1643,7 +1648,12 @@
    "LLY",
    "MS",
    "TGT",
-   "WDC"
+   "WDC",
+   "BMY",
+   "ENPH",
+   "GD",
+   "OKTA",
+   "UAL"
   ],
   "hits": [
    {
@@ -2197,6 +2207,46 @@
     "or_high": 299.45,
     "or_low": 290.11,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "BMY",
+    "at": "10:15",
+    "price": 61.2,
+    "or_high": 61.01,
+    "or_low": 60.61,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "ENPH",
+    "at": "10:15",
+    "price": 20.25,
+    "or_high": 20.2,
+    "or_low": 19.75,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "GD",
+    "at": "10:15",
+    "price": 376.78,
+    "or_high": 376.12,
+    "or_low": 374.43,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "OKTA",
+    "at": "10:15",
+    "price": 195.27,
+    "or_high": 195.0,
+    "or_low": 191.36,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "UAL",
+    "at": "10:15",
+    "price": 110.4,
+    "or_high": 110.19,
+    "or_low": 107.0,
+    "pct_over": 0.2
    }
   ]
  },
@@ -2204,8 +2254,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 703.8499755859375,
-  "last_ts": 1797001800
+  "last": 703.8250122070312,
+  "last_ts": 1797002100
  },
  "seen_trades": 0,
  "daily": [
