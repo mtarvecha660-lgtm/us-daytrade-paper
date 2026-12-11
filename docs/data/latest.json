@@ -1,49 +1,39 @@
 {
- "updated": 1797001309,
- "updated_et": "2026-12-11 10:01 ET",
+ "updated": 1797001623,
+ "updated_et": "2026-12-11 10:07 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9329.6,
-  "equity": 9329.6,
-  "return": -0.06703999999999999,
+  "cash": 2371.27,
+  "equity": 9287.23,
+  "return": -0.07127700000000003,
   "started": 1793559735
  },
  "spy": {
-  "value": 9244.73,
-  "return": -0.07552700000000001,
+  "value": 9256.58,
+  "return": -0.07434200000000002,
   "start_price": 759.47998046875,
-  "last": 702.4000244140625
+  "last": 703.2999877929688
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "WMT",
   "qty": 55,
-  "plan": {
-   "symbol": "WMT",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-11",
-   "entry_time": "10:00 AM",
-   "entry": 126.47,
-   "stop": 125.14,
-   "target": 127.8,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 126.5152,
+  "entry_et": "10:00",
+  "stop": 125.14,
+  "target": 127.8,
+  "last": null,
   "why": {
    "scanner": "WMT: the 09:55 bar closed at $126.47, above the 15-min opening range high $125.95 (range 124.34-125.95)",
    "exit": "plan: entry $126.47, stop $125.14 (opening-range midpoint), target $127.80 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on WMT: 55 shares, bound by your position cap (55 x 1.33 = $73.15 at the stop) (limits: max loss 75; position cap 55; max order 63; cash 66)",
    "risk": "trader-risk PASS: entry 126.47 (the latest price), stop 125.14, target 127.80: risk 1.33 a share; max loss $73.15 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $161.55 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1797001200,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-11",
   "hits": [
@@ -430,13 +420,85 @@
     "or_high": 125.95,
     "or_low": 124.34,
     "pct_over": 0.42
+   },
+   {
+    "symbol": "BAC",
+    "at": "10:05",
+    "price": 45.44,
+    "or_high": 45.43,
+    "or_low": 45.03,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "CMCSA",
+    "at": "10:05",
+    "price": 26.42,
+    "or_high": 26.32,
+    "or_low": 26.16,
+    "pct_over": 0.36
+   },
+   {
+    "symbol": "CVNA",
+    "at": "10:05",
+    "price": 77.54,
+    "or_high": 77.49,
+    "or_low": 76.08,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "ISRG",
+    "at": "10:05",
+    "price": 400.65,
+    "or_high": 400.55,
+    "or_low": 396.99,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "MELI",
+    "at": "10:05",
+    "price": 1462.98,
+    "or_high": 1462.39,
+    "or_low": 1438.5,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "RIVN",
+    "at": "10:05",
+    "price": 11.55,
+    "or_high": 11.43,
+    "or_low": 11.03,
+    "pct_over": 1.01
+   },
+   {
+    "symbol": "RTX",
+    "at": "10:05",
+    "price": 207.46,
+    "or_high": 207.0,
+    "or_low": 204.89,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "SE",
+    "at": "10:05",
+    "price": 71.56,
+    "or_high": 71.31,
+    "or_low": 68.0,
+    "pct_over": 0.35
+   },
+   {
+    "symbol": "Z",
+    "at": "10:05",
+    "price": 29.35,
+    "or_high": 29.17,
+    "or_low": 28.42,
+    "pct_over": 0.62
    }
   ],
-  "n_hits": 48,
+  "n_hits": 57,
   "entries": 3,
   "max_trades": 3
  },
- "next_move": "Buying 55 WMT at the next bar's open (signal at 10:00 ET). Then: stop $125.14, target $127.80.",
+ "next_move": "Holding 55 WMT bought at $126.52. It sells at the stop $125.14, the target $127.80, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 60,
   "wins": 28,
@@ -1914,6 +1976,30 @@
  ],
  "decisions": [
   {
+   "ts": 1797001500,
+   "et": "2026-12-11 10:05",
+   "kind": "busy",
+   "text": "9 more breakouts (BAC, CMCSA, CVNA, ISRG, MELI, RIVN, RTX, SE ...) not taken: already in WMT (one trade at a time)",
+   "symbols": [
+    "BAC",
+    "CMCSA",
+    "CVNA",
+    "ISRG",
+    "MELI",
+    "RIVN",
+    "RTX",
+    "SE",
+    "Z"
+   ]
+  },
+  {
+   "ts": 1797001200,
+   "et": "2026-12-11 10:00",
+   "kind": "fill",
+   "text": "BUY 55 WMT filled at $126.52 (next bar's open $126.49 + slippage). Stop $125.14, target $127.80",
+   "symbol": "WMT"
+  },
+  {
    "ts": 1797001200,
    "et": "2026-12-11 10:00",
    "kind": "order",
@@ -2921,30 +3007,6 @@
     "scanner": "NU: the 13:25 bar closed at $12.26, above the 15-min opening range high $12.26 (range 11.99-12.26)",
     "exit": "plan: entry $12.26, stop $12.12 (opening-range midpoint), target $12.40 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on NU: 582 shares, bound by your position cap (582 x 0.14 = $81.48 at the stop) (limits: max loss 714; position cap 582; max order 652; cash 699)"
-   }
-  },
-  {
-   "ts": 1796667000,
-   "et": "2026-12-07 13:10",
-   "kind": "skip",
-   "text": "SBUX triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "SBUX",
-   "why": {
-    "scanner": "SBUX: the 13:05 bar closed at $110.81, above the 15-min opening range high $110.79 (range 109.68-110.79)",
-    "exit": "plan: entry $110.81, stop $110.23 (opening-range midpoint), target $111.39 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on SBUX: 64 shares, bound by your position cap (64 x 0.58 = $37.12 at the stop) (limits: max loss 172; position cap 64; max order 72; cash 77)"
-   }
-  },
-  {
-   "ts": 1796663400,
-   "et": "2026-12-07 12:10",
-   "kind": "skip",
-   "text": "AMAT triggered but skipped. trader-risk BLOCK: daily loss: $211.72 already at risk today plus $93.28 for this one = $305, over your $300 daily loss limit; trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "AMAT",
-   "why": {
-    "scanner": "AMAT: the 12:05 bar closed at $312.04, above the 15-min opening range high $311.57 (range 304.03-311.57)",
-    "exit": "plan: entry $312.04, stop $307.80 (opening-range midpoint), target $316.28 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on AMAT: 22 shares, bound by your position cap (22 x 4.24 = $93.28 at the stop) (limits: max loss 23; position cap 22; max order 25; cash 27)"
    }
   }
  ],
@@ -12398,6 +12460,11 @@
    "ts": 1797001309,
    "equity": 9329.6,
    "spy": 9244.73
+  },
+  {
+   "ts": 1797001623,
+   "equity": 9287.23,
+   "spy": 9256.58
   }
  ],
  "daily": [
@@ -12565,6 +12632,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797001623,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 14.5,
+   "errors": [],
+   "run_id": "48809805315",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797001309,
    "phase": "open",
@@ -12954,25 +13031,15 @@
    "errors": [],
    "run_id": "48397973570",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796847784,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 6.9,
-   "errors": [],
-   "run_id": "48396959733",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797001309,
+  "tick_at": 1797001623,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797001323,
-  "candidates": 34,
-  "charts_fetched": 36,
+  "yahoo_time": 1797001636,
+  "candidates": 44,
+  "charts_fetched": 46,
   "ok": true,
   "errors": [],
   "stale_data": false,

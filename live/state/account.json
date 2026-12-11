@@ -1,5 +1,5 @@
 {
- "cash": 9329.6032,
+ "cash": 2371.2672,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1449,11 +1449,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-11",
-  "last_bar_end": 1797001200,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1797001500,
+  "position": {
    "symbol": "WMT",
    "qty": 55,
+   "entry_fill": 126.5152,
+   "entry_ts": 1797001200,
    "plan": {
     "symbol": "WMT",
     "side": "buy",
@@ -1465,7 +1466,8 @@
     "target": 127.8,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 126.48989868164062
    },
    "why": {
     "scanner": "WMT: the 09:55 bar closed at $126.47, above the 15-min opening range high $125.95 (range 124.34-125.95)",
@@ -1474,9 +1476,9 @@
     "risk": "trader-risk PASS: entry 126.47 (the latest price), stop 125.14, target 127.80: risk 1.33 a share; max loss $73.15 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $161.55 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1797001200,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1536,12 +1538,30 @@
     "kind": "entry",
     "max_loss": 73.15,
     "at": "2026-12-11T10:00:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-11",
+    "symbol": "WMT",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 55
    }
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 48,
-  "missed": [],
+  "triggers_seen": 57,
+  "missed": [
+   "BAC",
+   "CMCSA",
+   "CVNA",
+   "ISRG",
+   "MELI",
+   "RIVN",
+   "RTX",
+   "SE",
+   "Z"
+  ],
   "triggered": [
    "ADBE",
    "AMAT",
@@ -1590,7 +1610,16 @@
    "REGN",
    "TMUS",
    "VRTX",
-   "WMT"
+   "WMT",
+   "BAC",
+   "CMCSA",
+   "CVNA",
+   "ISRG",
+   "MELI",
+   "RIVN",
+   "RTX",
+   "SE",
+   "Z"
   ],
   "hits": [
    {
@@ -1976,6 +2005,78 @@
     "or_high": 125.95,
     "or_low": 124.34,
     "pct_over": 0.42
+   },
+   {
+    "symbol": "BAC",
+    "at": "10:05",
+    "price": 45.44,
+    "or_high": 45.43,
+    "or_low": 45.03,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "CMCSA",
+    "at": "10:05",
+    "price": 26.42,
+    "or_high": 26.32,
+    "or_low": 26.16,
+    "pct_over": 0.36
+   },
+   {
+    "symbol": "CVNA",
+    "at": "10:05",
+    "price": 77.54,
+    "or_high": 77.49,
+    "or_low": 76.08,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "ISRG",
+    "at": "10:05",
+    "price": 400.65,
+    "or_high": 400.55,
+    "or_low": 396.99,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "MELI",
+    "at": "10:05",
+    "price": 1462.98,
+    "or_high": 1462.39,
+    "or_low": 1438.5,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "RIVN",
+    "at": "10:05",
+    "price": 11.55,
+    "or_high": 11.43,
+    "or_low": 11.03,
+    "pct_over": 1.01
+   },
+   {
+    "symbol": "RTX",
+    "at": "10:05",
+    "price": 207.46,
+    "or_high": 207.0,
+    "or_low": 204.89,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "SE",
+    "at": "10:05",
+    "price": 71.56,
+    "or_high": 71.31,
+    "or_low": 68.0,
+    "pct_over": 0.35
+   },
+   {
+    "symbol": "Z",
+    "at": "10:05",
+    "price": 29.35,
+    "or_high": 29.17,
+    "or_low": 28.42,
+    "pct_over": 0.62
    }
   ]
  },
@@ -1983,8 +2084,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 702.4000244140625,
-  "last_ts": 1797001200
+  "last": 703.2999877929688,
+  "last_ts": 1797001500
  },
  "seen_trades": 0,
  "daily": [
