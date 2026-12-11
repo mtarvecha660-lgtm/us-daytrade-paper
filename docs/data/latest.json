@@ -1,47 +1,47 @@
 {
- "updated": 1797000689,
- "updated_et": "2026-12-11 09:51 ET",
+ "updated": 1797000997,
+ "updated_et": "2026-12-11 09:56 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 9365.1,
-  "equity": 9365.1,
-  "return": -0.06348999999999994,
+  "cash": 9427.46,
+  "equity": 9427.46,
+  "return": -0.05725400000000014,
   "started": 1793559735
  },
  "spy": {
-  "value": 9257.37,
-  "return": -0.07426299999999997,
+  "value": 9266.45,
+  "return": -0.07335499999999995,
   "start_price": 759.47998046875,
-  "last": 703.3599853515625
+  "last": 704.0499877929688
  },
  "position": null,
  "pending": {
-  "symbol": "AMD",
-  "qty": 17,
+  "symbol": "DELL",
+  "qty": 14,
   "plan": {
-   "symbol": "AMD",
+   "symbol": "DELL",
    "side": "buy",
    "setup": "orb",
    "date": "2026-12-11",
-   "entry_time": "9:50 AM",
-   "entry": 409.98,
-   "stop": 406.11,
-   "target": 413.85,
+   "entry_time": "9:55 AM",
+   "entry": 308.36,
+   "stop": 301.52,
+   "target": 315.2,
    "stop_label": "opening-range midpoint",
    "target_label": "1R (one times the risk)",
    "flat_by": "15:55"
   },
   "why": {
-   "scanner": "AMD: the 09:45 bar closed at $409.98, above the 15-min opening range high $409.51 (range 402.71-409.51)",
-   "exit": "plan: entry $409.98, stop $406.11 (opening-range midpoint), target $413.85 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on AMD: 17 shares, bound by your position cap (17 x 3.87 = $65.79 at the stop) (limits: max loss 25; position cap 17; max order 19; cash 20)",
-   "risk": "trader-risk PASS: entry 409.98 (the plan's entry), stop 406.11, target 413.85: risk 3.87 a share; max loss $65.79 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+   "scanner": "DELL: the 09:50 bar closed at $308.36, above the 15-min opening range high $308.03 (range 295.01-308.03)",
+   "exit": "plan: entry $308.36, stop $301.52 (opening-range midpoint), target $315.20 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on DELL: 14 shares, bound by your $100 max loss per trade (14 x 6.84 = $95.76 at the stop) (limits: max loss 14; position cap 22; max order 25; cash 27)",
+   "risk": "trader-risk PASS: entry 308.36 (the plan's entry), stop 301.52, target 315.20: risk 6.84 a share; max loss $95.76 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $65.79 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
   },
-  "decided_ts": 1797000600,
+  "decided_ts": 1797000900,
   "late": false
  },
  "today": {
@@ -190,28 +190,148 @@
     "or_high": 14.68,
     "or_low": 14.44,
     "pct_over": 0.2
+   },
+   {
+    "symbol": "ARM",
+    "at": "09:55",
+    "price": 154.36,
+    "or_high": 153.84,
+    "or_low": 150.48,
+    "pct_over": 0.34
+   },
+   {
+    "symbol": "BKNG",
+    "at": "09:55",
+    "price": 155.72,
+    "or_high": 155.45,
+    "or_low": 154.06,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "CHWY",
+    "at": "09:55",
+    "price": 25.98,
+    "or_high": 25.75,
+    "or_low": 24.8,
+    "pct_over": 0.86
+   },
+   {
+    "symbol": "DELL",
+    "at": "09:55",
+    "price": 308.36,
+    "or_high": 308.03,
+    "or_low": 295.01,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "GS",
+    "at": "09:55",
+    "price": 793.44,
+    "or_high": 791.89,
+    "or_low": 785.79,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "LUV",
+    "at": "09:55",
+    "price": 44.06,
+    "or_high": 44.03,
+    "or_low": 42.65,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "NOC",
+    "at": "09:55",
+    "price": 575.41,
+    "or_high": 575.29,
+    "or_low": 571.25,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "NU",
+    "at": "09:55",
+    "price": 12.7,
+    "or_high": 12.67,
+    "or_low": 12.28,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "RKT",
+    "at": "09:55",
+    "price": 15.48,
+    "or_high": 15.4,
+    "or_low": 15.09,
+    "pct_over": 0.49
+   },
+   {
+    "symbol": "ROST",
+    "at": "09:55",
+    "price": 192.5,
+    "or_high": 192.38,
+    "or_low": 189.96,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "SHOP",
+    "at": "09:55",
+    "price": 150.14,
+    "or_high": 150.0,
+    "or_low": 146.62,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "SWKS",
+    "at": "09:55",
+    "price": 75.61,
+    "or_high": 75.55,
+    "or_low": 74.15,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "T",
+    "at": "09:55",
+    "price": 22.53,
+    "or_high": 22.52,
+    "or_low": 22.34,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "VZ",
+    "at": "09:55",
+    "price": 48.29,
+    "or_high": 48.25,
+    "or_low": 47.9,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "ZS",
+    "at": "09:55",
+    "price": 261.99,
+    "or_high": 261.89,
+    "or_low": 255.99,
+    "pct_over": 0.04
    }
   ],
-  "n_hits": 18,
-  "entries": 1,
+  "n_hits": 33,
+  "entries": 2,
   "max_trades": 3
  },
- "next_move": "Buying 17 AMD at the next bar's open (signal at 09:50 ET). Then: stop $406.11, target $413.85.",
+ "next_move": "Buying 14 DELL at the next bar's open (signal at 09:55 ET). Then: stop $301.52, target $315.20.",
  "stats": {
-  "trades": 58,
-  "wins": 27,
-  "win_rate": 0.46551724137931033,
-  "avg_r": -0.08108620689655174,
-  "t_stat_r": -0.69316845256789,
-  "net_pnl": -634.93,
-  "profit_factor": 0.6995580413756555,
-  "expectancy_usd": -10.95,
-  "avg_win": 54.76,
+  "trades": 59,
+  "wins": 28,
+  "win_rate": 0.4745762711864407,
+  "avg_r": -0.0636440677966102,
+  "t_stat_r": -0.5472652610465091,
+  "net_pnl": -572.57,
+  "profit_factor": 0.7290661139817918,
+  "expectancy_usd": -9.7,
+  "avg_win": 55.03,
   "avg_loss": -68.17,
-  "costs_usd": 119.24,
+  "costs_usd": 120.63,
   "exits": {
    "stop": 23,
-   "target": 19,
+   "target": 20,
    "flat-by": 16
   }
  },
@@ -231,6 +351,30 @@
  },
  "intraday_max_drawdown": -0.09675026881693727,
  "trades": [
+  {
+   "date": "2026-12-11",
+   "symbol": "AMD",
+   "qty": 17,
+   "entry_et": "09:50",
+   "entry_fill": 410.182,
+   "exit_et": "09:55",
+   "exit_fill": 413.85,
+   "exit_reason": "target $413.85 hit (1R)",
+   "stop": 406.11,
+   "target": 413.85,
+   "pnl": 62.36,
+   "r": 0.948,
+   "risk_usd": 65.79,
+   "cost_usd": 1.39,
+   "why": {
+    "scanner": "AMD: the 09:45 bar closed at $409.98, above the 15-min opening range high $409.51 (range 402.71-409.51)",
+    "exit": "plan: entry $409.98, stop $406.11 (opening-range midpoint), target $413.85 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AMD: 17 shares, bound by your position cap (17 x 3.87 = $65.79 at the stop) (limits: max loss 25; position cap 17; max order 19; cash 20)",
+    "risk": "trader-risk PASS: entry 409.98 (the plan's entry), stop 406.11, target 413.85: risk 3.87 a share; max loss $65.79 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-10",
    "symbol": "CCL",
@@ -1626,6 +1770,50 @@
  ],
  "decisions": [
   {
+   "ts": 1797000900,
+   "et": "2026-12-11 09:55",
+   "kind": "order",
+   "text": "BUY 14 DELL at market (decided on the 09:55 close). opening-range breakout on DELL: 14 shares, bound by your $100 max loss per trade (14 x 6.84 = $95.76 at the stop) (limits: max loss 14; position cap 22; max order 25; cash 27)",
+   "symbol": "DELL",
+   "why": {
+    "scanner": "DELL: the 09:50 bar closed at $308.36, above the 15-min opening range high $308.03 (range 295.01-308.03)",
+    "exit": "plan: entry $308.36, stop $301.52 (opening-range midpoint), target $315.20 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on DELL: 14 shares, bound by your $100 max loss per trade (14 x 6.84 = $95.76 at the stop) (limits: max loss 14; position cap 22; max order 25; cash 27)",
+    "risk": "trader-risk PASS: entry 308.36 (the plan's entry), stop 301.52, target 315.20: risk 6.84 a share; max loss $95.76 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $65.79 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": [
+    "GS",
+    "SHOP",
+    "NU",
+    "CHWY",
+    "T",
+    "BKNG",
+    "ARM",
+    "VZ",
+    "ZS",
+    "RKT",
+    "LUV",
+    "NOC",
+    "ROST",
+    "SWKS"
+   ]
+  },
+  {
+   "ts": 1797000900,
+   "et": "2026-12-11 09:55",
+   "kind": "exit",
+   "text": "SELL 17 AMD at $413.85: target $413.85 hit (1R). P&L $+62.36 (+0.95R)",
+   "symbol": "AMD"
+  },
+  {
+   "ts": 1797000600,
+   "et": "2026-12-11 09:50",
+   "kind": "fill",
+   "text": "BUY 17 AMD filled at $410.18 (next bar's open $410.10 + slippage). Stop $406.11, target $413.85",
+   "symbol": "AMD"
+  },
+  {
    "ts": 1797000600,
    "et": "2026-12-11 09:50",
    "kind": "order",
@@ -2596,39 +2784,6 @@
    "kind": "fill",
    "text": "BUY 27 MDB filled at $264.09 (next bar's open $264.04 + slippage). Stop $260.99, target $267.91",
    "symbol": "MDB"
-  },
-  {
-   "ts": 1796659500,
-   "et": "2026-12-07 11:05",
-   "kind": "order",
-   "text": "BUY 27 MDB at market (decided on the 11:05 close). opening-range breakout on MDB: 27 shares, bound by your position cap (27 x 3.46 = $93.42 at the stop) (limits: max loss 28; position cap 27; max order 30; cash 32)",
-   "symbol": "MDB",
-   "why": {
-    "scanner": "MDB: the 11:00 bar closed at $264.45, above the 15-min opening range high $264.44 (range 257.54-264.44)",
-    "exit": "plan: entry $264.45, stop $260.99 (opening-range midpoint), target $267.91 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on MDB: 27 shares, bound by your position cap (27 x 3.46 = $93.42 at the stop) (limits: max loss 28; position cap 27; max order 30; cash 32)",
-    "risk": "trader-risk PASS: entry 264.45 (the latest price), stop 260.99, target 267.91: risk 3.46 a share; max loss $93.42 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $118.30 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": []
-  },
-  {
-   "ts": 1796658900,
-   "et": "2026-12-07 10:55",
-   "kind": "exit",
-   "text": "SELL 22 MRNA at $249.99: stop $250.04 hit. P&L $-93.96 (-0.98R)",
-   "symbol": "MRNA"
-  },
-  {
-   "ts": 1796658000,
-   "et": "2026-12-07 10:40",
-   "kind": "busy",
-   "text": "3 more breakouts (DELL, F, SEDG) not taken: already in MRNA (one trade at a time)",
-   "symbols": [
-    "DELL",
-    "F",
-    "SEDG"
-   ]
   }
  ],
  "equity": [
@@ -12071,6 +12226,11 @@
    "ts": 1797000689,
    "equity": 9365.1,
    "spy": 9257.37
+  },
+  {
+   "ts": 1797000997,
+   "equity": 9427.46,
+   "spy": 9266.45
   }
  ],
  "daily": [
@@ -12238,6 +12398,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797000997,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 19.4,
+   "errors": [],
+   "run_id": "48807828279",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797000689,
    "phase": "open",
@@ -12627,29 +12797,19 @@
    "errors": [],
    "run_id": "48395947527",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796847154,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.3,
-   "errors": [],
-   "run_id": "48394889417",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797000689,
+  "tick_at": 1797000997,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797000702,
-  "candidates": 50,
-  "charts_fetched": 51,
+  "yahoo_time": 1797001014,
+  "candidates": 61,
+  "charts_fetched": 63,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

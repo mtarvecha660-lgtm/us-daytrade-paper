@@ -1,5 +1,5 @@
 {
- "cash": 9365.1002,
+ "cash": 9427.4562,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1395,30 +1395,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-11",
-  "last_bar_end": 1797000600,
-  "position": null,
-  "pending": {
+  },
+  {
+   "date": "2026-12-11",
    "symbol": "AMD",
    "qty": 17,
-   "plan": {
-    "symbol": "AMD",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-11",
-    "entry_time": "9:50 AM",
-    "entry": 409.98,
-    "stop": 406.11,
-    "target": 413.85,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
-   },
+   "entry_et": "09:50",
+   "entry_fill": 410.182,
+   "exit_et": "09:55",
+   "exit_fill": 413.85,
+   "exit_reason": "target $413.85 hit (1R)",
+   "stop": 406.11,
+   "target": 413.85,
+   "pnl": 62.36,
+   "r": 0.948,
+   "risk_usd": 65.79,
+   "cost_usd": 1.39,
    "why": {
     "scanner": "AMD: the 09:45 bar closed at $409.98, above the 15-min opening range high $409.51 (range 402.71-409.51)",
     "exit": "plan: entry $409.98, stop $406.11 (opening-range midpoint), target $413.85 (1R (one times the risk)), flat by 15:55 ET",
@@ -1426,7 +1418,39 @@
     "risk": "trader-risk PASS: entry 409.98 (the plan's entry), stop 406.11, target 413.85: risk 3.87 a share; max loss $65.79 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1797000600,
+   "late": false
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-11",
+  "last_bar_end": 1797000900,
+  "position": null,
+  "pending": {
+   "symbol": "DELL",
+   "qty": 14,
+   "plan": {
+    "symbol": "DELL",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-11",
+    "entry_time": "9:55 AM",
+    "entry": 308.36,
+    "stop": 301.52,
+    "target": 315.2,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "DELL: the 09:50 bar closed at $308.36, above the 15-min opening range high $308.03 (range 295.01-308.03)",
+    "exit": "plan: entry $308.36, stop $301.52 (opening-range midpoint), target $315.20 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on DELL: 14 shares, bound by your $100 max loss per trade (14 x 6.84 = $95.76 at the stop) (limits: max loss 14; position cap 22; max order 25; cash 27)",
+    "risk": "trader-risk PASS: entry 308.36 (the plan's entry), stop 301.52, target 315.20: risk 6.84 a share; max loss $95.76 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $65.79 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1797000900,
    "late": false
   },
   "orders": [
@@ -1438,11 +1462,36 @@
     "kind": "entry",
     "max_loss": 65.79,
     "at": "2026-12-11T09:50:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-11",
+    "symbol": "AMD",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 17
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-11",
+    "symbol": "AMD",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 17
+   },
+   {
+    "status": "placed",
+    "date": "2026-12-11",
+    "symbol": "DELL",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 95.76,
+    "at": "2026-12-11T09:55:00"
    }
   ],
-  "entries": 1,
+  "entries": 2,
   "skips": 0,
-  "triggers_seen": 18,
+  "triggers_seen": 33,
   "missed": [],
   "triggered": [
    "ADBE",
@@ -1462,7 +1511,22 @@
    "SYK",
    "TJX",
    "TSM",
-   "TTD"
+   "TTD",
+   "ARM",
+   "BKNG",
+   "CHWY",
+   "DELL",
+   "GS",
+   "LUV",
+   "NOC",
+   "NU",
+   "RKT",
+   "ROST",
+   "SHOP",
+   "SWKS",
+   "T",
+   "VZ",
+   "ZS"
   ],
   "hits": [
    {
@@ -1608,6 +1672,126 @@
     "or_high": 14.68,
     "or_low": 14.44,
     "pct_over": 0.2
+   },
+   {
+    "symbol": "ARM",
+    "at": "09:55",
+    "price": 154.36,
+    "or_high": 153.84,
+    "or_low": 150.48,
+    "pct_over": 0.34
+   },
+   {
+    "symbol": "BKNG",
+    "at": "09:55",
+    "price": 155.72,
+    "or_high": 155.45,
+    "or_low": 154.06,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "CHWY",
+    "at": "09:55",
+    "price": 25.98,
+    "or_high": 25.75,
+    "or_low": 24.8,
+    "pct_over": 0.86
+   },
+   {
+    "symbol": "DELL",
+    "at": "09:55",
+    "price": 308.36,
+    "or_high": 308.03,
+    "or_low": 295.01,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "GS",
+    "at": "09:55",
+    "price": 793.44,
+    "or_high": 791.89,
+    "or_low": 785.79,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "LUV",
+    "at": "09:55",
+    "price": 44.06,
+    "or_high": 44.03,
+    "or_low": 42.65,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "NOC",
+    "at": "09:55",
+    "price": 575.41,
+    "or_high": 575.29,
+    "or_low": 571.25,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "NU",
+    "at": "09:55",
+    "price": 12.7,
+    "or_high": 12.67,
+    "or_low": 12.28,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "RKT",
+    "at": "09:55",
+    "price": 15.48,
+    "or_high": 15.4,
+    "or_low": 15.09,
+    "pct_over": 0.49
+   },
+   {
+    "symbol": "ROST",
+    "at": "09:55",
+    "price": 192.5,
+    "or_high": 192.38,
+    "or_low": 189.96,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "SHOP",
+    "at": "09:55",
+    "price": 150.14,
+    "or_high": 150.0,
+    "or_low": 146.62,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "SWKS",
+    "at": "09:55",
+    "price": 75.61,
+    "or_high": 75.55,
+    "or_low": 74.15,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "T",
+    "at": "09:55",
+    "price": 22.53,
+    "or_high": 22.52,
+    "or_low": 22.34,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "VZ",
+    "at": "09:55",
+    "price": 48.29,
+    "or_high": 48.25,
+    "or_low": 47.9,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "ZS",
+    "at": "09:55",
+    "price": 261.99,
+    "or_high": 261.89,
+    "or_low": 255.99,
+    "pct_over": 0.04
    }
   ]
  },
@@ -1615,8 +1799,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 703.3599853515625,
-  "last_ts": 1797000600
+  "last": 704.0499877929688,
+  "last_ts": 1797000900
  },
  "seen_trades": 0,
  "daily": [
