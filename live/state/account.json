@@ -1401,21 +1401,222 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-11",
-  "last_bar_end": 1797000300,
+  "last_bar_end": 1797000600,
   "position": null,
-  "pending": null,
-  "orders": [],
-  "entries": 0,
+  "pending": {
+   "symbol": "AMD",
+   "qty": 17,
+   "plan": {
+    "symbol": "AMD",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-11",
+    "entry_time": "9:50 AM",
+    "entry": 409.98,
+    "stop": 406.11,
+    "target": 413.85,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "AMD: the 09:45 bar closed at $409.98, above the 15-min opening range high $409.51 (range 402.71-409.51)",
+    "exit": "plan: entry $409.98, stop $406.11 (opening-range midpoint), target $413.85 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AMD: 17 shares, bound by your position cap (17 x 3.87 = $65.79 at the stop) (limits: max loss 25; position cap 17; max order 19; cash 20)",
+    "risk": "trader-risk PASS: entry 409.98 (the plan's entry), stop 406.11, target 413.85: risk 3.87 a share; max loss $65.79 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1797000600,
+   "late": false
+  },
+  "orders": [
+   {
+    "status": "placed",
+    "date": "2026-12-11",
+    "symbol": "AMD",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 65.79,
+    "at": "2026-12-11T09:50:00"
+   }
+  ],
+  "entries": 1,
   "skips": 0,
-  "triggers_seen": 0,
-  "missed": []
+  "triggers_seen": 18,
+  "missed": [],
+  "triggered": [
+   "ADBE",
+   "AMAT",
+   "AMD",
+   "ASML",
+   "BSX",
+   "CRWD",
+   "DASH",
+   "INTC",
+   "KLAC",
+   "LRCX",
+   "MCHP",
+   "MDT",
+   "MRVL",
+   "PANW",
+   "SYK",
+   "TJX",
+   "TSM",
+   "TTD"
+  ],
+  "hits": [
+   {
+    "symbol": "ADBE",
+    "at": "09:50",
+    "price": 204.33,
+    "or_high": 203.21,
+    "or_low": 198.9,
+    "pct_over": 0.55
+   },
+   {
+    "symbol": "AMAT",
+    "at": "09:50",
+    "price": 303.19,
+    "or_high": 303.0,
+    "or_low": 299.1,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "AMD",
+    "at": "09:50",
+    "price": 409.98,
+    "or_high": 409.51,
+    "or_low": 402.71,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "ASML",
+    "at": "09:50",
+    "price": 1278.29,
+    "or_high": 1272.9,
+    "or_low": 1261.44,
+    "pct_over": 0.42
+   },
+   {
+    "symbol": "BSX",
+    "at": "09:50",
+    "price": 43.78,
+    "or_high": 43.71,
+    "or_low": 43.03,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "CRWD",
+    "at": "09:50",
+    "price": 234.26,
+    "or_high": 233.62,
+    "or_low": 229.8,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "DASH",
+    "at": "09:50",
+    "price": 171.35,
+    "or_high": 171.28,
+    "or_low": 168.89,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "INTC",
+    "at": "09:50",
+    "price": 53.94,
+    "or_high": 53.84,
+    "or_low": 52.9,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "KLAC",
+    "at": "09:50",
+    "price": 139.32,
+    "or_high": 139.29,
+    "or_low": 136.4,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "LRCX",
+    "at": "09:50",
+    "price": 180.77,
+    "or_high": 180.59,
+    "or_low": 177.52,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "MCHP",
+    "at": "09:50",
+    "price": 58.19,
+    "or_high": 58.15,
+    "or_low": 57.3,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "MDT",
+    "at": "09:50",
+    "price": 90.57,
+    "or_high": 90.53,
+    "or_low": 89.64,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "MRVL",
+    "at": "09:50",
+    "price": 145.72,
+    "or_high": 145.61,
+    "or_low": 142.34,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "PANW",
+    "at": "09:50",
+    "price": 443.03,
+    "or_high": 442.67,
+    "or_low": 432.5,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "SYK",
+    "at": "09:50",
+    "price": 300.98,
+    "or_high": 300.62,
+    "or_low": 295.77,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "TJX",
+    "at": "09:50",
+    "price": 135.61,
+    "or_high": 135.58,
+    "or_low": 133.64,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "TSM",
+    "at": "09:50",
+    "price": 325.05,
+    "or_high": 324.87,
+    "or_low": 321.81,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "TTD",
+    "at": "09:50",
+    "price": 14.71,
+    "or_high": 14.68,
+    "or_low": 14.44,
+    "pct_over": 0.2
+   }
+  ]
  },
  "spy": {
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 703.4099731445312,
-  "last_ts": 1797000300
+  "last": 703.3599853515625,
+  "last_ts": 1797000600
  },
  "seen_trades": 0,
  "daily": [
