@@ -1,14 +1,14 @@
 {
- "updated": 1797003504,
- "updated_et": "2026-12-11 10:38 ET",
- "phase": "open",
+ "updated": 1797056422,
+ "updated_et": "2026-12-12 01:20 ET",
+ "phase": "closed",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 2371.27,
-  "equity": 9255.89,
-  "return": -0.074411,
+  "equity": 9328.21,
+  "return": -0.0671790000000001,
   "started": 1793559735
  },
  "spy": {
@@ -17,512 +17,16 @@
   "start_price": 759.47998046875,
   "last": 706.760009765625
  },
- "position": {
-  "symbol": "WMT",
-  "qty": 55,
-  "entry": 126.5152,
-  "entry_et": "10:00",
-  "stop": 125.14,
-  "target": 127.8,
-  "last": null,
-  "why": {
-   "scanner": "WMT: the 09:55 bar closed at $126.47, above the 15-min opening range high $125.95 (range 124.34-125.95)",
-   "exit": "plan: entry $126.47, stop $125.14 (opening-range midpoint), target $127.80 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on WMT: 55 shares, bound by your position cap (55 x 1.33 = $73.15 at the stop) (limits: max loss 75; position cap 55; max order 63; cash 66)",
-   "risk": "trader-risk PASS: entry 126.47 (the latest price), stop 125.14, target 127.80: risk 1.33 a share; max loss $73.15 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $161.55 of $300 daily loss",
-   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
- },
+ "position": null,
  "pending": null,
  "today": {
-  "date": "2026-12-11",
-  "hits": [
-   {
-    "symbol": "Z",
-    "at": "10:05",
-    "price": 29.35,
-    "or_high": 29.17,
-    "or_low": 28.42,
-    "pct_over": 0.62
-   },
-   {
-    "symbol": "BIIB",
-    "at": "10:10",
-    "price": 303.1,
-    "or_high": 302.0,
-    "or_low": 298.44,
-    "pct_over": 0.36
-   },
-   {
-    "symbol": "CHTR",
-    "at": "10:10",
-    "price": 178.19,
-    "or_high": 177.91,
-    "or_low": 175.64,
-    "pct_over": 0.16
-   },
-   {
-    "symbol": "DXCM",
-    "at": "10:10",
-    "price": 77.0,
-    "or_high": 76.91,
-    "or_low": 76.42,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "GE",
-    "at": "10:10",
-    "price": 345.13,
-    "or_high": 344.65,
-    "or_low": 340.01,
-    "pct_over": 0.14
-   },
-   {
-    "symbol": "GME",
-    "at": "10:10",
-    "price": 22.69,
-    "or_high": 22.53,
-    "or_low": 21.62,
-    "pct_over": 0.71
-   },
-   {
-    "symbol": "HON",
-    "at": "10:10",
-    "price": 229.9,
-    "or_high": 229.88,
-    "or_low": 227.72,
-    "pct_over": 0.01
-   },
-   {
-    "symbol": "JPM",
-    "at": "10:10",
-    "price": 304.52,
-    "or_high": 304.06,
-    "or_low": 301.0,
-    "pct_over": 0.15
-   },
-   {
-    "symbol": "KKR",
-    "at": "10:10",
-    "price": 89.11,
-    "or_high": 89.07,
-    "or_low": 87.55,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "LLY",
-    "at": "10:10",
-    "price": 1378.4,
-    "or_high": 1378.0,
-    "or_low": 1361.0,
-    "pct_over": 0.03
-   },
-   {
-    "symbol": "MS",
-    "at": "10:10",
-    "price": 162.4,
-    "or_high": 161.89,
-    "or_low": 160.66,
-    "pct_over": 0.32
-   },
-   {
-    "symbol": "TGT",
-    "at": "10:10",
-    "price": 167.4,
-    "or_high": 167.03,
-    "or_low": 164.55,
-    "pct_over": 0.22
-   },
-   {
-    "symbol": "WDC",
-    "at": "10:10",
-    "price": 299.65,
-    "or_high": 299.45,
-    "or_low": 290.11,
-    "pct_over": 0.07
-   },
-   {
-    "symbol": "BMY",
-    "at": "10:15",
-    "price": 61.2,
-    "or_high": 61.01,
-    "or_low": 60.61,
-    "pct_over": 0.31
-   },
-   {
-    "symbol": "ENPH",
-    "at": "10:15",
-    "price": 20.25,
-    "or_high": 20.2,
-    "or_low": 19.75,
-    "pct_over": 0.27
-   },
-   {
-    "symbol": "GD",
-    "at": "10:15",
-    "price": 376.78,
-    "or_high": 376.12,
-    "or_low": 374.43,
-    "pct_over": 0.18
-   },
-   {
-    "symbol": "OKTA",
-    "at": "10:15",
-    "price": 195.27,
-    "or_high": 195.0,
-    "or_low": 191.36,
-    "pct_over": 0.14
-   },
-   {
-    "symbol": "UAL",
-    "at": "10:15",
-    "price": 110.4,
-    "or_high": 110.19,
-    "or_low": 107.0,
-    "pct_over": 0.2
-   },
-   {
-    "symbol": "APO",
-    "at": "10:20",
-    "price": 113.68,
-    "or_high": 113.61,
-    "or_low": 111.71,
-    "pct_over": 0.06
-   },
-   {
-    "symbol": "BX",
-    "at": "10:20",
-    "price": 114.11,
-    "or_high": 113.85,
-    "or_low": 112.21,
-    "pct_over": 0.23
-   },
-   {
-    "symbol": "DAL",
-    "at": "10:20",
-    "price": 85.0,
-    "or_high": 84.83,
-    "or_low": 83.06,
-    "pct_over": 0.2
-   },
-   {
-    "symbol": "MMM",
-    "at": "10:20",
-    "price": 188.14,
-    "or_high": 187.97,
-    "or_low": 184.41,
-    "pct_over": 0.09
-   },
-   {
-    "symbol": "PNC",
-    "at": "10:20",
-    "price": 200.8,
-    "or_high": 200.15,
-    "or_low": 198.33,
-    "pct_over": 0.33
-   },
-   {
-    "symbol": "UPS",
-    "at": "10:20",
-    "price": 110.27,
-    "or_high": 110.04,
-    "or_low": 108.5,
-    "pct_over": 0.2
-   },
-   {
-    "symbol": "USB",
-    "at": "10:20",
-    "price": 53.35,
-    "or_high": 53.28,
-    "or_low": 52.97,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "V",
-    "at": "10:20",
-    "price": 432.25,
-    "or_high": 432.05,
-    "or_low": 425.8,
-    "pct_over": 0.05
-   },
-   {
-    "symbol": "WFC",
-    "at": "10:20",
-    "price": 76.8,
-    "or_high": 76.73,
-    "or_low": 76.05,
-    "pct_over": 0.09
-   },
-   {
-    "symbol": "AFRM",
-    "at": "10:25",
-    "price": 64.33,
-    "or_high": 64.01,
-    "or_low": 62.52,
-    "pct_over": 0.5
-   },
-   {
-    "symbol": "CDNS",
-    "at": "10:25",
-    "price": 297.93,
-    "or_high": 297.66,
-    "or_low": 294.65,
-    "pct_over": 0.09
-   },
-   {
-    "symbol": "MU",
-    "at": "10:25",
-    "price": 750.34,
-    "or_high": 744.0,
-    "or_low": 722.16,
-    "pct_over": 0.85
-   },
-   {
-    "symbol": "NFLX",
-    "at": "10:25",
-    "price": 60.26,
-    "or_high": 60.23,
-    "or_low": 58.88,
-    "pct_over": 0.06
-   },
-   {
-    "symbol": "RGTI",
-    "at": "10:25",
-    "price": 10.72,
-    "or_high": 10.69,
-    "or_low": 10.26,
-    "pct_over": 0.23
-   },
-   {
-    "symbol": "STX",
-    "at": "10:25",
-    "price": 511.9,
-    "or_high": 509.31,
-    "or_low": 494.0,
-    "pct_over": 0.51
-   },
-   {
-    "symbol": "TER",
-    "at": "10:25",
-    "price": 216.01,
-    "or_high": 215.15,
-    "or_low": 209.0,
-    "pct_over": 0.4
-   },
-   {
-    "symbol": "TWLO",
-    "at": "10:25",
-    "price": 167.96,
-    "or_high": 167.92,
-    "or_low": 164.47,
-    "pct_over": 0.02
-   },
-   {
-    "symbol": "ADI",
-    "at": "10:30",
-    "price": 334.16,
-    "or_high": 333.4,
-    "or_low": 328.7,
-    "pct_over": 0.23
-   },
-   {
-    "symbol": "COF",
-    "at": "10:30",
-    "price": 172.28,
-    "or_high": 172.14,
-    "or_low": 169.48,
-    "pct_over": 0.08
-   },
-   {
-    "symbol": "F",
-    "at": "10:30",
-    "price": 11.81,
-    "or_high": 11.77,
-    "or_low": 11.49,
-    "pct_over": 0.37
-   },
-   {
-    "symbol": "HD",
-    "at": "10:30",
-    "price": 350.67,
-    "or_high": 350.08,
-    "or_low": 346.59,
-    "pct_over": 0.17
-   },
-   {
-    "symbol": "LOW",
-    "at": "10:30",
-    "price": 233.62,
-    "or_high": 233.5,
-    "or_low": 230.25,
-    "pct_over": 0.05
-   },
-   {
-    "symbol": "MA",
-    "at": "10:30",
-    "price": 665.46,
-    "or_high": 664.95,
-    "or_low": 656.56,
-    "pct_over": 0.08
-   },
-   {
-    "symbol": "SPOT",
-    "at": "10:30",
-    "price": 640.49,
-    "or_high": 639.39,
-    "or_low": 631.0,
-    "pct_over": 0.17
-   },
-   {
-    "symbol": "TOST",
-    "at": "10:30",
-    "price": 32.85,
-    "or_high": 32.82,
-    "or_low": 32.4,
-    "pct_over": 0.08
-   },
-   {
-    "symbol": "ZM",
-    "at": "10:30",
-    "price": 88.12,
-    "or_high": 88.04,
-    "or_low": 87.21,
-    "pct_over": 0.09
-   },
-   {
-    "symbol": "ABNB",
-    "at": "10:35",
-    "price": 189.95,
-    "or_high": 189.89,
-    "or_low": 187.37,
-    "pct_over": 0.03
-   },
-   {
-    "symbol": "AMZN",
-    "at": "10:35",
-    "price": 254.56,
-    "or_high": 253.94,
-    "or_low": 250.77,
-    "pct_over": 0.24
-   },
-   {
-    "symbol": "AVGO",
-    "at": "10:35",
-    "price": 338.13,
-    "or_high": 337.86,
-    "or_low": 329.56,
-    "pct_over": 0.08
-   },
-   {
-    "symbol": "BIDU",
-    "at": "10:35",
-    "price": 65.9,
-    "or_high": 65.83,
-    "or_low": 63.9,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "BLK",
-    "at": "10:35",
-    "price": 1100.27,
-    "or_high": 1098.86,
-    "or_low": 1083.17,
-    "pct_over": 0.13
-   },
-   {
-    "symbol": "CPNG",
-    "at": "10:35",
-    "price": 17.63,
-    "or_high": 17.61,
-    "or_low": 17.14,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "DG",
-    "at": "10:35",
-    "price": 139.62,
-    "or_high": 139.4,
-    "or_low": 136.8,
-    "pct_over": 0.16
-   },
-   {
-    "symbol": "DIS",
-    "at": "10:35",
-    "price": 133.69,
-    "or_high": 133.55,
-    "or_low": 132.5,
-    "pct_over": 0.1
-   },
-   {
-    "symbol": "EXPE",
-    "at": "10:35",
-    "price": 257.18,
-    "or_high": 256.18,
-    "or_low": 250.04,
-    "pct_over": 0.39
-   },
-   {
-    "symbol": "GM",
-    "at": "10:35",
-    "price": 84.3,
-    "or_high": 84.2,
-    "or_low": 81.58,
-    "pct_over": 0.12
-   },
-   {
-    "symbol": "HOOD",
-    "at": "10:35",
-    "price": 68.43,
-    "or_high": 68.37,
-    "or_low": 67.22,
-    "pct_over": 0.09
-   },
-   {
-    "symbol": "META",
-    "at": "10:35",
-    "price": 678.11,
-    "or_high": 677.44,
-    "or_low": 660.53,
-    "pct_over": 0.1
-   },
-   {
-    "symbol": "ORCL",
-    "at": "10:35",
-    "price": 98.17,
-    "or_high": 98.16,
-    "or_low": 95.35,
-    "pct_over": 0.01
-   },
-   {
-    "symbol": "PYPL",
-    "at": "10:35",
-    "price": 55.02,
-    "or_high": 54.99,
-    "or_low": 54.51,
-    "pct_over": 0.05
-   },
-   {
-    "symbol": "SOFI",
-    "at": "10:35",
-    "price": 12.84,
-    "or_high": 12.76,
-    "or_low": 12.57,
-    "pct_over": 0.63
-   },
-   {
-    "symbol": "UPST",
-    "at": "10:35",
-    "price": 16.86,
-    "or_high": 16.8,
-    "or_low": 16.46,
-    "pct_over": 0.39
-   }
-  ],
-  "n_hits": 116,
-  "entries": 3,
+  "date": null,
+  "hits": [],
+  "n_hits": 0,
+  "entries": 0,
   "max_trades": 3
  },
- "next_move": "Holding 55 WMT bought at $126.52. It sells at the stop $125.14, the target $127.80, or at 15:55 ET, whichever comes first.",
+ "next_move": "Market closed. Next open: Mon Dec 14, 9:30 AM ET (8:00 PM IST). At 9:45 AM ET each of the 234 stocks has its 15-minute opening range; from 9:50 the bot buys the first one whose 5-minute bar CLOSES above its range high (most traded first), stop at the range middle, target 1R, sold by 3:55 PM ET at the latest.",
  "stats": {
   "trades": 60,
   "wins": 28,
@@ -12678,6 +12182,16 @@
  ],
  "runs": [
   {
+   "ts": 1797056422,
+   "phase": "closed",
+   "status": "ok",
+   "bars": 0,
+   "secs": 0.0,
+   "errors": [],
+   "run_id": "48940974601",
+   "event": "schedule"
+  },
+  {
    "ts": 1797003504,
    "phase": "open",
    "status": "ok",
@@ -13066,29 +12580,17 @@
    "errors": [],
    "run_id": "48404934263",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796849983,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.1,
-   "errors": [],
-   "run_id": "48403916666",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797003504,
-  "data_ok": 233,
-  "data_failed": 1,
-  "yahoo_time": 1797003519,
-  "candidates": 49,
-  "charts_fetched": 51,
+  "tick_at": 1797056422,
+  "data_ok": null,
+  "data_failed": 0,
+  "yahoo_time": null,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": null,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
