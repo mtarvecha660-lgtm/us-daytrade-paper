@@ -1449,7 +1449,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-14",
-  "last_bar_end": 1797261600,
+  "last_bar_end": 1797261900,
   "position": {
    "symbol": "MU",
    "qty": 2,
@@ -1500,7 +1500,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 65,
+  "triggers_seen": 69,
   "missed": [
    "ASML",
    "TER",
@@ -1522,7 +1522,11 @@
    "MDT",
    "ADI",
    "TMO",
-   "V"
+   "V",
+   "CDNS",
+   "DELL",
+   "MDB",
+   "SNPS"
   ],
   "triggered": [
    "AAL",
@@ -1589,7 +1593,11 @@
    "MDT",
    "ADI",
    "TMO",
-   "V"
+   "V",
+   "CDNS",
+   "DELL",
+   "MDB",
+   "SNPS"
   ],
   "hits": [
    {
@@ -2111,6 +2119,38 @@
     "or_high": 431.41,
     "or_low": 428.63,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "CDNS",
+    "at": "10:25",
+    "price": 309.07,
+    "or_high": 308.04,
+    "or_low": 296.3,
+    "pct_over": 0.33
+   },
+   {
+    "symbol": "DELL",
+    "at": "10:25",
+    "price": 314.91,
+    "or_high": 314.65,
+    "or_low": 300.28,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "MDB",
+    "at": "10:25",
+    "price": 265.49,
+    "or_high": 263.85,
+    "or_low": 252.9,
+    "pct_over": 0.62
+   },
+   {
+    "symbol": "SNPS",
+    "at": "10:25",
+    "price": 452.28,
+    "or_high": 451.99,
+    "or_low": 429.17,
+    "pct_over": 0.06
    }
   ]
  },
@@ -2118,8 +2158,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 710.2000122070312,
-  "last_ts": 1797261600
+  "last": 710.39501953125,
+  "last_ts": 1797261900
  },
  "seen_trades": 0,
  "daily": [
