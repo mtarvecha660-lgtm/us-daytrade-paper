@@ -1,21 +1,21 @@
 {
- "updated": 1797260814,
- "updated_et": "2026-12-14 10:06 ET",
+ "updated": 1797261125,
+ "updated_et": "2026-12-14 10:12 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 773.97,
-  "equity": 2379.63,
-  "return": -0.762037,
+  "equity": 2372.19,
+  "return": -0.7627809999999999,
   "started": 1793559735
  },
  "spy": {
-  "value": 9349.96,
-  "return": -0.06500400000000006,
+  "value": 9344.37,
+  "return": -0.06556299999999993,
   "start_price": 759.47998046875,
-  "last": 710.39501953125
+  "last": 709.969970703125
  },
  "position": {
   "symbol": "MU",
@@ -484,9 +484,41 @@
     "or_high": 141.24,
     "or_low": 140.29,
     "pct_over": 0.28
+   },
+   {
+    "symbol": "BIIB",
+    "at": "10:10",
+    "price": 301.9,
+    "or_high": 301.61,
+    "or_low": 297.18,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "CAT",
+    "at": "10:10",
+    "price": 542.46,
+    "or_high": 539.86,
+    "or_low": 530.35,
+    "pct_over": 0.48
+   },
+   {
+    "symbol": "CHWY",
+    "at": "10:10",
+    "price": 27.24,
+    "or_high": 27.15,
+    "or_low": 26.76,
+    "pct_over": 0.32
+   },
+   {
+    "symbol": "NOC",
+    "at": "10:10",
+    "price": 571.17,
+    "or_high": 569.57,
+    "or_low": 567.04,
+    "pct_over": 0.28
    }
   ],
-  "n_hits": 56,
+  "n_hits": 60,
   "entries": 1,
   "max_trades": 3
  },
@@ -1968,6 +2000,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797261000,
+   "et": "2026-12-14 10:10",
+   "kind": "busy",
+   "text": "4 more breakouts (BIIB, CAT, CHWY, NOC) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "BIIB",
+    "CAT",
+    "CHWY",
+    "NOC"
+   ]
+  },
+  {
    "ts": 1797260700,
    "et": "2026-12-14 10:05",
    "kind": "busy",
@@ -3010,27 +3054,6 @@
    "kind": "fill",
    "text": "BUY 18 CHTR filled at $176.93 (next bar's open $176.89 + slippage). Stop $171.62, target $182.38",
    "symbol": "CHTR"
-  },
-  {
-   "ts": 1796743200,
-   "et": "2026-12-08 10:20",
-   "kind": "order",
-   "text": "BUY 18 CHTR at market (decided on the 10:20 close). opening-range breakout on CHTR: 18 shares, bound by your $100 max loss per trade (18 x 5.38 = $96.84 at the stop) (limits: max loss 18; position cap 39; max order 45; cash 47)",
-   "symbol": "CHTR",
-   "why": {
-    "scanner": "CHTR: the 10:15 bar closed at $177.00, above the 15-min opening range high $176.58 (range 166.67-176.58)",
-    "exit": "plan: entry $177.00, stop $171.62 (opening-range midpoint), target $182.38 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on CHTR: 18 shares, bound by your $100 max loss per trade (18 x 5.38 = $96.84 at the stop) (limits: max loss 18; position cap 39; max order 45; cash 47)",
-    "risk": "trader-risk PASS: entry 177.00 (the plan's entry), stop 171.62, target 182.38: risk 5.38 a share; max loss $96.84 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.40 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": [
-    "DHR",
-    "SBUX",
-    "ROST",
-    "RCL",
-    "SNAP"
-   ]
   }
  ],
  "equity": [
@@ -12558,6 +12581,11 @@
    "ts": 1797260814,
    "equity": 2379.63,
    "spy": 9349.96
+  },
+  {
+   "ts": 1797261125,
+   "equity": 2372.19,
+   "spy": 9344.37
   }
  ],
  "daily": [
@@ -12725,6 +12753,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797261125,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 21.7,
+   "errors": [],
+   "run_id": "49318490054",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797260814,
    "phase": "open",
@@ -13114,29 +13152,19 @@
    "errors": [],
    "run_id": "48582893572",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796916812,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 6.7,
-   "errors": [],
-   "run_id": "48581788345",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797260814,
+  "tick_at": 1797261125,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797260828,
-  "candidates": 46,
-  "charts_fetched": 48,
+  "yahoo_time": 1797261144,
+  "candidates": 45,
+  "charts_fetched": 47,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

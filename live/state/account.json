@@ -1449,7 +1449,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-14",
-  "last_bar_end": 1797260700,
+  "last_bar_end": 1797261000,
   "position": {
    "symbol": "MU",
    "qty": 2,
@@ -1500,7 +1500,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 56,
+  "triggers_seen": 60,
   "missed": [
    "ASML",
    "TER",
@@ -1513,7 +1513,11 @@
    "PFE",
    "VRTX",
    "VZ",
-   "EOG"
+   "EOG",
+   "BIIB",
+   "CAT",
+   "CHWY",
+   "NOC"
   ],
   "triggered": [
    "AAL",
@@ -1571,7 +1575,11 @@
    "PFE",
    "VRTX",
    "VZ",
-   "EOG"
+   "EOG",
+   "BIIB",
+   "CAT",
+   "CHWY",
+   "NOC"
   ],
   "hits": [
    {
@@ -2021,6 +2029,38 @@
     "or_high": 141.24,
     "or_low": 140.29,
     "pct_over": 0.28
+   },
+   {
+    "symbol": "BIIB",
+    "at": "10:10",
+    "price": 301.9,
+    "or_high": 301.61,
+    "or_low": 297.18,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "CAT",
+    "at": "10:10",
+    "price": 542.46,
+    "or_high": 539.86,
+    "or_low": 530.35,
+    "pct_over": 0.48
+   },
+   {
+    "symbol": "CHWY",
+    "at": "10:10",
+    "price": 27.24,
+    "or_high": 27.15,
+    "or_low": 26.76,
+    "pct_over": 0.32
+   },
+   {
+    "symbol": "NOC",
+    "at": "10:10",
+    "price": 571.17,
+    "or_high": 569.57,
+    "or_low": 567.04,
+    "pct_over": 0.28
    }
   ]
  },
@@ -2028,8 +2068,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 710.39501953125,
-  "last_ts": 1797260700
+  "last": 709.969970703125,
+  "last_ts": 1797261000
  },
  "seen_trades": 0,
  "daily": [
