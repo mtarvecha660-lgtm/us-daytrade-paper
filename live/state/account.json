@@ -1473,7 +1473,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-14",
-  "last_bar_end": 1797277500,
+  "last_bar_end": 1797277800,
   "position": {
    "symbol": "BA",
    "qty": 11,
@@ -1549,7 +1549,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 83,
+  "triggers_seen": 84,
   "missed": [
    "ASML",
    "TER",
@@ -1588,7 +1588,8 @@
    "TMUS",
    "SCHW",
    "LLY",
-   "SBUX"
+   "SBUX",
+   "D"
   ],
   "triggered": [
    "AAL",
@@ -1673,7 +1674,8 @@
    "SCHW",
    "LLY",
    "BA",
-   "SBUX"
+   "SBUX",
+   "D"
   ],
   "hits": [
    {
@@ -2339,6 +2341,14 @@
     "or_high": 104.04,
     "or_low": 102.82,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "D",
+    "at": "14:50",
+    "price": 64.21,
+    "or_high": 64.18,
+    "or_low": 63.59,
+    "pct_over": 0.05
    }
   ]
  },
@@ -2346,8 +2356,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 702.47998046875,
-  "last_ts": 1797277500
+  "last": 702.1199951171875,
+  "last_ts": 1797277800
  },
  "seen_trades": 0,
  "daily": [
