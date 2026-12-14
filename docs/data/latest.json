@@ -1,38 +1,23 @@
 {
- "updated": 1797279946,
- "updated_et": "2026-12-14 15:25 ET",
+ "updated": 1797280260,
+ "updated_et": "2026-12-14 15:31 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 642.5,
-  "equity": 2322.55,
-  "return": -0.767745,
+  "cash": 2314.49,
+  "equity": 2314.49,
+  "return": -0.768551,
   "started": 1793559735
  },
  "spy": {
-  "value": 9222.62,
-  "return": -0.07773799999999997,
+  "value": 9223.35,
+  "return": -0.07766499999999998,
   "start_price": 759.47998046875,
-  "last": 700.719970703125
+  "last": 700.7750244140625
  },
- "position": {
-  "symbol": "BA",
-  "qty": 11,
-  "entry": 154.0908,
-  "entry_et": "13:20",
-  "stop": 152.03,
-  "target": 156.11,
-  "last": null,
-  "why": {
-   "scanner": "BA: the 13:15 bar closed at $154.07, above the 15-min opening range high $154.00 (range 150.06-154.00)",
-   "exit": "plan: entry $154.07, stop $152.03 (opening-range midpoint), target $156.11 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on BA: 11 shares, bound by your position cap (11 x 2.04 = $22.44 at the stop) (limits: max loss 49; position cap 11; max order 51; cash 13)",
-   "risk": "trader-risk PASS: entry 154.07 (the plan's entry), stop 152.03, target 156.11: risk 2.04 a share; max loss $22.44 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $33.10 of $300 daily loss",
-   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
- },
+ "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-14",
@@ -522,21 +507,21 @@
   "entries": 2,
   "max_trades": 3
  },
- "next_move": "Holding 11 BA bought at $154.09. It sells at the stop $152.03, the target $156.11, or at 15:55 ET, whichever comes first.",
+ "next_move": "No new entries after 15:30 ET (the skill's rule). Flat, waiting for tomorrow.",
  "stats": {
-  "trades": 61,
+  "trades": 62,
   "wins": 28,
-  "win_rate": 0.45901639344262296,
-  "avg_r": -0.09503278688524591,
-  "t_stat_r": -0.8293744903191343,
-  "net_pnl": -704.19,
-  "profit_factor": 0.6863212379840888,
-  "expectancy_usd": -11.54,
+  "win_rate": 0.45161290322580644,
+  "avg_r": -0.11003225806451615,
+  "t_stat_r": -0.9676227194615585,
+  "net_pnl": -727.19,
+  "profit_factor": 0.6793610060230871,
+  "expectancy_usd": -11.73,
   "avg_win": 55.03,
-  "avg_loss": -68.03,
-  "costs_usd": 122.97,
+  "avg_loss": -66.7,
+  "costs_usd": 123.64,
   "exits": {
-   "stop": 25,
+   "stop": 26,
    "target": 20,
    "flat-by": 16
   }
@@ -555,8 +540,32 @@
   "sortino": -1.982869236181126,
   "days": 28
  },
- "intraday_max_drawdown": -0.7694032214346633,
+ "intraday_max_drawdown": -0.7702034668697397,
  "trades": [
+  {
+   "date": "2026-12-14",
+   "symbol": "BA",
+   "qty": 11,
+   "entry_et": "13:20",
+   "entry_fill": 154.0908,
+   "exit_et": "15:30",
+   "exit_fill": 151.9996,
+   "exit_reason": "stop $152.03 hit",
+   "stop": 152.03,
+   "target": 156.11,
+   "pnl": -23.0,
+   "r": -1.025,
+   "risk_usd": 22.44,
+   "cost_usd": 0.67,
+   "why": {
+    "scanner": "BA: the 13:15 bar closed at $154.07, above the 15-min opening range high $154.00 (range 150.06-154.00)",
+    "exit": "plan: entry $154.07, stop $152.03 (opening-range midpoint), target $156.11 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on BA: 11 shares, bound by your position cap (11 x 2.04 = $22.44 at the stop) (limits: max loss 49; position cap 11; max order 51; cash 13)",
+    "risk": "trader-risk PASS: entry 154.07 (the plan's entry), stop 152.03, target 156.11: risk 2.04 a share; max loss $22.44 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $33.10 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-14",
    "symbol": "MU",
@@ -2024,6 +2033,13 @@
  ],
  "decisions": [
   {
+   "ts": 1797280200,
+   "et": "2026-12-14 15:30",
+   "kind": "exit",
+   "text": "SELL 11 BA at $152.00: stop $152.03 hit. P&L $-23.00 (-1.02R)",
+   "symbol": "BA"
+  },
+  {
    "ts": 1797279000,
    "et": "2026-12-14 15:10",
    "kind": "busy",
@@ -3077,15 +3093,6 @@
    "text": "1 more breakout (COIN) not taken: already in XOM (one trade at a time)",
    "symbols": [
     "COIN"
-   ]
-  },
-  {
-   "ts": 1796753100,
-   "et": "2026-12-08 13:05",
-   "kind": "busy",
-   "text": "1 more breakout (SOFI) not taken: already in XOM (one trade at a time)",
-   "symbols": [
-    "SOFI"
    ]
   }
  ],
@@ -12919,6 +12926,11 @@
    "ts": 1797279946,
    "equity": 2322.55,
    "spy": 9222.62
+  },
+  {
+   "ts": 1797280260,
+   "equity": 2314.49,
+   "spy": 9223.35
   }
  ],
  "daily": [
@@ -13086,6 +13098,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797280260,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 7.6,
+   "errors": [],
+   "run_id": "49385664429",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797279946,
    "phase": "open",
@@ -13475,25 +13497,15 @@
    "errors": [],
    "run_id": "49343568896",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797267732,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.6,
-   "errors": [],
-   "run_id": "49342445706",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797279946,
+  "tick_at": 1797280260,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797279953,
-  "candidates": 12,
-  "charts_fetched": 14,
+  "yahoo_time": 1797280266,
+  "candidates": 11,
+  "charts_fetched": 13,
   "ok": true,
   "errors": [],
   "stale_data": false,
