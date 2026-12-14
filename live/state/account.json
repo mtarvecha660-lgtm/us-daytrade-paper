@@ -1,5 +1,5 @@
 {
- "cash": 2371.2672,
+ "cash": 773.9678,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1449,11 +1449,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-14",
-  "last_bar_end": 1797259800,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1797260100,
+  "position": {
    "symbol": "MU",
    "qty": 2,
+   "entry_fill": 798.6497,
+   "entry_ts": 1797259800,
    "plan": {
     "symbol": "MU",
     "side": "buy",
@@ -1465,7 +1466,8 @@
     "target": 815.02,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 798.489990234375
    },
    "why": {
     "scanner": "MU: the 09:45 bar closed at $798.47, above the 15-min opening range high $798.15 (range 765.69-798.15)",
@@ -1474,9 +1476,9 @@
     "risk": "trader-risk PASS: entry 798.47 (the plan's entry), stop 781.92, target 815.02: risk 16.55 a share; max loss $33.10 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1797259800,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1486,12 +1488,23 @@
     "kind": "entry",
     "max_loss": 33.1,
     "at": "2026-12-14T09:50:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-14",
+    "symbol": "MU",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 2
    }
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 44,
-  "missed": [],
+  "triggers_seen": 46,
+  "missed": [
+   "ASML",
+   "TER"
+  ],
   "triggered": [
    "AAL",
    "AFRM",
@@ -1536,7 +1549,9 @@
    "TTD",
    "TWLO",
    "UPST",
-   "WDC"
+   "WDC",
+   "ASML",
+   "TER"
   ],
   "hits": [
    {
@@ -1890,6 +1905,22 @@
     "or_high": 321.78,
     "or_low": 304.2,
     "pct_over": 0.71
+   },
+   {
+    "symbol": "ASML",
+    "at": "09:55",
+    "price": 1321.49,
+    "or_high": 1318.76,
+    "or_low": 1307.57,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "TER",
+    "at": "09:55",
+    "price": 230.83,
+    "or_high": 230.12,
+    "or_low": 222.0,
+    "pct_over": 0.31
    }
   ]
  },
@@ -1897,8 +1928,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 711.14501953125,
-  "last_ts": 1797259800
+  "last": 710.3200073242188,
+  "last_ts": 1797260100
  },
  "seen_trades": 0,
  "daily": [

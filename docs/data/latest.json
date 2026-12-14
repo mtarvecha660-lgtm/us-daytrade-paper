@@ -1,49 +1,39 @@
 {
- "updated": 1797259881,
- "updated_et": "2026-12-14 09:51 ET",
+ "updated": 1797260192,
+ "updated_et": "2026-12-14 09:56 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2371.27,
-  "equity": 2371.27,
-  "return": -0.762873,
+  "cash": 773.97,
+  "equity": 2378.37,
+  "return": -0.762163,
   "started": 1793559735
  },
  "spy": {
-  "value": 9359.83,
-  "return": -0.06401699999999999,
+  "value": 9348.97,
+  "return": -0.06510300000000002,
   "start_price": 759.47998046875,
-  "last": 711.14501953125
+  "last": 710.3200073242188
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "MU",
   "qty": 2,
-  "plan": {
-   "symbol": "MU",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-14",
-   "entry_time": "9:50 AM",
-   "entry": 798.47,
-   "stop": 781.92,
-   "target": 815.02,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 798.6497,
+  "entry_et": "09:50",
+  "stop": 781.92,
+  "target": 815.02,
+  "last": null,
   "why": {
    "scanner": "MU: the 09:45 bar closed at $798.47, above the 15-min opening range high $798.15 (range 765.69-798.15)",
    "exit": "plan: entry $798.47, stop $781.92 (opening-range midpoint), target $815.02 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on MU: 2 shares, bound by your position cap (2 x 16.55 = $33.10 at the stop) (limits: max loss 6; position cap 2; max order 10; cash 2)",
    "risk": "trader-risk PASS: entry 798.47 (the plan's entry), stop 781.92, target 815.02: risk 16.55 a share; max loss $33.10 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1797259800,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-14",
   "hits": [
@@ -398,13 +388,29 @@
     "or_high": 321.78,
     "or_low": 304.2,
     "pct_over": 0.71
+   },
+   {
+    "symbol": "ASML",
+    "at": "09:55",
+    "price": 1321.49,
+    "or_high": 1318.76,
+    "or_low": 1307.57,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "TER",
+    "at": "09:55",
+    "price": 230.83,
+    "or_high": 230.12,
+    "or_low": 222.0,
+    "pct_over": 0.31
    }
   ],
-  "n_hits": 44,
+  "n_hits": 46,
   "entries": 1,
   "max_trades": 3
  },
- "next_move": "Buying 2 MU at the next bar's open (signal at 09:50 ET). Then: stop $781.92, target $815.02.",
+ "next_move": "Holding 2 MU bought at $798.65. It sells at the stop $781.92, the target $815.02, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 60,
   "wins": 28,
@@ -1882,6 +1888,23 @@
  ],
  "decisions": [
   {
+   "ts": 1797260100,
+   "et": "2026-12-14 09:55",
+   "kind": "busy",
+   "text": "2 more breakouts (ASML, TER) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "ASML",
+    "TER"
+   ]
+  },
+  {
+   "ts": 1797259800,
+   "et": "2026-12-14 09:50",
+   "kind": "fill",
+   "text": "BUY 2 MU filled at $798.65 (next bar's open $798.49 + slippage). Stop $781.92, target $815.02",
+   "symbol": "MU"
+  },
+  {
    "ts": 1797259800,
    "et": "2026-12-14 09:50",
    "kind": "order",
@@ -2921,32 +2944,6 @@
     "NKE",
     "PFE",
     "ZTS"
-   ]
-  },
-  {
-   "ts": 1796742600,
-   "et": "2026-12-08 10:10",
-   "kind": "busy",
-   "text": "3 more breakouts (AMGN, BIIB, WMT) not taken: already in MSFT (one trade at a time)",
-   "symbols": [
-    "AMGN",
-    "BIIB",
-    "WMT"
-   ]
-  },
-  {
-   "ts": 1796742300,
-   "et": "2026-12-08 10:05",
-   "kind": "busy",
-   "text": "7 more breakouts (ABT, GILD, HLT, ISRG, KO, MDT, PEP) not taken: already in MSFT (one trade at a time)",
-   "symbols": [
-    "ABT",
-    "GILD",
-    "HLT",
-    "ISRG",
-    "KO",
-    "MDT",
-    "PEP"
    ]
   }
  ],
@@ -12460,6 +12457,11 @@
    "ts": 1797259881,
    "equity": 2371.27,
    "spy": 9359.83
+  },
+  {
+   "ts": 1797260192,
+   "equity": 2378.37,
+   "spy": 9348.97
   }
  ],
  "daily": [
@@ -12627,6 +12629,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797260192,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 17.2,
+   "errors": [],
+   "run_id": "49315134812",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797259881,
    "phase": "open",
@@ -13016,29 +13028,19 @@
    "errors": [],
    "run_id": "48579559248",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796915867,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 13.1,
-   "errors": [],
-   "run_id": "48578434635",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797259881,
+  "tick_at": 1797260192,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797259909,
-  "candidates": 106,
-  "charts_fetched": 107,
+  "yahoo_time": 1797260208,
+  "candidates": 55,
+  "charts_fetched": 57,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.5,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
