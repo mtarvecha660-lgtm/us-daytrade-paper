@@ -1449,7 +1449,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-14",
-  "last_bar_end": 1797264600,
+  "last_bar_end": 1797264900,
   "position": {
    "symbol": "MU",
    "qty": 2,
@@ -1500,7 +1500,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 79,
+  "triggers_seen": 80,
   "missed": [
    "ASML",
    "TER",
@@ -1536,7 +1536,8 @@
    "DG",
    "PATH",
    "ROST",
-   "TMUS"
+   "TMUS",
+   "SCHW"
   ],
   "triggered": [
    "AAL",
@@ -1617,7 +1618,8 @@
    "DG",
    "PATH",
    "ROST",
-   "TMUS"
+   "TMUS",
+   "SCHW"
   ],
   "hits": [
    {
@@ -2251,6 +2253,14 @@
     "or_high": 160.52,
     "or_low": 158.69,
     "pct_over": 0.12
+   },
+   {
+    "symbol": "SCHW",
+    "at": "11:15",
+    "price": 91.65,
+    "or_high": 91.54,
+    "or_low": 90.36,
+    "pct_over": 0.12
    }
   ]
  },
@@ -2258,8 +2268,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 708.27001953125,
-  "last_ts": 1797264600
+  "last": 708.5499877929688,
+  "last_ts": 1797264900
  },
  "seen_trades": 0,
  "daily": [
