@@ -1,21 +1,21 @@
 {
- "updated": 1797263959,
- "updated_et": "2026-12-14 10:59 ET",
+ "updated": 1797264273,
+ "updated_et": "2026-12-14 11:04 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 773.97,
-  "equity": 2342.35,
-  "return": -0.765765,
+  "equity": 2347.34,
+  "return": -0.765266,
   "started": 1793559735
  },
  "spy": {
-  "value": 9319.82,
-  "return": -0.06801800000000002,
+  "value": 9321.99,
+  "return": -0.067801,
   "start_price": 759.47998046875,
-  "last": 708.10498046875
+  "last": 708.27001953125
  },
  "position": {
   "symbol": "MU",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-14",
   "hits": [
-   {
-    "symbol": "LRCX",
-    "at": "09:50",
-    "price": 182.73,
-    "or_high": 182.14,
-    "or_low": 178.75,
-    "pct_over": 0.32
-   },
    {
     "symbol": "LYFT",
     "at": "09:50",
@@ -516,9 +508,17 @@
     "or_high": 193.64,
     "or_low": 191.27,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "TMUS",
+    "at": "11:00",
+    "price": 160.71,
+    "or_high": 160.52,
+    "or_low": 158.69,
+    "pct_over": 0.12
    }
   ],
-  "n_hits": 78,
+  "n_hits": 79,
   "entries": 1,
   "max_trades": 3
  },
@@ -2000,6 +2000,15 @@
  ],
  "decisions": [
   {
+   "ts": 1797264000,
+   "et": "2026-12-14 11:00",
+   "kind": "busy",
+   "text": "1 more breakout (TMUS) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "TMUS"
+   ]
+  },
+  {
    "ts": 1797263400,
    "et": "2026-12-14 10:50",
    "kind": "busy",
@@ -3056,15 +3065,6 @@
    "text": "1 more breakout (PDD) not taken: already in CHTR (one trade at a time)",
    "symbols": [
     "PDD"
-   ]
-  },
-  {
-   "ts": 1796746200,
-   "et": "2026-12-08 11:10",
-   "kind": "busy",
-   "text": "1 more breakout (APP) not taken: already in CHTR (one trade at a time)",
-   "symbols": [
-    "APP"
    ]
   }
  ],
@@ -12643,6 +12643,11 @@
    "ts": 1797263959,
    "equity": 2342.35,
    "spy": 9319.82
+  },
+  {
+   "ts": 1797264273,
+   "equity": 2347.34,
+   "spy": 9321.99
   }
  ],
  "daily": [
@@ -12810,6 +12815,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797264273,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.4,
+   "errors": [],
+   "run_id": "49329908467",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797263959,
    "phase": "open",
@@ -13199,25 +13214,15 @@
    "errors": [],
    "run_id": "48807828279",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797000689,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 15.3,
-   "errors": [],
-   "run_id": "48806854806",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797263959,
+  "tick_at": 1797264273,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797263971,
-  "candidates": 24,
-  "charts_fetched": 26,
+  "yahoo_time": 1797264286,
+  "candidates": 26,
+  "charts_fetched": 28,
   "ok": true,
   "errors": [],
   "stale_data": false,
