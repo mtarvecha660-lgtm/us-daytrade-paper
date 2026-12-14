@@ -1,21 +1,21 @@
 {
- "updated": 1797274930,
- "updated_et": "2026-12-14 14:02 ET",
+ "updated": 1797275243,
+ "updated_et": "2026-12-14 14:07 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 642.5,
-  "equity": 2333.35,
-  "return": -0.766665,
+  "equity": 2335.0,
+  "return": -0.7665,
   "started": 1793559735
  },
  "spy": {
-  "value": 9252.76,
-  "return": -0.07472400000000001,
+  "value": 9255.79,
+  "return": -0.07442099999999996,
   "start_price": 759.47998046875,
-  "last": 703.010009765625
+  "last": 703.239990234375
  },
  "position": {
   "symbol": "BA",
@@ -12842,6 +12842,11 @@
    "ts": 1797274930,
    "equity": 2333.35,
    "spy": 9252.76
+  },
+  {
+   "ts": 1797275243,
+   "equity": 2335.0,
+   "spy": 9255.79
   }
  ],
  "daily": [
@@ -13009,6 +13014,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797275243,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 8.3,
+   "errors": [],
+   "run_id": "49368552822",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797274930,
    "phase": "open",
@@ -13398,23 +13413,13 @@
    "errors": [],
    "run_id": "49325335923",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797262695,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 21.0,
-   "errors": [],
-   "run_id": "49324180740",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797274930,
+  "tick_at": 1797275243,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797274938,
+  "yahoo_time": 1797275250,
   "candidates": 16,
   "charts_fetched": 18,
   "ok": true,
