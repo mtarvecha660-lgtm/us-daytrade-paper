@@ -1473,7 +1473,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-14",
-  "last_bar_end": 1797279300,
+  "last_bar_end": 1797279600,
   "position": {
    "symbol": "BA",
    "qty": 11,
@@ -2376,8 +2376,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 700.3900146484375,
-  "last_ts": 1797279300
+  "last": 700.719970703125,
+  "last_ts": 1797279600
  },
  "seen_trades": 0,
  "daily": [
