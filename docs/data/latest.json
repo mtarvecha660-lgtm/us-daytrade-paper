@@ -1,21 +1,21 @@
 {
- "updated": 1797260192,
- "updated_et": "2026-12-14 09:56 ET",
+ "updated": 1797260504,
+ "updated_et": "2026-12-14 10:01 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 773.97,
-  "equity": 2378.37,
-  "return": -0.762163,
+  "equity": 2369.36,
+  "return": -0.763064,
   "started": 1793559735
  },
  "spy": {
-  "value": 9348.97,
-  "return": -0.06510300000000002,
+  "value": 9335.55,
+  "return": -0.06644500000000009,
   "start_price": 759.47998046875,
-  "last": 710.3200073242188
+  "last": 709.2999877929688
  },
  "position": {
   "symbol": "MU",
@@ -404,9 +404,81 @@
     "or_high": 230.12,
     "or_low": 222.0,
     "pct_over": 0.31
+   },
+   {
+    "symbol": "AEP",
+    "at": "10:00",
+    "price": 122.37,
+    "or_high": 122.0,
+    "or_low": 121.21,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "GME",
+    "at": "10:00",
+    "price": 20.93,
+    "or_high": 20.92,
+    "or_low": 20.41,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "ISRG",
+    "at": "10:00",
+    "price": 412.32,
+    "or_high": 412.3,
+    "or_low": 404.98,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "JNJ",
+    "at": "10:00",
+    "price": 257.93,
+    "or_high": 256.6,
+    "or_low": 253.76,
+    "pct_over": 0.52
+   },
+   {
+    "symbol": "MCD",
+    "at": "10:00",
+    "price": 287.3,
+    "or_high": 287.0,
+    "or_low": 284.0,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "NEE",
+    "at": "10:00",
+    "price": 80.82,
+    "or_high": 80.65,
+    "or_low": 80.25,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "PFE",
+    "at": "10:00",
+    "price": 27.82,
+    "or_high": 27.76,
+    "or_low": 27.5,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "VRTX",
+    "at": "10:00",
+    "price": 533.09,
+    "or_high": 532.58,
+    "or_low": 521.91,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "VZ",
+    "at": "10:00",
+    "price": 48.62,
+    "or_high": 48.58,
+    "or_low": 48.1,
+    "pct_over": 0.09
    }
   ],
-  "n_hits": 46,
+  "n_hits": 55,
   "entries": 1,
   "max_trades": 3
  },
@@ -443,7 +515,7 @@
   "sortino": -1.982869236181126,
   "days": 28
  },
- "intraday_max_drawdown": -0.7645660058519188,
+ "intraday_max_drawdown": -0.7647556421771045,
  "trades": [
   {
    "date": "2026-12-11",
@@ -1888,6 +1960,23 @@
  ],
  "decisions": [
   {
+   "ts": 1797260400,
+   "et": "2026-12-14 10:00",
+   "kind": "busy",
+   "text": "9 more breakouts (AEP, GME, ISRG, JNJ, MCD, NEE, PFE, VRTX ...) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "AEP",
+    "GME",
+    "ISRG",
+    "JNJ",
+    "MCD",
+    "NEE",
+    "PFE",
+    "VRTX",
+    "VZ"
+   ]
+  },
+  {
    "ts": 1797260100,
    "et": "2026-12-14 09:55",
    "kind": "busy",
@@ -2932,19 +3021,6 @@
    "kind": "exit",
    "text": "SELL 14 MSFT at $466.83: stop $466.92 hit. P&L $-102.03 (-1.03R)",
    "symbol": "MSFT"
-  },
-  {
-   "ts": 1796742900,
-   "et": "2026-12-08 10:15",
-   "kind": "busy",
-   "text": "5 more breakouts (LULU, MRK, NKE, PFE, ZTS) not taken: already in MSFT (one trade at a time)",
-   "symbols": [
-    "LULU",
-    "MRK",
-    "NKE",
-    "PFE",
-    "ZTS"
-   ]
   }
  ],
  "equity": [
@@ -12462,6 +12538,11 @@
    "ts": 1797260192,
    "equity": 2378.37,
    "spy": 9348.97
+  },
+  {
+   "ts": 1797260504,
+   "equity": 2369.36,
+   "spy": 9335.55
   }
  ],
  "daily": [
@@ -12629,6 +12710,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797260504,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.4,
+   "errors": [],
+   "run_id": "49316234914",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797260192,
    "phase": "open",
@@ -13018,29 +13109,19 @@
    "errors": [],
    "run_id": "48580684632",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796916183,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 6.4,
-   "errors": [],
-   "run_id": "48579559248",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797260192,
+  "tick_at": 1797260504,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797260208,
-  "candidates": 55,
-  "charts_fetched": 57,
+  "yahoo_time": 1797260518,
+  "candidates": 43,
+  "charts_fetched": 45,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.3,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
