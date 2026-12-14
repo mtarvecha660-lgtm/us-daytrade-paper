@@ -1,21 +1,21 @@
 {
- "updated": 1797262064,
- "updated_et": "2026-12-14 10:27 ET",
+ "updated": 1797262378,
+ "updated_et": "2026-12-14 10:32 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 773.97,
-  "equity": 2371.65,
-  "return": -0.7628349999999999,
+  "equity": 2369.31,
+  "return": -0.763069,
   "started": 1793559735
  },
  "spy": {
-  "value": 9349.96,
-  "return": -0.06500400000000006,
+  "value": 9346.61,
+  "return": -0.06533899999999992,
   "start_price": 759.47998046875,
-  "last": 710.39501953125
+  "last": 710.1400146484375
  },
  "position": {
   "symbol": "MU",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-14",
   "hits": [
-   {
-    "symbol": "CSCO",
-    "at": "09:50",
-    "price": 122.13,
-    "or_high": 121.8,
-    "or_low": 118.52,
-    "pct_over": 0.27
-   },
-   {
-    "symbol": "DASH",
-    "at": "09:50",
-    "price": 176.85,
-    "or_high": 176.52,
-    "or_low": 172.66,
-    "pct_over": 0.18
-   },
    {
     "symbol": "DDOG",
     "at": "09:50",
@@ -516,9 +500,25 @@
     "or_high": 451.99,
     "or_low": 429.17,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "DXCM",
+    "at": "10:30",
+    "price": 79.61,
+    "or_high": 79.0,
+    "or_low": 77.64,
+    "pct_over": 0.77
+   },
+   {
+    "symbol": "GD",
+    "at": "10:30",
+    "price": 375.21,
+    "or_high": 374.9,
+    "or_low": 372.14,
+    "pct_over": 0.08
    }
   ],
-  "n_hits": 69,
+  "n_hits": 71,
   "entries": 1,
   "max_trades": 3
  },
@@ -2000,6 +2000,16 @@
  ],
  "decisions": [
   {
+   "ts": 1797262200,
+   "et": "2026-12-14 10:30",
+   "kind": "busy",
+   "text": "2 more breakouts (DXCM, GD) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "DXCM",
+    "GD"
+   ]
+  },
+  {
    "ts": 1797261900,
    "et": "2026-12-14 10:25",
    "kind": "busy",
@@ -3051,15 +3061,6 @@
    "text": "1 more breakout (TOST) not taken: already in CHTR (one trade at a time)",
    "symbols": [
     "TOST"
-   ]
-  },
-  {
-   "ts": 1796744100,
-   "et": "2026-12-08 10:35",
-   "kind": "busy",
-   "text": "1 more breakout (Z) not taken: already in CHTR (one trade at a time)",
-   "symbols": [
-    "Z"
    ]
   }
  ],
@@ -12608,6 +12609,11 @@
    "ts": 1797262064,
    "equity": 2371.65,
    "spy": 9349.96
+  },
+  {
+   "ts": 1797262378,
+   "equity": 2369.31,
+   "spy": 9346.61
   }
  ],
  "daily": [
@@ -12775,6 +12781,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797262378,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.5,
+   "errors": [],
+   "run_id": "49323032252",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797262064,
    "phase": "open",
@@ -13164,25 +13180,15 @@
    "errors": [],
    "run_id": "48802103665",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796989980,
-   "phase": "pre-open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "48777157312",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797262064,
+  "tick_at": 1797262378,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797262077,
-  "candidates": 43,
-  "charts_fetched": 45,
+  "yahoo_time": 1797262392,
+  "candidates": 39,
+  "charts_fetched": 41,
   "ok": true,
   "errors": [],
   "stale_data": false,
