@@ -1,21 +1,21 @@
 {
- "updated": 1797265221,
- "updated_et": "2026-12-14 11:20 ET",
+ "updated": 1797265535,
+ "updated_et": "2026-12-14 11:25 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 773.97,
-  "equity": 2343.19,
-  "return": -0.7656810000000001,
+  "equity": 2346.49,
+  "return": -0.765351,
   "started": 1793559735
  },
  "spy": {
-  "value": 9325.68,
-  "return": -0.06743199999999994,
+  "value": 9330.68,
+  "return": -0.06693199999999999,
   "start_price": 759.47998046875,
-  "last": 708.5499877929688
+  "last": 708.9299926757812
  },
  "position": {
   "symbol": "MU",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-14",
   "hits": [
-   {
-    "symbol": "MA",
-    "at": "09:50",
-    "price": 663.07,
-    "or_high": 662.65,
-    "or_low": 658.71,
-    "pct_over": 0.06
-   },
    {
     "symbol": "MCHP",
     "at": "09:50",
@@ -516,9 +508,17 @@
     "or_high": 91.54,
     "or_low": 90.36,
     "pct_over": 0.12
+   },
+   {
+    "symbol": "LLY",
+    "at": "11:20",
+    "price": 1377.19,
+    "or_high": 1374.89,
+    "or_low": 1357.02,
+    "pct_over": 0.17
    }
   ],
-  "n_hits": 80,
+  "n_hits": 81,
   "entries": 1,
   "max_trades": 3
  },
@@ -2000,6 +2000,15 @@
  ],
  "decisions": [
   {
+   "ts": 1797265200,
+   "et": "2026-12-14 11:20",
+   "kind": "busy",
+   "text": "1 more breakout (LLY) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "LLY"
+   ]
+  },
+  {
    "ts": 1797264900,
    "et": "2026-12-14 11:15",
    "kind": "busy",
@@ -3056,15 +3065,6 @@
    "symbols": [
     "DELL",
     "RTX"
-   ]
-  },
-  {
-   "ts": 1796748600,
-   "et": "2026-12-08 11:50",
-   "kind": "busy",
-   "text": "1 more breakout (PINS) not taken: already in CHTR (one trade at a time)",
-   "symbols": [
-    "PINS"
    ]
   }
  ],
@@ -12663,6 +12663,11 @@
    "ts": 1797265221,
    "equity": 2343.19,
    "spy": 9325.68
+  },
+  {
+   "ts": 1797265535,
+   "equity": 2346.49,
+   "spy": 9330.68
   }
  ],
  "daily": [
@@ -12830,6 +12835,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797265535,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 14.7,
+   "errors": [],
+   "run_id": "49334497056",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797265221,
    "phase": "open",
@@ -13219,29 +13234,19 @@
    "errors": [],
    "run_id": "48811807170",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797001938,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 17.4,
-   "errors": [],
-   "run_id": "48810793804",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797265221,
+  "tick_at": 1797265535,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797265229,
-  "candidates": 35,
-  "charts_fetched": 37,
+  "yahoo_time": 1797265545,
+  "candidates": 33,
+  "charts_fetched": 35,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
