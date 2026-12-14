@@ -1,21 +1,21 @@
 {
- "updated": 1797261441,
- "updated_et": "2026-12-14 10:17 ET",
+ "updated": 1797261753,
+ "updated_et": "2026-12-14 10:22 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 773.97,
-  "equity": 2366.69,
-  "return": -0.763331,
+  "equity": 2370.09,
+  "return": -0.762991,
   "started": 1793559735
  },
  "spy": {
-  "value": 9338.05,
-  "return": -0.06619500000000011,
+  "value": 9347.4,
+  "return": -0.06525999999999998,
   "start_price": 759.47998046875,
-  "last": 709.489990234375
+  "last": 710.2000122070312
  },
  "position": {
   "symbol": "MU",
@@ -37,30 +37,6 @@
  "today": {
   "date": "2026-12-14",
   "hits": [
-   {
-    "symbol": "AMD",
-    "at": "09:50",
-    "price": 432.81,
-    "or_high": 431.3,
-    "or_low": 415.31,
-    "pct_over": 0.35
-   },
-   {
-    "symbol": "AMZN",
-    "at": "09:50",
-    "price": 255.2,
-    "or_high": 254.25,
-    "or_low": 250.74,
-    "pct_over": 0.37
-   },
-   {
-    "symbol": "ARM",
-    "at": "09:50",
-    "price": 161.85,
-    "or_high": 161.36,
-    "or_low": 155.67,
-    "pct_over": 0.3
-   },
    {
     "symbol": "AXP",
     "at": "09:50",
@@ -516,9 +492,33 @@
     "or_high": 93.25,
     "or_low": 92.26,
     "pct_over": 0.48
+   },
+   {
+    "symbol": "ADI",
+    "at": "10:20",
+    "price": 338.53,
+    "or_high": 338.17,
+    "or_low": 334.42,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "TMO",
+    "at": "10:20",
+    "price": 676.25,
+    "or_high": 675.84,
+    "or_low": 671.42,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "V",
+    "at": "10:20",
+    "price": 431.46,
+    "or_high": 431.41,
+    "or_low": 428.63,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 62,
+  "n_hits": 65,
   "entries": 1,
   "max_trades": 3
  },
@@ -2000,6 +2000,17 @@
  ],
  "decisions": [
   {
+   "ts": 1797261600,
+   "et": "2026-12-14 10:20",
+   "kind": "busy",
+   "text": "3 more breakouts (ADI, TMO, V) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "ADI",
+    "TMO",
+    "V"
+   ]
+  },
+  {
    "ts": 1797261300,
    "et": "2026-12-14 10:15",
    "kind": "busy",
@@ -3046,16 +3057,6 @@
    "text": "1 more breakout (DXCM) not taken: already in CHTR (one trade at a time)",
    "symbols": [
     "DXCM"
-   ]
-  },
-  {
-   "ts": 1796743500,
-   "et": "2026-12-08 10:25",
-   "kind": "busy",
-   "text": "2 more breakouts (CCL, NCLH) not taken: already in CHTR (one trade at a time)",
-   "symbols": [
-    "CCL",
-    "NCLH"
    ]
   }
  ],
@@ -12594,6 +12595,11 @@
    "ts": 1797261441,
    "equity": 2366.69,
    "spy": 9338.05
+  },
+  {
+   "ts": 1797261753,
+   "equity": 2370.09,
+   "spy": 9347.4
   }
  ],
  "daily": [
@@ -12761,6 +12767,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797261753,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 17.7,
+   "errors": [],
+   "run_id": "49320754041",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797261441,
    "phase": "open",
@@ -13150,29 +13166,19 @@
    "errors": [],
    "run_id": "48727811622",
    "event": "schedule"
-  },
-  {
-   "ts": 1796917440,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 6.0,
-   "errors": [],
-   "run_id": "48583979953",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797261441,
+  "tick_at": 1797261753,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797261456,
-  "candidates": 38,
-  "charts_fetched": 40,
+  "yahoo_time": 1797261769,
+  "candidates": 45,
+  "charts_fetched": 47,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

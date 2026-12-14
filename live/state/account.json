@@ -1449,7 +1449,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-14",
-  "last_bar_end": 1797261300,
+  "last_bar_end": 1797261600,
   "position": {
    "symbol": "MU",
    "qty": 2,
@@ -1500,7 +1500,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 62,
+  "triggers_seen": 65,
   "missed": [
    "ASML",
    "TER",
@@ -1519,7 +1519,10 @@
    "CHWY",
    "NOC",
    "DHR",
-   "MDT"
+   "MDT",
+   "ADI",
+   "TMO",
+   "V"
   ],
   "triggered": [
    "AAL",
@@ -1583,7 +1586,10 @@
    "CHWY",
    "NOC",
    "DHR",
-   "MDT"
+   "MDT",
+   "ADI",
+   "TMO",
+   "V"
   ],
   "hits": [
    {
@@ -2081,6 +2087,30 @@
     "or_high": 93.25,
     "or_low": 92.26,
     "pct_over": 0.48
+   },
+   {
+    "symbol": "ADI",
+    "at": "10:20",
+    "price": 338.53,
+    "or_high": 338.17,
+    "or_low": 334.42,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "TMO",
+    "at": "10:20",
+    "price": 676.25,
+    "or_high": 675.84,
+    "or_low": 671.42,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "V",
+    "at": "10:20",
+    "price": 431.46,
+    "or_high": 431.41,
+    "or_low": 428.63,
+    "pct_over": 0.01
    }
   ]
  },
@@ -2088,8 +2118,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 709.489990234375,
-  "last_ts": 1797261300
+  "last": 710.2000122070312,
+  "last_ts": 1797261600
  },
  "seen_trades": 0,
  "daily": [
