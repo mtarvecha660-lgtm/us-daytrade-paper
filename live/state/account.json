@@ -1,5 +1,5 @@
 {
- "cash": 2337.495,
+ "cash": 642.4962,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1473,11 +1473,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-14",
-  "last_bar_end": 1797272400,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1797272700,
+  "position": {
    "symbol": "BA",
    "qty": 11,
+   "entry_fill": 154.0908,
+   "entry_ts": 1797272400,
    "plan": {
     "symbol": "BA",
     "side": "buy",
@@ -1489,7 +1490,8 @@
     "target": 156.11,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 154.05999755859375
    },
    "why": {
     "scanner": "BA: the 13:15 bar closed at $154.07, above the 15-min opening range high $154.00 (range 150.06-154.00)",
@@ -1498,9 +1500,9 @@
     "risk": "trader-risk PASS: entry 154.07 (the plan's entry), stop 152.03, target 156.11: risk 2.04 a share; max loss $22.44 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $33.10 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1797272400,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1535,6 +1537,14 @@
     "kind": "entry",
     "max_loss": 22.44,
     "at": "2026-12-14T13:20:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-14",
+    "symbol": "BA",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 11
    }
   ],
   "entries": 2,
@@ -2326,8 +2336,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 700.8900146484375,
-  "last_ts": 1797272400
+  "last": 701.2550048828125,
+  "last_ts": 1797272700
  },
  "seen_trades": 0,
  "daily": [
