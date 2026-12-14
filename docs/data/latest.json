@@ -1,38 +1,23 @@
 {
- "updated": 1797265853,
- "updated_et": "2026-12-14 11:30 ET",
+ "updated": 1797266167,
+ "updated_et": "2026-12-14 11:36 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 773.97,
-  "equity": 2339.01,
-  "return": -0.766099,
+  "cash": 2337.49,
+  "equity": 2337.49,
+  "return": -0.766251,
   "started": 1793559735
  },
  "spy": {
-  "value": 9319.36,
-  "return": -0.0680639999999999,
+  "value": 9295.14,
+  "return": -0.07048600000000005,
   "start_price": 759.47998046875,
-  "last": 708.0700073242188
+  "last": 706.22998046875
  },
- "position": {
-  "symbol": "MU",
-  "qty": 2,
-  "entry": 798.6497,
-  "entry_et": "09:50",
-  "stop": 781.92,
-  "target": 815.02,
-  "last": null,
-  "why": {
-   "scanner": "MU: the 09:45 bar closed at $798.47, above the 15-min opening range high $798.15 (range 765.69-798.15)",
-   "exit": "plan: entry $798.47, stop $781.92 (opening-range midpoint), target $815.02 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on MU: 2 shares, bound by your position cap (2 x 16.55 = $33.10 at the stop) (limits: max loss 6; position cap 2; max order 10; cash 2)",
-   "risk": "trader-risk PASS: entry 798.47 (the plan's entry), stop 781.92, target 815.02: risk 16.55 a share; max loss $33.10 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
-   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
- },
+ "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-14",
@@ -522,21 +507,21 @@
   "entries": 1,
   "max_trades": 3
  },
- "next_move": "Holding 2 MU bought at $798.65. It sells at the stop $781.92, the target $815.02, or at 15:55 ET, whichever comes first.",
+ "next_move": "Flat and watching 234 stocks for a 5-minute close above the opening-range high. 1 of 3 trades used today.",
  "stats": {
-  "trades": 60,
+  "trades": 61,
   "wins": 28,
-  "win_rate": 0.4666666666666667,
-  "avg_r": -0.07961666666666668,
-  "t_stat_r": -0.689618489563575,
-  "net_pnl": -670.42,
-  "profit_factor": 0.6968030499690211,
-  "expectancy_usd": -11.17,
+  "win_rate": 0.45901639344262296,
+  "avg_r": -0.09503278688524591,
+  "t_stat_r": -0.8293744903191343,
+  "net_pnl": -704.19,
+  "profit_factor": 0.6863212379840888,
+  "expectancy_usd": -11.54,
   "avg_win": 55.03,
-  "avg_loss": -69.1,
-  "costs_usd": 122.34,
+  "avg_loss": -68.03,
+  "costs_usd": 122.97,
   "exits": {
-   "stop": 24,
+   "stop": 25,
    "target": 20,
    "flat-by": 16
   }
@@ -555,8 +540,32 @@
   "sortino": -1.982869236181126,
   "days": 28
  },
- "intraday_max_drawdown": -0.7677689733129068,
+ "intraday_max_drawdown": -0.7679198880847824,
  "trades": [
+  {
+   "date": "2026-12-14",
+   "symbol": "MU",
+   "qty": 2,
+   "entry_et": "09:50",
+   "entry_fill": 798.6497,
+   "exit_et": "11:30",
+   "exit_fill": 781.7636,
+   "exit_reason": "stop $781.92 hit",
+   "stop": 781.92,
+   "target": 815.02,
+   "pnl": -33.77,
+   "r": -1.02,
+   "risk_usd": 33.1,
+   "cost_usd": 0.63,
+   "why": {
+    "scanner": "MU: the 09:45 bar closed at $798.47, above the 15-min opening range high $798.15 (range 765.69-798.15)",
+    "exit": "plan: entry $798.47, stop $781.92 (opening-range midpoint), target $815.02 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MU: 2 shares, bound by your position cap (2 x 16.55 = $33.10 at the stop) (limits: max loss 6; position cap 2; max order 10; cash 2)",
+    "risk": "trader-risk PASS: entry 798.47 (the plan's entry), stop 781.92, target 815.02: risk 16.55 a share; max loss $33.10 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-11",
    "symbol": "DELL",
@@ -2000,6 +2009,13 @@
  ],
  "decisions": [
   {
+   "ts": 1797265800,
+   "et": "2026-12-14 11:30",
+   "kind": "exit",
+   "text": "SELL 2 MU at $781.76: stop $781.92 hit. P&L $-33.77 (-1.02R)",
+   "symbol": "MU"
+  },
+  {
    "ts": 1797265200,
    "et": "2026-12-14 11:20",
    "kind": "busy",
@@ -3055,16 +3071,6 @@
    "text": "1 more breakout (BMY) not taken: already in CHTR (one trade at a time)",
    "symbols": [
     "BMY"
-   ]
-  },
-  {
-   "ts": 1796749200,
-   "et": "2026-12-08 12:00",
-   "kind": "busy",
-   "text": "2 more breakouts (DELL, RTX) not taken: already in CHTR (one trade at a time)",
-   "symbols": [
-    "DELL",
-    "RTX"
    ]
   }
  ],
@@ -12673,6 +12679,11 @@
    "ts": 1797265853,
    "equity": 2339.01,
    "spy": 9319.36
+  },
+  {
+   "ts": 1797266167,
+   "equity": 2337.49,
+   "spy": 9295.14
   }
  ],
  "daily": [
@@ -12840,6 +12851,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797266167,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 13.0,
+   "errors": [],
+   "run_id": "49336822125",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797265853,
    "phase": "open",
@@ -13229,25 +13250,15 @@
    "errors": [],
    "run_id": "48813786615",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797002563,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 21.4,
-   "errors": [],
-   "run_id": "48812789997",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797265853,
+  "tick_at": 1797266167,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797265867,
-  "candidates": 30,
-  "charts_fetched": 32,
+  "yahoo_time": 1797266178,
+  "candidates": 26,
+  "charts_fetched": 28,
   "ok": true,
   "errors": [],
   "stale_data": false,

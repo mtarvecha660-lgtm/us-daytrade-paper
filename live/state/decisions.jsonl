@@ -931,3 +931,4 @@
 {"ts": 1797264000, "et": "2026-12-14 11:00", "kind": "busy", "text": "1 more breakout (TMUS) not taken: already in MU (one trade at a time)", "symbols": ["TMUS"]}
 {"ts": 1797264900, "et": "2026-12-14 11:15", "kind": "busy", "text": "1 more breakout (SCHW) not taken: already in MU (one trade at a time)", "symbols": ["SCHW"]}
 {"ts": 1797265200, "et": "2026-12-14 11:20", "kind": "busy", "text": "1 more breakout (LLY) not taken: already in MU (one trade at a time)", "symbols": ["LLY"]}
+{"ts": 1797265800, "et": "2026-12-14 11:30", "kind": "exit", "text": "SELL 2 MU at $781.76: stop $781.92 hit. P&L $-33.77 (-1.02R)", "symbol": "MU"}
