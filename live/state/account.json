@@ -1449,7 +1449,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-14",
-  "last_bar_end": 1797262200,
+  "last_bar_end": 1797262500,
   "position": {
    "symbol": "MU",
    "qty": 2,
@@ -1500,7 +1500,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 71,
+  "triggers_seen": 75,
   "missed": [
    "ASML",
    "TER",
@@ -1528,7 +1528,11 @@
    "MDB",
    "SNPS",
    "DXCM",
-   "GD"
+   "GD",
+   "AMGN",
+   "CHTR",
+   "CMCSA",
+   "TJX"
   ],
   "triggered": [
    "AAL",
@@ -1601,7 +1605,11 @@
    "MDB",
    "SNPS",
    "DXCM",
-   "GD"
+   "GD",
+   "AMGN",
+   "CHTR",
+   "CMCSA",
+   "TJX"
   ],
   "hits": [
    {
@@ -2171,6 +2179,38 @@
     "or_high": 374.9,
     "or_low": 372.14,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "AMGN",
+    "at": "10:35",
+    "price": 475.92,
+    "or_high": 474.15,
+    "or_low": 468.0,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "CHTR",
+    "at": "10:35",
+    "price": 179.0,
+    "or_high": 178.34,
+    "or_low": 174.34,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "CMCSA",
+    "at": "10:35",
+    "price": 26.75,
+    "or_high": 26.62,
+    "or_low": 26.05,
+    "pct_over": 0.49
+   },
+   {
+    "symbol": "TJX",
+    "at": "10:35",
+    "price": 137.01,
+    "or_high": 136.99,
+    "or_low": 135.29,
+    "pct_over": 0.01
    }
   ]
  },
@@ -2178,8 +2218,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 710.1400146484375,
-  "last_ts": 1797262200
+  "last": 709.625,
+  "last_ts": 1797262500
  },
  "seen_trades": 0,
  "daily": [

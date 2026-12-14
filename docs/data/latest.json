@@ -1,21 +1,21 @@
 {
- "updated": 1797262378,
- "updated_et": "2026-12-14 10:32 ET",
+ "updated": 1797262695,
+ "updated_et": "2026-12-14 10:38 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 773.97,
-  "equity": 2369.31,
-  "return": -0.763069,
+  "equity": 2361.05,
+  "return": -0.763895,
   "started": 1793559735
  },
  "spy": {
-  "value": 9346.61,
-  "return": -0.06533899999999992,
+  "value": 9339.83,
+  "return": -0.06601699999999999,
   "start_price": 759.47998046875,
-  "last": 710.1400146484375
+  "last": 709.625
  },
  "position": {
   "symbol": "MU",
@@ -37,38 +37,6 @@
  "today": {
   "date": "2026-12-14",
   "hits": [
-   {
-    "symbol": "DDOG",
-    "at": "09:50",
-    "price": 181.46,
-    "or_high": 180.16,
-    "or_low": 165.35,
-    "pct_over": 0.72
-   },
-   {
-    "symbol": "DUOL",
-    "at": "09:50",
-    "price": 168.18,
-    "or_high": 167.27,
-    "or_low": 164.88,
-    "pct_over": 0.54
-   },
-   {
-    "symbol": "FANG",
-    "at": "09:50",
-    "price": 173.09,
-    "or_high": 172.78,
-    "or_low": 170.5,
-    "pct_over": 0.18
-   },
-   {
-    "symbol": "HOOD",
-    "at": "09:50",
-    "price": 68.28,
-    "or_high": 68.24,
-    "or_low": 66.98,
-    "pct_over": 0.05
-   },
    {
     "symbol": "INTC",
     "at": "09:50",
@@ -516,9 +484,41 @@
     "or_high": 374.9,
     "or_low": 372.14,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "AMGN",
+    "at": "10:35",
+    "price": 475.92,
+    "or_high": 474.15,
+    "or_low": 468.0,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "CHTR",
+    "at": "10:35",
+    "price": 179.0,
+    "or_high": 178.34,
+    "or_low": 174.34,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "CMCSA",
+    "at": "10:35",
+    "price": 26.75,
+    "or_high": 26.62,
+    "or_low": 26.05,
+    "pct_over": 0.49
+   },
+   {
+    "symbol": "TJX",
+    "at": "10:35",
+    "price": 137.01,
+    "or_high": 136.99,
+    "or_low": 135.29,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 71,
+  "n_hits": 75,
   "entries": 1,
   "max_trades": 3
  },
@@ -555,7 +555,7 @@
   "sortino": -1.982869236181126,
   "days": 28
  },
- "intraday_max_drawdown": -0.7650207358882277,
+ "intraday_max_drawdown": -0.765580709120713,
  "trades": [
   {
    "date": "2026-12-11",
@@ -2000,6 +2000,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797262500,
+   "et": "2026-12-14 10:35",
+   "kind": "busy",
+   "text": "4 more breakouts (AMGN, CHTR, CMCSA, TJX) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "AMGN",
+    "CHTR",
+    "CMCSA",
+    "TJX"
+   ]
+  },
+  {
    "ts": 1797262200,
    "et": "2026-12-14 10:30",
    "kind": "busy",
@@ -3052,15 +3064,6 @@
    "text": "1 more breakout (ABBV) not taken: already in CHTR (one trade at a time)",
    "symbols": [
     "ABBV"
-   ]
-  },
-  {
-   "ts": 1796745000,
-   "et": "2026-12-08 10:50",
-   "kind": "busy",
-   "text": "1 more breakout (TOST) not taken: already in CHTR (one trade at a time)",
-   "symbols": [
-    "TOST"
    ]
   }
  ],
@@ -12614,6 +12617,11 @@
    "ts": 1797262378,
    "equity": 2369.31,
    "spy": 9346.61
+  },
+  {
+   "ts": 1797262695,
+   "equity": 2361.05,
+   "spy": 9339.83
   }
  ],
  "daily": [
@@ -12781,6 +12789,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797262695,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 21.0,
+   "errors": [],
+   "run_id": "49324180740",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797262378,
    "phase": "open",
@@ -13170,29 +13188,19 @@
    "errors": [],
    "run_id": "48803034905",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796999116,
-   "phase": "pre-open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "48802103665",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797262378,
+  "tick_at": 1797262695,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797262392,
-  "candidates": 39,
-  "charts_fetched": 41,
+  "yahoo_time": 1797262712,
+  "candidates": 40,
+  "charts_fetched": 42,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
