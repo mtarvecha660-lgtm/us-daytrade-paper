@@ -1449,7 +1449,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-14",
-  "last_bar_end": 1797260400,
+  "last_bar_end": 1797260700,
   "position": {
    "symbol": "MU",
    "qty": 2,
@@ -1500,7 +1500,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 55,
+  "triggers_seen": 56,
   "missed": [
    "ASML",
    "TER",
@@ -1512,7 +1512,8 @@
    "NEE",
    "PFE",
    "VRTX",
-   "VZ"
+   "VZ",
+   "EOG"
   ],
   "triggered": [
    "AAL",
@@ -1569,7 +1570,8 @@
    "NEE",
    "PFE",
    "VRTX",
-   "VZ"
+   "VZ",
+   "EOG"
   ],
   "hits": [
    {
@@ -2011,6 +2013,14 @@
     "or_high": 48.58,
     "or_low": 48.1,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "EOG",
+    "at": "10:05",
+    "price": 141.64,
+    "or_high": 141.24,
+    "or_low": 140.29,
+    "pct_over": 0.28
    }
   ]
  },
@@ -2018,8 +2028,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 709.2999877929688,
-  "last_ts": 1797260400
+  "last": 710.39501953125,
+  "last_ts": 1797260700
  },
  "seen_trades": 0,
  "daily": [

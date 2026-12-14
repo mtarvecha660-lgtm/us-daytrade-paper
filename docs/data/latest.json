@@ -1,21 +1,21 @@
 {
- "updated": 1797260504,
- "updated_et": "2026-12-14 10:01 ET",
+ "updated": 1797260814,
+ "updated_et": "2026-12-14 10:06 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 773.97,
-  "equity": 2369.36,
-  "return": -0.763064,
+  "equity": 2379.63,
+  "return": -0.762037,
   "started": 1793559735
  },
  "spy": {
-  "value": 9335.55,
-  "return": -0.06644500000000009,
+  "value": 9349.96,
+  "return": -0.06500400000000006,
   "start_price": 759.47998046875,
-  "last": 709.2999877929688
+  "last": 710.39501953125
  },
  "position": {
   "symbol": "MU",
@@ -476,9 +476,17 @@
     "or_high": 48.58,
     "or_low": 48.1,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "EOG",
+    "at": "10:05",
+    "price": 141.64,
+    "or_high": 141.24,
+    "or_low": 140.29,
+    "pct_over": 0.28
    }
   ],
-  "n_hits": 55,
+  "n_hits": 56,
   "entries": 1,
   "max_trades": 3
  },
@@ -1960,6 +1968,15 @@
  ],
  "decisions": [
   {
+   "ts": 1797260700,
+   "et": "2026-12-14 10:05",
+   "kind": "busy",
+   "text": "1 more breakout (EOG) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "EOG"
+   ]
+  },
+  {
    "ts": 1797260400,
    "et": "2026-12-14 10:00",
    "kind": "busy",
@@ -3014,13 +3031,6 @@
     "RCL",
     "SNAP"
    ]
-  },
-  {
-   "ts": 1796743200,
-   "et": "2026-12-08 10:20",
-   "kind": "exit",
-   "text": "SELL 14 MSFT at $466.83: stop $466.92 hit. P&L $-102.03 (-1.03R)",
-   "symbol": "MSFT"
   }
  ],
  "equity": [
@@ -12543,6 +12553,11 @@
    "ts": 1797260504,
    "equity": 2369.36,
    "spy": 9335.55
+  },
+  {
+   "ts": 1797260814,
+   "equity": 2379.63,
+   "spy": 9349.96
   }
  ],
  "daily": [
@@ -12710,6 +12725,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797260814,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.7,
+   "errors": [],
+   "run_id": "49317348883",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797260504,
    "phase": "open",
@@ -13099,25 +13124,15 @@
    "errors": [],
    "run_id": "48581788345",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796916496,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.0,
-   "errors": [],
-   "run_id": "48580684632",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797260504,
+  "tick_at": 1797260814,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797260518,
-  "candidates": 43,
-  "charts_fetched": 45,
+  "yahoo_time": 1797260828,
+  "candidates": 46,
+  "charts_fetched": 48,
   "ok": true,
   "errors": [],
   "stale_data": false,
