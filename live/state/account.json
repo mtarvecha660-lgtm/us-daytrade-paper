@@ -1473,9 +1473,34 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-14",
-  "last_bar_end": 1797272100,
+  "last_bar_end": 1797272400,
   "position": null,
-  "pending": null,
+  "pending": {
+   "symbol": "BA",
+   "qty": 11,
+   "plan": {
+    "symbol": "BA",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-14",
+    "entry_time": "1:20 PM",
+    "entry": 154.07,
+    "stop": 152.03,
+    "target": 156.11,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "BA: the 13:15 bar closed at $154.07, above the 15-min opening range high $154.00 (range 150.06-154.00)",
+    "exit": "plan: entry $154.07, stop $152.03 (opening-range midpoint), target $156.11 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on BA: 11 shares, bound by your position cap (11 x 2.04 = $22.44 at the stop) (limits: max loss 49; position cap 11; max order 51; cash 13)",
+    "risk": "trader-risk PASS: entry 154.07 (the plan's entry), stop 152.03, target 156.11: risk 2.04 a share; max loss $22.44 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $33.10 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1797272400,
+   "late": false
+  },
   "orders": [
    {
     "status": "placed",
@@ -1501,11 +1526,20 @@
     "side": "sell",
     "kind": "exit",
     "qty": 2
+   },
+   {
+    "status": "placed",
+    "date": "2026-12-14",
+    "symbol": "BA",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 22.44,
+    "at": "2026-12-14T13:20:00"
    }
   ],
-  "entries": 1,
+  "entries": 2,
   "skips": 0,
-  "triggers_seen": 81,
+  "triggers_seen": 82,
   "missed": [
    "ASML",
    "TER",
@@ -1626,7 +1660,8 @@
    "ROST",
    "TMUS",
    "SCHW",
-   "LLY"
+   "LLY",
+   "BA"
   ],
   "hits": [
    {
@@ -2276,6 +2311,14 @@
     "or_high": 1374.89,
     "or_low": 1357.02,
     "pct_over": 0.17
+   },
+   {
+    "symbol": "BA",
+    "at": "13:20",
+    "price": 154.07,
+    "or_high": 154.0,
+    "or_low": 150.06,
+    "pct_over": 0.04
    }
   ]
  },
@@ -2283,8 +2326,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 701.5800170898438,
-  "last_ts": 1797272100
+  "last": 700.8900146484375,
+  "last_ts": 1797272400
  },
  "seen_trades": 0,
  "daily": [
