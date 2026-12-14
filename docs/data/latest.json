@@ -1,6 +1,6 @@
 {
- "updated": 1797259570,
- "updated_et": "2026-12-14 09:46 ET",
+ "updated": 1797259881,
+ "updated_et": "2026-12-14 09:51 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,21 +12,399 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9349.7,
-  "return": -0.06502999999999992,
+  "value": 9359.83,
+  "return": -0.06401699999999999,
   "start_price": 759.47998046875,
-  "last": 710.375
+  "last": 711.14501953125
  },
  "position": null,
- "pending": null,
+ "pending": {
+  "symbol": "MU",
+  "qty": 2,
+  "plan": {
+   "symbol": "MU",
+   "side": "buy",
+   "setup": "orb",
+   "date": "2026-12-14",
+   "entry_time": "9:50 AM",
+   "entry": 798.47,
+   "stop": 781.92,
+   "target": 815.02,
+   "stop_label": "opening-range midpoint",
+   "target_label": "1R (one times the risk)",
+   "flat_by": "15:55"
+  },
+  "why": {
+   "scanner": "MU: the 09:45 bar closed at $798.47, above the 15-min opening range high $798.15 (range 765.69-798.15)",
+   "exit": "plan: entry $798.47, stop $781.92 (opening-range midpoint), target $815.02 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on MU: 2 shares, bound by your position cap (2 x 16.55 = $33.10 at the stop) (limits: max loss 6; position cap 2; max order 10; cash 2)",
+   "risk": "trader-risk PASS: entry 798.47 (the plan's entry), stop 781.92, target 815.02: risk 16.55 a share; max loss $33.10 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+  },
+  "decided_ts": 1797259800,
+  "late": false
+ },
  "today": {
   "date": "2026-12-14",
-  "hits": [],
-  "n_hits": 0,
-  "entries": 0,
+  "hits": [
+   {
+    "symbol": "AAL",
+    "at": "09:50",
+    "price": 13.03,
+    "or_high": 13.02,
+    "or_low": 12.84,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "AFRM",
+    "at": "09:50",
+    "price": 68.25,
+    "or_high": 68.22,
+    "or_low": 66.26,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "AMD",
+    "at": "09:50",
+    "price": 432.81,
+    "or_high": 431.3,
+    "or_low": 415.31,
+    "pct_over": 0.35
+   },
+   {
+    "symbol": "AMZN",
+    "at": "09:50",
+    "price": 255.2,
+    "or_high": 254.25,
+    "or_low": 250.74,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "ARM",
+    "at": "09:50",
+    "price": 161.85,
+    "or_high": 161.36,
+    "or_low": 155.67,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "AXP",
+    "at": "09:50",
+    "price": 307.14,
+    "or_high": 306.33,
+    "or_low": 302.61,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "BSX",
+    "at": "09:50",
+    "price": 44.8,
+    "or_high": 44.73,
+    "or_low": 44.22,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "C",
+    "at": "09:50",
+    "price": 108.61,
+    "or_high": 108.25,
+    "or_low": 107.49,
+    "pct_over": 0.33
+   },
+   {
+    "symbol": "COF",
+    "at": "09:50",
+    "price": 173.08,
+    "or_high": 172.0,
+    "or_low": 170.01,
+    "pct_over": 0.63
+   },
+   {
+    "symbol": "CSCO",
+    "at": "09:50",
+    "price": 122.13,
+    "or_high": 121.8,
+    "or_low": 118.52,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "DASH",
+    "at": "09:50",
+    "price": 176.85,
+    "or_high": 176.52,
+    "or_low": 172.66,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "DDOG",
+    "at": "09:50",
+    "price": 181.46,
+    "or_high": 180.16,
+    "or_low": 165.35,
+    "pct_over": 0.72
+   },
+   {
+    "symbol": "DUOL",
+    "at": "09:50",
+    "price": 168.18,
+    "or_high": 167.27,
+    "or_low": 164.88,
+    "pct_over": 0.54
+   },
+   {
+    "symbol": "FANG",
+    "at": "09:50",
+    "price": 173.09,
+    "or_high": 172.78,
+    "or_low": 170.5,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "HOOD",
+    "at": "09:50",
+    "price": 68.28,
+    "or_high": 68.24,
+    "or_low": 66.98,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "INTC",
+    "at": "09:50",
+    "price": 55.21,
+    "or_high": 54.9,
+    "or_low": 53.9,
+    "pct_over": 0.56
+   },
+   {
+    "symbol": "KLAC",
+    "at": "09:50",
+    "price": 142.23,
+    "or_high": 141.84,
+    "or_low": 139.04,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "LI",
+    "at": "09:50",
+    "price": 11.9,
+    "or_high": 11.89,
+    "or_low": 11.7,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "LRCX",
+    "at": "09:50",
+    "price": 182.73,
+    "or_high": 182.14,
+    "or_low": 178.75,
+    "pct_over": 0.32
+   },
+   {
+    "symbol": "LYFT",
+    "at": "09:50",
+    "price": 15.35,
+    "or_high": 15.34,
+    "or_low": 14.92,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "MA",
+    "at": "09:50",
+    "price": 663.07,
+    "or_high": 662.65,
+    "or_low": 658.71,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "MCHP",
+    "at": "09:50",
+    "price": 59.18,
+    "or_high": 59.13,
+    "or_low": 58.25,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "MS",
+    "at": "09:50",
+    "price": 163.62,
+    "or_high": 163.54,
+    "or_low": 162.24,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "MU",
+    "at": "09:50",
+    "price": 798.47,
+    "or_high": 798.15,
+    "or_low": 765.69,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "NET",
+    "at": "09:50",
+    "price": 333.7,
+    "or_high": 332.21,
+    "or_low": 311.55,
+    "pct_over": 0.45
+   },
+   {
+    "symbol": "NKE",
+    "at": "09:50",
+    "price": 34.9,
+    "or_high": 34.86,
+    "or_low": 34.33,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "NXPI",
+    "at": "09:50",
+    "price": 251.21,
+    "or_high": 250.95,
+    "or_low": 247.47,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "ON",
+    "at": "09:50",
+    "price": 64.44,
+    "or_high": 64.31,
+    "or_low": 63.22,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "PEP",
+    "at": "09:50",
+    "price": 137.63,
+    "or_high": 137.35,
+    "or_low": 135.15,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "RBLX",
+    "at": "09:50",
+    "price": 74.01,
+    "or_high": 73.83,
+    "or_low": 72.34,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "RGTI",
+    "at": "09:50",
+    "price": 10.64,
+    "or_high": 10.62,
+    "or_low": 10.06,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "RKT",
+    "at": "09:50",
+    "price": 15.89,
+    "or_high": 15.87,
+    "or_low": 15.44,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "SHOP",
+    "at": "09:50",
+    "price": 166.79,
+    "or_high": 166.65,
+    "or_low": 160.19,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "SNAP",
+    "at": "09:50",
+    "price": 5.68,
+    "or_high": 5.61,
+    "or_low": 5.42,
+    "pct_over": 1.16
+   },
+   {
+    "symbol": "SNOW",
+    "at": "09:50",
+    "price": 284.37,
+    "or_high": 282.42,
+    "or_low": 267.0,
+    "pct_over": 0.69
+   },
+   {
+    "symbol": "SOFI",
+    "at": "09:50",
+    "price": 13.05,
+    "or_high": 13.0,
+    "or_low": 12.79,
+    "pct_over": 0.38
+   },
+   {
+    "symbol": "STX",
+    "at": "09:50",
+    "price": 535.45,
+    "or_high": 532.36,
+    "or_low": 506.08,
+    "pct_over": 0.58
+   },
+   {
+    "symbol": "SWKS",
+    "at": "09:50",
+    "price": 78.87,
+    "or_high": 78.43,
+    "or_low": 77.57,
+    "pct_over": 0.56
+   },
+   {
+    "symbol": "TOST",
+    "at": "09:50",
+    "price": 34.06,
+    "or_high": 34.0,
+    "or_low": 33.31,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "TSM",
+    "at": "09:50",
+    "price": 334.54,
+    "or_high": 334.34,
+    "or_low": 329.57,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "TTD",
+    "at": "09:50",
+    "price": 15.02,
+    "or_high": 15.02,
+    "or_low": 14.68,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "TWLO",
+    "at": "09:50",
+    "price": 175.93,
+    "or_high": 175.08,
+    "or_low": 165.65,
+    "pct_over": 0.49
+   },
+   {
+    "symbol": "UPST",
+    "at": "09:50",
+    "price": 17.06,
+    "or_high": 16.93,
+    "or_low": 16.41,
+    "pct_over": 0.74
+   },
+   {
+    "symbol": "WDC",
+    "at": "09:50",
+    "price": 324.05,
+    "or_high": 321.78,
+    "or_low": 304.2,
+    "pct_over": 0.71
+   }
+  ],
+  "n_hits": 44,
+  "entries": 1,
   "max_trades": 3
  },
- "next_move": "Flat and watching 234 stocks for a 5-minute close above the opening-range high. 0 of 3 trades used today.",
+ "next_move": "Buying 2 MU at the next bar's open (signal at 09:50 ET). Then: stop $781.92, target $815.02.",
  "stats": {
   "trades": 60,
   "wins": 28,
@@ -1504,6 +1882,65 @@
  ],
  "decisions": [
   {
+   "ts": 1797259800,
+   "et": "2026-12-14 09:50",
+   "kind": "order",
+   "text": "BUY 2 MU at market (decided on the 09:50 close). opening-range breakout on MU: 2 shares, bound by your position cap (2 x 16.55 = $33.10 at the stop) (limits: max loss 6; position cap 2; max order 10; cash 2)",
+   "symbol": "MU",
+   "why": {
+    "scanner": "MU: the 09:45 bar closed at $798.47, above the 15-min opening range high $798.15 (range 765.69-798.15)",
+    "exit": "plan: entry $798.47, stop $781.92 (opening-range midpoint), target $815.02 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MU: 2 shares, bound by your position cap (2 x 16.55 = $33.10 at the stop) (limits: max loss 6; position cap 2; max order 10; cash 2)",
+    "risk": "trader-risk PASS: entry 798.47 (the plan's entry), stop 781.92, target 815.02: risk 16.55 a share; max loss $33.10 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": [
+    "AMD",
+    "AMZN",
+    "INTC",
+    "TSM",
+    "SHOP",
+    "CSCO",
+    "NET",
+    "KLAC",
+    "SNOW",
+    "WDC",
+    "PEP",
+    "LRCX",
+    "RBLX",
+    "STX",
+    "HOOD",
+    "DDOG",
+    "MA",
+    "ARM",
+    "AXP",
+    "NKE",
+    "C",
+    "NXPI",
+    "DASH",
+    "MCHP",
+    "MS",
+    "COF",
+    "AAL",
+    "BSX",
+    "SOFI",
+    "AFRM",
+    "RGTI",
+    "RKT",
+    "TWLO",
+    "ON",
+    "FANG",
+    "SNAP",
+    "LYFT",
+    "TTD",
+    "TOST",
+    "LI",
+    "DUOL",
+    "SWKS",
+    "UPST"
+   ]
+  },
+  {
    "ts": 1797003300,
    "et": "2026-12-11 10:35",
    "kind": "busy",
@@ -2510,22 +2947,6 @@
     "KO",
     "MDT",
     "PEP"
-   ]
-  },
-  {
-   "ts": 1796742000,
-   "et": "2026-12-08 10:00",
-   "kind": "busy",
-   "text": "8 more breakouts (CMCSA, EBAY, MAR, NOC, REGN, TJX, TMO, VZ) not taken: already in MSFT (one trade at a time)",
-   "symbols": [
-    "CMCSA",
-    "EBAY",
-    "MAR",
-    "NOC",
-    "REGN",
-    "TJX",
-    "TMO",
-    "VZ"
    ]
   }
  ],
@@ -12034,6 +12455,11 @@
    "ts": 1797259570,
    "equity": 2371.27,
    "spy": 9349.7
+  },
+  {
+   "ts": 1797259881,
+   "equity": 2371.27,
+   "spy": 9359.83
   }
  ],
  "daily": [
@@ -12201,6 +12627,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797259881,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 30.2,
+   "errors": [],
+   "run_id": "49314030935",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797259570,
    "phase": "open",
@@ -12590,29 +13026,19 @@
    "errors": [],
    "run_id": "48578434635",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1796915551,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.7,
-   "errors": [],
-   "run_id": "48577304451",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797259570,
+  "tick_at": 1797259881,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797259573,
-  "candidates": 2,
-  "charts_fetched": 3,
+  "yahoo_time": 1797259909,
+  "candidates": 106,
+  "charts_fetched": 107,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.5,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
