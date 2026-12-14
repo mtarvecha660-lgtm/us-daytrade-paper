@@ -1,21 +1,21 @@
 {
- "updated": 1797263325,
- "updated_et": "2026-12-14 10:48 ET",
+ "updated": 1797263648,
+ "updated_et": "2026-12-14 10:54 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 773.97,
-  "equity": 2356.43,
-  "return": -0.764357,
+  "equity": 2349.69,
+  "return": -0.765031,
   "started": 1793559735
  },
  "spy": {
-  "value": 9337.79,
-  "return": -0.06622099999999986,
+  "value": 9324.76,
+  "return": -0.06752400000000003,
   "start_price": 759.47998046875,
-  "last": 709.469970703125
+  "last": 708.47998046875
  },
  "position": {
   "symbol": "MU",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-14",
   "hits": [
-   {
-    "symbol": "KLAC",
-    "at": "09:50",
-    "price": 142.23,
-    "or_high": 141.84,
-    "or_low": 139.04,
-    "pct_over": 0.27
-   },
-   {
-    "symbol": "LI",
-    "at": "09:50",
-    "price": 11.9,
-    "or_high": 11.89,
-    "or_low": 11.7,
-    "pct_over": 0.04
-   },
    {
     "symbol": "LRCX",
     "at": "09:50",
@@ -516,9 +500,25 @@
     "or_high": 140.8,
     "or_low": 137.59,
     "pct_over": 0.16
+   },
+   {
+    "symbol": "PATH",
+    "at": "10:50",
+    "price": 9.39,
+    "or_high": 9.38,
+    "or_low": 9.2,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "ROST",
+    "at": "10:50",
+    "price": 193.66,
+    "or_high": 193.64,
+    "or_low": 191.27,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 76,
+  "n_hits": 78,
   "entries": 1,
   "max_trades": 3
  },
@@ -555,7 +555,7 @@
   "sortino": -1.982869236181126,
   "days": 28
  },
- "intraday_max_drawdown": -0.766039410598387,
+ "intraday_max_drawdown": -0.7667085984684137,
  "trades": [
   {
    "date": "2026-12-11",
@@ -2000,6 +2000,16 @@
  ],
  "decisions": [
   {
+   "ts": 1797263400,
+   "et": "2026-12-14 10:50",
+   "kind": "busy",
+   "text": "2 more breakouts (PATH, ROST) not taken: already in MU (one trade at a time)",
+   "symbols": [
+    "PATH",
+    "ROST"
+   ]
+  },
+  {
    "ts": 1797263100,
    "et": "2026-12-14 10:45",
    "kind": "busy",
@@ -3055,15 +3065,6 @@
    "text": "1 more breakout (APP) not taken: already in CHTR (one trade at a time)",
    "symbols": [
     "APP"
-   ]
-  },
-  {
-   "ts": 1796745900,
-   "et": "2026-12-08 11:05",
-   "kind": "busy",
-   "text": "1 more breakout (SO) not taken: already in CHTR (one trade at a time)",
-   "symbols": [
-    "SO"
    ]
   }
  ],
@@ -12632,6 +12633,11 @@
    "ts": 1797263325,
    "equity": 2356.43,
    "spy": 9337.79
+  },
+  {
+   "ts": 1797263648,
+   "equity": 2349.69,
+   "spy": 9324.76
   }
  ],
  "daily": [
@@ -12799,6 +12805,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797263648,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.6,
+   "errors": [],
+   "run_id": "49327624011",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797263325,
    "phase": "open",
@@ -13188,29 +13204,19 @@
    "errors": [],
    "run_id": "48805891901",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797000052,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 6.8,
-   "errors": [],
-   "run_id": "48804934565",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797263325,
+  "tick_at": 1797263648,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797263335,
-  "candidates": 32,
-  "charts_fetched": 34,
+  "yahoo_time": 1797263655,
+  "candidates": 22,
+  "charts_fetched": 24,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
