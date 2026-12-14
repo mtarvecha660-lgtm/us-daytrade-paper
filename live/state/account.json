@@ -1473,7 +1473,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-14",
-  "last_bar_end": 1797278700,
+  "last_bar_end": 1797279000,
   "position": {
    "symbol": "BA",
    "qty": 11,
@@ -1549,7 +1549,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 85,
+  "triggers_seen": 86,
   "missed": [
    "ASML",
    "TER",
@@ -1590,7 +1590,8 @@
    "LLY",
    "SBUX",
    "D",
-   "XPEV"
+   "XPEV",
+   "MRK"
   ],
   "triggered": [
    "AAL",
@@ -1677,7 +1678,8 @@
    "BA",
    "SBUX",
    "D",
-   "XPEV"
+   "XPEV",
+   "MRK"
   ],
   "hits": [
    {
@@ -2359,6 +2361,14 @@
     "or_high": 9.22,
     "or_low": 9.06,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "MRK",
+    "at": "15:10",
+    "price": 138.83,
+    "or_high": 138.63,
+    "or_low": 136.98,
+    "pct_over": 0.14
    }
   ]
  },
@@ -2366,8 +2376,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 701.7999877929688,
-  "last_ts": 1797278700
+  "last": 701.25,
+  "last_ts": 1797279000
  },
  "seen_trades": 0,
  "daily": [
