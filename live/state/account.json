@@ -1449,7 +1449,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-14",
-  "last_bar_end": 1797262800,
+  "last_bar_end": 1797263100,
   "position": {
    "symbol": "MU",
    "qty": 2,
@@ -1500,7 +1500,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 75,
+  "triggers_seen": 76,
   "missed": [
    "ASML",
    "TER",
@@ -1532,7 +1532,8 @@
    "AMGN",
    "CHTR",
    "CMCSA",
-   "TJX"
+   "TJX",
+   "DG"
   ],
   "triggered": [
    "AAL",
@@ -1609,7 +1610,8 @@
    "AMGN",
    "CHTR",
    "CMCSA",
-   "TJX"
+   "TJX",
+   "DG"
   ],
   "hits": [
    {
@@ -2211,6 +2213,14 @@
     "or_high": 136.99,
     "or_low": 135.29,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "DG",
+    "at": "10:45",
+    "price": 141.03,
+    "or_high": 140.8,
+    "or_low": 137.59,
+    "pct_over": 0.16
    }
   ]
  },
@@ -2218,8 +2228,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 709.3400268554688,
-  "last_ts": 1797262800
+  "last": 709.469970703125,
+  "last_ts": 1797263100
  },
  "seen_trades": 0,
  "daily": [
