@@ -1497,7 +1497,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-15",
-  "last_bar_end": 1797351300,
+  "last_bar_end": 1797351600,
   "position": {
    "symbol": "SPOT",
    "qty": 2,
@@ -1548,7 +1548,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 44,
+  "triggers_seen": 48,
   "missed": [
    "BAC",
    "BLK",
@@ -1586,7 +1586,11 @@
    "CRWD",
    "ZS",
    "IDXX",
-   "TTD"
+   "TTD",
+   "DUOL",
+   "OKTA",
+   "PLTR",
+   "SNAP"
   ],
   "triggered": [
    "CHTR",
@@ -1632,7 +1636,11 @@
    "CRWD",
    "ZS",
    "IDXX",
-   "TTD"
+   "TTD",
+   "DUOL",
+   "OKTA",
+   "PLTR",
+   "SNAP"
   ],
   "hits": [
    {
@@ -1986,6 +1994,38 @@
     "or_high": 14.66,
     "or_low": 14.44,
     "pct_over": 0.17
+   },
+   {
+    "symbol": "DUOL",
+    "at": "11:20",
+    "price": 162.84,
+    "or_high": 162.49,
+    "or_low": 159.01,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "OKTA",
+    "at": "11:20",
+    "price": 202.38,
+    "or_high": 202.0,
+    "or_low": 194.05,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "PLTR",
+    "at": "11:20",
+    "price": 180.41,
+    "or_high": 180.39,
+    "or_low": 175.5,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "SNAP",
+    "at": "11:20",
+    "price": 5.34,
+    "or_high": 5.32,
+    "or_low": 5.18,
+    "pct_over": 0.28
    }
   ]
  },
@@ -1993,8 +2033,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 695.1099853515625,
-  "last_ts": 1797351300
+  "last": 696.0900268554688,
+  "last_ts": 1797351600
  },
  "seen_trades": 0,
  "daily": [

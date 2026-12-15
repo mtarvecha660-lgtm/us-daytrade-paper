@@ -1,21 +1,21 @@
 {
- "updated": 1797351609,
- "updated_et": "2026-12-15 11:20 ET",
+ "updated": 1797351922,
+ "updated_et": "2026-12-15 11:25 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 1087.08,
-  "equity": 2316.99,
-  "return": -0.768301,
+  "equity": 2317.1,
+  "return": -0.76829,
   "started": 1793559735
  },
  "spy": {
-  "value": 9148.79,
-  "return": -0.08512099999999989,
+  "value": 9161.68,
+  "return": -0.08383200000000002,
   "start_price": 759.47998046875,
-  "last": 695.1099853515625
+  "last": 696.0900268554688
  },
  "position": {
   "symbol": "SPOT",
@@ -388,9 +388,41 @@
     "or_high": 14.66,
     "or_low": 14.44,
     "pct_over": 0.17
+   },
+   {
+    "symbol": "DUOL",
+    "at": "11:20",
+    "price": 162.84,
+    "or_high": 162.49,
+    "or_low": 159.01,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "OKTA",
+    "at": "11:20",
+    "price": 202.38,
+    "or_high": 202.0,
+    "or_low": 194.05,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "PLTR",
+    "at": "11:20",
+    "price": 180.41,
+    "or_high": 180.39,
+    "or_low": 175.5,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "SNAP",
+    "at": "11:20",
+    "price": 5.34,
+    "or_high": 5.32,
+    "or_low": 5.18,
+    "pct_over": 0.28
    }
   ],
-  "n_hits": 44,
+  "n_hits": 48,
   "entries": 1,
   "max_trades": 3
  },
@@ -1920,6 +1952,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797351600,
+   "et": "2026-12-15 11:20",
+   "kind": "busy",
+   "text": "4 more breakouts (DUOL, OKTA, PLTR, SNAP) not taken: already in SPOT (one trade at a time)",
+   "symbols": [
+    "DUOL",
+    "OKTA",
+    "PLTR",
+    "SNAP"
+   ]
+  },
+  {
    "ts": 1797351300,
    "et": "2026-12-15 11:15",
    "kind": "busy",
@@ -2933,13 +2977,6 @@
     "UBER",
     "UNH"
    ]
-  },
-  {
-   "ts": 1796827800,
-   "et": "2026-12-09 09:50",
-   "kind": "fill",
-   "text": "BUY 85 MSTR filled at $69.59 (next bar's open $69.58 + slippage). Stop $68.46, target $70.80",
-   "symbol": "MSTR"
   }
  ],
  "equity": [
@@ -12917,6 +12954,11 @@
    "ts": 1797351609,
    "equity": 2316.99,
    "spy": 9148.79
+  },
+  {
+   "ts": 1797351922,
+   "equity": 2317.1,
+   "spy": 9161.68
   }
  ],
  "daily": [
@@ -13090,6 +13132,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797351922,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.3,
+   "errors": [],
+   "run_id": "49588939839",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797351609,
    "phase": "open",
@@ -13479,25 +13531,15 @@
    "errors": [],
    "run_id": "49382437140",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797279001,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 7.6,
-   "errors": [],
-   "run_id": "49381375718",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797351609,
+  "tick_at": 1797351922,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797351615,
-  "candidates": 22,
-  "charts_fetched": 24,
+  "yahoo_time": 1797351931,
+  "candidates": 27,
+  "charts_fetched": 29,
   "ok": true,
   "errors": [],
   "stale_data": false,
