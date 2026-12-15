@@ -1497,7 +1497,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-15",
-  "last_bar_end": 1797360900,
+  "last_bar_end": 1797361200,
   "position": {
    "symbol": "SPOT",
    "qty": 2,
@@ -1548,7 +1548,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 57,
+  "triggers_seen": 58,
   "missed": [
    "BAC",
    "BLK",
@@ -1599,7 +1599,8 @@
    "AMD",
    "BSX",
    "CPNG",
-   "SE"
+   "SE",
+   "MDT"
   ],
   "triggered": [
    "CHTR",
@@ -1658,7 +1659,8 @@
    "AMD",
    "BSX",
    "CPNG",
-   "SE"
+   "SE",
+   "MDT"
   ],
   "hits": [
    {
@@ -2116,6 +2118,14 @@
     "or_high": 73.73,
     "or_low": 72.1,
     "pct_over": 0.73
+   },
+   {
+    "symbol": "MDT",
+    "at": "14:00",
+    "price": 94.29,
+    "or_high": 94.25,
+    "or_low": 93.29,
+    "pct_over": 0.04
    }
   ]
  },
@@ -2123,8 +2133,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 691.72998046875,
-  "last_ts": 1797360900
+  "last": 691.6400146484375,
+  "last_ts": 1797361200
  },
  "seen_trades": 0,
  "daily": [
