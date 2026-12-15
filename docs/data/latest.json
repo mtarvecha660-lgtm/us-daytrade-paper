@@ -1,21 +1,21 @@
 {
- "updated": 1797357882,
- "updated_et": "2026-12-15 13:04 ET",
+ "updated": 1797358195,
+ "updated_et": "2026-12-15 13:09 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 1087.08,
-  "equity": 2313.89,
-  "return": -0.768611,
+  "equity": 2317.48,
+  "return": -0.7682519999999999,
   "started": 1793559735
  },
  "spy": {
-  "value": 9112.53,
-  "return": -0.08874699999999991,
+  "value": 9140.02,
+  "return": -0.08599799999999991,
   "start_price": 759.47998046875,
-  "last": 692.35498046875
+  "last": 694.4439697265625
  },
  "position": {
   "symbol": "SPOT",
@@ -460,9 +460,25 @@
     "or_high": 109.42,
     "or_low": 104.6,
     "pct_over": 0.31
+   },
+   {
+    "symbol": "AMD",
+    "at": "13:05",
+    "price": 422.5,
+    "or_high": 420.47,
+    "or_low": 409.22,
+    "pct_over": 0.48
+   },
+   {
+    "symbol": "BSX",
+    "at": "13:05",
+    "price": 45.62,
+    "or_high": 45.44,
+    "or_low": 44.79,
+    "pct_over": 0.41
    }
   ],
-  "n_hits": 53,
+  "n_hits": 55,
   "entries": 1,
   "max_trades": 3
  },
@@ -1992,6 +2008,16 @@
  ],
  "decisions": [
   {
+   "ts": 1797357900,
+   "et": "2026-12-15 13:05",
+   "kind": "busy",
+   "text": "2 more breakouts (AMD, BSX) not taken: already in SPOT (one trade at a time)",
+   "symbols": [
+    "AMD",
+    "BSX"
+   ]
+  },
+  {
    "ts": 1797353700,
    "et": "2026-12-15 11:55",
    "kind": "busy",
@@ -2976,13 +3002,6 @@
     "VLO",
     "LYFT"
    ]
-  },
-  {
-   "ts": 1796829000,
-   "et": "2026-12-09 10:10",
-   "kind": "exit",
-   "text": "SELL 85 MSTR at $70.80: target $70.80 hit (1R). P&L $+102.52 (+1.03R)",
-   "symbol": "MSTR"
   }
  ],
  "equity": [
@@ -13060,6 +13079,11 @@
    "ts": 1797357882,
    "equity": 2313.89,
    "spy": 9112.53
+  },
+  {
+   "ts": 1797358195,
+   "equity": 2317.48,
+   "spy": 9140.02
   }
  ],
  "daily": [
@@ -13233,6 +13257,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797358195,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.9,
+   "errors": [],
+   "run_id": "49611411076",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797357882,
    "phase": "open",
@@ -13622,25 +13656,15 @@
    "errors": [],
    "run_id": "49567017234",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797345668,
-   "phase": "open",
-   "status": "ok",
-   "bars": 2,
-   "secs": 5.1,
-   "errors": [],
-   "run_id": "49565878012",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797357882,
+  "tick_at": 1797358195,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797357889,
-  "candidates": 18,
-  "charts_fetched": 20,
+  "yahoo_time": 1797358203,
+  "candidates": 20,
+  "charts_fetched": 22,
   "ok": true,
   "errors": [],
   "stale_data": false,
