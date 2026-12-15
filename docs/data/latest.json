@@ -1,6 +1,6 @@
 {
- "updated": 1797345976,
- "updated_et": "2026-12-15 09:46 ET",
+ "updated": 1797346290,
+ "updated_et": "2026-12-15 09:51 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,21 +12,103 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9221.56,
-  "return": -0.07784400000000002,
+  "value": 9196.69,
+  "return": -0.08033099999999993,
   "start_price": 759.47998046875,
-  "last": 700.6389770507812
+  "last": 698.75
  },
  "position": null,
- "pending": null,
+ "pending": {
+  "symbol": "SPOT",
+  "qty": 2,
+  "plan": {
+   "symbol": "SPOT",
+   "side": "buy",
+   "setup": "orb",
+   "date": "2026-12-15",
+   "entry_time": "9:50 AM",
+   "entry": 613.88,
+   "stop": 604.03,
+   "target": 623.73,
+   "stop_label": "opening-range midpoint",
+   "target_label": "1R (one times the risk)",
+   "flat_by": "15:55"
+  },
+  "why": {
+   "scanner": "SPOT: the 09:45 bar closed at $613.88, above the 15-min opening range high $613.05 (range 595.02-613.05)",
+   "exit": "plan: entry $613.88, stop $604.03 (opening-range midpoint), target $623.73 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on SPOT: 2 shares, bound by your position cap (2 x 9.85 = $19.70 at the stop) (limits: max loss 10; position cap 2; max order 13; cash 3)",
+   "risk": "trader-risk PASS: entry 613.88 (the latest price), stop 604.03, target 623.73: risk 9.85 a share; max loss $19.70 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+  },
+  "decided_ts": 1797346200,
+  "late": false
+ },
  "today": {
   "date": "2026-12-15",
-  "hits": [],
-  "n_hits": 0,
-  "entries": 0,
+  "hits": [
+   {
+    "symbol": "CHTR",
+    "at": "09:50",
+    "price": 176.85,
+    "or_high": 176.23,
+    "or_low": 174.55,
+    "pct_over": 0.35
+   },
+   {
+    "symbol": "DUK",
+    "at": "09:50",
+    "price": 127.43,
+    "or_high": 127.38,
+    "or_low": 126.62,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "FANG",
+    "at": "09:50",
+    "price": 166.79,
+    "or_high": 166.54,
+    "or_low": 164.15,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "MPC",
+    "at": "09:50",
+    "price": 346.28,
+    "or_high": 345.51,
+    "or_low": 337.41,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "SPOT",
+    "at": "09:50",
+    "price": 613.88,
+    "or_high": 613.05,
+    "or_low": 595.02,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "TMUS",
+    "at": "09:50",
+    "price": 158.59,
+    "or_high": 158.25,
+    "or_low": 157.01,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "VLO",
+    "at": "09:50",
+    "price": 333.39,
+    "or_high": 331.94,
+    "or_low": 327.0,
+    "pct_over": 0.44
+   }
+  ],
+  "n_hits": 7,
+  "entries": 1,
   "max_trades": 3
  },
- "next_move": "Flat and watching 234 stocks for a 5-minute close above the opening-range high. 0 of 3 trades used today.",
+ "next_move": "Buying 2 SPOT at the next bar's open (signal at 09:50 ET). Then: stop $604.03, target $623.73.",
  "stats": {
   "trades": 62,
   "wins": 28,
@@ -1552,6 +1634,28 @@
  ],
  "decisions": [
   {
+   "ts": 1797346200,
+   "et": "2026-12-15 09:50",
+   "kind": "order",
+   "text": "BUY 2 SPOT at market (decided on the 09:50 close). opening-range breakout on SPOT: 2 shares, bound by your position cap (2 x 9.85 = $19.70 at the stop) (limits: max loss 10; position cap 2; max order 13; cash 3)",
+   "symbol": "SPOT",
+   "why": {
+    "scanner": "SPOT: the 09:45 bar closed at $613.88, above the 15-min opening range high $613.05 (range 595.02-613.05)",
+    "exit": "plan: entry $613.88, stop $604.03 (opening-range midpoint), target $623.73 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on SPOT: 2 shares, bound by your position cap (2 x 9.85 = $19.70 at the stop) (limits: max loss 10; position cap 2; max order 13; cash 3)",
+    "risk": "trader-risk PASS: entry 613.88 (the latest price), stop 604.03, target 623.73: risk 9.85 a share; max loss $19.70 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": [
+    "MPC",
+    "TMUS",
+    "VLO",
+    "DUK",
+    "FANG",
+    "CHTR"
+   ]
+  },
+  {
    "ts": 1797280200,
    "et": "2026-12-14 15:30",
    "kind": "exit",
@@ -2603,15 +2707,6 @@
    "symbols": [
     "COP",
     "SLB"
-   ]
-  },
-  {
-   "ts": 1796753700,
-   "et": "2026-12-08 13:15",
-   "kind": "busy",
-   "text": "1 more breakout (COIN) not taken: already in XOM (one trade at a time)",
-   "symbols": [
-    "COIN"
    ]
   }
  ],
@@ -12500,6 +12595,11 @@
    "ts": 1797345976,
    "equity": 2314.49,
    "spy": 9221.56
+  },
+  {
+   "ts": 1797346290,
+   "equity": 2314.49,
+   "spy": 9196.69
   }
  ],
  "daily": [
@@ -12673,6 +12773,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797346290,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.8,
+   "errors": [],
+   "run_id": "49568122745",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797345976,
    "phase": "open",
@@ -13062,29 +13172,19 @@
    "errors": [],
    "run_id": "49363186018",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797273362,
-   "phase": "open",
-   "status": "ok",
-   "bars": 2,
-   "secs": 10.2,
-   "errors": [],
-   "run_id": "49362118810",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797345976,
+  "tick_at": 1797346290,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797345981,
-  "candidates": 2,
-  "charts_fetched": 3,
+  "yahoo_time": 1797346302,
+  "candidates": 34,
+  "charts_fetched": 35,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

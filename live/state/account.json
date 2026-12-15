@@ -1497,21 +1497,123 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-15",
-  "last_bar_end": 1797345900,
+  "last_bar_end": 1797346200,
   "position": null,
-  "pending": null,
-  "orders": [],
-  "entries": 0,
+  "pending": {
+   "symbol": "SPOT",
+   "qty": 2,
+   "plan": {
+    "symbol": "SPOT",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-15",
+    "entry_time": "9:50 AM",
+    "entry": 613.88,
+    "stop": 604.03,
+    "target": 623.73,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "SPOT: the 09:45 bar closed at $613.88, above the 15-min opening range high $613.05 (range 595.02-613.05)",
+    "exit": "plan: entry $613.88, stop $604.03 (opening-range midpoint), target $623.73 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on SPOT: 2 shares, bound by your position cap (2 x 9.85 = $19.70 at the stop) (limits: max loss 10; position cap 2; max order 13; cash 3)",
+    "risk": "trader-risk PASS: entry 613.88 (the latest price), stop 604.03, target 623.73: risk 9.85 a share; max loss $19.70 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1797346200,
+   "late": false
+  },
+  "orders": [
+   {
+    "status": "placed",
+    "date": "2026-12-15",
+    "symbol": "SPOT",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 19.7,
+    "at": "2026-12-15T09:50:00"
+   }
+  ],
+  "entries": 1,
   "skips": 0,
-  "triggers_seen": 0,
-  "missed": []
+  "triggers_seen": 7,
+  "missed": [],
+  "triggered": [
+   "CHTR",
+   "DUK",
+   "FANG",
+   "MPC",
+   "SPOT",
+   "TMUS",
+   "VLO"
+  ],
+  "hits": [
+   {
+    "symbol": "CHTR",
+    "at": "09:50",
+    "price": 176.85,
+    "or_high": 176.23,
+    "or_low": 174.55,
+    "pct_over": 0.35
+   },
+   {
+    "symbol": "DUK",
+    "at": "09:50",
+    "price": 127.43,
+    "or_high": 127.38,
+    "or_low": 126.62,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "FANG",
+    "at": "09:50",
+    "price": 166.79,
+    "or_high": 166.54,
+    "or_low": 164.15,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "MPC",
+    "at": "09:50",
+    "price": 346.28,
+    "or_high": 345.51,
+    "or_low": 337.41,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "SPOT",
+    "at": "09:50",
+    "price": 613.88,
+    "or_high": 613.05,
+    "or_low": 595.02,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "TMUS",
+    "at": "09:50",
+    "price": 158.59,
+    "or_high": 158.25,
+    "or_low": 157.01,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "VLO",
+    "at": "09:50",
+    "price": 333.39,
+    "or_high": 331.94,
+    "or_low": 327.0,
+    "pct_over": 0.44
+   }
+  ]
  },
  "spy": {
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 700.6389770507812,
-  "last_ts": 1797345900
+  "last": 698.75,
+  "last_ts": 1797346200
  },
  "seen_trades": 0,
  "daily": [
