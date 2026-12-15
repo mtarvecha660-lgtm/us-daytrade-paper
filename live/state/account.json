@@ -1497,7 +1497,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-15",
-  "last_bar_end": 1797346500,
+  "last_bar_end": 1797346800,
   "position": {
    "symbol": "SPOT",
    "qty": 2,
@@ -1548,7 +1548,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 22,
+  "triggers_seen": 25,
   "missed": [
    "BAC",
    "BLK",
@@ -1564,7 +1564,10 @@
    "RBLX",
    "RDDT",
    "RIVN",
-   "WDC"
+   "WDC",
+   "CVX",
+   "SWKS",
+   "XOM"
   ],
   "triggered": [
    "CHTR",
@@ -1588,7 +1591,10 @@
    "RBLX",
    "RDDT",
    "RIVN",
-   "WDC"
+   "WDC",
+   "CVX",
+   "SWKS",
+   "XOM"
   ],
   "hits": [
    {
@@ -1766,6 +1772,30 @@
     "or_high": 324.44,
     "or_low": 316.5,
     "pct_over": 0.39
+   },
+   {
+    "symbol": "CVX",
+    "at": "10:00",
+    "price": 196.12,
+    "or_high": 196.01,
+    "or_low": 193.17,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "SWKS",
+    "at": "10:00",
+    "price": 78.13,
+    "or_high": 77.9,
+    "or_low": 76.79,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "XOM",
+    "at": "10:00",
+    "price": 150.13,
+    "or_high": 150.1,
+    "or_low": 148.24,
+    "pct_over": 0.02
    }
   ]
  },
@@ -1773,8 +1803,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 699.27001953125,
-  "last_ts": 1797346500
+  "last": 697.6900024414062,
+  "last_ts": 1797346800
  },
  "seen_trades": 0,
  "daily": [
