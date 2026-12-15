@@ -1497,7 +1497,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-15",
-  "last_bar_end": 1797350100,
+  "last_bar_end": 1797350400,
   "position": {
    "symbol": "SPOT",
    "qty": 2,
@@ -1548,7 +1548,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 37,
+  "triggers_seen": 38,
   "missed": [
    "BAC",
    "BLK",
@@ -1579,7 +1579,8 @@
    "IONQ",
    "QBTS",
    "RGTI",
-   "XPEV"
+   "XPEV",
+   "DDOG"
   ],
   "triggered": [
    "CHTR",
@@ -1618,7 +1619,8 @@
    "IONQ",
    "QBTS",
    "RGTI",
-   "XPEV"
+   "XPEV",
+   "DDOG"
   ],
   "hits": [
    {
@@ -1916,6 +1918,14 @@
     "or_high": 9.03,
     "or_low": 8.91,
     "pct_over": 0.72
+   },
+   {
+    "symbol": "DDOG",
+    "at": "11:00",
+    "price": 180.51,
+    "or_high": 179.75,
+    "or_low": 172.58,
+    "pct_over": 0.42
    }
   ]
  },
@@ -1923,8 +1933,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 694.25,
-  "last_ts": 1797350100
+  "last": 693.530029296875,
+  "last_ts": 1797350400
  },
  "seen_trades": 0,
  "daily": [
