@@ -1,21 +1,21 @@
 {
- "updated": 1797351922,
- "updated_et": "2026-12-15 11:25 ET",
+ "updated": 1797352237,
+ "updated_et": "2026-12-15 11:30 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 1087.08,
-  "equity": 2317.1,
-  "return": -0.76829,
+  "equity": 2318.47,
+  "return": -0.7681530000000001,
   "started": 1793559735
  },
  "spy": {
-  "value": 9161.68,
-  "return": -0.08383200000000002,
+  "value": 9171.05,
+  "return": -0.08289500000000005,
   "start_price": 759.47998046875,
-  "last": 696.0900268554688
+  "last": 696.8013916015625
  },
  "position": {
   "symbol": "SPOT",
@@ -420,9 +420,25 @@
     "or_high": 5.32,
     "or_low": 5.18,
     "pct_over": 0.28
+   },
+   {
+    "symbol": "CDNS",
+    "at": "11:25",
+    "price": 308.54,
+    "or_high": 307.99,
+    "or_low": 303.92,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "PINS",
+    "at": "11:25",
+    "price": 19.52,
+    "or_high": 19.49,
+    "or_low": 19.04,
+    "pct_over": 0.14
    }
   ],
-  "n_hits": 48,
+  "n_hits": 50,
   "entries": 1,
   "max_trades": 3
  },
@@ -1952,6 +1968,16 @@
  ],
  "decisions": [
   {
+   "ts": 1797351900,
+   "et": "2026-12-15 11:25",
+   "kind": "busy",
+   "text": "2 more breakouts (CDNS, PINS) not taken: already in SPOT (one trade at a time)",
+   "symbols": [
+    "CDNS",
+    "PINS"
+   ]
+  },
+  {
    "ts": 1797351600,
    "et": "2026-12-15 11:20",
    "kind": "busy",
@@ -2940,42 +2966,6 @@
     "OKTA",
     "PSX",
     "SPOT"
-   ]
-  },
-  {
-   "ts": 1796828100,
-   "et": "2026-12-09 09:55",
-   "kind": "busy",
-   "text": "28 more breakouts (APO, BAC, BIDU, C, CHWY, CMCSA, COF, DASH ...) not taken: already in MSTR (one trade at a time)",
-   "symbols": [
-    "APO",
-    "BAC",
-    "BIDU",
-    "C",
-    "CHWY",
-    "CMCSA",
-    "COF",
-    "DASH",
-    "EBAY",
-    "GME",
-    "HUM",
-    "INTC",
-    "JPM",
-    "LI",
-    "MCHP",
-    "MDB",
-    "MS",
-    "MU",
-    "NXPI",
-    "ON",
-    "QCOM",
-    "RBLX",
-    "RIOT",
-    "SHOP",
-    "SMCI",
-    "TWLO",
-    "UBER",
-    "UNH"
    ]
   }
  ],
@@ -12959,6 +12949,11 @@
    "ts": 1797351922,
    "equity": 2317.1,
    "spy": 9161.68
+  },
+  {
+   "ts": 1797352237,
+   "equity": 2318.47,
+   "spy": 9171.05
   }
  ],
  "daily": [
@@ -13132,6 +13127,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797352237,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.1,
+   "errors": [],
+   "run_id": "49590073107",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797351922,
    "phase": "open",
@@ -13521,25 +13526,15 @@
    "errors": [],
    "run_id": "49383519717",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797279316,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.4,
-   "errors": [],
-   "run_id": "49382437140",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797351922,
+  "tick_at": 1797352237,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797351931,
-  "candidates": 27,
-  "charts_fetched": 29,
+  "yahoo_time": 1797352244,
+  "candidates": 25,
+  "charts_fetched": 27,
   "ok": true,
   "errors": [],
   "stale_data": false,
