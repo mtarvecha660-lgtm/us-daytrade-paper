@@ -1497,7 +1497,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-15",
-  "last_bar_end": 1797353100,
+  "last_bar_end": 1797353400,
   "position": {
    "symbol": "SPOT",
    "qty": 2,
@@ -1548,7 +1548,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 50,
+  "triggers_seen": 51,
   "missed": [
    "BAC",
    "BLK",
@@ -1592,7 +1592,8 @@
    "PLTR",
    "SNAP",
    "CDNS",
-   "PINS"
+   "PINS",
+   "CHPT"
   ],
   "triggered": [
    "CHTR",
@@ -1644,7 +1645,8 @@
    "PLTR",
    "SNAP",
    "CDNS",
-   "PINS"
+   "PINS",
+   "CHPT"
   ],
   "hits": [
    {
@@ -2046,6 +2048,14 @@
     "or_high": 19.49,
     "or_low": 19.04,
     "pct_over": 0.14
+   },
+   {
+    "symbol": "CHPT",
+    "at": "11:50",
+    "price": 8.85,
+    "or_high": 8.78,
+    "or_low": 8.5,
+    "pct_over": 0.84
    }
   ]
  },
@@ -2053,8 +2063,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 694.530029296875,
-  "last_ts": 1797353100
+  "last": 694.5399780273438,
+  "last_ts": 1797353400
  },
  "seen_trades": 0,
  "daily": [
