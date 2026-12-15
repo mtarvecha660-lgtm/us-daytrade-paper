@@ -1,21 +1,21 @@
 {
- "updated": 1797347855,
- "updated_et": "2026-12-15 10:17 ET",
+ "updated": 1797348174,
+ "updated_et": "2026-12-15 10:22 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 1087.08,
-  "equity": 2303.11,
-  "return": -0.769689,
+  "equity": 2304.51,
+  "return": -0.769549,
   "started": 1793559735
  },
  "spy": {
-  "value": 9142.27,
-  "return": -0.08577299999999999,
+  "value": 9149.31,
+  "return": -0.08506900000000006,
   "start_price": 759.47998046875,
-  "last": 694.614990234375
+  "last": 695.1500244140625
  },
  "position": {
   "symbol": "SPOT",
@@ -236,9 +236,49 @@
     "or_high": 150.1,
     "or_low": 148.24,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "NET",
+    "at": "10:20",
+    "price": 332.52,
+    "or_high": 331.86,
+    "or_low": 313.37,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "PDD",
+    "at": "10:20",
+    "price": 87.6,
+    "or_high": 87.18,
+    "or_low": 86.19,
+    "pct_over": 0.49
+   },
+   {
+    "symbol": "SHOP",
+    "at": "10:20",
+    "price": 170.79,
+    "or_high": 170.72,
+    "or_low": 165.76,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "TWLO",
+    "at": "10:20",
+    "price": 173.1,
+    "or_high": 173.0,
+    "or_low": 169.93,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "ZM",
+    "at": "10:20",
+    "price": 87.57,
+    "or_high": 87.51,
+    "or_low": 86.6,
+    "pct_over": 0.07
    }
   ],
-  "n_hits": 25,
+  "n_hits": 30,
   "entries": 1,
   "max_trades": 3
  },
@@ -1768,6 +1808,19 @@
  ],
  "decisions": [
   {
+   "ts": 1797348000,
+   "et": "2026-12-15 10:20",
+   "kind": "busy",
+   "text": "5 more breakouts (NET, PDD, SHOP, TWLO, ZM) not taken: already in SPOT (one trade at a time)",
+   "symbols": [
+    "NET",
+    "PDD",
+    "SHOP",
+    "TWLO",
+    "ZM"
+   ]
+  },
+  {
    "ts": 1797346800,
    "et": "2026-12-15 10:00",
    "kind": "busy",
@@ -2845,15 +2898,6 @@
    "text": "1 more breakout (MELI) not taken: already in XOM (one trade at a time)",
    "symbols": [
     "MELI"
-   ]
-  },
-  {
-   "ts": 1796758800,
-   "et": "2026-12-08 14:40",
-   "kind": "busy",
-   "text": "1 more breakout (RIVN) not taken: already in XOM (one trade at a time)",
-   "symbols": [
-    "RIVN"
    ]
   }
  ],
@@ -12772,6 +12816,11 @@
    "ts": 1797347855,
    "equity": 2303.11,
    "spy": 9142.27
+  },
+  {
+   "ts": 1797348174,
+   "equity": 2304.51,
+   "spy": 9149.31
   }
  ],
  "daily": [
@@ -12945,6 +12994,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797348174,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 8.4,
+   "errors": [],
+   "run_id": "49575003831",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797347855,
    "phase": "open",
@@ -13334,25 +13393,15 @@
    "errors": [],
    "run_id": "49369634286",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797275243,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.3,
-   "errors": [],
-   "run_id": "49368552822",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797347855,
+  "tick_at": 1797348174,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797347861,
-  "candidates": 12,
-  "charts_fetched": 14,
+  "yahoo_time": 1797348180,
+  "candidates": 16,
+  "charts_fetched": 18,
   "ok": true,
   "errors": [],
   "stale_data": false,

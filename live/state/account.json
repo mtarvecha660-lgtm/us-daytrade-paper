@@ -1497,7 +1497,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-15",
-  "last_bar_end": 1797347700,
+  "last_bar_end": 1797348000,
   "position": {
    "symbol": "SPOT",
    "qty": 2,
@@ -1548,7 +1548,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 25,
+  "triggers_seen": 30,
   "missed": [
    "BAC",
    "BLK",
@@ -1567,7 +1567,12 @@
    "WDC",
    "CVX",
    "SWKS",
-   "XOM"
+   "XOM",
+   "NET",
+   "PDD",
+   "SHOP",
+   "TWLO",
+   "ZM"
   ],
   "triggered": [
    "CHTR",
@@ -1594,7 +1599,12 @@
    "WDC",
    "CVX",
    "SWKS",
-   "XOM"
+   "XOM",
+   "NET",
+   "PDD",
+   "SHOP",
+   "TWLO",
+   "ZM"
   ],
   "hits": [
    {
@@ -1796,6 +1806,46 @@
     "or_high": 150.1,
     "or_low": 148.24,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "NET",
+    "at": "10:20",
+    "price": 332.52,
+    "or_high": 331.86,
+    "or_low": 313.37,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "PDD",
+    "at": "10:20",
+    "price": 87.6,
+    "or_high": 87.18,
+    "or_low": 86.19,
+    "pct_over": 0.49
+   },
+   {
+    "symbol": "SHOP",
+    "at": "10:20",
+    "price": 170.79,
+    "or_high": 170.72,
+    "or_low": 165.76,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "TWLO",
+    "at": "10:20",
+    "price": 173.1,
+    "or_high": 173.0,
+    "or_low": 169.93,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "ZM",
+    "at": "10:20",
+    "price": 87.57,
+    "or_high": 87.51,
+    "or_low": 86.6,
+    "pct_over": 0.07
    }
   ]
  },
@@ -1803,8 +1853,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 694.614990234375,
-  "last_ts": 1797347700
+  "last": 695.1500244140625,
+  "last_ts": 1797348000
  },
  "seen_trades": 0,
  "daily": [
