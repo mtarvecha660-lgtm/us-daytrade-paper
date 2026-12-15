@@ -1,21 +1,21 @@
 {
- "updated": 1797351296,
- "updated_et": "2026-12-15 11:14 ET",
+ "updated": 1797351609,
+ "updated_et": "2026-12-15 11:20 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 1087.08,
-  "equity": 2316.33,
-  "return": -0.768367,
+  "equity": 2316.99,
+  "return": -0.768301,
   "started": 1793559735
  },
  "spy": {
-  "value": 9158.2,
-  "return": -0.08417999999999992,
+  "value": 9148.79,
+  "return": -0.08512099999999989,
   "start_price": 759.47998046875,
-  "last": 695.8250122070312
+  "last": 695.1099853515625
  },
  "position": {
   "symbol": "SPOT",
@@ -372,9 +372,25 @@
     "or_high": 258.26,
     "or_low": 247.71,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "IDXX",
+    "at": "11:15",
+    "price": 695.49,
+    "or_high": 695.0,
+    "or_low": 685.74,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "TTD",
+    "at": "11:15",
+    "price": 14.69,
+    "or_high": 14.66,
+    "or_low": 14.44,
+    "pct_over": 0.17
    }
   ],
-  "n_hits": 42,
+  "n_hits": 44,
   "entries": 1,
   "max_trades": 3
  },
@@ -1904,6 +1920,16 @@
  ],
  "decisions": [
   {
+   "ts": 1797351300,
+   "et": "2026-12-15 11:15",
+   "kind": "busy",
+   "text": "2 more breakouts (IDXX, TTD) not taken: already in SPOT (one trade at a time)",
+   "symbols": [
+    "IDXX",
+    "TTD"
+   ]
+  },
+  {
    "ts": 1797351000,
    "et": "2026-12-15 11:10",
    "kind": "busy",
@@ -2914,93 +2940,6 @@
    "kind": "fill",
    "text": "BUY 85 MSTR filled at $69.59 (next bar's open $69.58 + slippage). Stop $68.46, target $70.80",
    "symbol": "MSTR"
-  },
-  {
-   "ts": 1796827800,
-   "et": "2026-12-09 09:50",
-   "kind": "order",
-   "text": "BUY 85 MSTR at market (decided on the 09:50 close). opening-range breakout on MSTR: 85 shares, bound by your $100 max loss per trade (85 x 1.17 = $99.45 at the stop) (limits: max loss 85; position cap 102; max order 114; cash 123)",
-   "symbol": "MSTR",
-   "why": {
-    "scanner": "MSTR: the 09:45 bar closed at $69.62, above the 15-min opening range high $69.31 (range 67.62-69.31)",
-    "exit": "plan: entry $69.63, stop $68.46 (opening-range midpoint), target $70.80 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on MSTR: 85 shares, bound by your $100 max loss per trade (85 x 1.17 = $99.45 at the stop) (limits: max loss 85; position cap 102; max order 114; cash 123)",
-    "risk": "trader-risk PASS: entry 69.63 (the plan's entry), stop 68.46, target 70.80: risk 1.17 a share; max loss $99.45 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": [
-    "ORCL",
-    "PLTR",
-    "COIN",
-    "LLY",
-    "HOOD",
-    "IBM",
-    "V",
-    "NFLX",
-    "MA",
-    "GS",
-    "PNC",
-    "CMG",
-    "GE",
-    "AXP",
-    "ABBV",
-    "CHTR",
-    "BIIB",
-    "FSLR",
-    "PFE",
-    "SOFI",
-    "AMGN",
-    "GILD",
-    "REGN",
-    "BKNG",
-    "RTX",
-    "MCD",
-    "MRK",
-    "NEE",
-    "BMY",
-    "LMT",
-    "PEP",
-    "RKT",
-    "CVS",
-    "PYPL",
-    "GD",
-    "AAL",
-    "BLK",
-    "DAL",
-    "VRTX",
-    "HON",
-    "UPS",
-    "UAL",
-    "RCL",
-    "BX",
-    "CCL",
-    "SO",
-    "TTD",
-    "MMM",
-    "LOW",
-    "AEP",
-    "ZTS",
-    "YUM",
-    "CI",
-    "ELV",
-    "LUV",
-    "IDXX",
-    "W",
-    "GM",
-    "NCLH",
-    "KKR",
-    "BBY",
-    "D",
-    "TOST",
-    "AFRM",
-    "RUN",
-    "ENPH",
-    "DUOL",
-    "EXPE",
-    "DPZ",
-    "UPST",
-    "CHPT"
-   ]
   }
  ],
  "equity": [
@@ -12973,6 +12912,11 @@
    "ts": 1797351296,
    "equity": 2316.33,
    "spy": 9158.2
+  },
+  {
+   "ts": 1797351609,
+   "equity": 2316.99,
+   "spy": 9148.79
   }
  ],
  "daily": [
@@ -13146,6 +13090,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797351609,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.3,
+   "errors": [],
+   "run_id": "49587784434",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797351296,
    "phase": "open",
@@ -13535,29 +13489,19 @@
    "errors": [],
    "run_id": "49381375718",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797278689,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.1,
-   "errors": [],
-   "run_id": "49380317363",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797351296,
+  "tick_at": 1797351609,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797351307,
-  "candidates": 28,
-  "charts_fetched": 30,
+  "yahoo_time": 1797351615,
+  "candidates": 22,
+  "charts_fetched": 24,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
