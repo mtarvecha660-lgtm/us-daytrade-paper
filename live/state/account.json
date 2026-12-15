@@ -1497,7 +1497,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-15",
-  "last_bar_end": 1797349500,
+  "last_bar_end": 1797349800,
   "position": {
    "symbol": "SPOT",
    "qty": 2,
@@ -1548,7 +1548,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 33,
+  "triggers_seen": 34,
   "missed": [
    "BAC",
    "BLK",
@@ -1575,7 +1575,8 @@
    "ZM",
    "MDB",
    "PANW",
-   "BB"
+   "BB",
+   "IONQ"
   ],
   "triggered": [
    "CHTR",
@@ -1610,7 +1611,8 @@
    "ZM",
    "MDB",
    "PANW",
-   "BB"
+   "BB",
+   "IONQ"
   ],
   "hits": [
    {
@@ -1876,6 +1878,14 @@
     "or_high": 11.17,
     "or_low": 10.81,
     "pct_over": 0.22
+   },
+   {
+    "symbol": "IONQ",
+    "at": "10:50",
+    "price": 29.67,
+    "or_high": 29.53,
+    "or_low": 28.22,
+    "pct_over": 0.47
    }
   ]
  },
@@ -1883,8 +1893,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 695.280029296875,
-  "last_ts": 1797349500
+  "last": 695.0800170898438,
+  "last_ts": 1797349800
  },
  "seen_trades": 0,
  "daily": [
