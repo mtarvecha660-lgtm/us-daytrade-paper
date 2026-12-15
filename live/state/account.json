@@ -1497,7 +1497,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-15",
-  "last_bar_end": 1797346800,
+  "last_bar_end": 1797347100,
   "position": {
    "symbol": "SPOT",
    "qty": 2,
@@ -1803,8 +1803,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 697.6900024414062,
-  "last_ts": 1797346800
+  "last": 697.4400024414062,
+  "last_ts": 1797347100
  },
  "seen_trades": 0,
  "daily": [
