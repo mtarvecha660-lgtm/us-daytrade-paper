@@ -1,38 +1,23 @@
 {
- "updated": 1797367925,
- "updated_et": "2026-12-15 15:52 ET",
+ "updated": 1797368237,
+ "updated_et": "2026-12-15 15:57 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 1087.08,
-  "equity": 2316.78,
-  "return": -0.768322,
+  "cash": 2314.11,
+  "equity": 2314.11,
+  "return": -0.768589,
   "started": 1793559735
  },
  "spy": {
-  "value": 9100.75,
-  "return": -0.08992500000000003,
+  "value": 9090.5,
+  "return": -0.09094999999999998,
   "start_price": 759.47998046875,
-  "last": 691.4600219726562
+  "last": 690.681396484375
  },
- "position": {
-  "symbol": "SPOT",
-  "qty": 2,
-  "entry": 613.708,
-  "entry_et": "09:50",
-  "stop": 604.03,
-  "target": 623.73,
-  "last": null,
-  "why": {
-   "scanner": "SPOT: the 09:45 bar closed at $613.88, above the 15-min opening range high $613.05 (range 595.02-613.05)",
-   "exit": "plan: entry $613.88, stop $604.03 (opening-range midpoint), target $623.73 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on SPOT: 2 shares, bound by your position cap (2 x 9.85 = $19.70 at the stop) (limits: max loss 10; position cap 2; max order 13; cash 3)",
-   "risk": "trader-risk PASS: entry 613.88 (the latest price), stop 604.03, target 623.73: risk 9.85 a share; max loss $19.70 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
-   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
- },
+ "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-15",
@@ -514,23 +499,23 @@
   "entries": 1,
   "max_trades": 3
  },
- "next_move": "Holding 2 SPOT bought at $613.71. It sells at the stop $604.03, the target $623.73, or at 15:55 ET, whichever comes first.",
+ "next_move": "No new entries after 15:30 ET (the skill's rule). Flat, waiting for tomorrow.",
  "stats": {
-  "trades": 62,
+  "trades": 63,
   "wins": 28,
-  "win_rate": 0.45161290322580644,
-  "avg_r": -0.11003225806451615,
-  "t_stat_r": -0.9676227194615585,
-  "net_pnl": -727.19,
-  "profit_factor": 0.6793610060230871,
-  "expectancy_usd": -11.73,
+  "win_rate": 0.4444444444444444,
+  "avg_r": -0.10858730158730161,
+  "t_stat_r": -0.970362983309861,
+  "net_pnl": -727.57,
+  "profit_factor": 0.6792471961627989,
+  "expectancy_usd": -11.55,
   "avg_win": 55.03,
-  "avg_loss": -66.7,
-  "costs_usd": 123.64,
+  "avg_loss": -64.81,
+  "costs_usd": 124.13,
   "exits": {
    "stop": 26,
    "target": 20,
-   "flat-by": 16
+   "flat-by": 17
   }
  },
  "curve": {
@@ -549,6 +534,30 @@
  },
  "intraday_max_drawdown": -0.7715954570682224,
  "trades": [
+  {
+   "date": "2026-12-15",
+   "symbol": "SPOT",
+   "qty": 2,
+   "entry_et": "09:50",
+   "entry_fill": 613.708,
+   "exit_et": "15:55",
+   "exit_fill": 613.5173,
+   "exit_reason": "flat by 15:55 ET (the skill's flat-by rule)",
+   "stop": 604.03,
+   "target": 623.73,
+   "pnl": -0.38,
+   "r": -0.019,
+   "risk_usd": 19.7,
+   "cost_usd": 0.49,
+   "why": {
+    "scanner": "SPOT: the 09:45 bar closed at $613.88, above the 15-min opening range high $613.05 (range 595.02-613.05)",
+    "exit": "plan: entry $613.88, stop $604.03 (opening-range midpoint), target $623.73 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on SPOT: 2 shares, bound by your position cap (2 x 9.85 = $19.70 at the stop) (limits: max loss 10; position cap 2; max order 13; cash 3)",
+    "risk": "trader-risk PASS: entry 613.88 (the latest price), stop 604.03, target 623.73: risk 9.85 a share; max loss $19.70 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-14",
    "symbol": "BA",
@@ -2040,6 +2049,13 @@
  ],
  "decisions": [
   {
+   "ts": 1797368100,
+   "et": "2026-12-15 15:55",
+   "kind": "exit",
+   "text": "SELL 2 SPOT at $613.52: flat by 15:55 ET (the skill's flat-by rule). P&L $-0.38 (-0.02R)",
+   "symbol": "SPOT"
+  },
+  {
    "ts": 1797364200,
    "et": "2026-12-15 14:50",
    "kind": "busy",
@@ -3010,15 +3026,6 @@
     "DELL",
     "STX",
     "TJX"
-   ]
-  },
-  {
-   "ts": 1796829600,
-   "et": "2026-12-09 10:20",
-   "kind": "busy",
-   "text": "1 more breakout (DE) not taken: already in AMD (one trade at a time)",
-   "symbols": [
-    "DE"
    ]
   }
  ],
@@ -13257,6 +13264,11 @@
    "ts": 1797367925,
    "equity": 2316.78,
    "spy": 9100.75
+  },
+  {
+   "ts": 1797368237,
+   "equity": 2314.11,
+   "spy": 9090.5
   }
  ],
  "daily": [
@@ -13430,6 +13442,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797368237,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 8.8,
+   "errors": [],
+   "run_id": "49645561796",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797367925,
    "phase": "open",
@@ -13819,25 +13841,15 @@
    "errors": [],
    "run_id": "49603758248",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797355683,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.1,
-   "errors": [],
-   "run_id": "49602628531",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797367925,
+  "tick_at": 1797368237,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797367933,
-  "candidates": 12,
-  "charts_fetched": 14,
+  "yahoo_time": 1797368244,
+  "candidates": 14,
+  "charts_fetched": 16,
   "ok": true,
   "errors": [],
   "stale_data": false,
