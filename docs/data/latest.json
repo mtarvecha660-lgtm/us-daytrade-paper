@@ -1,21 +1,21 @@
 {
- "updated": 1797364163,
- "updated_et": "2026-12-15 14:49 ET",
+ "updated": 1797364476,
+ "updated_et": "2026-12-15 14:54 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 1087.08,
-  "equity": 2319.14,
-  "return": -0.768086,
+  "equity": 2320.26,
+  "return": -0.7679739999999999,
   "started": 1793559735
  },
  "spy": {
-  "value": 9128.91,
-  "return": -0.08710899999999999,
+  "value": 9125.89,
+  "return": -0.08741100000000002,
   "start_price": 759.47998046875,
-  "last": 693.60009765625
+  "last": 693.3701171875
  },
  "position": {
   "symbol": "SPOT",
@@ -500,9 +500,17 @@
     "or_high": 94.25,
     "or_low": 93.29,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "HUM",
+    "at": "14:50",
+    "price": 415.96,
+    "or_high": 415.75,
+    "or_low": 409.25,
+    "pct_over": 0.05
    }
   ],
-  "n_hits": 58,
+  "n_hits": 59,
   "entries": 1,
   "max_trades": 3
  },
@@ -2032,6 +2040,15 @@
  ],
  "decisions": [
   {
+   "ts": 1797364200,
+   "et": "2026-12-15 14:50",
+   "kind": "busy",
+   "text": "1 more breakout (HUM) not taken: already in SPOT (one trade at a time)",
+   "symbols": [
+    "HUM"
+   ]
+  },
+  {
    "ts": 1797361200,
    "et": "2026-12-15 14:00",
    "kind": "busy",
@@ -3002,18 +3019,6 @@
    "text": "1 more breakout (DE) not taken: already in AMD (one trade at a time)",
    "symbols": [
     "DE"
-   ]
-  },
-  {
-   "ts": 1796829300,
-   "et": "2026-12-09 10:15",
-   "kind": "busy",
-   "text": "4 more breakouts (CAT, RGTI, SNOW, WDC) not taken: already in AMD (one trade at a time)",
-   "symbols": [
-    "CAT",
-    "RGTI",
-    "SNOW",
-    "WDC"
    ]
   }
  ],
@@ -13192,6 +13197,11 @@
    "ts": 1797364163,
    "equity": 2319.14,
    "spy": 9128.91
+  },
+  {
+   "ts": 1797364476,
+   "equity": 2320.26,
+   "spy": 9125.89
   }
  ],
  "daily": [
@@ -13365,6 +13375,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797364476,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 8.2,
+   "errors": [],
+   "run_id": "49632933460",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797364163,
    "phase": "open",
@@ -13754,29 +13774,19 @@
    "errors": [],
    "run_id": "49590073107",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797351922,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.3,
-   "errors": [],
-   "run_id": "49588939839",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797364163,
+  "tick_at": 1797364476,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797364173,
-  "candidates": 12,
-  "charts_fetched": 14,
+  "yahoo_time": 1797364482,
+  "candidates": 13,
+  "charts_fetched": 15,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
