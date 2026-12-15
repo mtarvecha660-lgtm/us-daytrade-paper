@@ -1,21 +1,21 @@
 {
- "updated": 1797349426,
- "updated_et": "2026-12-15 10:43 ET",
+ "updated": 1797349733,
+ "updated_et": "2026-12-15 10:48 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 1087.08,
-  "equity": 2306.65,
-  "return": -0.769335,
+  "equity": 2309.05,
+  "return": -0.769095,
   "started": 1793559735
  },
  "spy": {
-  "value": 9147.65,
-  "return": -0.08523500000000006,
+  "value": 9151.02,
+  "return": -0.08489799999999992,
   "start_price": 759.47998046875,
-  "last": 695.02392578125
+  "last": 695.280029296875
  },
  "position": {
   "symbol": "SPOT",
@@ -292,9 +292,17 @@
     "or_high": 437.49,
     "or_low": 420.49,
     "pct_over": 0.25
+   },
+   {
+    "symbol": "BB",
+    "at": "10:45",
+    "price": 11.19,
+    "or_high": 11.17,
+    "or_low": 10.81,
+    "pct_over": 0.22
    }
   ],
-  "n_hits": 32,
+  "n_hits": 33,
   "entries": 1,
   "max_trades": 3
  },
@@ -1824,6 +1832,15 @@
  ],
  "decisions": [
   {
+   "ts": 1797349500,
+   "et": "2026-12-15 10:45",
+   "kind": "busy",
+   "text": "1 more breakout (BB) not taken: already in SPOT (one trade at a time)",
+   "symbols": [
+    "BB"
+   ]
+  },
+  {
    "ts": 1797348300,
    "et": "2026-12-15 10:25",
    "kind": "busy",
@@ -2904,17 +2921,6 @@
    "text": "1 more breakout (MS) not taken: already in XOM (one trade at a time)",
    "symbols": [
     "MS"
-   ]
-  },
-  {
-   "ts": 1796759400,
-   "et": "2026-12-08 14:50",
-   "kind": "busy",
-   "text": "3 more breakouts (AXP, BLK, GE) not taken: already in XOM (one trade at a time)",
-   "symbols": [
-    "AXP",
-    "BLK",
-    "GE"
    ]
   }
  ],
@@ -12858,6 +12864,11 @@
    "ts": 1797349426,
    "equity": 2306.65,
    "spy": 9147.65
+  },
+  {
+   "ts": 1797349733,
+   "equity": 2309.05,
+   "spy": 9151.02
   }
  ],
  "daily": [
@@ -13031,6 +13042,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797349733,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 8.5,
+   "errors": [],
+   "run_id": "49580826973",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797349426,
    "phase": "open",
@@ -13420,25 +13441,15 @@
    "errors": [],
    "run_id": "49375030425",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797276811,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.7,
-   "errors": [],
-   "run_id": "49373948130",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797349426,
+  "tick_at": 1797349733,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797349432,
-  "candidates": 14,
-  "charts_fetched": 16,
+  "yahoo_time": 1797349740,
+  "candidates": 17,
+  "charts_fetched": 19,
   "ok": true,
   "errors": [],
   "stale_data": false,
