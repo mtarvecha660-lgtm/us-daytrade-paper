@@ -1,5 +1,5 @@
 {
- "cash": 2314.4918,
+ "cash": 1087.0758,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1497,11 +1497,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-15",
-  "last_bar_end": 1797346200,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1797346500,
+  "position": {
    "symbol": "SPOT",
    "qty": 2,
+   "entry_fill": 613.708,
+   "entry_ts": 1797346200,
    "plan": {
     "symbol": "SPOT",
     "side": "buy",
@@ -1513,7 +1514,8 @@
     "target": 623.73,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 613.5853271484375
    },
    "why": {
     "scanner": "SPOT: the 09:45 bar closed at $613.88, above the 15-min opening range high $613.05 (range 595.02-613.05)",
@@ -1522,9 +1524,9 @@
     "risk": "trader-risk PASS: entry 613.88 (the latest price), stop 604.03, target 623.73: risk 9.85 a share; max loss $19.70 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1797346200,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1534,12 +1536,36 @@
     "kind": "entry",
     "max_loss": 19.7,
     "at": "2026-12-15T09:50:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-15",
+    "symbol": "SPOT",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 2
    }
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 7,
-  "missed": [],
+  "triggers_seen": 22,
+  "missed": [
+   "BAC",
+   "BLK",
+   "COP",
+   "DVN",
+   "EOG",
+   "GME",
+   "HAL",
+   "HMC",
+   "NU",
+   "OXY",
+   "PSX",
+   "RBLX",
+   "RDDT",
+   "RIVN",
+   "WDC"
+  ],
   "triggered": [
    "CHTR",
    "DUK",
@@ -1547,7 +1573,22 @@
    "MPC",
    "SPOT",
    "TMUS",
-   "VLO"
+   "VLO",
+   "BAC",
+   "BLK",
+   "COP",
+   "DVN",
+   "EOG",
+   "GME",
+   "HAL",
+   "HMC",
+   "NU",
+   "OXY",
+   "PSX",
+   "RBLX",
+   "RDDT",
+   "RIVN",
+   "WDC"
   ],
   "hits": [
    {
@@ -1605,6 +1646,126 @@
     "or_high": 331.94,
     "or_low": 327.0,
     "pct_over": 0.44
+   },
+   {
+    "symbol": "BAC",
+    "at": "09:55",
+    "price": 44.35,
+    "or_high": 44.35,
+    "or_low": 43.95,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "BLK",
+    "at": "09:55",
+    "price": 1079.8,
+    "or_high": 1077.79,
+    "or_low": 1064.61,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "COP",
+    "at": "09:55",
+    "price": 125.58,
+    "or_high": 125.25,
+    "or_low": 123.39,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "DVN",
+    "at": "09:55",
+    "price": 40.37,
+    "or_high": 40.35,
+    "or_low": 39.74,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "EOG",
+    "at": "09:55",
+    "price": 138.6,
+    "or_high": 138.18,
+    "or_low": 136.0,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "GME",
+    "at": "09:55",
+    "price": 20.92,
+    "or_high": 20.9,
+    "or_low": 20.1,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "HAL",
+    "at": "09:55",
+    "price": 27.11,
+    "or_high": 27.06,
+    "or_low": 26.36,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "HMC",
+    "at": "09:55",
+    "price": 34.31,
+    "or_high": 34.28,
+    "or_low": 34.11,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "NU",
+    "at": "09:55",
+    "price": 12.77,
+    "or_high": 12.75,
+    "or_low": 12.45,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "OXY",
+    "at": "09:55",
+    "price": 49.01,
+    "or_high": 48.86,
+    "or_low": 48.25,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "PSX",
+    "at": "09:55",
+    "price": 236.18,
+    "or_high": 234.81,
+    "or_low": 229.67,
+    "pct_over": 0.58
+   },
+   {
+    "symbol": "RBLX",
+    "at": "09:55",
+    "price": 70.67,
+    "or_high": 70.4,
+    "or_low": 67.69,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "RDDT",
+    "at": "09:55",
+    "price": 92.75,
+    "or_high": 92.48,
+    "or_low": 88.45,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "RIVN",
+    "at": "09:55",
+    "price": 12.11,
+    "or_high": 12.1,
+    "or_low": 11.83,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "WDC",
+    "at": "09:55",
+    "price": 325.72,
+    "or_high": 324.44,
+    "or_low": 316.5,
+    "pct_over": 0.39
    }
   ]
  },
@@ -1612,8 +1773,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 698.75,
-  "last_ts": 1797346200
+  "last": 699.27001953125,
+  "last_ts": 1797346500
  },
  "seen_trades": 0,
  "daily": [
