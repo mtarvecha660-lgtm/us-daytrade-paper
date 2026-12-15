@@ -1497,7 +1497,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-15",
-  "last_bar_end": 1797348000,
+  "last_bar_end": 1797348300,
   "position": {
    "symbol": "SPOT",
    "qty": 2,
@@ -1548,7 +1548,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 30,
+  "triggers_seen": 32,
   "missed": [
    "BAC",
    "BLK",
@@ -1572,7 +1572,9 @@
    "PDD",
    "SHOP",
    "TWLO",
-   "ZM"
+   "ZM",
+   "MDB",
+   "PANW"
   ],
   "triggered": [
    "CHTR",
@@ -1604,7 +1606,9 @@
    "PDD",
    "SHOP",
    "TWLO",
-   "ZM"
+   "ZM",
+   "MDB",
+   "PANW"
   ],
   "hits": [
    {
@@ -1846,6 +1850,22 @@
     "or_high": 87.51,
     "or_low": 86.6,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "MDB",
+    "at": "10:25",
+    "price": 262.67,
+    "or_high": 261.22,
+    "or_low": 254.05,
+    "pct_over": 0.56
+   },
+   {
+    "symbol": "PANW",
+    "at": "10:25",
+    "price": 438.6,
+    "or_high": 437.49,
+    "or_low": 420.49,
+    "pct_over": 0.25
    }
   ]
  },
@@ -1853,8 +1873,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 695.1500244140625,
-  "last_ts": 1797348000
+  "last": 697.030029296875,
+  "last_ts": 1797348300
  },
  "seen_trades": 0,
  "daily": [
