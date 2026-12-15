@@ -1,21 +1,21 @@
 {
- "updated": 1797353491,
- "updated_et": "2026-12-15 11:51 ET",
+ "updated": 1797353803,
+ "updated_et": "2026-12-15 11:56 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 1087.08,
-  "equity": 2319.51,
-  "return": -0.768049,
+  "equity": 2319.9,
+  "return": -0.76801,
   "started": 1793559735
  },
  "spy": {
-  "value": 9141.28,
-  "return": -0.08587199999999995,
+  "value": 9153.72,
+  "return": -0.08462800000000004,
   "start_price": 759.47998046875,
-  "last": 694.5399780273438
+  "last": 695.4849853515625
  },
  "position": {
   "symbol": "SPOT",
@@ -444,9 +444,25 @@
     "or_high": 8.78,
     "or_low": 8.5,
     "pct_over": 0.84
+   },
+   {
+    "symbol": "APP",
+    "at": "11:55",
+    "price": 439.14,
+    "or_high": 438.47,
+    "or_low": 426.13,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "ORCL",
+    "at": "11:55",
+    "price": 109.76,
+    "or_high": 109.42,
+    "or_low": 104.6,
+    "pct_over": 0.31
    }
   ],
-  "n_hits": 51,
+  "n_hits": 53,
   "entries": 1,
   "max_trades": 3
  },
@@ -1976,6 +1992,16 @@
  ],
  "decisions": [
   {
+   "ts": 1797353700,
+   "et": "2026-12-15 11:55",
+   "kind": "busy",
+   "text": "2 more breakouts (APP, ORCL) not taken: already in SPOT (one trade at a time)",
+   "symbols": [
+    "APP",
+    "ORCL"
+   ]
+  },
+  {
    "ts": 1797353400,
    "et": "2026-12-15 11:50",
    "kind": "busy",
@@ -2957,18 +2983,6 @@
    "kind": "exit",
    "text": "SELL 85 MSTR at $70.80: target $70.80 hit (1R). P&L $+102.52 (+1.03R)",
    "symbol": "MSTR"
-  },
-  {
-   "ts": 1796828700,
-   "et": "2026-12-09 10:05",
-   "kind": "busy",
-   "text": "4 more breakouts (ADI, COP, KLAC, TXN) not taken: already in MSTR (one trade at a time)",
-   "symbols": [
-    "ADI",
-    "COP",
-    "KLAC",
-    "TXN"
-   ]
   }
  ],
  "equity": [
@@ -12976,6 +12990,11 @@
    "ts": 1797353491,
    "equity": 2319.51,
    "spy": 9141.28
+  },
+  {
+   "ts": 1797353803,
+   "equity": 2319.9,
+   "spy": 9153.72
   }
  ],
  "daily": [
@@ -13149,6 +13168,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797353803,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.0,
+   "errors": [],
+   "run_id": "49595830775",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797353491,
    "phase": "open",
@@ -13538,25 +13567,15 @@
    "errors": [],
    "run_id": "49388800488",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797280885,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 7.1,
-   "errors": [],
-   "run_id": "49387757962",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797353491,
+  "tick_at": 1797353803,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797353499,
-  "candidates": 13,
-  "charts_fetched": 15,
+  "yahoo_time": 1797353809,
+  "candidates": 19,
+  "charts_fetched": 21,
   "ok": true,
   "errors": [],
   "stale_data": false,
