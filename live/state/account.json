@@ -1497,7 +1497,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-15",
-  "last_bar_end": 1797350700,
+  "last_bar_end": 1797351000,
   "position": {
    "symbol": "SPOT",
    "qty": 2,
@@ -1548,7 +1548,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 38,
+  "triggers_seen": 42,
   "missed": [
    "BAC",
    "BLK",
@@ -1580,7 +1580,11 @@
    "QBTS",
    "RGTI",
    "XPEV",
-   "DDOG"
+   "DDOG",
+   "AFRM",
+   "ANET",
+   "CRWD",
+   "ZS"
   ],
   "triggered": [
    "CHTR",
@@ -1620,7 +1624,11 @@
    "QBTS",
    "RGTI",
    "XPEV",
-   "DDOG"
+   "DDOG",
+   "AFRM",
+   "ANET",
+   "CRWD",
+   "ZS"
   ],
   "hits": [
    {
@@ -1926,6 +1934,38 @@
     "or_high": 179.75,
     "or_low": 172.58,
     "pct_over": 0.42
+   },
+   {
+    "symbol": "AFRM",
+    "at": "11:10",
+    "price": 65.38,
+    "or_high": 65.33,
+    "or_low": 63.78,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "ANET",
+    "at": "11:10",
+    "price": 194.32,
+    "or_high": 194.18,
+    "or_low": 189.0,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "CRWD",
+    "at": "11:10",
+    "price": 231.85,
+    "or_high": 231.74,
+    "or_low": 222.05,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "ZS",
+    "at": "11:10",
+    "price": 258.38,
+    "or_high": 258.26,
+    "or_low": 247.71,
+    "pct_over": 0.05
    }
   ]
  },
@@ -1933,8 +1973,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 694.301513671875,
-  "last_ts": 1797350700
+  "last": 695.8250122070312,
+  "last_ts": 1797351000
  },
  "seen_trades": 0,
  "daily": [

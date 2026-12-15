@@ -1,21 +1,21 @@
 {
- "updated": 1797350984,
- "updated_et": "2026-12-15 11:09 ET",
+ "updated": 1797351296,
+ "updated_et": "2026-12-15 11:14 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 1087.08,
-  "equity": 2315.14,
-  "return": -0.768486,
+  "equity": 2316.33,
+  "return": -0.768367,
   "started": 1793559735
  },
  "spy": {
-  "value": 9138.15,
-  "return": -0.08618500000000007,
+  "value": 9158.2,
+  "return": -0.08417999999999992,
   "start_price": 759.47998046875,
-  "last": 694.301513671875
+  "last": 695.8250122070312
  },
  "position": {
   "symbol": "SPOT",
@@ -340,9 +340,41 @@
     "or_high": 179.75,
     "or_low": 172.58,
     "pct_over": 0.42
+   },
+   {
+    "symbol": "AFRM",
+    "at": "11:10",
+    "price": 65.38,
+    "or_high": 65.33,
+    "or_low": 63.78,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "ANET",
+    "at": "11:10",
+    "price": 194.32,
+    "or_high": 194.18,
+    "or_low": 189.0,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "CRWD",
+    "at": "11:10",
+    "price": 231.85,
+    "or_high": 231.74,
+    "or_low": 222.05,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "ZS",
+    "at": "11:10",
+    "price": 258.38,
+    "or_high": 258.26,
+    "or_low": 247.71,
+    "pct_over": 0.05
    }
   ],
-  "n_hits": 38,
+  "n_hits": 42,
   "entries": 1,
   "max_trades": 3
  },
@@ -1872,6 +1904,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797351000,
+   "et": "2026-12-15 11:10",
+   "kind": "busy",
+   "text": "4 more breakouts (AFRM, ANET, CRWD, ZS) not taken: already in SPOT (one trade at a time)",
+   "symbols": [
+    "AFRM",
+    "ANET",
+    "CRWD",
+    "ZS"
+   ]
+  },
+  {
    "ts": 1797350400,
    "et": "2026-12-15 11:00",
    "kind": "busy",
@@ -2957,13 +3001,6 @@
     "UPST",
     "CHPT"
    ]
-  },
-  {
-   "ts": 1796763300,
-   "et": "2026-12-08 15:55",
-   "kind": "exit",
-   "text": "SELL 43 XOM at $163.22: flat by 15:55 ET (the skill's flat-by rule). P&L $-1.73 (-0.05R)",
-   "symbol": "XOM"
   }
  ],
  "equity": [
@@ -12931,6 +12968,11 @@
    "ts": 1797350984,
    "equity": 2315.14,
    "spy": 9138.15
+  },
+  {
+   "ts": 1797351296,
+   "equity": 2316.33,
+   "spy": 9158.2
   }
  ],
  "daily": [
@@ -13104,6 +13146,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797351296,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.8,
+   "errors": [],
+   "run_id": "49586626534",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797350984,
    "phase": "open",
@@ -13493,29 +13545,19 @@
    "errors": [],
    "run_id": "49380317363",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797278378,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.4,
-   "errors": [],
-   "run_id": "49379233550",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797350984,
+  "tick_at": 1797351296,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797350991,
-  "candidates": 16,
-  "charts_fetched": 18,
+  "yahoo_time": 1797351307,
+  "candidates": 28,
+  "charts_fetched": 30,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
