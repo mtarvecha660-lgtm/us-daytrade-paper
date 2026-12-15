@@ -1497,7 +1497,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-15",
-  "last_bar_end": 1797357900,
+  "last_bar_end": 1797358200,
   "position": {
    "symbol": "SPOT",
    "qty": 2,
@@ -1548,7 +1548,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 55,
+  "triggers_seen": 57,
   "missed": [
    "BAC",
    "BLK",
@@ -1597,7 +1597,9 @@
    "APP",
    "ORCL",
    "AMD",
-   "BSX"
+   "BSX",
+   "CPNG",
+   "SE"
   ],
   "triggered": [
    "CHTR",
@@ -1654,7 +1656,9 @@
    "APP",
    "ORCL",
    "AMD",
-   "BSX"
+   "BSX",
+   "CPNG",
+   "SE"
   ],
   "hits": [
    {
@@ -2096,6 +2100,22 @@
     "or_high": 45.44,
     "or_low": 44.79,
     "pct_over": 0.41
+   },
+   {
+    "symbol": "CPNG",
+    "at": "13:10",
+    "price": 17.56,
+    "or_high": 17.55,
+    "or_low": 17.32,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "SE",
+    "at": "13:10",
+    "price": 74.27,
+    "or_high": 73.73,
+    "or_low": 72.1,
+    "pct_over": 0.73
    }
   ]
  },
@@ -2103,8 +2123,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 694.4439697265625,
-  "last_ts": 1797357900
+  "last": 695.0900268554688,
+  "last_ts": 1797358200
  },
  "seen_trades": 0,
  "daily": [

@@ -1,21 +1,21 @@
 {
- "updated": 1797358195,
- "updated_et": "2026-12-15 13:09 ET",
+ "updated": 1797358510,
+ "updated_et": "2026-12-15 13:15 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 1087.08,
-  "equity": 2317.48,
-  "return": -0.7682519999999999,
+  "equity": 2318.45,
+  "return": -0.768155,
   "started": 1793559735
  },
  "spy": {
-  "value": 9140.02,
-  "return": -0.08599799999999991,
+  "value": 9148.52,
+  "return": -0.085148,
   "start_price": 759.47998046875,
-  "last": 694.4439697265625
+  "last": 695.0900268554688
  },
  "position": {
   "symbol": "SPOT",
@@ -476,9 +476,25 @@
     "or_high": 45.44,
     "or_low": 44.79,
     "pct_over": 0.41
+   },
+   {
+    "symbol": "CPNG",
+    "at": "13:10",
+    "price": 17.56,
+    "or_high": 17.55,
+    "or_low": 17.32,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "SE",
+    "at": "13:10",
+    "price": 74.27,
+    "or_high": 73.73,
+    "or_low": 72.1,
+    "pct_over": 0.73
    }
   ],
-  "n_hits": 55,
+  "n_hits": 57,
   "entries": 1,
   "max_trades": 3
  },
@@ -2008,6 +2024,16 @@
  ],
  "decisions": [
   {
+   "ts": 1797358200,
+   "et": "2026-12-15 13:10",
+   "kind": "busy",
+   "text": "2 more breakouts (CPNG, SE) not taken: already in SPOT (one trade at a time)",
+   "symbols": [
+    "CPNG",
+    "SE"
+   ]
+  },
+  {
    "ts": 1797357900,
    "et": "2026-12-15 13:05",
    "kind": "busy",
@@ -2979,29 +3005,6 @@
    "kind": "fill",
    "text": "BUY 8 AMD filled at $433.29 (next bar's open $433.20 + slippage). Stop $421.92, target $445.16",
    "symbol": "AMD"
-  },
-  {
-   "ts": 1796829000,
-   "et": "2026-12-09 10:10",
-   "kind": "order",
-   "text": "BUY 8 AMD at market (decided on the 10:10 close). opening-range breakout on AMD: 8 shares, bound by your $100 max loss per trade (8 x 11.62 = $92.96 at the stop) (limits: max loss 8; position cap 16; max order 18; cash 19)",
-   "symbol": "AMD",
-   "why": {
-    "scanner": "AMD: the 10:05 bar closed at $433.54, above the 15-min opening range high $429.18 (range 414.67-429.18)",
-    "exit": "plan: entry $433.54, stop $421.92 (opening-range midpoint), target $445.16 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on AMD: 8 shares, bound by your $100 max loss per trade (8 x 11.62 = $92.96 at the stop) (limits: max loss 8; position cap 16; max order 18; cash 19)",
-    "risk": "trader-risk PASS: entry 433.54 (the latest price), stop 421.92, target 445.16: risk 11.62 a share; max loss $92.96 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.45 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": [
-    "MRVL",
-    "AMAT",
-    "LRCX",
-    "IONQ",
-    "ANET",
-    "VLO",
-    "LYFT"
-   ]
   }
  ],
  "equity": [
@@ -13084,6 +13087,11 @@
    "ts": 1797358195,
    "equity": 2317.48,
    "spy": 9140.02
+  },
+  {
+   "ts": 1797358510,
+   "equity": 2318.45,
+   "spy": 9148.52
   }
  ],
  "daily": [
@@ -13257,6 +13265,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797358510,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.4,
+   "errors": [],
+   "run_id": "49612484618",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797358195,
    "phase": "open",
@@ -13646,29 +13664,19 @@
    "errors": [],
    "run_id": "49568122745",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797345976,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 5.3,
-   "errors": [],
-   "run_id": "49567017234",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797358195,
+  "tick_at": 1797358510,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797358203,
-  "candidates": 20,
-  "charts_fetched": 22,
+  "yahoo_time": 1797358522,
+  "candidates": 25,
+  "charts_fetched": 27,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
