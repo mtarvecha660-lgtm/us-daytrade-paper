@@ -1497,7 +1497,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-15",
-  "last_bar_end": 1797349800,
+  "last_bar_end": 1797350100,
   "position": {
    "symbol": "SPOT",
    "qty": 2,
@@ -1548,7 +1548,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 34,
+  "triggers_seen": 37,
   "missed": [
    "BAC",
    "BLK",
@@ -1576,7 +1576,10 @@
    "MDB",
    "PANW",
    "BB",
-   "IONQ"
+   "IONQ",
+   "QBTS",
+   "RGTI",
+   "XPEV"
   ],
   "triggered": [
    "CHTR",
@@ -1612,7 +1615,10 @@
    "MDB",
    "PANW",
    "BB",
-   "IONQ"
+   "IONQ",
+   "QBTS",
+   "RGTI",
+   "XPEV"
   ],
   "hits": [
    {
@@ -1886,6 +1892,30 @@
     "or_high": 29.53,
     "or_low": 28.22,
     "pct_over": 0.47
+   },
+   {
+    "symbol": "QBTS",
+    "at": "10:55",
+    "price": 8.94,
+    "or_high": 8.9,
+    "or_low": 8.54,
+    "pct_over": 0.45
+   },
+   {
+    "symbol": "RGTI",
+    "at": "10:55",
+    "price": 10.33,
+    "or_high": 10.3,
+    "or_low": 9.92,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "XPEV",
+    "at": "10:55",
+    "price": 9.1,
+    "or_high": 9.03,
+    "or_low": 8.91,
+    "pct_over": 0.72
    }
   ]
  },
@@ -1893,8 +1923,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 695.0800170898438,
-  "last_ts": 1797349800
+  "last": 694.25,
+  "last_ts": 1797350100
  },
  "seen_trades": 0,
  "daily": [
