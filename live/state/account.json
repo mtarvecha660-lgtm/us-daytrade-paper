@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797442200,
+  "last_bar_end": 1797442500,
   "position": null,
   "pending": null,
   "orders": [
@@ -1674,8 +1674,8 @@
    }
   ],
   "entries": 3,
-  "skips": 17,
-  "triggers_seen": 97,
+  "skips": 19,
+  "triggers_seen": 99,
   "missed": [
    "CHTR",
    "CI",
@@ -1839,7 +1839,9 @@
    "BLK",
    "TXN",
    "ZTS",
-   "UNH"
+   "UNH",
+   "MELI",
+   "NFLX"
   ],
   "hits": [
    {
@@ -2617,6 +2619,22 @@
     "or_high": 341.29,
     "or_low": 325.25,
     "pct_over": 0.17
+   },
+   {
+    "symbol": "MELI",
+    "at": "12:35",
+    "price": 1421.49,
+    "or_high": 1421.2,
+    "or_low": 1360.0,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "NFLX",
+    "at": "12:35",
+    "price": 59.53,
+    "or_high": 59.3,
+    "or_low": 58.53,
+    "pct_over": 0.4
    }
   ]
  },
@@ -2624,8 +2642,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 691.9505004882812,
-  "last_ts": 1797442200
+  "last": 692.3499755859375,
+  "last_ts": 1797442500
  },
  "seen_trades": 0,
  "daily": [
