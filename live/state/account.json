@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797450600,
+  "last_bar_end": 1797451200,
   "position": null,
   "pending": null,
   "orders": [
@@ -1674,8 +1674,8 @@
    }
   ],
   "entries": 3,
-  "skips": 50,
-  "triggers_seen": 130,
+  "skips": 52,
+  "triggers_seen": 132,
   "missed": [
    "CHTR",
    "CI",
@@ -1872,7 +1872,9 @@
    "NCLH",
    "COF",
    "FSLR",
-   "BA"
+   "BA",
+   "RUN",
+   "WDC"
   ],
   "hits": [
    {
@@ -2914,6 +2916,22 @@
     "or_high": 150.31,
     "or_low": 148.86,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "RUN",
+    "at": "15:00",
+    "price": 7.18,
+    "or_high": 7.18,
+    "or_low": 6.99,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "WDC",
+    "at": "15:00",
+    "price": 345.48,
+    "or_high": 344.86,
+    "or_low": 330.3,
+    "pct_over": 0.18
    }
   ]
  },
@@ -2921,8 +2939,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 696.6199951171875,
-  "last_ts": 1797450600
+  "last": 697.6799926757812,
+  "last_ts": 1797451200
  },
  "seen_trades": 0,
  "daily": [
