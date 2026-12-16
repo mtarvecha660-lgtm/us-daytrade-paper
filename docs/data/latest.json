@@ -1,6 +1,6 @@
 {
- "updated": 1797444628,
- "updated_et": "2026-12-16 13:10 ET",
+ "updated": 1797444936,
+ "updated_et": "2026-12-16 13:15 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9119.04,
-  "return": -0.08809599999999995,
+  "value": 9121.02,
+  "return": -0.08789799999999992,
   "start_price": 759.47998046875,
-  "last": 692.8499755859375
+  "last": 693.0
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "W",
-    "at": "10:20",
-    "price": 89.64,
-    "or_high": 89.46,
-    "or_low": 88.33,
-    "pct_over": 0.2
-   },
    {
     "symbol": "BMY",
     "at": "10:25",
@@ -501,9 +493,17 @@
     "or_high": 18.6,
     "or_low": 18.22,
     "pct_over": 0.46
+   },
+   {
+    "symbol": "DG",
+    "at": "13:10",
+    "price": 138.2,
+    "or_high": 138.12,
+    "or_low": 135.32,
+    "pct_over": 0.05
    }
   ],
-  "n_hits": 106,
+  "n_hits": 107,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797444600,
+   "et": "2026-12-16 13:10",
+   "kind": "skip",
+   "text": "DG triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "DG",
+   "why": {
+    "scanner": "DG: the 13:05 bar closed at $138.20, above the 15-min opening range high $138.12 (range 135.32-138.12)",
+    "exit": "plan: entry $138.20, stop $136.72 (opening-range midpoint), target $139.68 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on DG: 12 shares, bound by your position cap (12 x 1.48 = $17.76 at the stop) (limits: max loss 67; position cap 12; max order 57; cash 15)"
+   }
+  },
+  {
    "ts": 1797443700,
    "et": "2026-12-16 12:55",
    "kind": "skip",
@@ -3024,21 +3036,6 @@
    "kind": "fill",
    "text": "BUY 11 BA filled at $154.09 (next bar's open $154.06 + slippage). Stop $152.03, target $156.11",
    "symbol": "BA"
-  },
-  {
-   "ts": 1797272400,
-   "et": "2026-12-14 13:20",
-   "kind": "order",
-   "text": "BUY 11 BA at market (decided on the 13:20 close). opening-range breakout on BA: 11 shares, bound by your position cap (11 x 2.04 = $22.44 at the stop) (limits: max loss 49; position cap 11; max order 51; cash 13)",
-   "symbol": "BA",
-   "why": {
-    "scanner": "BA: the 13:15 bar closed at $154.07, above the 15-min opening range high $154.00 (range 150.06-154.00)",
-    "exit": "plan: entry $154.07, stop $152.03 (opening-range midpoint), target $156.11 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on BA: 11 shares, bound by your position cap (11 x 2.04 = $22.44 at the stop) (limits: max loss 49; position cap 11; max order 51; cash 13)",
-    "risk": "trader-risk PASS: entry 154.07 (the plan's entry), stop 152.03, target 156.11: risk 2.04 a share; max loss $22.44 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $33.10 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": []
   }
  ],
  "equity": [
@@ -13501,6 +13498,11 @@
    "ts": 1797444628,
    "equity": 2315.93,
    "spy": 9119.04
+  },
+  {
+   "ts": 1797444936,
+   "equity": 2315.93,
+   "spy": 9121.02
   }
  ],
  "daily": [
@@ -13680,6 +13682,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797444936,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 14.4,
+   "errors": [],
+   "run_id": "49869445099",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797444628,
    "phase": "open",
@@ -14069,29 +14081,19 @@
    "errors": [],
    "run_id": "49824829320",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797432372,
-   "phase": "open",
-   "status": "ok",
-   "bars": 2,
-   "secs": 5.1,
-   "errors": [],
-   "run_id": "49823712631",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797444628,
+  "tick_at": 1797444936,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797444634,
-  "candidates": 19,
-  "charts_fetched": 20,
+  "yahoo_time": 1797444948,
+  "candidates": 22,
+  "charts_fetched": 23,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
