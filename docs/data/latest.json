@@ -1,21 +1,21 @@
 {
- "updated": 1797436141,
- "updated_et": "2026-12-16 10:49 ET",
+ "updated": 1797436453,
+ "updated_et": "2026-12-16 10:54 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 680.93,
-  "equity": 2308.11,
-  "return": -0.769189,
+  "equity": 2305.05,
+  "return": -0.769495,
   "started": 1793559735
  },
  "spy": {
-  "value": 9076.86,
-  "return": -0.0923139999999999,
+  "value": 9086.4,
+  "return": -0.09136,
   "start_price": 759.47998046875,
-  "last": 689.64501953125
+  "last": 690.3699951171875
  },
  "position": {
   "symbol": "PEP",
@@ -37,30 +37,6 @@
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "VRTX",
-    "at": "09:50",
-    "price": 520.06,
-    "or_high": 518.5,
-    "or_low": 512.81,
-    "pct_over": 0.3
-   },
-   {
-    "symbol": "CHTR",
-    "at": "09:55",
-    "price": 174.07,
-    "or_high": 173.7,
-    "or_low": 171.04,
-    "pct_over": 0.22
-   },
-   {
-    "symbol": "CI",
-    "at": "09:55",
-    "price": 247.8,
-    "or_high": 247.57,
-    "or_low": 242.75,
-    "pct_over": 0.09
-   },
    {
     "symbol": "ELV",
     "at": "09:55",
@@ -516,9 +492,33 @@
     "or_high": 352.25,
     "or_low": 348.02,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "EBAY",
+    "at": "10:50",
+    "price": 100.04,
+    "or_high": 99.93,
+    "or_low": 97.04,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "ETSY",
+    "at": "10:50",
+    "price": 72.19,
+    "or_high": 72.16,
+    "or_low": 71.01,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "IBM",
+    "at": "10:50",
+    "price": 267.39,
+    "or_high": 266.92,
+    "or_low": 264.33,
+    "pct_over": 0.18
    }
   ],
-  "n_hits": 66,
+  "n_hits": 69,
   "entries": 3,
   "max_trades": 3
  },
@@ -2120,6 +2120,17 @@
  ],
  "decisions": [
   {
+   "ts": 1797436200,
+   "et": "2026-12-16 10:50",
+   "kind": "busy",
+   "text": "3 more breakouts (EBAY, ETSY, IBM) not taken: already in PEP (one trade at a time)",
+   "symbols": [
+    "EBAY",
+    "ETSY",
+    "IBM"
+   ]
+  },
+  {
    "ts": 1797435900,
    "et": "2026-12-16 10:45",
    "kind": "busy",
@@ -3123,13 +3134,6 @@
    "symbols": [
     "HUM"
    ]
-  },
-  {
-   "ts": 1796915700,
-   "et": "2026-12-10 10:15",
-   "kind": "fill",
-   "text": "BUY 239 CCL filled at $29.59 (next bar's open $29.58 + slippage). Stop $29.33, target $29.83",
-   "symbol": "CCL"
   }
  ],
  "equity": [
@@ -13457,6 +13461,11 @@
    "ts": 1797436141,
    "equity": 2308.11,
    "spy": 9076.86
+  },
+  {
+   "ts": 1797436453,
+   "equity": 2305.05,
+   "spy": 9086.4
   }
  ],
  "daily": [
@@ -13636,6 +13645,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797436453,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.3,
+   "errors": [],
+   "run_id": "49838741703",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797436141,
    "phase": "open",
@@ -14025,25 +14044,15 @@
    "errors": [],
    "run_id": "49630777928",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797363532,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.6,
-   "errors": [],
-   "run_id": "49629709100",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797436141,
+  "tick_at": 1797436453,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797436148,
-  "candidates": 17,
-  "charts_fetched": 19,
+  "yahoo_time": 1797436459,
+  "candidates": 19,
+  "charts_fetched": 21,
   "ok": true,
   "errors": [],
   "stale_data": false,

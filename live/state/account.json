@@ -1569,7 +1569,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797435900,
+  "last_bar_end": 1797436200,
   "position": {
    "symbol": "PEP",
    "qty": 12,
@@ -1670,7 +1670,7 @@
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 66,
+  "triggers_seen": 69,
   "missed": [
    "CHTR",
    "CI",
@@ -1721,7 +1721,10 @@
    "PG",
    "QCOM",
    "DXCM",
-   "HLT"
+   "HLT",
+   "EBAY",
+   "ETSY",
+   "IBM"
   ],
   "triggered": [
    "ABBV",
@@ -1789,7 +1792,10 @@
    "PSX",
    "YUM",
    "DXCM",
-   "HLT"
+   "HLT",
+   "EBAY",
+   "ETSY",
+   "IBM"
   ],
   "hits": [
    {
@@ -2319,6 +2325,30 @@
     "or_high": 352.25,
     "or_low": 348.02,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "EBAY",
+    "at": "10:50",
+    "price": 100.04,
+    "or_high": 99.93,
+    "or_low": 97.04,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "ETSY",
+    "at": "10:50",
+    "price": 72.19,
+    "or_high": 72.16,
+    "or_low": 71.01,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "IBM",
+    "at": "10:50",
+    "price": 267.39,
+    "or_high": 266.92,
+    "or_low": 264.33,
+    "pct_over": 0.18
    }
   ]
  },
@@ -2326,8 +2356,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 689.64501953125,
-  "last_ts": 1797435900
+  "last": 690.3699951171875,
+  "last_ts": 1797436200
  },
  "seen_trades": 0,
  "daily": [
