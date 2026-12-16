@@ -1,6 +1,6 @@
 {
- "updated": 1797440249,
- "updated_et": "2026-12-16 11:57 ET",
+ "updated": 1797440563,
+ "updated_et": "2026-12-16 12:02 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9109.43,
-  "return": -0.08905699999999994,
+  "value": 9110.88,
+  "return": -0.0889120000000001,
   "start_price": 759.47998046875,
-  "last": 692.1199951171875
+  "last": 692.22998046875
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "LRCX",
-    "at": "10:10",
-    "price": 185.61,
-    "or_high": 184.98,
-    "or_low": 180.76,
-    "pct_over": 0.34
-   },
    {
     "symbol": "PANW",
     "at": "10:10",
@@ -501,9 +493,17 @@
     "or_high": 263.39,
     "or_low": 260.37,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "VLO",
+    "at": "12:00",
+    "price": 331.73,
+    "or_high": 331.51,
+    "or_low": 325.46,
+    "pct_over": 0.07
    }
   ],
-  "n_hits": 91,
+  "n_hits": 92,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797440400,
+   "et": "2026-12-16 12:00",
+   "kind": "skip",
+   "text": "VLO triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "VLO",
+   "why": {
+    "scanner": "VLO: the 11:55 bar closed at $331.73, above the 15-min opening range high $331.51 (range 325.46-331.51)",
+    "exit": "plan: entry $331.73, stop $328.48 (opening-range midpoint), target $334.98 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on VLO: 5 shares, bound by your position cap (5 x 3.25 = $16.25 at the stop) (limits: max loss 30; position cap 5; max order 24; cash 6)"
+   }
+  },
+  {
    "ts": 1797440100,
    "et": "2026-12-16 11:55",
    "kind": "skip",
@@ -3004,16 +3016,6 @@
     "PFE",
     "VRTX",
     "VZ"
-   ]
-  },
-  {
-   "ts": 1797260100,
-   "et": "2026-12-14 09:55",
-   "kind": "busy",
-   "text": "2 more breakouts (ASML, TER) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "ASML",
-    "TER"
    ]
   }
  ],
@@ -13407,6 +13409,11 @@
    "ts": 1797440249,
    "equity": 2315.93,
    "spy": 9109.43
+  },
+  {
+   "ts": 1797440563,
+   "equity": 2315.93,
+   "spy": 9110.88
   }
  ],
  "daily": [
@@ -13586,6 +13593,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797440563,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.3,
+   "errors": [],
+   "run_id": "49853831730",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797440249,
    "phase": "open",
@@ -13975,25 +13992,15 @@
    "errors": [],
    "run_id": "49644535598",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797367614,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.0,
-   "errors": [],
-   "run_id": "49643498297",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797440249,
+  "tick_at": 1797440563,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797440258,
-  "candidates": 30,
-  "charts_fetched": 31,
+  "yahoo_time": 1797440572,
+  "candidates": 22,
+  "charts_fetched": 23,
   "ok": true,
   "errors": [],
   "stale_data": false,

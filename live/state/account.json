@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797440100,
+  "last_bar_end": 1797440400,
   "position": null,
   "pending": null,
   "orders": [
@@ -1674,8 +1674,8 @@
    }
   ],
   "entries": 3,
-  "skips": 11,
-  "triggers_seen": 91,
+  "skips": 12,
+  "triggers_seen": 92,
   "missed": [
    "CHTR",
    "CI",
@@ -1833,7 +1833,8 @@
    "PATH",
    "SO",
    "SYK",
-   "GOOGL"
+   "GOOGL",
+   "VLO"
   ],
   "hits": [
    {
@@ -2563,6 +2564,14 @@
     "or_high": 263.39,
     "or_low": 260.37,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "VLO",
+    "at": "12:00",
+    "price": 331.73,
+    "or_high": 331.51,
+    "or_low": 325.46,
+    "pct_over": 0.07
    }
   ]
  },
@@ -2570,8 +2579,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 692.1199951171875,
-  "last_ts": 1797440100
+  "last": 692.22998046875,
+  "last_ts": 1797440400
  },
  "seen_trades": 0,
  "daily": [
