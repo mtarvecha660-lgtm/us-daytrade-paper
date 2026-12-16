@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797452100,
+  "last_bar_end": 1797452400,
   "position": null,
   "pending": null,
   "orders": [
@@ -1674,8 +1674,8 @@
    }
   ],
   "entries": 3,
-  "skips": 55,
-  "triggers_seen": 135,
+  "skips": 56,
+  "triggers_seen": 136,
   "missed": [
    "CHTR",
    "CI",
@@ -1877,7 +1877,8 @@
    "WDC",
    "MRVL",
    "TER",
-   "T"
+   "T",
+   "COP"
   ],
   "hits": [
    {
@@ -2959,6 +2960,14 @@
     "or_high": 22.32,
     "or_low": 22.05,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "COP",
+    "at": "15:20",
+    "price": 123.73,
+    "or_high": 123.64,
+    "or_low": 122.27,
+    "pct_over": 0.07
    }
   ]
  },
@@ -2966,8 +2975,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 697.6749877929688,
-  "last_ts": 1797452100
+  "last": 698.0800170898438,
+  "last_ts": 1797452400
  },
  "seen_trades": 0,
  "daily": [
