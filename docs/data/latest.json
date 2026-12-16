@@ -1,6 +1,6 @@
 {
- "updated": 1797441498,
- "updated_et": "2026-12-16 12:18 ET",
+ "updated": 1797441810,
+ "updated_et": "2026-12-16 12:23 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9122.46,
-  "return": -0.08775400000000011,
+  "value": 9112.59,
+  "return": -0.08874099999999996,
   "start_price": 759.47998046875,
-  "last": 693.1099853515625
+  "last": 692.3599853515625
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "SNPS",
-    "at": "10:10",
-    "price": 458.73,
-    "or_high": 457.96,
-    "or_low": 452.8,
-    "pct_over": 0.17
-   },
    {
     "symbol": "TWLO",
     "at": "10:10",
@@ -501,9 +493,17 @@
     "or_high": 271.26,
     "or_low": 266.78,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "ZTS",
+    "at": "12:20",
+    "price": 77.61,
+    "or_high": 77.56,
+    "or_low": 76.34,
+    "pct_over": 0.06
    }
   ],
-  "n_hits": 95,
+  "n_hits": 96,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797441600,
+   "et": "2026-12-16 12:20",
+   "kind": "skip",
+   "text": "ZTS triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "ZTS",
+   "why": {
+    "scanner": "ZTS: the 12:15 bar closed at $77.61, above the 15-min opening range high $77.56 (range 76.34-77.56)",
+    "exit": "plan: entry $77.61, stop $76.95 (opening-range midpoint), target $78.27 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on ZTS: 22 shares, bound by your position cap (22 x 0.66 = $14.52 at the stop) (limits: max loss 151; position cap 22; max order 103; cash 26)"
+   }
+  },
+  {
    "ts": 1797440700,
    "et": "2026-12-16 12:05",
    "kind": "skip",
@@ -3004,16 +3016,6 @@
     "ADI",
     "TMO",
     "V"
-   ]
-  },
-  {
-   "ts": 1797261300,
-   "et": "2026-12-14 10:15",
-   "kind": "busy",
-   "text": "2 more breakouts (DHR, MDT) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "DHR",
-    "MDT"
    ]
   }
  ],
@@ -13427,6 +13429,11 @@
    "ts": 1797441498,
    "equity": 2315.93,
    "spy": 9122.46
+  },
+  {
+   "ts": 1797441810,
+   "equity": 2315.93,
+   "spy": 9112.59
   }
  ],
  "daily": [
@@ -13606,6 +13613,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797441810,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.3,
+   "errors": [],
+   "run_id": "49858436806",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797441498,
    "phase": "open",
@@ -13995,25 +14012,15 @@
    "errors": [],
    "run_id": "49648674830",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797368863,
-   "phase": "after-close",
-   "status": "ok",
-   "bars": 0,
-   "secs": 5.6,
-   "errors": [],
-   "run_id": "49647624981",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797441498,
+  "tick_at": 1797441810,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797441507,
-  "candidates": 27,
-  "charts_fetched": 28,
+  "yahoo_time": 1797441819,
+  "candidates": 22,
+  "charts_fetched": 23,
   "ok": true,
   "errors": [],
   "stale_data": false,

@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797441300,
+  "last_bar_end": 1797441600,
   "position": null,
   "pending": null,
   "orders": [
@@ -1674,8 +1674,8 @@
    }
   ],
   "entries": 3,
-  "skips": 15,
-  "triggers_seen": 95,
+  "skips": 16,
+  "triggers_seen": 96,
   "missed": [
    "CHTR",
    "CI",
@@ -1837,7 +1837,8 @@
    "VLO",
    "BAC",
    "BLK",
-   "TXN"
+   "TXN",
+   "ZTS"
   ],
   "hits": [
    {
@@ -2599,6 +2600,14 @@
     "or_high": 271.26,
     "or_low": 266.78,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "ZTS",
+    "at": "12:20",
+    "price": 77.61,
+    "or_high": 77.56,
+    "or_low": 76.34,
+    "pct_over": 0.06
    }
   ]
  },
@@ -2606,8 +2615,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 693.1099853515625,
-  "last_ts": 1797441300
+  "last": 692.3599853515625,
+  "last_ts": 1797441600
  },
  "seen_trades": 0,
  "daily": [
