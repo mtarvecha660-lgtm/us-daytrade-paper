@@ -1,6 +1,6 @@
 {
- "updated": 1797440563,
- "updated_et": "2026-12-16 12:02 ET",
+ "updated": 1797440876,
+ "updated_et": "2026-12-16 12:07 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,40 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9110.88,
-  "return": -0.0889120000000001,
+  "value": 9126.67,
+  "return": -0.087333,
   "start_price": 759.47998046875,
-  "last": 692.22998046875
+  "last": 693.4299926757812
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "PANW",
-    "at": "10:10",
-    "price": 457.33,
-    "or_high": 454.42,
-    "or_low": 445.45,
-    "pct_over": 0.64
-   },
-   {
-    "symbol": "PLTR",
-    "at": "10:10",
-    "price": 181.85,
-    "or_high": 181.53,
-    "or_low": 178.62,
-    "pct_over": 0.18
-   },
-   {
-    "symbol": "ROST",
-    "at": "10:10",
-    "price": 194.06,
-    "or_high": 193.6,
-    "or_low": 191.77,
-    "pct_over": 0.24
-   },
    {
     "symbol": "SNPS",
     "at": "10:10",
@@ -501,9 +477,33 @@
     "or_high": 331.51,
     "or_low": 325.46,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "BAC",
+    "at": "12:05",
+    "price": 44.34,
+    "or_high": 44.32,
+    "or_low": 43.73,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "BLK",
+    "at": "12:05",
+    "price": 1071.16,
+    "or_high": 1069.74,
+    "or_low": 1056.6,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "TXN",
+    "at": "12:05",
+    "price": 271.49,
+    "or_high": 271.26,
+    "or_low": 266.78,
+    "pct_over": 0.09
    }
   ],
-  "n_hits": 92,
+  "n_hits": 95,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,42 @@
  ],
  "decisions": [
   {
+   "ts": 1797440700,
+   "et": "2026-12-16 12:05",
+   "kind": "skip",
+   "text": "BLK triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "BLK",
+   "why": {
+    "scanner": "BLK: the 12:00 bar closed at $1071.16, above the 15-min opening range high $1069.74 (range 1056.60-1069.74)",
+    "exit": "plan: entry $1071.16, stop $1063.17 (opening-range midpoint), target $1079.15 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on BLK: 1 shares, bound by your position cap (1 x 7.99 = $7.99 at the stop) (limits: max loss 12; position cap 1; max order 7; cash 1)"
+   }
+  },
+  {
+   "ts": 1797440700,
+   "et": "2026-12-16 12:05",
+   "kind": "skip",
+   "text": "TXN triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "TXN",
+   "why": {
+    "scanner": "TXN: the 12:00 bar closed at $271.49, above the 15-min opening range high $271.26 (range 266.78-271.26)",
+    "exit": "plan: entry $271.49, stop $269.02 (opening-range midpoint), target $273.96 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on TXN: 6 shares, bound by your position cap (6 x 2.47 = $14.82 at the stop) (limits: max loss 40; position cap 6; max order 29; cash 7)"
+   }
+  },
+  {
+   "ts": 1797440700,
+   "et": "2026-12-16 12:05",
+   "kind": "skip",
+   "text": "BAC triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "BAC",
+   "why": {
+    "scanner": "BAC: the 12:00 bar closed at $44.34, above the 15-min opening range high $44.32 (range 43.73-44.32)",
+    "exit": "plan: entry $44.34, stop $44.02 (opening-range midpoint), target $44.66 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on BAC: 39 shares, bound by your position cap (39 x 0.32 = $12.48 at the stop) (limits: max loss 312; position cap 39; max order 180; cash 47)"
+   }
+  },
+  {
    "ts": 1797440400,
    "et": "2026-12-16 12:00",
    "kind": "skip",
@@ -2978,44 +3014,6 @@
    "symbols": [
     "DHR",
     "MDT"
-   ]
-  },
-  {
-   "ts": 1797261000,
-   "et": "2026-12-14 10:10",
-   "kind": "busy",
-   "text": "4 more breakouts (BIIB, CAT, CHWY, NOC) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "BIIB",
-    "CAT",
-    "CHWY",
-    "NOC"
-   ]
-  },
-  {
-   "ts": 1797260700,
-   "et": "2026-12-14 10:05",
-   "kind": "busy",
-   "text": "1 more breakout (EOG) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "EOG"
-   ]
-  },
-  {
-   "ts": 1797260400,
-   "et": "2026-12-14 10:00",
-   "kind": "busy",
-   "text": "9 more breakouts (AEP, GME, ISRG, JNJ, MCD, NEE, PFE, VRTX ...) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "AEP",
-    "GME",
-    "ISRG",
-    "JNJ",
-    "MCD",
-    "NEE",
-    "PFE",
-    "VRTX",
-    "VZ"
    ]
   }
  ],
@@ -13414,6 +13412,11 @@
    "ts": 1797440563,
    "equity": 2315.93,
    "spy": 9110.88
+  },
+  {
+   "ts": 1797440876,
+   "equity": 2315.93,
+   "spy": 9126.67
   }
  ],
  "daily": [
@@ -13593,6 +13596,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797440876,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.1,
+   "errors": [],
+   "run_id": "49855002248",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797440563,
    "phase": "open",
@@ -13982,29 +13995,19 @@
    "errors": [],
    "run_id": "49645561796",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797367925,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.2,
-   "errors": [],
-   "run_id": "49644535598",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797440563,
+  "tick_at": 1797440876,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797440572,
-  "candidates": 22,
-  "charts_fetched": 23,
+  "yahoo_time": 1797440886,
+  "candidates": 27,
+  "charts_fetched": 28,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
