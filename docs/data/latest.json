@@ -1,6 +1,6 @@
 {
- "updated": 1797452618,
- "updated_et": "2026-12-16 15:23 ET",
+ "updated": 1797452951,
+ "updated_et": "2026-12-16 15:29 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,32 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9187.88,
-  "return": -0.08121200000000006,
+  "value": 9184.49,
+  "return": -0.08155100000000004,
   "start_price": 759.47998046875,
-  "last": 698.0800170898438
+  "last": 697.822509765625
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "MMM",
-    "at": "11:20",
-    "price": 177.68,
-    "or_high": 177.65,
-    "or_low": 176.76,
-    "pct_over": 0.02
-   },
-   {
-    "symbol": "UPST",
-    "at": "11:20",
-    "price": 15.79,
-    "or_high": 15.75,
-    "or_low": 15.43,
-    "pct_over": 0.25
-   },
    {
     "symbol": "LULU",
     "at": "11:25",
@@ -501,9 +485,25 @@
     "or_high": 123.64,
     "or_low": 122.27,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "RIOT",
+    "at": "15:25",
+    "price": 16.73,
+    "or_high": 16.73,
+    "or_low": 16.23,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "VZ",
+    "at": "15:25",
+    "price": 47.75,
+    "or_high": 47.74,
+    "or_low": 47.25,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 136,
+  "n_hits": 138,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,30 @@
  ],
  "decisions": [
   {
+   "ts": 1797452700,
+   "et": "2026-12-16 15:25",
+   "kind": "skip",
+   "text": "RIOT triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "RIOT",
+   "why": {
+    "scanner": "RIOT: the 15:20 bar closed at $16.73, above the 15-min opening range high $16.73 (range 16.23-16.73)",
+    "exit": "plan: entry $16.73, stop $16.48 (opening-range midpoint), target $16.98 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on RIOT: 103 shares, bound by your position cap (103 x 0.25 = $25.75 at the stop) (limits: max loss 400; position cap 103; max order 478; cash 124)"
+   }
+  },
+  {
+   "ts": 1797452700,
+   "et": "2026-12-16 15:25",
+   "kind": "skip",
+   "text": "VZ triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "VZ",
+   "why": {
+    "scanner": "VZ: the 15:20 bar closed at $47.75, above the 15-min opening range high $47.74 (range 47.25-47.74)",
+    "exit": "plan: entry $47.75, stop $47.49 (opening-range midpoint), target $48.01 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on VZ: 36 shares, bound by your position cap (36 x 0.26 = $9.36 at the stop) (limits: max loss 384; position cap 36; max order 167; cash 43)"
+   }
+  },
+  {
    "ts": 1797452400,
    "et": "2026-12-16 15:20",
    "kind": "skip",
@@ -3041,37 +3065,6 @@
    "text": "1 more breakout (JNJ) not taken: already in ABBV (one trade at a time)",
    "symbols": [
     "JNJ"
-   ]
-  },
-  {
-   "ts": 1797433200,
-   "et": "2026-12-16 10:00",
-   "kind": "busy",
-   "text": "8 more breakouts (ABT, D, DLTR, F, MRK, NEE, REGN, TGT) not taken: already in ABBV (one trade at a time)",
-   "symbols": [
-    "ABT",
-    "D",
-    "DLTR",
-    "F",
-    "MRK",
-    "NEE",
-    "REGN",
-    "TGT"
-   ]
-  },
-  {
-   "ts": 1797432900,
-   "et": "2026-12-16 09:55",
-   "kind": "busy",
-   "text": "7 more breakouts (CHTR, CI, ELV, GM, HUM, RKT, TJX) not taken: already in ABBV (one trade at a time)",
-   "symbols": [
-    "CHTR",
-    "CI",
-    "ELV",
-    "GM",
-    "HUM",
-    "RKT",
-    "TJX"
    ]
   }
  ],
@@ -13660,6 +13653,11 @@
    "ts": 1797452618,
    "equity": 2315.93,
    "spy": 9187.88
+  },
+  {
+   "ts": 1797452951,
+   "equity": 2315.93,
+   "spy": 9184.49
   }
  ],
  "daily": [
@@ -13839,6 +13837,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797452951,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.7,
+   "errors": [],
+   "run_id": "49897297304",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797452618,
    "phase": "open",
@@ -14228,25 +14236,15 @@
    "errors": [],
    "run_id": "49853831730",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797440249,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.1,
-   "errors": [],
-   "run_id": "49852705939",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797452618,
+  "tick_at": 1797452951,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797452627,
-  "candidates": 26,
-  "charts_fetched": 27,
+  "yahoo_time": 1797452960,
+  "candidates": 27,
+  "charts_fetched": 28,
   "ok": true,
   "errors": [],
   "stale_data": false,

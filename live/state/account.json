@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797452400,
+  "last_bar_end": 1797452700,
   "position": null,
   "pending": null,
   "orders": [
@@ -1674,8 +1674,8 @@
    }
   ],
   "entries": 3,
-  "skips": 56,
-  "triggers_seen": 136,
+  "skips": 58,
+  "triggers_seen": 138,
   "missed": [
    "CHTR",
    "CI",
@@ -1878,7 +1878,9 @@
    "MRVL",
    "TER",
    "T",
-   "COP"
+   "COP",
+   "RIOT",
+   "VZ"
   ],
   "hits": [
    {
@@ -2968,6 +2970,22 @@
     "or_high": 123.64,
     "or_low": 122.27,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "RIOT",
+    "at": "15:25",
+    "price": 16.73,
+    "or_high": 16.73,
+    "or_low": 16.23,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "VZ",
+    "at": "15:25",
+    "price": 47.75,
+    "or_high": 47.74,
+    "or_low": 47.25,
+    "pct_over": 0.01
    }
   ]
  },
@@ -2975,8 +2993,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 698.0800170898438,
-  "last_ts": 1797452400
+  "last": 697.822509765625,
+  "last_ts": 1797452700
  },
  "seen_trades": 0,
  "daily": [
