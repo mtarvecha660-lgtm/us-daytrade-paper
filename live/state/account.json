@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797442800,
+  "last_bar_end": 1797443100,
   "position": null,
   "pending": null,
   "orders": [
@@ -1674,8 +1674,8 @@
    }
   ],
   "entries": 3,
-  "skips": 19,
-  "triggers_seen": 99,
+  "skips": 22,
+  "triggers_seen": 102,
   "missed": [
    "CHTR",
    "CI",
@@ -1841,7 +1841,10 @@
    "ZTS",
    "UNH",
    "MELI",
-   "NFLX"
+   "NFLX",
+   "KKR",
+   "MSFT",
+   "SONY"
   ],
   "hits": [
    {
@@ -2635,6 +2638,30 @@
     "or_high": 59.3,
     "or_low": 58.53,
     "pct_over": 0.4
+   },
+   {
+    "symbol": "KKR",
+    "at": "12:45",
+    "price": 86.08,
+    "or_high": 86.04,
+    "or_low": 84.75,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "MSFT",
+    "at": "12:45",
+    "price": 425.89,
+    "or_high": 425.61,
+    "or_low": 420.4,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "SONY",
+    "at": "12:45",
+    "price": 24.82,
+    "or_high": 24.8,
+    "or_low": 24.56,
+    "pct_over": 0.08
    }
   ]
  },
@@ -2642,8 +2669,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 693.0900268554688,
-  "last_ts": 1797442800
+  "last": 693.9299926757812,
+  "last_ts": 1797443100
  },
  "seen_trades": 0,
  "daily": [

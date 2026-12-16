@@ -1,6 +1,6 @@
 {
- "updated": 1797443058,
- "updated_et": "2026-12-16 12:44 ET",
+ "updated": 1797443372,
+ "updated_et": "2026-12-16 12:49 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,40 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9122.2,
-  "return": -0.08777999999999997,
+  "value": 9133.26,
+  "return": -0.08667400000000003,
   "start_price": 759.47998046875,
-  "last": 693.0900268554688
+  "last": 693.9299926757812
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "GS",
-    "at": "10:15",
-    "price": 782.77,
-    "or_high": 782.75,
-    "or_low": 776.24,
-    "pct_over": 0.0
-   },
-   {
-    "symbol": "PYPL",
-    "at": "10:15",
-    "price": 52.85,
-    "or_high": 52.79,
-    "or_low": 52.36,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "GME",
-    "at": "10:20",
-    "price": 21.12,
-    "or_high": 21.08,
-    "or_low": 20.69,
-    "pct_over": 0.19
-   },
    {
     "symbol": "ISRG",
     "at": "10:20",
@@ -501,9 +477,33 @@
     "or_high": 59.3,
     "or_low": 58.53,
     "pct_over": 0.4
+   },
+   {
+    "symbol": "KKR",
+    "at": "12:45",
+    "price": 86.08,
+    "or_high": 86.04,
+    "or_low": 84.75,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "MSFT",
+    "at": "12:45",
+    "price": 425.89,
+    "or_high": 425.61,
+    "or_low": 420.4,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "SONY",
+    "at": "12:45",
+    "price": 24.82,
+    "or_high": 24.8,
+    "or_low": 24.56,
+    "pct_over": 0.08
    }
   ],
-  "n_hits": 99,
+  "n_hits": 102,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,42 @@
  ],
  "decisions": [
   {
+   "ts": 1797443100,
+   "et": "2026-12-16 12:45",
+   "kind": "skip",
+   "text": "SONY triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "SONY",
+   "why": {
+    "scanner": "SONY: the 12:40 bar closed at $24.82, above the 15-min opening range high $24.80 (range 24.56-24.80)",
+    "exit": "plan: entry $24.82, stop $24.68 (opening-range midpoint), target $24.96 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on SONY: 69 shares, bound by your position cap (69 x 0.14 = $9.66 at the stop) (limits: max loss 714; position cap 69; max order 322; cash 83)"
+   }
+  },
+  {
+   "ts": 1797443100,
+   "et": "2026-12-16 12:45",
+   "kind": "skip",
+   "text": "KKR triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "KKR",
+   "why": {
+    "scanner": "KKR: the 12:40 bar closed at $86.08, above the 15-min opening range high $86.04 (range 84.75-86.04)",
+    "exit": "plan: entry $86.08, stop $85.39 (opening-range midpoint), target $86.77 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on KKR: 20 shares, bound by your position cap (20 x 0.69 = $13.80 at the stop) (limits: max loss 144; position cap 20; max order 92; cash 24)"
+   }
+  },
+  {
+   "ts": 1797443100,
+   "et": "2026-12-16 12:45",
+   "kind": "skip",
+   "text": "MSFT triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "MSFT",
+   "why": {
+    "scanner": "MSFT: the 12:40 bar closed at $425.89, above the 15-min opening range high $425.61 (range 420.40-425.61)",
+    "exit": "plan: entry $425.89, stop $423.00 (opening-range midpoint), target $428.78 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MSFT: 4 shares, bound by your position cap (4 x 2.89 = $11.56 at the stop) (limits: max loss 34; position cap 4; max order 18; cash 4)"
+   }
+  },
+  {
    "ts": 1797442500,
    "et": "2026-12-16 12:35",
    "kind": "skip",
@@ -2988,37 +3024,6 @@
    "text": "1 more breakout (TMUS) not taken: already in MU (one trade at a time)",
    "symbols": [
     "TMUS"
-   ]
-  },
-  {
-   "ts": 1797263400,
-   "et": "2026-12-14 10:50",
-   "kind": "busy",
-   "text": "2 more breakouts (PATH, ROST) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "PATH",
-    "ROST"
-   ]
-  },
-  {
-   "ts": 1797263100,
-   "et": "2026-12-14 10:45",
-   "kind": "busy",
-   "text": "1 more breakout (DG) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "DG"
-   ]
-  },
-  {
-   "ts": 1797262500,
-   "et": "2026-12-14 10:35",
-   "kind": "busy",
-   "text": "4 more breakouts (AMGN, CHTR, CMCSA, TJX) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "AMGN",
-    "CHTR",
-    "CMCSA",
-    "TJX"
    ]
   }
  ],
@@ -13457,6 +13462,11 @@
    "ts": 1797443058,
    "equity": 2315.93,
    "spy": 9122.2
+  },
+  {
+   "ts": 1797443372,
+   "equity": 2315.93,
+   "spy": 9133.26
   }
  ],
  "daily": [
@@ -13636,6 +13646,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797443372,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 13.8,
+   "errors": [],
+   "run_id": "49863937168",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797443058,
    "phase": "open",
@@ -14025,29 +14045,19 @@
    "errors": [],
    "run_id": "49819261534",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797428926,
-   "phase": "pre-open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "49811795173",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797443058,
+  "tick_at": 1797443372,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797443066,
-  "candidates": 24,
-  "charts_fetched": 25,
+  "yahoo_time": 1797443383,
+  "candidates": 29,
+  "charts_fetched": 30,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
