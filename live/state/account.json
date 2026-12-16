@@ -1,5 +1,5 @@
 {
- "cash": 970.3242,
+ "cash": 2308.0966,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1539,32 +1539,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-16",
-  "last_bar_end": 1797435300,
-  "position": {
+  },
+  {
+   "date": "2026-12-16",
    "symbol": "META",
    "qty": 2,
+   "entry_et": "10:20",
    "entry_fill": 676.9154,
-   "entry_ts": 1797434400,
-   "plan": {
-    "symbol": "META",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-16",
-    "entry_time": "10:20 AM",
-    "entry": 676.58,
-    "stop": 669.02,
-    "target": 684.14,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 676.780029296875
-   },
+   "exit_et": "10:40",
+   "exit_fill": 668.8862,
+   "exit_reason": "stop $669.02 hit",
+   "stop": 669.02,
+   "target": 684.14,
+   "pnl": -16.06,
+   "r": -1.062,
+   "risk_usd": 15.12,
+   "cost_usd": 0.54,
    "why": {
     "scanner": "META: the 10:15 bar closed at $676.58, above the 15-min opening range high $676.50 (range 661.55-676.50)",
     "exit": "plan: entry $676.58, stop $669.02 (opening-range midpoint), target $684.14 (1R (one times the risk)), flat by 15:55 ET",
@@ -1573,8 +1563,40 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-16",
+  "last_bar_end": 1797435600,
+  "position": null,
+  "pending": {
+   "symbol": "PEP",
+   "qty": 12,
+   "plan": {
+    "symbol": "PEP",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-16",
+    "entry_time": "10:40 AM",
+    "entry": 135.6,
+    "stop": 134.95,
+    "target": 136.25,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "PEP: the 10:35 bar closed at $135.60, above the 15-min opening range high $135.47 (range 134.43-135.47)",
+    "exit": "plan: entry $135.60, stop $134.95 (opening-range midpoint), target $136.25 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on PEP: 12 shares, bound by your position cap (12 x 0.65 = $7.80 at the stop) (limits: max loss 153; position cap 12; max order 58; cash 15)",
+    "risk": "trader-risk PASS: entry 135.60 (the latest price), stop 134.95, target 136.25: risk 0.65 a share; max loss $7.80 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $26.70 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1797435600,
+   "late": false
   },
-  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1617,11 +1639,28 @@
     "side": "buy",
     "kind": "entry",
     "qty": 2
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-16",
+    "symbol": "META",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 2
+   },
+   {
+    "status": "placed",
+    "date": "2026-12-16",
+    "symbol": "PEP",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 7.8,
+    "at": "2026-12-16T10:40:00"
    }
   ],
-  "entries": 2,
+  "entries": 3,
   "skips": 0,
-  "triggers_seen": 61,
+  "triggers_seen": 64,
   "missed": [
    "CHTR",
    "CI",
@@ -1733,7 +1772,10 @@
    "KO",
    "MPC",
    "PG",
-   "QCOM"
+   "QCOM",
+   "PEP",
+   "PSX",
+   "YUM"
   ],
   "hits": [
    {
@@ -2223,6 +2265,30 @@
     "or_high": 152.98,
     "or_low": 150.26,
     "pct_over": 0.25
+   },
+   {
+    "symbol": "PEP",
+    "at": "10:40",
+    "price": 135.6,
+    "or_high": 135.47,
+    "or_low": 134.43,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "PSX",
+    "at": "10:40",
+    "price": 232.73,
+    "or_high": 232.01,
+    "or_low": 229.32,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "YUM",
+    "at": "10:40",
+    "price": 166.8,
+    "or_high": 166.79,
+    "or_low": 165.14,
+    "pct_over": 0.01
    }
   ]
  },
@@ -2230,8 +2296,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 690.489990234375,
-  "last_ts": 1797435300
+  "last": 690.2000122070312,
+  "last_ts": 1797435600
  },
  "seen_trades": 0,
  "daily": [

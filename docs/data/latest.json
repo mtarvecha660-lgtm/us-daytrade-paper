@@ -1,66 +1,52 @@
 {
- "updated": 1797435508,
- "updated_et": "2026-12-16 10:38 ET",
+ "updated": 1797435819,
+ "updated_et": "2026-12-16 10:43 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 970.32,
-  "equity": 2309.24,
-  "return": -0.769076,
+  "cash": 2308.1,
+  "equity": 2308.1,
+  "return": -0.76919,
   "started": 1793559735
  },
  "spy": {
-  "value": 9087.98,
-  "return": -0.091202,
+  "value": 9084.16,
+  "return": -0.091584,
   "start_price": 759.47998046875,
-  "last": 690.489990234375
+  "last": 690.2000122070312
  },
- "position": {
-  "symbol": "META",
-  "qty": 2,
-  "entry": 676.9154,
-  "entry_et": "10:20",
-  "stop": 669.02,
-  "target": 684.14,
-  "last": null,
+ "position": null,
+ "pending": {
+  "symbol": "PEP",
+  "qty": 12,
+  "plan": {
+   "symbol": "PEP",
+   "side": "buy",
+   "setup": "orb",
+   "date": "2026-12-16",
+   "entry_time": "10:40 AM",
+   "entry": 135.6,
+   "stop": 134.95,
+   "target": 136.25,
+   "stop_label": "opening-range midpoint",
+   "target_label": "1R (one times the risk)",
+   "flat_by": "15:55"
+  },
   "why": {
-   "scanner": "META: the 10:15 bar closed at $676.58, above the 15-min opening range high $676.50 (range 661.55-676.50)",
-   "exit": "plan: entry $676.58, stop $669.02 (opening-range midpoint), target $684.14 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on META: 2 shares, bound by your position cap (2 x 7.56 = $15.12 at the stop) (limits: max loss 13; position cap 2; max order 11; cash 3)",
-   "risk": "trader-risk PASS: entry 676.58 (the plan's entry), stop 669.02, target 684.14: risk 7.56 a share; max loss $15.12 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $11.58 of $300 daily loss",
+   "scanner": "PEP: the 10:35 bar closed at $135.60, above the 15-min opening range high $135.47 (range 134.43-135.47)",
+   "exit": "plan: entry $135.60, stop $134.95 (opening-range midpoint), target $136.25 (1R (one times the risk)), flat by 15:55 ET",
+   "budget": "opening-range breakout on PEP: 12 shares, bound by your position cap (12 x 0.65 = $7.80 at the stop) (limits: max loss 153; position cap 12; max order 58; cash 15)",
+   "risk": "trader-risk PASS: entry 135.60 (the latest price), stop 134.95, target 136.25: risk 0.65 a share; max loss $7.80 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $26.70 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
+  },
+  "decided_ts": 1797435600,
+  "late": false
  },
- "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "AMGN",
-    "at": "09:50",
-    "price": 463.77,
-    "or_high": 463.36,
-    "or_low": 459.44,
-    "pct_over": 0.09
-   },
-   {
-    "symbol": "BIIB",
-    "at": "09:50",
-    "price": 297.17,
-    "or_high": 295.82,
-    "or_low": 288.32,
-    "pct_over": 0.46
-   },
-   {
-    "symbol": "DHR",
-    "at": "09:50",
-    "price": 225.37,
-    "or_high": 224.33,
-    "or_low": 221.44,
-    "pct_over": 0.46
-   },
    {
     "symbol": "DPZ",
     "at": "09:50",
@@ -516,27 +502,51 @@
     "or_high": 152.98,
     "or_low": 150.26,
     "pct_over": 0.25
+   },
+   {
+    "symbol": "PEP",
+    "at": "10:40",
+    "price": 135.6,
+    "or_high": 135.47,
+    "or_low": 134.43,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "PSX",
+    "at": "10:40",
+    "price": 232.73,
+    "or_high": 232.01,
+    "or_low": 229.32,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "YUM",
+    "at": "10:40",
+    "price": 166.8,
+    "or_high": 166.79,
+    "or_low": 165.14,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 61,
-  "entries": 2,
+  "n_hits": 64,
+  "entries": 3,
   "max_trades": 3
  },
- "next_move": "Holding 2 META bought at $676.92. It sells at the stop $669.02, the target $684.14, or at 15:55 ET, whichever comes first.",
+ "next_move": "Buying 12 PEP at the next bar's open (signal at 10:40 ET). Then: stop $134.95, target $136.25.",
  "stats": {
-  "trades": 64,
+  "trades": 65,
   "wins": 29,
-  "win_rate": 0.453125,
-  "avg_r": -0.09334375000000002,
-  "t_stat_r": -0.8394881148209938,
-  "net_pnl": -717.53,
-  "profit_factor": 0.6836733794173663,
-  "expectancy_usd": -11.21,
+  "win_rate": 0.4461538461538462,
+  "avg_r": -0.10824615384615387,
+  "t_stat_r": -0.9798072487634839,
+  "net_pnl": -733.59,
+  "profit_factor": 0.6788669135607912,
+  "expectancy_usd": -11.29,
   "avg_win": 53.48,
-  "avg_loss": -64.81,
-  "costs_usd": 124.47,
+  "avg_loss": -63.45,
+  "costs_usd": 125.01,
   "exits": {
-   "stop": 26,
+   "stop": 27,
    "target": 21,
    "flat-by": 17
   }
@@ -557,6 +567,30 @@
  },
  "intraday_max_drawdown": -0.7715954570682224,
  "trades": [
+  {
+   "date": "2026-12-16",
+   "symbol": "META",
+   "qty": 2,
+   "entry_et": "10:20",
+   "entry_fill": 676.9154,
+   "exit_et": "10:40",
+   "exit_fill": 668.8862,
+   "exit_reason": "stop $669.02 hit",
+   "stop": 669.02,
+   "target": 684.14,
+   "pnl": -16.06,
+   "r": -1.062,
+   "risk_usd": 15.12,
+   "cost_usd": 0.54,
+   "why": {
+    "scanner": "META: the 10:15 bar closed at $676.58, above the 15-min opening range high $676.50 (range 661.55-676.50)",
+    "exit": "plan: entry $676.58, stop $669.02 (opening-range midpoint), target $684.14 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on META: 2 shares, bound by your position cap (2 x 7.56 = $15.12 at the stop) (limits: max loss 13; position cap 2; max order 11; cash 3)",
+    "risk": "trader-risk PASS: entry 676.58 (the plan's entry), stop 669.02, target 684.14: risk 7.56 a share; max loss $15.12 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $11.58 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-16",
    "symbol": "ABBV",
@@ -2096,6 +2130,31 @@
  ],
  "decisions": [
   {
+   "ts": 1797435600,
+   "et": "2026-12-16 10:40",
+   "kind": "order",
+   "text": "BUY 12 PEP at market (decided on the 10:40 close). opening-range breakout on PEP: 12 shares, bound by your position cap (12 x 0.65 = $7.80 at the stop) (limits: max loss 153; position cap 12; max order 58; cash 15)",
+   "symbol": "PEP",
+   "why": {
+    "scanner": "PEP: the 10:35 bar closed at $135.60, above the 15-min opening range high $135.47 (range 134.43-135.47)",
+    "exit": "plan: entry $135.60, stop $134.95 (opening-range midpoint), target $136.25 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on PEP: 12 shares, bound by your position cap (12 x 0.65 = $7.80 at the stop) (limits: max loss 153; position cap 12; max order 58; cash 15)",
+    "risk": "trader-risk PASS: entry 135.60 (the latest price), stop 134.95, target 136.25: risk 0.65 a share; max loss $7.80 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $26.70 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "others": [
+    "PSX",
+    "YUM"
+   ]
+  },
+  {
+   "ts": 1797435600,
+   "et": "2026-12-16 10:40",
+   "kind": "exit",
+   "text": "SELL 2 META at $668.89: stop $669.02 hit. P&L $-16.06 (-1.06R)",
+   "symbol": "META"
+  },
+  {
    "ts": 1797435300,
    "et": "2026-12-16 10:35",
    "kind": "busy",
@@ -3090,28 +3149,6 @@
    "kind": "exit",
    "text": "SELL 10 AVGO at $332.56: stop $332.63 hit. P&L $-100.90 (-1.02R)",
    "symbol": "AVGO"
-  },
-  {
-   "ts": 1796915400,
-   "et": "2026-12-10 10:10",
-   "kind": "busy",
-   "text": "1 more breakout (ADBE) not taken: already in AVGO (one trade at a time)",
-   "symbols": [
-    "ADBE"
-   ]
-  },
-  {
-   "ts": 1796914800,
-   "et": "2026-12-10 10:00",
-   "kind": "busy",
-   "text": "5 more breakouts (APP, DAL, DDOG, IONQ, TWLO) not taken: already in AVGO (one trade at a time)",
-   "symbols": [
-    "APP",
-    "DAL",
-    "DDOG",
-    "IONQ",
-    "TWLO"
-   ]
   }
  ],
  "equity": [
@@ -13429,6 +13466,11 @@
    "ts": 1797435508,
    "equity": 2309.24,
    "spy": 9087.98
+  },
+  {
+   "ts": 1797435819,
+   "equity": 2308.1,
+   "spy": 9084.16
   }
  ],
  "daily": [
@@ -13608,6 +13650,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797435819,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.5,
+   "errors": [],
+   "run_id": "49836433229",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797435508,
    "phase": "open",
@@ -13997,29 +14049,19 @@
    "errors": [],
    "run_id": "49628650344",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797362905,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.8,
-   "errors": [],
-   "run_id": "49627580187",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797435508,
+  "tick_at": 1797435819,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797435518,
-  "candidates": 30,
-  "charts_fetched": 32,
+  "yahoo_time": 1797435826,
+  "candidates": 20,
+  "charts_fetched": 22,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
