@@ -1,6 +1,6 @@
 {
- "updated": 1797450317,
- "updated_et": "2026-12-16 14:45 ET",
+ "updated": 1797450630,
+ "updated_et": "2026-12-16 14:50 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9170.64,
-  "return": -0.08293600000000001,
+  "value": 9163.39,
+  "return": -0.0836610000000001,
   "start_price": 759.47998046875,
-  "last": 696.77001953125
+  "last": 696.219970703125
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "NKE",
-    "at": "10:55",
-    "price": 33.89,
-    "or_high": 33.87,
-    "or_low": 33.36,
-    "pct_over": 0.06
-   },
    {
     "symbol": "CCL",
     "at": "11:00",
@@ -501,9 +493,17 @@
     "or_high": 140.35,
     "or_low": 138.03,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "BA",
+    "at": "14:45",
+    "price": 150.32,
+    "or_high": 150.31,
+    "or_low": 148.86,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 129,
+  "n_hits": 130,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797450300,
+   "et": "2026-12-16 14:45",
+   "kind": "skip",
+   "text": "BA triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "BA",
+   "why": {
+    "scanner": "BA: the 14:40 bar closed at $150.32, above the 15-min opening range high $150.31 (range 148.86-150.31)",
+    "exit": "plan: entry $150.32, stop $149.58 (opening-range midpoint), target $151.06 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on BA: 11 shares, bound by your position cap (11 x 0.74 = $8.14 at the stop) (limits: max loss 135; position cap 11; max order 53; cash 13)"
+   }
+  },
+  {
    "ts": 1797449700,
    "et": "2026-12-16 14:35",
    "kind": "skip",
@@ -3052,16 +3064,6 @@
    "symbols": [
     "CPNG",
     "SE"
-   ]
-  },
-  {
-   "ts": 1797357900,
-   "et": "2026-12-15 13:05",
-   "kind": "busy",
-   "text": "2 more breakouts (AMD, BSX) not taken: already in SPOT (one trade at a time)",
-   "symbols": [
-    "AMD",
-    "BSX"
    ]
   }
  ],
@@ -13615,6 +13617,11 @@
    "ts": 1797450317,
    "equity": 2315.93,
    "spy": 9170.64
+  },
+  {
+   "ts": 1797450630,
+   "equity": 2315.93,
+   "spy": 9163.39
   }
  ],
  "daily": [
@@ -13794,6 +13801,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797450630,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.4,
+   "errors": [],
+   "run_id": "49889330272",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797450317,
    "phase": "open",
@@ -14183,29 +14200,19 @@
    "errors": [],
    "run_id": "49845763337",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797438024,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.2,
-   "errors": [],
-   "run_id": "49844608748",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797450317,
+  "tick_at": 1797450630,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797450325,
-  "candidates": 18,
-  "charts_fetched": 19,
+  "yahoo_time": 1797450640,
+  "candidates": 15,
+  "charts_fetched": 16,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
