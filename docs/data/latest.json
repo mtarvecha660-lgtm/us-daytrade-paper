@@ -1,6 +1,6 @@
 {
- "updated": 1797447469,
- "updated_et": "2026-12-16 13:57 ET",
+ "updated": 1797447781,
+ "updated_et": "2026-12-16 14:03 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,32 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9169.06,
-  "return": -0.083094,
+  "value": 9179.85,
+  "return": -0.08201499999999995,
   "start_price": 759.47998046875,
-  "last": 696.6500244140625
+  "last": 697.469970703125
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "DXCM",
-    "at": "10:45",
-    "price": 76.58,
-    "or_high": 76.55,
-    "or_low": 74.93,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "HLT",
-    "at": "10:45",
-    "price": 352.45,
-    "or_high": 352.25,
-    "or_low": 348.02,
-    "pct_over": 0.06
-   },
    {
     "symbol": "EBAY",
     "at": "10:50",
@@ -501,9 +485,25 @@
     "or_high": 107.95,
     "or_low": 107.0,
     "pct_over": 0.11
+   },
+   {
+    "symbol": "ARM",
+    "at": "14:00",
+    "price": 171.54,
+    "or_high": 171.25,
+    "or_low": 166.89,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "MU",
+    "at": "14:00",
+    "price": 801.05,
+    "or_high": 799.0,
+    "or_low": 780.21,
+    "pct_over": 0.26
    }
   ],
-  "n_hits": 124,
+  "n_hits": 126,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,30 @@
  ],
  "decisions": [
   {
+   "ts": 1797447600,
+   "et": "2026-12-16 14:00",
+   "kind": "skip",
+   "text": "ARM triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "ARM",
+   "why": {
+    "scanner": "ARM: the 13:55 bar closed at $171.54, above the 15-min opening range high $171.25 (range 166.89-171.25)",
+    "exit": "plan: entry $171.54, stop $169.07 (opening-range midpoint), target $174.01 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on ARM: 10 shares, bound by your position cap (10 x 2.47 = $24.70 at the stop) (limits: max loss 40; position cap 10; max order 46; cash 12)"
+   }
+  },
+  {
+   "ts": 1797447600,
+   "et": "2026-12-16 14:00",
+   "kind": "skip",
+   "text": "MU triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "MU",
+   "why": {
+    "scanner": "MU: the 13:55 bar closed at $801.05, above the 15-min opening range high $799.00 (range 780.21-799.00)",
+    "exit": "plan: entry $801.05, stop $789.60 (opening-range midpoint), target $812.50 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MU: 2 shares, bound by your position cap (2 x 11.45 = $22.90 at the stop) (limits: max loss 8; position cap 2; max order 9; cash 2)"
+   }
+  },
+  {
    "ts": 1797447000,
    "et": "2026-12-16 13:50",
    "kind": "skip",
@@ -3031,28 +3055,6 @@
    "symbols": [
     "CDNS",
     "PINS"
-   ]
-  },
-  {
-   "ts": 1797351600,
-   "et": "2026-12-15 11:20",
-   "kind": "busy",
-   "text": "4 more breakouts (DUOL, OKTA, PLTR, SNAP) not taken: already in SPOT (one trade at a time)",
-   "symbols": [
-    "DUOL",
-    "OKTA",
-    "PLTR",
-    "SNAP"
-   ]
-  },
-  {
-   "ts": 1797351300,
-   "et": "2026-12-15 11:15",
-   "kind": "busy",
-   "text": "2 more breakouts (IDXX, TTD) not taken: already in SPOT (one trade at a time)",
-   "symbols": [
-    "IDXX",
-    "TTD"
    ]
   }
  ],
@@ -13561,6 +13563,11 @@
    "ts": 1797447469,
    "equity": 2315.93,
    "spy": 9169.06
+  },
+  {
+   "ts": 1797447781,
+   "equity": 2315.93,
+   "spy": 9179.85
   }
  ],
  "daily": [
@@ -13740,6 +13747,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797447781,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.8,
+   "errors": [],
+   "run_id": "49879383590",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797447469,
    "phase": "open",
@@ -14129,25 +14146,15 @@
    "errors": [],
    "run_id": "49835282631",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797435194,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 16.0,
-   "errors": [],
-   "run_id": "49834105358",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797447469,
+  "tick_at": 1797447781,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797447479,
-  "candidates": 21,
-  "charts_fetched": 22,
+  "yahoo_time": 1797447794,
+  "candidates": 27,
+  "charts_fetched": 28,
   "ok": true,
   "errors": [],
   "stale_data": false,

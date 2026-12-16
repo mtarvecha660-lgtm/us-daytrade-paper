@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797447300,
+  "last_bar_end": 1797447600,
   "position": null,
   "pending": null,
   "orders": [
@@ -1674,8 +1674,8 @@
    }
   ],
   "entries": 3,
-  "skips": 44,
-  "triggers_seen": 124,
+  "skips": 46,
+  "triggers_seen": 126,
   "missed": [
    "CHTR",
    "CI",
@@ -1866,7 +1866,9 @@
    "NXPI",
    "ON",
    "RIVN",
-   "UPS"
+   "UPS",
+   "ARM",
+   "MU"
   ],
   "hits": [
    {
@@ -2860,6 +2862,22 @@
     "or_high": 107.95,
     "or_low": 107.0,
     "pct_over": 0.11
+   },
+   {
+    "symbol": "ARM",
+    "at": "14:00",
+    "price": 171.54,
+    "or_high": 171.25,
+    "or_low": 166.89,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "MU",
+    "at": "14:00",
+    "price": 801.05,
+    "or_high": 799.0,
+    "or_low": 780.21,
+    "pct_over": 0.26
    }
   ]
  },
@@ -2867,8 +2885,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 696.6500244140625,
-  "last_ts": 1797447300
+  "last": 697.469970703125,
+  "last_ts": 1797447600
  },
  "seen_trades": 0,
  "daily": [
