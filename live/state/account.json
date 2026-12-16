@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797443100,
+  "last_bar_end": 1797443400,
   "position": null,
   "pending": null,
   "orders": [
@@ -1674,8 +1674,8 @@
    }
   ],
   "entries": 3,
-  "skips": 22,
-  "triggers_seen": 102,
+  "skips": 24,
+  "triggers_seen": 104,
   "missed": [
    "CHTR",
    "CI",
@@ -1844,7 +1844,9 @@
    "NFLX",
    "KKR",
    "MSFT",
-   "SONY"
+   "SONY",
+   "SWKS",
+   "WFC"
   ],
   "hits": [
    {
@@ -2662,6 +2664,22 @@
     "or_high": 24.8,
     "or_low": 24.56,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "SWKS",
+    "at": "12:50",
+    "price": 79.03,
+    "or_high": 79.0,
+    "or_low": 76.7,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "WFC",
+    "at": "12:50",
+    "price": 73.69,
+    "or_high": 73.48,
+    "or_low": 72.67,
+    "pct_over": 0.29
    }
   ]
  },
@@ -2669,8 +2687,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 693.9299926757812,
-  "last_ts": 1797443100
+  "last": 693.9901123046875,
+  "last_ts": 1797443400
  },
  "seen_trades": 0,
  "daily": [

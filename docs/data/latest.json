@@ -1,6 +1,6 @@
 {
- "updated": 1797443372,
- "updated_et": "2026-12-16 12:49 ET",
+ "updated": 1797443682,
+ "updated_et": "2026-12-16 12:54 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,32 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9133.26,
-  "return": -0.08667400000000003,
+  "value": 9134.05,
+  "return": -0.08659500000000009,
   "start_price": 759.47998046875,
-  "last": 693.9299926757812
+  "last": 693.9901123046875
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "ISRG",
-    "at": "10:20",
-    "price": 404.57,
-    "or_high": 404.46,
-    "or_low": 400.03,
-    "pct_over": 0.03
-   },
-   {
-    "symbol": "MAR",
-    "at": "10:20",
-    "price": 396.18,
-    "or_high": 395.95,
-    "or_low": 391.48,
-    "pct_over": 0.06
-   },
    {
     "symbol": "META",
     "at": "10:20",
@@ -501,9 +485,25 @@
     "or_high": 24.8,
     "or_low": 24.56,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "SWKS",
+    "at": "12:50",
+    "price": 79.03,
+    "or_high": 79.0,
+    "or_low": 76.7,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "WFC",
+    "at": "12:50",
+    "price": 73.69,
+    "or_high": 73.48,
+    "or_low": 72.67,
+    "pct_over": 0.29
    }
   ],
-  "n_hits": 102,
+  "n_hits": 104,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,30 @@
  ],
  "decisions": [
   {
+   "ts": 1797443400,
+   "et": "2026-12-16 12:50",
+   "kind": "skip",
+   "text": "SWKS triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "SWKS",
+   "why": {
+    "scanner": "SWKS: the 12:45 bar closed at $79.03, above the 15-min opening range high $79.00 (range 76.70-79.00)",
+    "exit": "plan: entry $79.03, stop $77.85 (opening-range midpoint), target $80.21 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on SWKS: 21 shares, bound by your position cap (21 x 1.18 = $24.78 at the stop) (limits: max loss 84; position cap 21; max order 101; cash 26)"
+   }
+  },
+  {
+   "ts": 1797443400,
+   "et": "2026-12-16 12:50",
+   "kind": "skip",
+   "text": "WFC triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "WFC",
+   "why": {
+    "scanner": "WFC: the 12:45 bar closed at $73.69, above the 15-min opening range high $73.48 (range 72.67-73.48)",
+    "exit": "plan: entry $73.69, stop $73.07 (opening-range midpoint), target $74.31 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on WFC: 23 shares, bound by your position cap (23 x 0.62 = $14.26 at the stop) (limits: max loss 161; position cap 23; max order 108; cash 28)"
+   }
+  },
+  {
    "ts": 1797443100,
    "et": "2026-12-16 12:45",
    "kind": "skip",
@@ -3006,24 +3030,6 @@
    "text": "1 more breakout (LLY) not taken: already in MU (one trade at a time)",
    "symbols": [
     "LLY"
-   ]
-  },
-  {
-   "ts": 1797264900,
-   "et": "2026-12-14 11:15",
-   "kind": "busy",
-   "text": "1 more breakout (SCHW) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "SCHW"
-   ]
-  },
-  {
-   "ts": 1797264000,
-   "et": "2026-12-14 11:00",
-   "kind": "busy",
-   "text": "1 more breakout (TMUS) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "TMUS"
    ]
   }
  ],
@@ -13467,6 +13473,11 @@
    "ts": 1797443372,
    "equity": 2315.93,
    "spy": 9133.26
+  },
+  {
+   "ts": 1797443682,
+   "equity": 2315.93,
+   "spy": 9134.05
   }
  ],
  "daily": [
@@ -13646,6 +13657,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797443682,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.4,
+   "errors": [],
+   "run_id": "49865019449",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797443372,
    "phase": "open",
@@ -14035,25 +14056,15 @@
    "errors": [],
    "run_id": "49820366911",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797431117,
-   "phase": "pre-open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "49819261534",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797443372,
+  "tick_at": 1797443682,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797443383,
-  "candidates": 29,
-  "charts_fetched": 30,
+  "yahoo_time": 1797443692,
+  "candidates": 26,
+  "charts_fetched": 27,
   "ok": true,
   "errors": [],
   "stale_data": false,
