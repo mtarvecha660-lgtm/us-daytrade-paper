@@ -1,5 +1,5 @@
 {
- "cash": 635.875,
+ "cash": 2324.155,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1515,32 +1515,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-16",
-  "last_bar_end": 1797434100,
-  "position": {
+  },
+  {
+   "date": "2026-12-16",
    "symbol": "ABBV",
    "qty": 6,
+   "entry_et": "09:50",
    "entry_fill": 279.7059,
-   "entry_ts": 1797432600,
-   "plan": {
-    "symbol": "ABBV",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-16",
-    "entry_time": "9:50 AM",
-    "entry": 279.45,
-    "stop": 277.52,
-    "target": 281.38,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 279.6499938964844
-   },
+   "exit_et": "10:20",
+   "exit_fill": 281.38,
+   "exit_reason": "target $281.38 hit (1R)",
+   "stop": 277.52,
+   "target": 281.38,
+   "pnl": 10.04,
+   "r": 0.867,
+   "risk_usd": 11.58,
+   "cost_usd": 0.34,
    "why": {
     "scanner": "ABBV: the 09:45 bar closed at $279.45, above the 15-min opening range high $279.27 (range 275.78-279.27)",
     "exit": "plan: entry $279.45, stop $277.52 (opening-range midpoint), target $281.38 (1R (one times the risk)), flat by 15:55 ET",
@@ -1549,8 +1539,40 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-16",
+  "last_bar_end": 1797434400,
+  "position": null,
+  "pending": {
+   "symbol": "META",
+   "qty": 2,
+   "plan": {
+    "symbol": "META",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-16",
+    "entry_time": "10:20 AM",
+    "entry": 676.58,
+    "stop": 669.02,
+    "target": 684.14,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "META: the 10:15 bar closed at $676.58, above the 15-min opening range high $676.50 (range 661.55-676.50)",
+    "exit": "plan: entry $676.58, stop $669.02 (opening-range midpoint), target $684.14 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on META: 2 shares, bound by your position cap (2 x 7.56 = $15.12 at the stop) (limits: max loss 13; position cap 2; max order 11; cash 3)",
+    "risk": "trader-risk PASS: entry 676.58 (the plan's entry), stop 669.02, target 684.14: risk 7.56 a share; max loss $15.12 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $11.58 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1797434400,
+   "late": false
   },
-  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1568,11 +1590,28 @@
     "side": "buy",
     "kind": "entry",
     "qty": 6
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-16",
+    "symbol": "ABBV",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 6
+   },
+   {
+    "status": "placed",
+    "date": "2026-12-16",
+    "symbol": "META",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 15.12,
+    "at": "2026-12-16T10:20:00"
    }
   ],
-  "entries": 1,
+  "entries": 2,
   "skips": 0,
-  "triggers_seen": 41,
+  "triggers_seen": 47,
   "missed": [
    "CHTR",
    "CI",
@@ -1650,7 +1689,13 @@
    "ZM",
    "COST",
    "GS",
-   "PYPL"
+   "PYPL",
+   "GME",
+   "ISRG",
+   "MAR",
+   "META",
+   "V",
+   "W"
   ],
   "hits": [
    {
@@ -1980,6 +2025,54 @@
     "or_high": 52.79,
     "or_low": 52.36,
     "pct_over": 0.11
+   },
+   {
+    "symbol": "GME",
+    "at": "10:20",
+    "price": 21.12,
+    "or_high": 21.08,
+    "or_low": 20.69,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "ISRG",
+    "at": "10:20",
+    "price": 404.57,
+    "or_high": 404.46,
+    "or_low": 400.03,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "MAR",
+    "at": "10:20",
+    "price": 396.18,
+    "or_high": 395.95,
+    "or_low": 391.48,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "META",
+    "at": "10:20",
+    "price": 676.58,
+    "or_high": 676.5,
+    "or_low": 661.55,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "V",
+    "at": "10:20",
+    "price": 417.1,
+    "or_high": 417.01,
+    "or_low": 412.56,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "W",
+    "at": "10:20",
+    "price": 89.64,
+    "or_high": 89.46,
+    "or_low": 88.33,
+    "pct_over": 0.2
    }
   ]
  },
@@ -1987,8 +2080,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 691.5800170898438,
-  "last_ts": 1797434100
+  "last": 691.7899780273438,
+  "last_ts": 1797434400
  },
  "seen_trades": 0,
  "daily": [
