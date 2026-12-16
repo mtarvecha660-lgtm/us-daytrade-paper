@@ -1,6 +1,6 @@
 {
- "updated": 1797446218,
- "updated_et": "2026-12-16 13:36 ET",
+ "updated": 1797446529,
+ "updated_et": "2026-12-16 13:42 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,40 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9119.5,
-  "return": -0.08804999999999996,
+  "value": 9142.47,
+  "return": -0.08575300000000008,
   "start_price": 759.47998046875,
-  "last": 692.885009765625
+  "last": 694.6300048828125
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "BSX",
-    "at": "10:25",
-    "price": 45.33,
-    "or_high": 45.28,
-    "or_low": 44.87,
-    "pct_over": 0.1
-   },
-   {
-    "symbol": "EXPE",
-    "at": "10:25",
-    "price": 230.33,
-    "or_high": 230.23,
-    "or_low": 226.1,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "PNC",
-    "at": "10:25",
-    "price": 190.77,
-    "or_high": 190.6,
-    "or_low": 189.27,
-    "pct_over": 0.09
-   },
    {
     "symbol": "USB",
     "at": "10:25",
@@ -501,9 +477,33 @@
     "or_high": 22.54,
     "or_low": 21.73,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "AMD",
+    "at": "13:40",
+    "price": 446.11,
+    "or_high": 445.78,
+    "or_low": 435.42,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "ANET",
+    "at": "13:40",
+    "price": 201.82,
+    "or_high": 201.35,
+    "or_low": 196.56,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "C",
+    "at": "13:40",
+    "price": 105.03,
+    "or_high": 104.72,
+    "or_low": 103.86,
+    "pct_over": 0.3
    }
   ],
-  "n_hits": 108,
+  "n_hits": 111,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,42 @@
  ],
  "decisions": [
   {
+   "ts": 1797446400,
+   "et": "2026-12-16 13:40",
+   "kind": "skip",
+   "text": "C triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "C",
+   "why": {
+    "scanner": "C: the 13:35 bar closed at $105.03, above the 15-min opening range high $104.72 (range 103.86-104.72)",
+    "exit": "plan: entry $105.03, stop $104.29 (opening-range midpoint), target $105.77 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on C: 16 shares, bound by your position cap (16 x 0.74 = $11.84 at the stop) (limits: max loss 135; position cap 16; max order 76; cash 19)"
+   }
+  },
+  {
+   "ts": 1797446400,
+   "et": "2026-12-16 13:40",
+   "kind": "skip",
+   "text": "ANET triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "ANET",
+   "why": {
+    "scanner": "ANET: the 13:35 bar closed at $201.82, above the 15-min opening range high $201.35 (range 196.56-201.35)",
+    "exit": "plan: entry $201.82, stop $198.95 (opening-range midpoint), target $204.69 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on ANET: 8 shares, bound by your position cap (8 x 2.87 = $22.96 at the stop) (limits: max loss 34; position cap 8; max order 39; cash 10)"
+   }
+  },
+  {
+   "ts": 1797446400,
+   "et": "2026-12-16 13:40",
+   "kind": "skip",
+   "text": "AMD triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "AMD",
+   "why": {
+    "scanner": "AMD: the 13:35 bar closed at $446.11, above the 15-min opening range high $445.78 (range 435.42-445.78)",
+    "exit": "plan: entry $446.11, stop $440.60 (opening-range midpoint), target $451.62 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AMD: 3 shares, bound by your position cap (3 x 5.51 = $16.53 at the stop) (limits: max loss 18; position cap 3; max order 17; cash 4)"
+   }
+  },
+  {
    "ts": 1797445800,
    "et": "2026-12-16 13:30",
    "kind": "skip",
@@ -3013,33 +3049,6 @@
    "text": "1 more breakout (MRK) not taken: already in BA (one trade at a time)",
    "symbols": [
     "MRK"
-   ]
-  },
-  {
-   "ts": 1797278400,
-   "et": "2026-12-14 15:00",
-   "kind": "busy",
-   "text": "1 more breakout (XPEV) not taken: already in BA (one trade at a time)",
-   "symbols": [
-    "XPEV"
-   ]
-  },
-  {
-   "ts": 1797277800,
-   "et": "2026-12-14 14:50",
-   "kind": "busy",
-   "text": "1 more breakout (D) not taken: already in BA (one trade at a time)",
-   "symbols": [
-    "D"
-   ]
-  },
-  {
-   "ts": 1797276900,
-   "et": "2026-12-14 14:35",
-   "kind": "busy",
-   "text": "1 more breakout (SBUX) not taken: already in BA (one trade at a time)",
-   "symbols": [
-    "SBUX"
    ]
   }
  ],
@@ -13528,6 +13537,11 @@
    "ts": 1797446218,
    "equity": 2315.93,
    "spy": 9119.5
+  },
+  {
+   "ts": 1797446529,
+   "equity": 2315.93,
+   "spy": 9142.47
   }
  ],
  "daily": [
@@ -13707,6 +13721,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797446529,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.7,
+   "errors": [],
+   "run_id": "49875021025",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797446218,
    "phase": "open",
@@ -14096,29 +14120,19 @@
    "errors": [],
    "run_id": "49830598360",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797433935,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 19.5,
-   "errors": [],
-   "run_id": "49829427498",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797446218,
+  "tick_at": 1797446529,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797446227,
-  "candidates": 19,
-  "charts_fetched": 20,
+  "yahoo_time": 1797446539,
+  "candidates": 28,
+  "charts_fetched": 29,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
