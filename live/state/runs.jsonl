@@ -2291,3 +2291,4 @@
 {"ts": 1797369174, "phase": "after-close", "status": "ok", "bars": 0, "secs": 5.4, "errors": [], "run_id": "49648674830", "event": "workflow_dispatch"}
 {"ts": 1797369486, "phase": "after-close", "status": "ok", "bars": 0, "secs": 0.0, "errors": [], "run_id": "49649715446", "event": "workflow_dispatch"}
 {"ts": 1797389299, "phase": "after-close", "status": "ok", "bars": 0, "secs": 0.0, "errors": [], "run_id": "49704617320", "event": "workflow_dispatch"}
+{"ts": 1797409111, "phase": "pre-open", "status": "ok", "bars": 0, "secs": 0.0, "errors": [], "run_id": "49733736923", "event": "schedule"}
