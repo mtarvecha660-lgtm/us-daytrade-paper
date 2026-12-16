@@ -1569,7 +1569,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797436500,
+  "last_bar_end": 1797436800,
   "position": {
    "symbol": "PEP",
    "qty": 12,
@@ -1670,7 +1670,7 @@
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 70,
+  "triggers_seen": 72,
   "missed": [
    "CHTR",
    "CI",
@@ -1725,7 +1725,9 @@
    "EBAY",
    "ETSY",
    "IBM",
-   "NKE"
+   "NKE",
+   "CCL",
+   "WMT"
   ],
   "triggered": [
    "ABBV",
@@ -1797,7 +1799,9 @@
    "EBAY",
    "ETSY",
    "IBM",
-   "NKE"
+   "NKE",
+   "CCL",
+   "WMT"
   ],
   "hits": [
    {
@@ -2359,6 +2363,22 @@
     "or_high": 33.87,
     "or_low": 33.36,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "CCL",
+    "at": "11:00",
+    "price": 28.36,
+    "or_high": 28.33,
+    "or_low": 28.04,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "WMT",
+    "at": "11:00",
+    "price": 120.45,
+    "or_high": 120.39,
+    "or_low": 119.0,
+    "pct_over": 0.05
    }
   ]
  },
@@ -2366,8 +2386,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 690.6300048828125,
-  "last_ts": 1797436500
+  "last": 690.0999755859375,
+  "last_ts": 1797436800
  },
  "seen_trades": 0,
  "daily": [
