@@ -1,5 +1,5 @@
 {
- "cash": 2308.0966,
+ "cash": 680.9314,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1569,11 +1569,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797435600,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1797435900,
+  "position": {
    "symbol": "PEP",
    "qty": 12,
+   "entry_fill": 135.5971,
+   "entry_ts": 1797435600,
    "plan": {
     "symbol": "PEP",
     "side": "buy",
@@ -1585,7 +1586,8 @@
     "target": 136.25,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 135.57000732421875
    },
    "why": {
     "scanner": "PEP: the 10:35 bar closed at $135.60, above the 15-min opening range high $135.47 (range 134.43-135.47)",
@@ -1594,9 +1596,9 @@
     "risk": "trader-risk PASS: entry 135.60 (the latest price), stop 134.95, target 136.25: risk 0.65 a share; max loss $7.80 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $26.70 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1797435600,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1656,11 +1658,19 @@
     "kind": "entry",
     "max_loss": 7.8,
     "at": "2026-12-16T10:40:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-16",
+    "symbol": "PEP",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 12
    }
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 64,
+  "triggers_seen": 66,
   "missed": [
    "CHTR",
    "CI",
@@ -1709,7 +1719,9 @@
    "KO",
    "MPC",
    "PG",
-   "QCOM"
+   "QCOM",
+   "DXCM",
+   "HLT"
   ],
   "triggered": [
    "ABBV",
@@ -1775,7 +1787,9 @@
    "QCOM",
    "PEP",
    "PSX",
-   "YUM"
+   "YUM",
+   "DXCM",
+   "HLT"
   ],
   "hits": [
    {
@@ -2289,6 +2303,22 @@
     "or_high": 166.79,
     "or_low": 165.14,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "DXCM",
+    "at": "10:45",
+    "price": 76.58,
+    "or_high": 76.55,
+    "or_low": 74.93,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "HLT",
+    "at": "10:45",
+    "price": 352.45,
+    "or_high": 352.25,
+    "or_low": 348.02,
+    "pct_over": 0.06
    }
   ]
  },
@@ -2296,8 +2326,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 690.2000122070312,
-  "last_ts": 1797435600
+  "last": 689.64501953125,
+  "last_ts": 1797435900
  },
  "seen_trades": 0,
  "daily": [

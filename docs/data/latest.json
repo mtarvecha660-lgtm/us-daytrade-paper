@@ -1,68 +1,42 @@
 {
- "updated": 1797435819,
- "updated_et": "2026-12-16 10:43 ET",
+ "updated": 1797436141,
+ "updated_et": "2026-12-16 10:49 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2308.1,
-  "equity": 2308.1,
-  "return": -0.76919,
+  "cash": 680.93,
+  "equity": 2308.11,
+  "return": -0.769189,
   "started": 1793559735
  },
  "spy": {
-  "value": 9084.16,
-  "return": -0.091584,
+  "value": 9076.86,
+  "return": -0.0923139999999999,
   "start_price": 759.47998046875,
-  "last": 690.2000122070312
+  "last": 689.64501953125
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "PEP",
   "qty": 12,
-  "plan": {
-   "symbol": "PEP",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-16",
-   "entry_time": "10:40 AM",
-   "entry": 135.6,
-   "stop": 134.95,
-   "target": 136.25,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 135.5971,
+  "entry_et": "10:40",
+  "stop": 134.95,
+  "target": 136.25,
+  "last": null,
   "why": {
    "scanner": "PEP: the 10:35 bar closed at $135.60, above the 15-min opening range high $135.47 (range 134.43-135.47)",
    "exit": "plan: entry $135.60, stop $134.95 (opening-range midpoint), target $136.25 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on PEP: 12 shares, bound by your position cap (12 x 0.65 = $7.80 at the stop) (limits: max loss 153; position cap 12; max order 58; cash 15)",
    "risk": "trader-risk PASS: entry 135.60 (the latest price), stop 134.95, target 136.25: risk 0.65 a share; max loss $7.80 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $26.70 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1797435600,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "DPZ",
-    "at": "09:50",
-    "price": 359.33,
-    "or_high": 357.14,
-    "or_low": 351.07,
-    "pct_over": 0.61
-   },
-   {
-    "symbol": "TMO",
-    "at": "09:50",
-    "price": 673.38,
-    "or_high": 673.25,
-    "or_low": 651.91,
-    "pct_over": 0.02
-   },
    {
     "symbol": "VRTX",
     "at": "09:50",
@@ -526,13 +500,29 @@
     "or_high": 166.79,
     "or_low": 165.14,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "DXCM",
+    "at": "10:45",
+    "price": 76.58,
+    "or_high": 76.55,
+    "or_low": 74.93,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "HLT",
+    "at": "10:45",
+    "price": 352.45,
+    "or_high": 352.25,
+    "or_low": 348.02,
+    "pct_over": 0.06
    }
   ],
-  "n_hits": 64,
+  "n_hits": 66,
   "entries": 3,
   "max_trades": 3
  },
- "next_move": "Buying 12 PEP at the next bar's open (signal at 10:40 ET). Then: stop $134.95, target $136.25.",
+ "next_move": "Holding 12 PEP bought at $135.60. It sells at the stop $134.95, the target $136.25, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 65,
   "wins": 29,
@@ -2130,6 +2120,23 @@
  ],
  "decisions": [
   {
+   "ts": 1797435900,
+   "et": "2026-12-16 10:45",
+   "kind": "busy",
+   "text": "2 more breakouts (DXCM, HLT) not taken: already in PEP (one trade at a time)",
+   "symbols": [
+    "DXCM",
+    "HLT"
+   ]
+  },
+  {
+   "ts": 1797435600,
+   "et": "2026-12-16 10:40",
+   "kind": "fill",
+   "text": "BUY 12 PEP filled at $135.60 (next bar's open $135.57 + slippage). Stop $134.95, target $136.25",
+   "symbol": "PEP"
+  },
+  {
    "ts": 1797435600,
    "et": "2026-12-16 10:40",
    "kind": "order",
@@ -3123,32 +3130,6 @@
    "kind": "fill",
    "text": "BUY 239 CCL filled at $29.59 (next bar's open $29.58 + slippage). Stop $29.33, target $29.83",
    "symbol": "CCL"
-  },
-  {
-   "ts": 1796915700,
-   "et": "2026-12-10 10:15",
-   "kind": "order",
-   "text": "BUY 239 CCL at market (decided on the 10:15 close). opening-range breakout on CCL: 239 shares, bound by your position cap (239 x 0.25 = $59.75 at the stop) (limits: max loss 400; position cap 239; max order 270; cash 286)",
-   "symbol": "CCL",
-   "why": {
-    "scanner": "CCL: the 10:10 bar closed at $29.58, above the 15-min opening range high $29.51 (range 29.15-29.51)",
-    "exit": "plan: entry $29.58, stop $29.33 (opening-range midpoint), target $29.83 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on CCL: 239 shares, bound by your position cap (239 x 0.25 = $59.75 at the stop) (limits: max loss 400; position cap 239; max order 270; cash 286)",
-    "risk": "trader-risk PASS: entry 29.58 (the plan's entry), stop 29.33, target 29.83: risk 0.25 a share; max loss $59.75 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $99.20 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": [
-    "XPEV",
-    "RCL",
-    "UAL"
-   ]
-  },
-  {
-   "ts": 1796915700,
-   "et": "2026-12-10 10:15",
-   "kind": "exit",
-   "text": "SELL 10 AVGO at $332.56: stop $332.63 hit. P&L $-100.90 (-1.02R)",
-   "symbol": "AVGO"
   }
  ],
  "equity": [
@@ -13471,6 +13452,11 @@
    "ts": 1797435819,
    "equity": 2308.1,
    "spy": 9084.16
+  },
+  {
+   "ts": 1797436141,
+   "equity": 2308.11,
+   "spy": 9076.86
   }
  ],
  "daily": [
@@ -13650,6 +13636,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797436141,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 8.4,
+   "errors": [],
+   "run_id": "49837572445",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797435819,
    "phase": "open",
@@ -14039,25 +14035,15 @@
    "errors": [],
    "run_id": "49629709100",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797363218,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 6.9,
-   "errors": [],
-   "run_id": "49628650344",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797435819,
+  "tick_at": 1797436141,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797435826,
-  "candidates": 20,
-  "charts_fetched": 22,
+  "yahoo_time": 1797436148,
+  "candidates": 17,
+  "charts_fetched": 19,
   "ok": true,
   "errors": [],
   "stale_data": false,
