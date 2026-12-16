@@ -1,7 +1,7 @@
 {
- "updated": 1797431117,
- "updated_et": "2026-12-16 09:25 ET",
- "phase": "pre-open",
+ "updated": 1797431430,
+ "updated_et": "2026-12-16 09:30 ET",
+ "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
@@ -20,13 +20,13 @@
  "position": null,
  "pending": null,
  "today": {
-  "date": null,
+  "date": "2026-12-16",
   "hits": [],
   "n_hits": 0,
   "entries": 0,
   "max_trades": 3
  },
- "next_move": "Market closed. Next open: Wed Dec 16, 9:30 AM ET (8:00 PM IST). At 9:45 AM ET each of the 234 stocks has its 15-minute opening range; from 9:50 the bot buys the first one whose 5-minute bar CLOSES above its range high (most traded first), stop at the range middle, target 1R, sold by 3:55 PM ET at the latest.",
+ "next_move": "The opening range is still forming (9:30-9:45 AM ET). Watching from the 9:50 bar close.",
  "stats": {
   "trades": 63,
   "wins": 28,
@@ -12801,6 +12801,11 @@
    "ts": 1797368548,
    "equity": 2314.11,
    "spy": 9062.25
+  },
+  {
+   "ts": 1797431430,
+   "equity": 2314.11,
+   "spy": 9062.25
   }
  ],
  "daily": [
@@ -12980,6 +12985,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797431430,
+   "phase": "open",
+   "status": "ok",
+   "bars": 0,
+   "secs": 4.9,
+   "errors": [],
+   "run_id": "49820366911",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797431117,
    "phase": "pre-open",
@@ -13369,27 +13384,19 @@
    "errors": [],
    "run_id": "49613565662",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797358510,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 15.4,
-   "errors": [],
-   "run_id": "49612484618",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797431117,
-  "data_ok": null,
-  "data_failed": 0,
-  "yahoo_time": null,
+  "tick_at": 1797431430,
+  "data_ok": 233,
+  "data_failed": 1,
+  "yahoo_time": 1797431416,
+  "candidates": 0,
+  "charts_fetched": 1,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": null,
+  "yahoo_lag_min": 0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
