@@ -1545,7 +1545,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797435000,
+  "last_bar_end": 1797435300,
   "position": {
    "symbol": "META",
    "qty": 2,
@@ -1621,7 +1621,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 56,
+  "triggers_seen": 61,
   "missed": [
    "CHTR",
    "CI",
@@ -1665,7 +1665,12 @@
    "HAL",
    "IDXX",
    "LLY",
-   "MA"
+   "MA",
+   "ABNB",
+   "KO",
+   "MPC",
+   "PG",
+   "QCOM"
   ],
   "triggered": [
    "ABBV",
@@ -1723,7 +1728,12 @@
    "HAL",
    "IDXX",
    "LLY",
-   "MA"
+   "MA",
+   "ABNB",
+   "KO",
+   "MPC",
+   "PG",
+   "QCOM"
   ],
   "hits": [
    {
@@ -2173,6 +2183,46 @@
     "or_high": 639.33,
     "or_low": 631.25,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "ABNB",
+    "at": "10:35",
+    "price": 180.43,
+    "or_high": 180.28,
+    "or_low": 177.97,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "KO",
+    "at": "10:35",
+    "price": 92.47,
+    "or_high": 92.45,
+    "or_low": 91.78,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "MPC",
+    "at": "10:35",
+    "price": 338.26,
+    "or_high": 337.9,
+    "or_low": 330.48,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "PG",
+    "at": "10:35",
+    "price": 172.29,
+    "or_high": 171.9,
+    "or_low": 169.69,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "QCOM",
+    "at": "10:35",
+    "price": 153.36,
+    "or_high": 152.98,
+    "or_low": 150.26,
+    "pct_over": 0.25
    }
   ]
  },
@@ -2180,8 +2230,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 691.0,
-  "last_ts": 1797435000
+  "last": 690.489990234375,
+  "last_ts": 1797435300
  },
  "seen_trades": 0,
  "daily": [

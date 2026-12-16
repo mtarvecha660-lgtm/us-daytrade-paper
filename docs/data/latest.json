@@ -1,21 +1,21 @@
 {
- "updated": 1797435194,
- "updated_et": "2026-12-16 10:33 ET",
+ "updated": 1797435508,
+ "updated_et": "2026-12-16 10:38 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 970.32,
-  "equity": 2316.21,
-  "return": -0.768379,
+  "equity": 2309.24,
+  "return": -0.769076,
   "started": 1793559735
  },
  "spy": {
-  "value": 9094.69,
-  "return": -0.09053099999999992,
+  "value": 9087.98,
+  "return": -0.091202,
   "start_price": 759.47998046875,
-  "last": 691.0
+  "last": 690.489990234375
  },
  "position": {
   "symbol": "META",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "ABBV",
-    "at": "09:50",
-    "price": 279.45,
-    "or_high": 279.27,
-    "or_low": 275.78,
-    "pct_over": 0.06
-   },
    {
     "symbol": "AMGN",
     "at": "09:50",
@@ -484,9 +476,49 @@
     "or_high": 639.33,
     "or_low": 631.25,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "ABNB",
+    "at": "10:35",
+    "price": 180.43,
+    "or_high": 180.28,
+    "or_low": 177.97,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "KO",
+    "at": "10:35",
+    "price": 92.47,
+    "or_high": 92.45,
+    "or_low": 91.78,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "MPC",
+    "at": "10:35",
+    "price": 338.26,
+    "or_high": 337.9,
+    "or_low": 330.48,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "PG",
+    "at": "10:35",
+    "price": 172.29,
+    "or_high": 171.9,
+    "or_low": 169.69,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "QCOM",
+    "at": "10:35",
+    "price": 153.36,
+    "or_high": 152.98,
+    "or_low": 150.26,
+    "pct_over": 0.25
    }
   ],
-  "n_hits": 56,
+  "n_hits": 61,
   "entries": 2,
   "max_trades": 3
  },
@@ -2064,6 +2096,19 @@
  ],
  "decisions": [
   {
+   "ts": 1797435300,
+   "et": "2026-12-16 10:35",
+   "kind": "busy",
+   "text": "5 more breakouts (ABNB, KO, MPC, PG, QCOM) not taken: already in META (one trade at a time)",
+   "symbols": [
+    "ABNB",
+    "KO",
+    "MPC",
+    "PG",
+    "QCOM"
+   ]
+  },
+  {
    "ts": 1797435000,
    "et": "2026-12-16 10:30",
    "kind": "busy",
@@ -3066,24 +3111,6 @@
     "DDOG",
     "IONQ",
     "TWLO"
-   ]
-  },
-  {
-   "ts": 1796914500,
-   "et": "2026-12-10 09:55",
-   "kind": "busy",
-   "text": "10 more breakouts (AAL, ANET, CHPT, CHTR, CLSK, LI, ON, QBTS ...) not taken: already in AVGO (one trade at a time)",
-   "symbols": [
-    "AAL",
-    "ANET",
-    "CHPT",
-    "CHTR",
-    "CLSK",
-    "LI",
-    "ON",
-    "QBTS",
-    "RGTI",
-    "RIOT"
    ]
   }
  ],
@@ -13397,6 +13424,11 @@
    "ts": 1797435194,
    "equity": 2316.21,
    "spy": 9094.69
+  },
+  {
+   "ts": 1797435508,
+   "equity": 2309.24,
+   "spy": 9087.98
   }
  ],
  "daily": [
@@ -13576,6 +13608,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797435508,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.5,
+   "errors": [],
+   "run_id": "49835282631",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797435194,
    "phase": "open",
@@ -13965,25 +14007,15 @@
    "errors": [],
    "run_id": "49627580187",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797362595,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.5,
-   "errors": [],
-   "run_id": "49626494816",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797435194,
+  "tick_at": 1797435508,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797435208,
-  "candidates": 26,
-  "charts_fetched": 28,
+  "yahoo_time": 1797435518,
+  "candidates": 30,
+  "charts_fetched": 32,
   "ok": true,
   "errors": [],
   "stale_data": false,
