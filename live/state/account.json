@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797439500,
+  "last_bar_end": 1797439800,
   "position": null,
   "pending": null,
   "orders": [
@@ -1674,8 +1674,8 @@
    }
   ],
   "entries": 3,
-  "skips": 2,
-  "triggers_seen": 82,
+  "skips": 10,
+  "triggers_seen": 90,
   "missed": [
    "CHTR",
    "CI",
@@ -1824,7 +1824,15 @@
    "LULU",
    "TTD",
    "HD",
-   "LOW"
+   "LOW",
+   "AEP",
+   "AXP",
+   "BKNG",
+   "CPNG",
+   "CVNA",
+   "PATH",
+   "SO",
+   "SYK"
   ],
   "hits": [
    {
@@ -2482,6 +2490,70 @@
     "or_high": 216.09,
     "or_low": 212.55,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "AEP",
+    "at": "11:50",
+    "price": 121.96,
+    "or_high": 121.79,
+    "or_low": 121.2,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "AXP",
+    "at": "11:50",
+    "price": 289.89,
+    "or_high": 289.5,
+    "or_low": 286.87,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "BKNG",
+    "at": "11:50",
+    "price": 147.33,
+    "or_high": 147.07,
+    "or_low": 144.86,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "CPNG",
+    "at": "11:50",
+    "price": 17.37,
+    "or_high": 17.37,
+    "or_low": 17.11,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "CVNA",
+    "at": "11:50",
+    "price": 77.14,
+    "or_high": 76.94,
+    "or_low": 75.81,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "PATH",
+    "at": "11:50",
+    "price": 9.09,
+    "or_high": 9.06,
+    "or_low": 8.95,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "SO",
+    "at": "11:50",
+    "price": 91.07,
+    "or_high": 91.0,
+    "or_low": 90.65,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "SYK",
+    "at": "11:50",
+    "price": 293.01,
+    "or_high": 292.96,
+    "or_low": 290.25,
+    "pct_over": 0.02
    }
   ]
  },
@@ -2489,8 +2561,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 691.8599853515625,
-  "last_ts": 1797439500
+  "last": 692.739990234375,
+  "last_ts": 1797439800
  },
  "seen_trades": 0,
  "daily": [
