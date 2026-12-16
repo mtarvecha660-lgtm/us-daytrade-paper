@@ -1,21 +1,21 @@
 {
- "updated": 1797437080,
- "updated_et": "2026-12-16 11:04 ET",
+ "updated": 1797437397,
+ "updated_et": "2026-12-16 11:09 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 680.93,
-  "equity": 2310.92,
-  "return": -0.7689079999999999,
+  "equity": 2309.49,
+  "return": -0.769051,
   "started": 1793559735
  },
  "spy": {
-  "value": 9082.85,
-  "return": -0.09171499999999999,
+  "value": 9065.87,
+  "return": -0.09341299999999997,
   "start_price": 759.47998046875,
-  "last": 690.0999755859375
+  "last": 688.8099975585938
  },
  "position": {
   "symbol": "PEP",
@@ -37,30 +37,6 @@
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "RKT",
-    "at": "09:55",
-    "price": 15.27,
-    "or_high": 15.23,
-    "or_low": 14.97,
-    "pct_over": 0.26
-   },
-   {
-    "symbol": "TJX",
-    "at": "09:55",
-    "price": 137.7,
-    "or_high": 137.51,
-    "or_low": 135.14,
-    "pct_over": 0.13
-   },
-   {
-    "symbol": "ABT",
-    "at": "10:00",
-    "price": 103.28,
-    "or_high": 103.26,
-    "or_low": 102.25,
-    "pct_over": 0.02
-   },
    {
     "symbol": "D",
     "at": "10:00",
@@ -516,9 +492,33 @@
     "or_high": 120.39,
     "or_low": 119.0,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "MDT",
+    "at": "11:05",
+    "price": 94.43,
+    "or_high": 94.37,
+    "or_low": 93.25,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "SCHW",
+    "at": "11:05",
+    "price": 89.98,
+    "or_high": 89.96,
+    "or_low": 88.73,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "TOST",
+    "at": "11:05",
+    "price": 31.3,
+    "or_high": 31.24,
+    "or_low": 30.86,
+    "pct_over": 0.19
    }
   ],
-  "n_hits": 72,
+  "n_hits": 75,
   "entries": 3,
   "max_trades": 3
  },
@@ -2120,6 +2120,17 @@
  ],
  "decisions": [
   {
+   "ts": 1797437100,
+   "et": "2026-12-16 11:05",
+   "kind": "busy",
+   "text": "3 more breakouts (MDT, SCHW, TOST) not taken: already in PEP (one trade at a time)",
+   "symbols": [
+    "MDT",
+    "SCHW",
+    "TOST"
+   ]
+  },
+  {
    "ts": 1797436800,
    "et": "2026-12-16 11:00",
    "kind": "busy",
@@ -3104,39 +3115,6 @@
    "kind": "fill",
    "text": "BUY 17 AMD filled at $410.18 (next bar's open $410.10 + slippage). Stop $406.11, target $413.85",
    "symbol": "AMD"
-  },
-  {
-   "ts": 1797000600,
-   "et": "2026-12-11 09:50",
-   "kind": "order",
-   "text": "BUY 17 AMD at market (decided on the 09:50 close). opening-range breakout on AMD: 17 shares, bound by your position cap (17 x 3.87 = $65.79 at the stop) (limits: max loss 25; position cap 17; max order 19; cash 20)",
-   "symbol": "AMD",
-   "why": {
-    "scanner": "AMD: the 09:45 bar closed at $409.98, above the 15-min opening range high $409.51 (range 402.71-409.51)",
-    "exit": "plan: entry $409.98, stop $406.11 (opening-range midpoint), target $413.85 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on AMD: 17 shares, bound by your position cap (17 x 3.87 = $65.79 at the stop) (limits: max loss 25; position cap 17; max order 19; cash 20)",
-    "risk": "trader-risk PASS: entry 409.98 (the plan's entry), stop 406.11, target 413.85: risk 3.87 a share; max loss $65.79 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": [
-    "INTC",
-    "TSM",
-    "PANW",
-    "MRVL",
-    "ASML",
-    "CRWD",
-    "AMAT",
-    "ADBE",
-    "KLAC",
-    "LRCX",
-    "DASH",
-    "SYK",
-    "MCHP",
-    "TJX",
-    "MDT",
-    "BSX",
-    "TTD"
-   ]
   }
  ],
  "equity": [
@@ -13479,6 +13457,11 @@
    "ts": 1797437080,
    "equity": 2310.92,
    "spy": 9082.85
+  },
+  {
+   "ts": 1797437397,
+   "equity": 2309.49,
+   "spy": 9065.87
   }
  ],
  "daily": [
@@ -13658,6 +13641,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797437397,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.3,
+   "errors": [],
+   "run_id": "49842235106",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797437080,
    "phase": "open",
@@ -14047,25 +14040,15 @@
    "errors": [],
    "run_id": "49633975523",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797364476,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.2,
-   "errors": [],
-   "run_id": "49632933460",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797437080,
+  "tick_at": 1797437397,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797437088,
-  "candidates": 23,
-  "charts_fetched": 25,
+  "yahoo_time": 1797437405,
+  "candidates": 19,
+  "charts_fetched": 21,
   "ok": true,
   "errors": [],
   "stale_data": false,
