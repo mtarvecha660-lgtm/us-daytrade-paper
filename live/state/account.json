@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797446700,
+  "last_bar_end": 1797447000,
   "position": null,
   "pending": null,
   "orders": [
@@ -1674,8 +1674,8 @@
    }
   ],
   "entries": 3,
-  "skips": 31,
-  "triggers_seen": 111,
+  "skips": 44,
+  "triggers_seen": 124,
   "missed": [
    "CHTR",
    "CI",
@@ -1853,7 +1853,20 @@
    "SMCI",
    "AMD",
    "ANET",
-   "C"
+   "C",
+   "AFRM",
+   "AMZN",
+   "APO",
+   "CMCSA",
+   "CVX",
+   "HMC",
+   "JPM",
+   "LYFT",
+   "MS",
+   "NXPI",
+   "ON",
+   "RIVN",
+   "UPS"
   ],
   "hits": [
    {
@@ -2743,6 +2756,110 @@
     "or_high": 104.72,
     "or_low": 103.86,
     "pct_over": 0.3
+   },
+   {
+    "symbol": "AFRM",
+    "at": "13:50",
+    "price": 65.6,
+    "or_high": 65.23,
+    "or_low": 64.0,
+    "pct_over": 0.57
+   },
+   {
+    "symbol": "AMZN",
+    "at": "13:50",
+    "price": 249.72,
+    "or_high": 249.71,
+    "or_low": 246.88,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "APO",
+    "at": "13:50",
+    "price": 106.64,
+    "or_high": 106.26,
+    "or_low": 104.65,
+    "pct_over": 0.35
+   },
+   {
+    "symbol": "CMCSA",
+    "at": "13:50",
+    "price": 25.45,
+    "or_high": 25.45,
+    "or_low": 25.16,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "CVX",
+    "at": "13:50",
+    "price": 192.88,
+    "or_high": 192.86,
+    "or_low": 191.3,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "HMC",
+    "at": "13:50",
+    "price": 33.4,
+    "or_high": 33.37,
+    "or_low": 33.0,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "JPM",
+    "at": "13:50",
+    "price": 291.44,
+    "or_high": 290.77,
+    "or_low": 288.09,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "LYFT",
+    "at": "13:50",
+    "price": 14.26,
+    "or_high": 14.2,
+    "or_low": 13.98,
+    "pct_over": 0.39
+   },
+   {
+    "symbol": "MS",
+    "at": "13:50",
+    "price": 160.88,
+    "or_high": 160.56,
+    "or_low": 158.71,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "NXPI",
+    "at": "13:50",
+    "price": 254.12,
+    "or_high": 253.22,
+    "or_low": 248.0,
+    "pct_over": 0.36
+   },
+   {
+    "symbol": "ON",
+    "at": "13:50",
+    "price": 64.99,
+    "or_high": 64.46,
+    "or_low": 63.65,
+    "pct_over": 0.82
+   },
+   {
+    "symbol": "RIVN",
+    "at": "13:50",
+    "price": 11.89,
+    "or_high": 11.84,
+    "or_low": 11.6,
+    "pct_over": 0.38
+   },
+   {
+    "symbol": "UPS",
+    "at": "13:50",
+    "price": 108.07,
+    "or_high": 107.95,
+    "or_low": 107.0,
+    "pct_over": 0.11
    }
   ]
  },
@@ -2750,8 +2867,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 694.3900146484375,
-  "last_ts": 1797446700
+  "last": 697.0700073242188,
+  "last_ts": 1797447000
  },
  "seen_trades": 0,
  "daily": [
