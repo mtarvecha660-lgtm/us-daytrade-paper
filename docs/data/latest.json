@@ -1,49 +1,39 @@
 {
- "updated": 1797432687,
- "updated_et": "2026-12-16 09:51 ET",
+ "updated": 1797432998,
+ "updated_et": "2026-12-16 09:56 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2314.11,
-  "equity": 2314.11,
-  "return": -0.768589,
+  "cash": 635.88,
+  "equity": 2309.84,
+  "return": -0.7690159999999999,
   "started": 1793559735
  },
  "spy": {
-  "value": 9073.57,
-  "return": -0.09264300000000003,
+  "value": 9065.08,
+  "return": -0.09349200000000002,
   "start_price": 759.47998046875,
-  "last": 689.39501953125
+  "last": 688.7501220703125
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "ABBV",
   "qty": 6,
-  "plan": {
-   "symbol": "ABBV",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-16",
-   "entry_time": "9:50 AM",
-   "entry": 279.45,
-   "stop": 277.52,
-   "target": 281.38,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 279.7059,
+  "entry_et": "09:50",
+  "stop": 277.52,
+  "target": 281.38,
+  "last": null,
   "why": {
    "scanner": "ABBV: the 09:45 bar closed at $279.45, above the 15-min opening range high $279.27 (range 275.78-279.27)",
    "exit": "plan: entry $279.45, stop $277.52 (opening-range midpoint), target $281.38 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on ABBV: 6 shares, bound by your position cap (6 x 1.93 = $11.58 at the stop) (limits: max loss 51; position cap 6; max order 28; cash 7)",
    "risk": "trader-risk PASS: entry 279.45 (the latest price), stop 277.52, target 281.38: risk 1.93 a share; max loss $11.58 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1797432600,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
@@ -102,13 +92,69 @@
     "or_high": 518.5,
     "or_low": 512.81,
     "pct_over": 0.3
+   },
+   {
+    "symbol": "CHTR",
+    "at": "09:55",
+    "price": 174.07,
+    "or_high": 173.7,
+    "or_low": 171.04,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "CI",
+    "at": "09:55",
+    "price": 247.8,
+    "or_high": 247.57,
+    "or_low": 242.75,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "ELV",
+    "at": "09:55",
+    "price": 356.79,
+    "or_high": 355.01,
+    "or_low": 345.01,
+    "pct_over": 0.5
+   },
+   {
+    "symbol": "GM",
+    "at": "09:55",
+    "price": 82.11,
+    "or_high": 81.94,
+    "or_low": 80.33,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "HUM",
+    "at": "09:55",
+    "price": 422.19,
+    "or_high": 417.58,
+    "or_low": 400.0,
+    "pct_over": 1.1
+   },
+   {
+    "symbol": "RKT",
+    "at": "09:55",
+    "price": 15.27,
+    "or_high": 15.23,
+    "or_low": 14.97,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "TJX",
+    "at": "09:55",
+    "price": 137.7,
+    "or_high": 137.51,
+    "or_low": 135.14,
+    "pct_over": 0.13
    }
   ],
-  "n_hits": 7,
+  "n_hits": 14,
   "entries": 1,
   "max_trades": 3
  },
- "next_move": "Buying 6 ABBV at the next bar's open (signal at 09:50 ET). Then: stop $277.52, target $281.38.",
+ "next_move": "Holding 6 ABBV bought at $279.71. It sells at the stop $277.52, the target $281.38, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 63,
   "wins": 28,
@@ -1658,6 +1704,28 @@
  ],
  "decisions": [
   {
+   "ts": 1797432900,
+   "et": "2026-12-16 09:55",
+   "kind": "busy",
+   "text": "7 more breakouts (CHTR, CI, ELV, GM, HUM, RKT, TJX) not taken: already in ABBV (one trade at a time)",
+   "symbols": [
+    "CHTR",
+    "CI",
+    "ELV",
+    "GM",
+    "HUM",
+    "RKT",
+    "TJX"
+   ]
+  },
+  {
+   "ts": 1797432600,
+   "et": "2026-12-16 09:50",
+   "kind": "fill",
+   "text": "BUY 6 ABBV filled at $279.71 (next bar's open $279.65 + slippage). Stop $277.52, target $281.38",
+   "symbol": "ABBV"
+  },
+  {
    "ts": 1797432600,
    "et": "2026-12-16 09:50",
    "kind": "order",
@@ -2627,24 +2695,6 @@
    "text": "1 more breakout (XOM) not taken: already in AMD (one trade at a time)",
    "symbols": [
     "XOM"
-   ]
-  },
-  {
-   "ts": 1796832300,
-   "et": "2026-12-09 11:05",
-   "kind": "busy",
-   "text": "1 more breakout (NU) not taken: already in AMD (one trade at a time)",
-   "symbols": [
-    "NU"
-   ]
-  },
-  {
-   "ts": 1796831100,
-   "et": "2026-12-09 10:45",
-   "kind": "busy",
-   "text": "1 more breakout (CSCO) not taken: already in AMD (one trade at a time)",
-   "symbols": [
-    "CSCO"
    ]
   }
  ],
@@ -12918,6 +12968,11 @@
    "ts": 1797432687,
    "equity": 2314.11,
    "spy": 9073.57
+  },
+  {
+   "ts": 1797432998,
+   "equity": 2309.84,
+   "spy": 9065.08
   }
  ],
  "daily": [
@@ -13097,6 +13152,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797432998,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.2,
+   "errors": [],
+   "run_id": "49825948428",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797432687,
    "phase": "open",
@@ -13486,25 +13551,15 @@
    "errors": [],
    "run_id": "49618958788",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797360074,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.3,
-   "errors": [],
-   "run_id": "49617876635",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797432687,
+  "tick_at": 1797432998,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797432693,
-  "candidates": 20,
-  "charts_fetched": 21,
+  "yahoo_time": 1797433007,
+  "candidates": 28,
+  "charts_fetched": 30,
   "ok": true,
   "errors": [],
   "stale_data": false,

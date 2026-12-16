@@ -1,5 +1,5 @@
 {
- "cash": 2314.1104,
+ "cash": 635.875,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1521,11 +1521,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797432600,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1797432900,
+  "position": {
    "symbol": "ABBV",
    "qty": 6,
+   "entry_fill": 279.7059,
+   "entry_ts": 1797432600,
    "plan": {
     "symbol": "ABBV",
     "side": "buy",
@@ -1537,7 +1538,8 @@
     "target": 281.38,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 279.6499938964844
    },
    "why": {
     "scanner": "ABBV: the 09:45 bar closed at $279.45, above the 15-min opening range high $279.27 (range 275.78-279.27)",
@@ -1546,9 +1548,9 @@
     "risk": "trader-risk PASS: entry 279.45 (the latest price), stop 277.52, target 281.38: risk 1.93 a share; max loss $11.58 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1797432600,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1558,12 +1560,28 @@
     "kind": "entry",
     "max_loss": 11.58,
     "at": "2026-12-16T09:50:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-16",
+    "symbol": "ABBV",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 6
    }
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 7,
-  "missed": [],
+  "triggers_seen": 14,
+  "missed": [
+   "CHTR",
+   "CI",
+   "ELV",
+   "GM",
+   "HUM",
+   "RKT",
+   "TJX"
+  ],
   "triggered": [
    "ABBV",
    "AMGN",
@@ -1571,7 +1589,14 @@
    "DHR",
    "DPZ",
    "TMO",
-   "VRTX"
+   "VRTX",
+   "CHTR",
+   "CI",
+   "ELV",
+   "GM",
+   "HUM",
+   "RKT",
+   "TJX"
   ],
   "hits": [
    {
@@ -1629,6 +1654,62 @@
     "or_high": 518.5,
     "or_low": 512.81,
     "pct_over": 0.3
+   },
+   {
+    "symbol": "CHTR",
+    "at": "09:55",
+    "price": 174.07,
+    "or_high": 173.7,
+    "or_low": 171.04,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "CI",
+    "at": "09:55",
+    "price": 247.8,
+    "or_high": 247.57,
+    "or_low": 242.75,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "ELV",
+    "at": "09:55",
+    "price": 356.79,
+    "or_high": 355.01,
+    "or_low": 345.01,
+    "pct_over": 0.5
+   },
+   {
+    "symbol": "GM",
+    "at": "09:55",
+    "price": 82.11,
+    "or_high": 81.94,
+    "or_low": 80.33,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "HUM",
+    "at": "09:55",
+    "price": 422.19,
+    "or_high": 417.58,
+    "or_low": 400.0,
+    "pct_over": 1.1
+   },
+   {
+    "symbol": "RKT",
+    "at": "09:55",
+    "price": 15.27,
+    "or_high": 15.23,
+    "or_low": 14.97,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "TJX",
+    "at": "09:55",
+    "price": 137.7,
+    "or_high": 137.51,
+    "or_low": 135.14,
+    "pct_over": 0.13
    }
   ]
  },
@@ -1636,8 +1717,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 689.39501953125,
-  "last_ts": 1797432600
+  "last": 688.7501220703125,
+  "last_ts": 1797432900
  },
  "seen_trades": 0,
  "daily": [
