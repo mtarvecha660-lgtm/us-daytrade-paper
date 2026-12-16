@@ -1,5 +1,5 @@
 {
- "cash": 2324.155,
+ "cash": 970.3242,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1545,11 +1545,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797434400,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1797434700,
+  "position": {
    "symbol": "META",
    "qty": 2,
+   "entry_fill": 676.9154,
+   "entry_ts": 1797434400,
    "plan": {
     "symbol": "META",
     "side": "buy",
@@ -1561,7 +1562,8 @@
     "target": 684.14,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 676.780029296875
    },
    "why": {
     "scanner": "META: the 10:15 bar closed at $676.58, above the 15-min opening range high $676.50 (range 661.55-676.50)",
@@ -1570,9 +1572,9 @@
     "risk": "trader-risk PASS: entry 676.58 (the plan's entry), stop 669.02, target 684.14: risk 7.56 a share; max loss $15.12 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $11.58 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1797434400,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1607,11 +1609,19 @@
     "kind": "entry",
     "max_loss": 15.12,
     "at": "2026-12-16T10:20:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-16",
+    "symbol": "META",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 2
    }
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 47,
+  "triggers_seen": 52,
   "missed": [
    "CHTR",
    "CI",
@@ -1646,7 +1656,12 @@
    "ZM",
    "COST",
    "GS",
-   "PYPL"
+   "PYPL",
+   "BMY",
+   "BSX",
+   "EXPE",
+   "PNC",
+   "USB"
   ],
   "triggered": [
    "ABBV",
@@ -1695,7 +1710,12 @@
    "MAR",
    "META",
    "V",
-   "W"
+   "W",
+   "BMY",
+   "BSX",
+   "EXPE",
+   "PNC",
+   "USB"
   ],
   "hits": [
    {
@@ -2073,6 +2093,46 @@
     "or_high": 89.46,
     "or_low": 88.33,
     "pct_over": 0.2
+   },
+   {
+    "symbol": "BMY",
+    "at": "10:25",
+    "price": 53.17,
+    "or_high": 53.09,
+    "or_low": 52.6,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "BSX",
+    "at": "10:25",
+    "price": 45.33,
+    "or_high": 45.28,
+    "or_low": 44.87,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "EXPE",
+    "at": "10:25",
+    "price": 230.33,
+    "or_high": 230.23,
+    "or_low": 226.1,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "PNC",
+    "at": "10:25",
+    "price": 190.77,
+    "or_high": 190.6,
+    "or_low": 189.27,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "USB",
+    "at": "10:25",
+    "price": 50.57,
+    "or_high": 50.55,
+    "or_low": 50.25,
+    "pct_over": 0.04
    }
   ]
  },
@@ -2080,8 +2140,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 691.7899780273438,
-  "last_ts": 1797434400
+  "last": 691.5399780273438,
+  "last_ts": 1797434700
  },
  "seen_trades": 0,
  "daily": [

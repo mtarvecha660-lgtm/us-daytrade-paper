@@ -1,49 +1,39 @@
 {
- "updated": 1797434568,
- "updated_et": "2026-12-16 10:22 ET",
+ "updated": 1797434880,
+ "updated_et": "2026-12-16 10:28 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2324.16,
-  "equity": 2324.16,
-  "return": -0.767584,
+  "cash": 970.32,
+  "equity": 2318.97,
+  "return": -0.768103,
   "started": 1793559735
  },
  "spy": {
-  "value": 9105.09,
-  "return": -0.08949099999999999,
+  "value": 9101.8,
+  "return": -0.08982000000000012,
   "start_price": 759.47998046875,
-  "last": 691.7899780273438
+  "last": 691.5399780273438
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "META",
   "qty": 2,
-  "plan": {
-   "symbol": "META",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-16",
-   "entry_time": "10:20 AM",
-   "entry": 676.58,
-   "stop": 669.02,
-   "target": 684.14,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 676.9154,
+  "entry_et": "10:20",
+  "stop": 669.02,
+  "target": 684.14,
+  "last": null,
   "why": {
    "scanner": "META: the 10:15 bar closed at $676.58, above the 15-min opening range high $676.50 (range 661.55-676.50)",
    "exit": "plan: entry $676.58, stop $669.02 (opening-range midpoint), target $684.14 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on META: 2 shares, bound by your position cap (2 x 7.56 = $15.12 at the stop) (limits: max loss 13; position cap 2; max order 11; cash 3)",
    "risk": "trader-risk PASS: entry 676.58 (the plan's entry), stop 669.02, target 684.14: risk 7.56 a share; max loss $15.12 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $11.58 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1797434400,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
@@ -422,13 +412,53 @@
     "or_high": 89.46,
     "or_low": 88.33,
     "pct_over": 0.2
+   },
+   {
+    "symbol": "BMY",
+    "at": "10:25",
+    "price": 53.17,
+    "or_high": 53.09,
+    "or_low": 52.6,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "BSX",
+    "at": "10:25",
+    "price": 45.33,
+    "or_high": 45.28,
+    "or_low": 44.87,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "EXPE",
+    "at": "10:25",
+    "price": 230.33,
+    "or_high": 230.23,
+    "or_low": 226.1,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "PNC",
+    "at": "10:25",
+    "price": 190.77,
+    "or_high": 190.6,
+    "or_low": 189.27,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "USB",
+    "at": "10:25",
+    "price": 50.57,
+    "or_high": 50.55,
+    "or_low": 50.25,
+    "pct_over": 0.04
    }
   ],
-  "n_hits": 47,
+  "n_hits": 52,
   "entries": 2,
   "max_trades": 3
  },
- "next_move": "Buying 2 META at the next bar's open (signal at 10:20 ET). Then: stop $669.02, target $684.14.",
+ "next_move": "Holding 2 META bought at $676.92. It sells at the stop $669.02, the target $684.14, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 64,
   "wins": 29,
@@ -2002,6 +2032,26 @@
  ],
  "decisions": [
   {
+   "ts": 1797434700,
+   "et": "2026-12-16 10:25",
+   "kind": "busy",
+   "text": "5 more breakouts (BMY, BSX, EXPE, PNC, USB) not taken: already in META (one trade at a time)",
+   "symbols": [
+    "BMY",
+    "BSX",
+    "EXPE",
+    "PNC",
+    "USB"
+   ]
+  },
+  {
+   "ts": 1797434400,
+   "et": "2026-12-16 10:20",
+   "kind": "fill",
+   "text": "BUY 2 META filled at $676.92 (next bar's open $676.78 + slippage). Stop $669.02, target $684.14",
+   "symbol": "META"
+  },
+  {
    "ts": 1797434400,
    "et": "2026-12-16 10:20",
    "kind": "order",
@@ -2998,35 +3048,6 @@
    "kind": "fill",
    "text": "BUY 10 AVGO filled at $342.65 (next bar's open $342.58 + slippage). Stop $332.63, target $352.47",
    "symbol": "AVGO"
-  },
-  {
-   "ts": 1796914200,
-   "et": "2026-12-10 09:50",
-   "kind": "order",
-   "text": "BUY 10 AVGO at market (decided on the 09:50 close). opening-range breakout on AVGO: 10 shares, bound by your $100 max loss per trade (10 x 9.92 = $99.20 at the stop) (limits: max loss 10; position cap 20; max order 23; cash 25)",
-   "symbol": "AVGO",
-   "why": {
-    "scanner": "AVGO: the 09:45 bar closed at $342.55, above the 15-min opening range high $341.77 (range 323.50-341.77)",
-    "exit": "plan: entry $342.55, stop $332.63 (opening-range midpoint), target $352.47 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on AVGO: 10 shares, bound by your $100 max loss per trade (10 x 9.92 = $99.20 at the stop) (limits: max loss 10; position cap 20; max order 23; cash 25)",
-    "risk": "trader-risk PASS: entry 342.55 (the latest price), stop 332.63, target 352.47: risk 9.92 a share; max loss $99.20 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": [
-    "TSLA",
-    "SNOW",
-    "MDB",
-    "MARA",
-    "PINS",
-    "BBY"
-   ]
-  },
-  {
-   "ts": 1796847600,
-   "et": "2026-12-09 15:20",
-   "kind": "exit",
-   "text": "SELL 8 AMD at $421.84: stop $421.92 hit. P&L $-91.61 (-0.98R)",
-   "symbol": "AMD"
   }
  ],
  "equity": [
@@ -13329,6 +13350,11 @@
    "ts": 1797434568,
    "equity": 2324.16,
    "spy": 9105.09
+  },
+  {
+   "ts": 1797434880,
+   "equity": 2318.97,
+   "spy": 9101.8
   }
  ],
  "daily": [
@@ -13508,6 +13534,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797434880,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 13.9,
+   "errors": [],
+   "run_id": "49832940663",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797434568,
    "phase": "open",
@@ -13897,25 +13933,15 @@
    "errors": [],
    "run_id": "49625428834",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797361970,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 7.9,
-   "errors": [],
-   "run_id": "49624336695",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797434568,
+  "tick_at": 1797434880,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797434581,
-  "candidates": 32,
-  "charts_fetched": 34,
+  "yahoo_time": 1797434892,
+  "candidates": 31,
+  "charts_fetched": 33,
   "ok": true,
   "errors": [],
   "stale_data": false,
