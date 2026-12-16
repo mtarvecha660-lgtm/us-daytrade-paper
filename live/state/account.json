@@ -1521,7 +1521,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797433800,
+  "last_bar_end": 1797434100,
   "position": {
    "symbol": "ABBV",
    "qty": 6,
@@ -1572,7 +1572,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 38,
+  "triggers_seen": 41,
   "missed": [
    "CHTR",
    "CI",
@@ -1604,7 +1604,10 @@
    "ROST",
    "SNPS",
    "TWLO",
-   "ZM"
+   "ZM",
+   "COST",
+   "GS",
+   "PYPL"
   ],
   "triggered": [
    "ABBV",
@@ -1644,7 +1647,10 @@
    "ROST",
    "SNPS",
    "TWLO",
-   "ZM"
+   "ZM",
+   "COST",
+   "GS",
+   "PYPL"
   ],
   "hits": [
    {
@@ -1950,6 +1956,30 @@
     "or_high": 88.82,
     "or_low": 87.93,
     "pct_over": 0.48
+   },
+   {
+    "symbol": "COST",
+    "at": "10:15",
+    "price": 1005.29,
+    "or_high": 1005.0,
+    "or_low": 997.06,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "GS",
+    "at": "10:15",
+    "price": 782.77,
+    "or_high": 782.75,
+    "or_low": 776.24,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "PYPL",
+    "at": "10:15",
+    "price": 52.85,
+    "or_high": 52.79,
+    "or_low": 52.36,
+    "pct_over": 0.11
    }
   ]
  },
@@ -1957,8 +1987,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 691.5599975585938,
-  "last_ts": 1797433800
+  "last": 691.5800170898438,
+  "last_ts": 1797434100
  },
  "seen_trades": 0,
  "daily": [
