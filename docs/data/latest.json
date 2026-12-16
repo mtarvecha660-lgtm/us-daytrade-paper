@@ -1,6 +1,6 @@
 {
- "updated": 1797451986,
- "updated_et": "2026-12-16 15:13 ET",
+ "updated": 1797452298,
+ "updated_et": "2026-12-16 15:18 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9180.64,
-  "return": -0.08193600000000001,
+  "value": 9182.55,
+  "return": -0.08174500000000007,
   "start_price": 759.47998046875,
-  "last": 697.530029296875
+  "last": 697.6749877929688
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "TOST",
-    "at": "11:05",
-    "price": 31.3,
-    "or_high": 31.24,
-    "or_low": 30.86,
-    "pct_over": 0.19
-   },
    {
     "symbol": "DOCU",
     "at": "11:15",
@@ -501,9 +493,17 @@
     "or_high": 237.44,
     "or_low": 232.01,
     "pct_over": 0.29
+   },
+   {
+    "symbol": "T",
+    "at": "15:15",
+    "price": 22.33,
+    "or_high": 22.32,
+    "or_low": 22.05,
+    "pct_over": 0.04
    }
   ],
-  "n_hits": 134,
+  "n_hits": 135,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797452100,
+   "et": "2026-12-16 15:15",
+   "kind": "skip",
+   "text": "T triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "T",
+   "why": {
+    "scanner": "T: the 15:10 bar closed at $22.33, above the 15-min opening range high $22.32 (range 22.05-22.32)",
+    "exit": "plan: entry $22.33, stop $22.18 (opening-range midpoint), target $22.48 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on T: 77 shares, bound by your position cap (77 x 0.15 = $11.55 at the stop) (limits: max loss 666; position cap 77; max order 358; cash 93)"
+   }
+  },
+  {
    "ts": 1797451500,
    "et": "2026-12-16 15:05",
    "kind": "skip",
@@ -3056,28 +3068,6 @@
    "kind": "fill",
    "text": "BUY 6 ABBV filled at $279.71 (next bar's open $279.65 + slippage). Stop $277.52, target $281.38",
    "symbol": "ABBV"
-  },
-  {
-   "ts": 1797432600,
-   "et": "2026-12-16 09:50",
-   "kind": "order",
-   "text": "BUY 6 ABBV at market (decided on the 09:50 close). opening-range breakout on ABBV: 6 shares, bound by your position cap (6 x 1.93 = $11.58 at the stop) (limits: max loss 51; position cap 6; max order 28; cash 7)",
-   "symbol": "ABBV",
-   "why": {
-    "scanner": "ABBV: the 09:45 bar closed at $279.45, above the 15-min opening range high $279.27 (range 275.78-279.27)",
-    "exit": "plan: entry $279.45, stop $277.52 (opening-range midpoint), target $281.38 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on ABBV: 6 shares, bound by your position cap (6 x 1.93 = $11.58 at the stop) (limits: max loss 51; position cap 6; max order 28; cash 7)",
-    "risk": "trader-risk PASS: entry 279.45 (the latest price), stop 277.52, target 281.38: risk 1.93 a share; max loss $11.58 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": [
-    "TMO",
-    "AMGN",
-    "VRTX",
-    "BIIB",
-    "DHR",
-    "DPZ"
-   ]
   }
  ],
  "equity": [
@@ -13655,6 +13645,11 @@
    "ts": 1797451986,
    "equity": 2315.93,
    "spy": 9180.64
+  },
+  {
+   "ts": 1797452298,
+   "equity": 2315.93,
+   "spy": 9182.55
   }
  ],
  "daily": [
@@ -13834,6 +13829,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797452298,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.5,
+   "errors": [],
+   "run_id": "49895147839",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797451986,
    "phase": "open",
@@ -14223,25 +14228,15 @@
    "errors": [],
    "run_id": "49851612279",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797439625,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.5,
-   "errors": [],
-   "run_id": "49850405954",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797451986,
+  "tick_at": 1797452298,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797451992,
-  "candidates": 20,
-  "charts_fetched": 21,
+  "yahoo_time": 1797452307,
+  "candidates": 23,
+  "charts_fetched": 24,
   "ok": true,
   "errors": [],
   "stale_data": false,
