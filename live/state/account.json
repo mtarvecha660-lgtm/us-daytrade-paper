@@ -1569,7 +1569,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797437100,
+  "last_bar_end": 1797437400,
   "position": {
    "symbol": "PEP",
    "qty": 12,
@@ -2416,8 +2416,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 688.8099975585938,
-  "last_ts": 1797437100
+  "last": 688.739990234375,
+  "last_ts": 1797437400
  },
  "seen_trades": 0,
  "daily": [
