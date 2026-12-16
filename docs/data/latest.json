@@ -1,6 +1,6 @@
 {
- "updated": 1797451262,
- "updated_et": "2026-12-16 15:01 ET",
+ "updated": 1797451672,
+ "updated_et": "2026-12-16 15:07 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,32 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9182.61,
-  "return": -0.0817389999999999,
+  "value": 9185.11,
+  "return": -0.08148899999999992,
   "start_price": 759.47998046875,
-  "last": 697.6799926757812
+  "last": 697.8699951171875
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "MDT",
-    "at": "11:05",
-    "price": 94.43,
-    "or_high": 94.37,
-    "or_low": 93.25,
-    "pct_over": 0.07
-   },
-   {
-    "symbol": "SCHW",
-    "at": "11:05",
-    "price": 89.98,
-    "or_high": 89.96,
-    "or_low": 88.73,
-    "pct_over": 0.02
-   },
    {
     "symbol": "TOST",
     "at": "11:05",
@@ -501,9 +485,25 @@
     "or_high": 344.86,
     "or_low": 330.3,
     "pct_over": 0.18
+   },
+   {
+    "symbol": "MRVL",
+    "at": "15:05",
+    "price": 159.4,
+    "or_high": 159.0,
+    "or_low": 155.25,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "TER",
+    "at": "15:05",
+    "price": 238.13,
+    "or_high": 237.44,
+    "or_low": 232.01,
+    "pct_over": 0.29
    }
   ],
-  "n_hits": 132,
+  "n_hits": 134,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,30 @@
  ],
  "decisions": [
   {
+   "ts": 1797451500,
+   "et": "2026-12-16 15:05",
+   "kind": "skip",
+   "text": "TER triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "TER",
+   "why": {
+    "scanner": "TER: the 15:00 bar closed at $238.13, above the 15-min opening range high $237.44 (range 232.01-237.44)",
+    "exit": "plan: entry $238.13, stop $234.72 (opening-range midpoint), target $241.54 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on TER: 7 shares, bound by your position cap (7 x 3.41 = $23.87 at the stop) (limits: max loss 29; position cap 7; max order 33; cash 8)"
+   }
+  },
+  {
+   "ts": 1797451500,
+   "et": "2026-12-16 15:05",
+   "kind": "skip",
+   "text": "MRVL triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "MRVL",
+   "why": {
+    "scanner": "MRVL: the 15:00 bar closed at $159.40, above the 15-min opening range high $159.00 (range 155.25-159.00)",
+    "exit": "plan: entry $159.40, stop $157.12 (opening-range midpoint), target $161.68 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MRVL: 10 shares, bound by your position cap (10 x 2.28 = $22.80 at the stop) (limits: max loss 43; position cap 10; max order 50; cash 13)"
+   }
+  },
+  {
    "ts": 1797451200,
    "et": "2026-12-16 15:00",
    "kind": "skip",
@@ -3053,22 +3077,6 @@
     "BIIB",
     "DHR",
     "DPZ"
-   ]
-  },
-  {
-   "ts": 1797368100,
-   "et": "2026-12-15 15:55",
-   "kind": "exit",
-   "text": "SELL 2 SPOT at $613.52: flat by 15:55 ET (the skill's flat-by rule). P&L $-0.38 (-0.02R)",
-   "symbol": "SPOT"
-  },
-  {
-   "ts": 1797364200,
-   "et": "2026-12-15 14:50",
-   "kind": "busy",
-   "text": "1 more breakout (HUM) not taken: already in SPOT (one trade at a time)",
-   "symbols": [
-    "HUM"
    ]
   }
  ],
@@ -13637,6 +13645,11 @@
    "ts": 1797451262,
    "equity": 2315.93,
    "spy": 9182.61
+  },
+  {
+   "ts": 1797451672,
+   "equity": 2315.93,
+   "spy": 9185.11
   }
  ],
  "daily": [
@@ -13816,6 +13829,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797451672,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.6,
+   "errors": [],
+   "run_id": "49892630942",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797451262,
    "phase": "open",
@@ -14205,25 +14228,15 @@
    "errors": [],
    "run_id": "49849252806",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797438977,
-   "phase": "open",
-   "status": "ok",
-   "bars": 2,
-   "secs": 9.0,
-   "errors": [],
-   "run_id": "49848102982",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797451262,
+  "tick_at": 1797451672,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797451271,
-  "candidates": 23,
-  "charts_fetched": 24,
+  "yahoo_time": 1797451680,
+  "candidates": 27,
+  "charts_fetched": 28,
   "ok": true,
   "errors": [],
   "stale_data": false,
