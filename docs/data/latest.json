@@ -1,6 +1,6 @@
 {
- "updated": 1797443682,
- "updated_et": "2026-12-16 12:54 ET",
+ "updated": 1797443993,
+ "updated_et": "2026-12-16 12:59 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,32 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9134.05,
-  "return": -0.08659500000000009,
+  "value": 9132.2,
+  "return": -0.08677999999999997,
   "start_price": 759.47998046875,
-  "last": 693.9901123046875
+  "last": 693.8499755859375
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "META",
-    "at": "10:20",
-    "price": 676.58,
-    "or_high": 676.5,
-    "or_low": 661.55,
-    "pct_over": 0.01
-   },
-   {
-    "symbol": "V",
-    "at": "10:20",
-    "price": 417.1,
-    "or_high": 417.01,
-    "or_low": 412.56,
-    "pct_over": 0.02
-   },
    {
     "symbol": "W",
     "at": "10:20",
@@ -501,9 +485,25 @@
     "or_high": 73.48,
     "or_low": 72.67,
     "pct_over": 0.29
+   },
+   {
+    "symbol": "ENPH",
+    "at": "12:55",
+    "price": 20.24,
+    "or_high": 20.06,
+    "or_low": 19.77,
+    "pct_over": 0.9
+   },
+   {
+    "symbol": "SEDG",
+    "at": "12:55",
+    "price": 18.69,
+    "or_high": 18.6,
+    "or_low": 18.22,
+    "pct_over": 0.46
    }
   ],
-  "n_hits": 104,
+  "n_hits": 106,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,30 @@
  ],
  "decisions": [
   {
+   "ts": 1797443700,
+   "et": "2026-12-16 12:55",
+   "kind": "skip",
+   "text": "SEDG triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "SEDG",
+   "why": {
+    "scanner": "SEDG: the 12:50 bar closed at $18.69, above the 15-min opening range high $18.60 (range 18.22-18.60)",
+    "exit": "plan: entry $18.69, stop $18.41 (opening-range midpoint), target $18.97 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on SEDG: 92 shares, bound by your position cap (92 x 0.28 = $25.76 at the stop) (limits: max loss 357; position cap 92; max order 428; cash 111)"
+   }
+  },
+  {
+   "ts": 1797443700,
+   "et": "2026-12-16 12:55",
+   "kind": "skip",
+   "text": "ENPH triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "ENPH",
+   "why": {
+    "scanner": "ENPH: the 12:50 bar closed at $20.24, above the 15-min opening range high $20.06 (range 19.77-20.06)",
+    "exit": "plan: entry $20.24, stop $19.91 (opening-range midpoint), target $20.57 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on ENPH: 85 shares, bound by your position cap (85 x 0.33 = $28.05 at the stop) (limits: max loss 303; position cap 85; max order 395; cash 102)"
+   }
+  },
+  {
    "ts": 1797443400,
    "et": "2026-12-16 12:50",
    "kind": "skip",
@@ -3015,22 +3039,6 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "others": []
-  },
-  {
-   "ts": 1797265800,
-   "et": "2026-12-14 11:30",
-   "kind": "exit",
-   "text": "SELL 2 MU at $781.76: stop $781.92 hit. P&L $-33.77 (-1.02R)",
-   "symbol": "MU"
-  },
-  {
-   "ts": 1797265200,
-   "et": "2026-12-14 11:20",
-   "kind": "busy",
-   "text": "1 more breakout (LLY) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "LLY"
-   ]
   }
  ],
  "equity": [
@@ -13478,6 +13486,11 @@
    "ts": 1797443682,
    "equity": 2315.93,
    "spy": 9134.05
+  },
+  {
+   "ts": 1797443993,
+   "equity": 2315.93,
+   "spy": 9132.2
   }
  ],
  "daily": [
@@ -13657,6 +13670,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797443993,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.6,
+   "errors": [],
+   "run_id": "49866076361",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797443682,
    "phase": "open",
@@ -14046,29 +14069,19 @@
    "errors": [],
    "run_id": "49821480973",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797431430,
-   "phase": "open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 4.9,
-   "errors": [],
-   "run_id": "49820366911",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797443682,
+  "tick_at": 1797443993,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797443692,
-  "candidates": 26,
-  "charts_fetched": 27,
+  "yahoo_time": 1797444002,
+  "candidates": 23,
+  "charts_fetched": 24,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
