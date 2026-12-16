@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797448200,
+  "last_bar_end": 1797448500,
   "position": null,
   "pending": null,
   "orders": [
@@ -1674,8 +1674,8 @@
    }
   ],
   "entries": 3,
-  "skips": 47,
-  "triggers_seen": 127,
+  "skips": 48,
+  "triggers_seen": 128,
   "missed": [
    "CHTR",
    "CI",
@@ -1869,7 +1869,8 @@
    "UPS",
    "ARM",
    "MU",
-   "NCLH"
+   "NCLH",
+   "COF"
   ],
   "hits": [
    {
@@ -2887,6 +2888,14 @@
     "or_high": 17.89,
     "or_low": 17.4,
     "pct_over": 0.0
+   },
+   {
+    "symbol": "COF",
+    "at": "14:15",
+    "price": 164.01,
+    "or_high": 163.94,
+    "or_low": 162.89,
+    "pct_over": 0.05
    }
   ]
  },
@@ -2894,8 +2903,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 697.5499877929688,
-  "last_ts": 1797448200
+  "last": 697.4949951171875,
+  "last_ts": 1797448500
  },
  "seen_trades": 0,
  "daily": [
