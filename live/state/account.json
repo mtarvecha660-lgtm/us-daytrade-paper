@@ -1521,7 +1521,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797432900,
+  "last_bar_end": 1797433200,
   "position": {
    "symbol": "ABBV",
    "qty": 6,
@@ -1572,7 +1572,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 14,
+  "triggers_seen": 22,
   "missed": [
    "CHTR",
    "CI",
@@ -1580,7 +1580,15 @@
    "GM",
    "HUM",
    "RKT",
-   "TJX"
+   "TJX",
+   "ABT",
+   "D",
+   "DLTR",
+   "F",
+   "MRK",
+   "NEE",
+   "REGN",
+   "TGT"
   ],
   "triggered": [
    "ABBV",
@@ -1596,7 +1604,15 @@
    "GM",
    "HUM",
    "RKT",
-   "TJX"
+   "TJX",
+   "ABT",
+   "D",
+   "DLTR",
+   "F",
+   "MRK",
+   "NEE",
+   "REGN",
+   "TGT"
   ],
   "hits": [
    {
@@ -1710,6 +1726,70 @@
     "or_high": 137.51,
     "or_low": 135.14,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "ABT",
+    "at": "10:00",
+    "price": 103.28,
+    "or_high": 103.26,
+    "or_low": 102.25,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "D",
+    "at": "10:00",
+    "price": 62.69,
+    "or_high": 62.64,
+    "or_low": 62.32,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "DLTR",
+    "at": "10:00",
+    "price": 144.29,
+    "or_high": 143.99,
+    "or_low": 140.53,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "F",
+    "at": "10:00",
+    "price": 11.52,
+    "or_high": 11.47,
+    "or_low": 11.2,
+    "pct_over": 0.39
+   },
+   {
+    "symbol": "MRK",
+    "at": "10:00",
+    "price": 135.3,
+    "or_high": 135.15,
+    "or_low": 133.88,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "NEE",
+    "at": "10:00",
+    "price": 78.99,
+    "or_high": 78.96,
+    "or_low": 78.51,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "REGN",
+    "at": "10:00",
+    "price": 1012.94,
+    "or_high": 1007.5,
+    "or_low": 999.16,
+    "pct_over": 0.54
+   },
+   {
+    "symbol": "TGT",
+    "at": "10:00",
+    "price": 160.97,
+    "or_high": 160.7,
+    "or_low": 157.0,
+    "pct_over": 0.17
    }
   ]
  },
@@ -1717,8 +1797,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 688.7501220703125,
-  "last_ts": 1797432900
+  "last": 689.1900024414062,
+  "last_ts": 1797433200
  },
  "seen_trades": 0,
  "daily": [

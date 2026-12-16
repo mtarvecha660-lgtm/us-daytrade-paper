@@ -1,21 +1,21 @@
 {
- "updated": 1797432998,
- "updated_et": "2026-12-16 09:56 ET",
+ "updated": 1797433310,
+ "updated_et": "2026-12-16 10:01 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 635.88,
-  "equity": 2309.84,
-  "return": -0.7690159999999999,
+  "equity": 2315.0,
+  "return": -0.7685,
   "started": 1793559735
  },
  "spy": {
-  "value": 9065.08,
-  "return": -0.09349200000000002,
+  "value": 9070.87,
+  "return": -0.09291299999999991,
   "start_price": 759.47998046875,
-  "last": 688.7501220703125
+  "last": 689.1900024414062
  },
  "position": {
   "symbol": "ABBV",
@@ -148,9 +148,73 @@
     "or_high": 137.51,
     "or_low": 135.14,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "ABT",
+    "at": "10:00",
+    "price": 103.28,
+    "or_high": 103.26,
+    "or_low": 102.25,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "D",
+    "at": "10:00",
+    "price": 62.69,
+    "or_high": 62.64,
+    "or_low": 62.32,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "DLTR",
+    "at": "10:00",
+    "price": 144.29,
+    "or_high": 143.99,
+    "or_low": 140.53,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "F",
+    "at": "10:00",
+    "price": 11.52,
+    "or_high": 11.47,
+    "or_low": 11.2,
+    "pct_over": 0.39
+   },
+   {
+    "symbol": "MRK",
+    "at": "10:00",
+    "price": 135.3,
+    "or_high": 135.15,
+    "or_low": 133.88,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "NEE",
+    "at": "10:00",
+    "price": 78.99,
+    "or_high": 78.96,
+    "or_low": 78.51,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "REGN",
+    "at": "10:00",
+    "price": 1012.94,
+    "or_high": 1007.5,
+    "or_low": 999.16,
+    "pct_over": 0.54
+   },
+   {
+    "symbol": "TGT",
+    "at": "10:00",
+    "price": 160.97,
+    "or_high": 160.7,
+    "or_low": 157.0,
+    "pct_over": 0.17
    }
   ],
-  "n_hits": 14,
+  "n_hits": 22,
   "entries": 1,
   "max_trades": 3
  },
@@ -1704,6 +1768,22 @@
  ],
  "decisions": [
   {
+   "ts": 1797433200,
+   "et": "2026-12-16 10:00",
+   "kind": "busy",
+   "text": "8 more breakouts (ABT, D, DLTR, F, MRK, NEE, REGN, TGT) not taken: already in ABBV (one trade at a time)",
+   "symbols": [
+    "ABT",
+    "D",
+    "DLTR",
+    "F",
+    "MRK",
+    "NEE",
+    "REGN",
+    "TGT"
+   ]
+  },
+  {
    "ts": 1797432900,
    "et": "2026-12-16 09:55",
    "kind": "busy",
@@ -2686,15 +2766,6 @@
    "text": "1 more breakout (SWKS) not taken: already in AMD (one trade at a time)",
    "symbols": [
     "SWKS"
-   ]
-  },
-  {
-   "ts": 1796834100,
-   "et": "2026-12-09 11:35",
-   "kind": "busy",
-   "text": "1 more breakout (XOM) not taken: already in AMD (one trade at a time)",
-   "symbols": [
-    "XOM"
    ]
   }
  ],
@@ -12973,6 +13044,11 @@
    "ts": 1797432998,
    "equity": 2309.84,
    "spy": 9065.08
+  },
+  {
+   "ts": 1797433310,
+   "equity": 2315.0,
+   "spy": 9070.87
   }
  ],
  "daily": [
@@ -13152,6 +13228,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797433310,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.8,
+   "errors": [],
+   "run_id": "49827083761",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797432998,
    "phase": "open",
@@ -13541,29 +13627,19 @@
    "errors": [],
    "run_id": "49620009762",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797360388,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.5,
-   "errors": [],
-   "run_id": "49618958788",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797432998,
+  "tick_at": 1797433310,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797433007,
+  "yahoo_time": 1797433320,
   "candidates": 28,
   "charts_fetched": 30,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
