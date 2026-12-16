@@ -1,21 +1,21 @@
 {
- "updated": 1797438657,
- "updated_et": "2026-12-16 11:30 ET",
+ "updated": 1797438977,
+ "updated_et": "2026-12-16 11:36 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 680.93,
-  "equity": 2312.36,
-  "return": -0.768764,
+  "equity": 2312.97,
+  "return": -0.768703,
   "started": 1793559735
  },
  "spy": {
-  "value": 9073.83,
-  "return": -0.09261700000000006,
+  "value": 9074.03,
+  "return": -0.09259699999999993,
   "start_price": 759.47998046875,
-  "last": 689.4149780273438
+  "last": 689.4299926757812
  },
  "position": {
   "symbol": "PEP",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "NEE",
-    "at": "10:00",
-    "price": 78.99,
-    "or_high": 78.96,
-    "or_low": 78.51,
-    "pct_over": 0.04
-   },
    {
     "symbol": "REGN",
     "at": "10:00",
@@ -516,9 +508,17 @@
     "or_high": 90.3,
     "or_low": 89.2,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "TTD",
+    "at": "11:35",
+    "price": 14.12,
+    "or_high": 14.12,
+    "or_low": 13.56,
+    "pct_over": 0.04
    }
   ],
-  "n_hits": 79,
+  "n_hits": 80,
   "entries": 3,
   "max_trades": 3
  },
@@ -2120,6 +2120,15 @@
  ],
  "decisions": [
   {
+   "ts": 1797438900,
+   "et": "2026-12-16 11:35",
+   "kind": "busy",
+   "text": "1 more breakout (TTD) not taken: already in PEP (one trade at a time)",
+   "symbols": [
+    "TTD"
+   ]
+  },
+  {
    "ts": 1797438300,
    "et": "2026-12-16 11:25",
    "kind": "busy",
@@ -3091,13 +3100,6 @@
    "et": "2026-12-11 10:00",
    "kind": "exit",
    "text": "SELL 14 DELL at $301.46: stop $301.52 hit. P&L $-97.85 (-1.02R)",
-   "symbol": "DELL"
-  },
-  {
-   "ts": 1797000900,
-   "et": "2026-12-11 09:55",
-   "kind": "fill",
-   "text": "BUY 14 DELL filled at $308.45 (next bar's open $308.39 + slippage). Stop $301.52, target $315.20",
    "symbol": "DELL"
   }
  ],
@@ -13466,6 +13468,11 @@
    "ts": 1797438657,
    "equity": 2312.36,
    "spy": 9073.83
+  },
+  {
+   "ts": 1797438977,
+   "equity": 2312.97,
+   "spy": 9074.03
   }
  ],
  "daily": [
@@ -13645,6 +13652,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797438977,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 9.0,
+   "errors": [],
+   "run_id": "49848102982",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797438657,
    "phase": "open",
@@ -14034,25 +14051,15 @@
    "errors": [],
    "run_id": "49639313496",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797366043,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.4,
-   "errors": [],
-   "run_id": "49638264915",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797438657,
+  "tick_at": 1797438977,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797438665,
-  "candidates": 17,
-  "charts_fetched": 19,
+  "yahoo_time": 1797438983,
+  "candidates": 18,
+  "charts_fetched": 20,
   "ok": true,
   "errors": [],
   "stale_data": false,
