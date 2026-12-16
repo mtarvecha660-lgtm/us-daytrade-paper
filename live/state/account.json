@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797441600,
+  "last_bar_end": 1797441900,
   "position": null,
   "pending": null,
   "orders": [
@@ -1674,8 +1674,8 @@
    }
   ],
   "entries": 3,
-  "skips": 16,
-  "triggers_seen": 96,
+  "skips": 17,
+  "triggers_seen": 97,
   "missed": [
    "CHTR",
    "CI",
@@ -1838,7 +1838,8 @@
    "BAC",
    "BLK",
    "TXN",
-   "ZTS"
+   "ZTS",
+   "UNH"
   ],
   "hits": [
    {
@@ -2608,6 +2609,14 @@
     "or_high": 77.56,
     "or_low": 76.34,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "UNH",
+    "at": "12:25",
+    "price": 341.88,
+    "or_high": 341.29,
+    "or_low": 325.25,
+    "pct_over": 0.17
    }
   ]
  },
@@ -2615,8 +2624,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 692.3599853515625,
-  "last_ts": 1797441600
+  "last": 692.4500122070312,
+  "last_ts": 1797441900
  },
  "seen_trades": 0,
  "daily": [

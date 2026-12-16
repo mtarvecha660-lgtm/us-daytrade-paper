@@ -1,6 +1,6 @@
 {
- "updated": 1797441810,
- "updated_et": "2026-12-16 12:23 ET",
+ "updated": 1797442122,
+ "updated_et": "2026-12-16 12:28 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9112.59,
-  "return": -0.08874099999999996,
+  "value": 9113.78,
+  "return": -0.08862199999999998,
   "start_price": 759.47998046875,
-  "last": 692.3599853515625
+  "last": 692.4500122070312
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "TWLO",
-    "at": "10:10",
-    "price": 182.35,
-    "or_high": 181.35,
-    "or_low": 178.5,
-    "pct_over": 0.55
-   },
    {
     "symbol": "ZM",
     "at": "10:10",
@@ -501,9 +493,17 @@
     "or_high": 77.56,
     "or_low": 76.34,
     "pct_over": 0.06
+   },
+   {
+    "symbol": "UNH",
+    "at": "12:25",
+    "price": 341.88,
+    "or_high": 341.29,
+    "or_low": 325.25,
+    "pct_over": 0.17
    }
   ],
-  "n_hits": 96,
+  "n_hits": 97,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797441900,
+   "et": "2026-12-16 12:25",
+   "kind": "skip",
+   "text": "UNH triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "UNH",
+   "why": {
+    "scanner": "UNH: the 12:20 bar closed at $341.88, above the 15-min opening range high $341.29 (range 325.25-341.29)",
+    "exit": "plan: entry $341.88, stop $333.27 (opening-range midpoint), target $350.49 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on UNH: 5 shares, bound by your position cap (5 x 8.61 = $43.05 at the stop) (limits: max loss 11; position cap 5; max order 23; cash 6)"
+   }
+  },
+  {
    "ts": 1797441600,
    "et": "2026-12-16 12:20",
    "kind": "skip",
@@ -3005,17 +3017,6 @@
     "DELL",
     "MDB",
     "SNPS"
-   ]
-  },
-  {
-   "ts": 1797261600,
-   "et": "2026-12-14 10:20",
-   "kind": "busy",
-   "text": "3 more breakouts (ADI, TMO, V) not taken: already in MU (one trade at a time)",
-   "symbols": [
-    "ADI",
-    "TMO",
-    "V"
    ]
   }
  ],
@@ -13434,6 +13435,11 @@
    "ts": 1797441810,
    "equity": 2315.93,
    "spy": 9112.59
+  },
+  {
+   "ts": 1797442122,
+   "equity": 2315.93,
+   "spy": 9113.78
   }
  ],
  "daily": [
@@ -13613,6 +13619,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797442122,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.3,
+   "errors": [],
+   "run_id": "49859540534",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797441810,
    "phase": "open",
@@ -14002,25 +14018,15 @@
    "errors": [],
    "run_id": "49649715446",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797369174,
-   "phase": "after-close",
-   "status": "ok",
-   "bars": 0,
-   "secs": 5.4,
-   "errors": [],
-   "run_id": "49648674830",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797441810,
+  "tick_at": 1797442122,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797441819,
-  "candidates": 22,
-  "charts_fetched": 23,
+  "yahoo_time": 1797442131,
+  "candidates": 23,
+  "charts_fetched": 24,
   "ok": true,
   "errors": [],
   "stale_data": false,
