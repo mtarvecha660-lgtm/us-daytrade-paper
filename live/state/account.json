@@ -1,5 +1,5 @@
 {
- "cash": 680.9314,
+ "cash": 2315.9314,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1563,32 +1563,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-16",
-  "last_bar_end": 1797439200,
-  "position": {
+  },
+  {
+   "date": "2026-12-16",
    "symbol": "PEP",
    "qty": 12,
+   "entry_et": "10:40",
    "entry_fill": 135.5971,
-   "entry_ts": 1797435600,
-   "plan": {
-    "symbol": "PEP",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-16",
-    "entry_time": "10:40 AM",
-    "entry": 135.6,
-    "stop": 134.95,
-    "target": 136.25,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 135.57000732421875
-   },
+   "exit_et": "11:45",
+   "exit_fill": 136.25,
+   "exit_reason": "target $136.25 hit (1R)",
+   "stop": 134.95,
+   "target": 136.25,
+   "pnl": 7.83,
+   "r": 1.004,
+   "risk_usd": 7.8,
+   "cost_usd": 0.33,
    "why": {
     "scanner": "PEP: the 10:35 bar closed at $135.60, above the 15-min opening range high $135.47 (range 134.43-135.47)",
     "exit": "plan: entry $135.60, stop $134.95 (opening-range midpoint), target $136.25 (1R (one times the risk)), flat by 15:55 ET",
@@ -1597,7 +1587,14 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  },
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-16",
+  "last_bar_end": 1797439500,
+  "position": null,
   "pending": null,
   "orders": [
    {
@@ -1666,11 +1663,19 @@
     "side": "buy",
     "kind": "entry",
     "qty": 12
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-16",
+    "symbol": "PEP",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 12
    }
   ],
   "entries": 3,
-  "skips": 0,
-  "triggers_seen": 80,
+  "skips": 2,
+  "triggers_seen": 82,
   "missed": [
    "CHTR",
    "CI",
@@ -1817,7 +1822,9 @@
    "MMM",
    "UPST",
    "LULU",
-   "TTD"
+   "TTD",
+   "HD",
+   "LOW"
   ],
   "hits": [
    {
@@ -2459,6 +2466,22 @@
     "or_high": 14.12,
     "or_low": 13.56,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "HD",
+    "at": "11:45",
+    "price": 328.66,
+    "or_high": 328.55,
+    "or_low": 325.59,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "LOW",
+    "at": "11:45",
+    "price": 216.38,
+    "or_high": 216.09,
+    "or_low": 212.55,
+    "pct_over": 0.13
    }
   ]
  },
@@ -2466,8 +2489,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 690.1300048828125,
-  "last_ts": 1797439200
+  "last": 691.8599853515625,
+  "last_ts": 1797439500
  },
  "seen_trades": 0,
  "daily": [
