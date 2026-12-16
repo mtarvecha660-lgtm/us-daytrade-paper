@@ -1,6 +1,6 @@
 {
- "updated": 1797451672,
- "updated_et": "2026-12-16 15:07 ET",
+ "updated": 1797451986,
+ "updated_et": "2026-12-16 15:13 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,10 +12,10 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9185.11,
-  "return": -0.08148899999999992,
+  "value": 9180.64,
+  "return": -0.08193600000000001,
   "start_price": 759.47998046875,
-  "last": 697.8699951171875
+  "last": 697.530029296875
  },
  "position": null,
  "pending": null,
@@ -13650,6 +13650,11 @@
    "ts": 1797451672,
    "equity": 2315.93,
    "spy": 9185.11
+  },
+  {
+   "ts": 1797451986,
+   "equity": 2315.93,
+   "spy": 9180.64
   }
  ],
  "daily": [
@@ -13829,6 +13834,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797451986,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 8.8,
+   "errors": [],
+   "run_id": "49894034948",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797451672,
    "phase": "open",
@@ -14218,25 +14233,15 @@
    "errors": [],
    "run_id": "49850405954",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797439289,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.3,
-   "errors": [],
-   "run_id": "49849252806",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797451672,
+  "tick_at": 1797451986,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797451680,
-  "candidates": 27,
-  "charts_fetched": 28,
+  "yahoo_time": 1797451992,
+  "candidates": 20,
+  "charts_fetched": 21,
   "ok": true,
   "errors": [],
   "stale_data": false,
