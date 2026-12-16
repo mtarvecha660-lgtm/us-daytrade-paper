@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797452700,
+  "last_bar_end": 1797453000,
   "position": null,
   "pending": null,
   "orders": [
@@ -1674,8 +1674,8 @@
    }
   ],
   "entries": 3,
-  "skips": 58,
-  "triggers_seen": 138,
+  "skips": 59,
+  "triggers_seen": 139,
   "missed": [
    "CHTR",
    "CI",
@@ -1880,7 +1880,8 @@
    "T",
    "COP",
    "RIOT",
-   "VZ"
+   "VZ",
+   "TSM"
   ],
   "hits": [
    {
@@ -2986,6 +2987,14 @@
     "or_high": 47.74,
     "or_low": 47.25,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "TSM",
+    "at": "15:30",
+    "price": 334.82,
+    "or_high": 334.58,
+    "or_low": 327.68,
+    "pct_over": 0.07
    }
   ]
  },
@@ -2993,8 +3002,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 697.822509765625,
-  "last_ts": 1797452700
+  "last": 698.1099853515625,
+  "last_ts": 1797453000
  },
  "seen_trades": 0,
  "daily": [

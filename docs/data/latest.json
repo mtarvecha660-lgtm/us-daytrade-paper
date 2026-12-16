@@ -1,6 +1,6 @@
 {
- "updated": 1797452951,
- "updated_et": "2026-12-16 15:29 ET",
+ "updated": 1797453264,
+ "updated_et": "2026-12-16 15:34 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9184.49,
-  "return": -0.08155100000000004,
+  "value": 9188.27,
+  "return": -0.08117299999999994,
   "start_price": 759.47998046875,
-  "last": 697.822509765625
+  "last": 698.1099853515625
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-16",
   "hits": [
-   {
-    "symbol": "LULU",
-    "at": "11:25",
-    "price": 90.38,
-    "or_high": 90.3,
-    "or_low": 89.2,
-    "pct_over": 0.08
-   },
    {
     "symbol": "TTD",
     "at": "11:35",
@@ -501,9 +493,17 @@
     "or_high": 47.74,
     "or_low": 47.25,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "TSM",
+    "at": "15:30",
+    "price": 334.82,
+    "or_high": 334.58,
+    "or_low": 327.68,
+    "pct_over": 0.07
    }
   ],
-  "n_hits": 138,
+  "n_hits": 139,
   "entries": 3,
   "max_trades": 3
  },
@@ -2129,6 +2129,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797453000,
+   "et": "2026-12-16 15:30",
+   "kind": "skip",
+   "text": "TSM triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "TSM",
+   "why": {
+    "scanner": "TSM: the 15:25 bar closed at $334.82, above the 15-min opening range high $334.58 (range 327.68-334.58)",
+    "exit": "plan: entry $334.82, stop $331.13 (opening-range midpoint), target $338.51 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on TSM: 5 shares, bound by your position cap (5 x 3.69 = $18.45 at the stop) (limits: max loss 27; position cap 5; max order 23; cash 6)"
+   }
+  },
+  {
    "ts": 1797452700,
    "et": "2026-12-16 15:25",
    "kind": "skip",
@@ -3056,15 +3068,6 @@
     "SNPS",
     "TWLO",
     "ZM"
-   ]
-  },
-  {
-   "ts": 1797433500,
-   "et": "2026-12-16 10:05",
-   "kind": "busy",
-   "text": "1 more breakout (JNJ) not taken: already in ABBV (one trade at a time)",
-   "symbols": [
-    "JNJ"
    ]
   }
  ],
@@ -13658,6 +13661,11 @@
    "ts": 1797452951,
    "equity": 2315.93,
    "spy": 9184.49
+  },
+  {
+   "ts": 1797453264,
+   "equity": 2315.93,
+   "spy": 9188.27
   }
  ],
  "daily": [
@@ -13837,6 +13845,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797453264,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.3,
+   "errors": [],
+   "run_id": "49898452058",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797452951,
    "phase": "open",
@@ -14226,29 +14244,19 @@
    "errors": [],
    "run_id": "49855002248",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797440563,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.3,
-   "errors": [],
-   "run_id": "49853831730",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797452951,
+  "tick_at": 1797453264,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797452960,
-  "candidates": 27,
-  "charts_fetched": 28,
+  "yahoo_time": 1797453274,
+  "candidates": 24,
+  "charts_fetched": 25,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
