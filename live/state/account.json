@@ -1545,7 +1545,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797434700,
+  "last_bar_end": 1797435000,
   "position": {
    "symbol": "META",
    "qty": 2,
@@ -1621,7 +1621,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 52,
+  "triggers_seen": 56,
   "missed": [
    "CHTR",
    "CI",
@@ -1661,7 +1661,11 @@
    "BSX",
    "EXPE",
    "PNC",
-   "USB"
+   "USB",
+   "HAL",
+   "IDXX",
+   "LLY",
+   "MA"
   ],
   "triggered": [
    "ABBV",
@@ -1715,7 +1719,11 @@
    "BSX",
    "EXPE",
    "PNC",
-   "USB"
+   "USB",
+   "HAL",
+   "IDXX",
+   "LLY",
+   "MA"
   ],
   "hits": [
    {
@@ -2133,6 +2141,38 @@
     "or_high": 50.55,
     "or_low": 50.25,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "HAL",
+    "at": "10:30",
+    "price": 27.64,
+    "or_high": 27.61,
+    "or_low": 26.86,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "IDXX",
+    "at": "10:30",
+    "price": 689.85,
+    "or_high": 687.76,
+    "or_low": 684.0,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "LLY",
+    "at": "10:30",
+    "price": 1337.49,
+    "or_high": 1336.0,
+    "or_low": 1320.0,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "MA",
+    "at": "10:30",
+    "price": 640.0,
+    "or_high": 639.33,
+    "or_low": 631.25,
+    "pct_over": 0.1
    }
   ]
  },
@@ -2140,8 +2180,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 691.5399780273438,
-  "last_ts": 1797434700
+  "last": 691.0,
+  "last_ts": 1797435000
  },
  "seen_trades": 0,
  "daily": [

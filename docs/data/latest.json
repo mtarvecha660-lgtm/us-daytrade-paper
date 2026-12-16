@@ -1,21 +1,21 @@
 {
- "updated": 1797434880,
- "updated_et": "2026-12-16 10:28 ET",
+ "updated": 1797435194,
+ "updated_et": "2026-12-16 10:33 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 970.32,
-  "equity": 2318.97,
-  "return": -0.768103,
+  "equity": 2316.21,
+  "return": -0.768379,
   "started": 1793559735
  },
  "spy": {
-  "value": 9101.8,
-  "return": -0.08982000000000012,
+  "value": 9094.69,
+  "return": -0.09053099999999992,
   "start_price": 759.47998046875,
-  "last": 691.5399780273438
+  "last": 691.0
  },
  "position": {
   "symbol": "META",
@@ -452,9 +452,41 @@
     "or_high": 50.55,
     "or_low": 50.25,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "HAL",
+    "at": "10:30",
+    "price": 27.64,
+    "or_high": 27.61,
+    "or_low": 26.86,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "IDXX",
+    "at": "10:30",
+    "price": 689.85,
+    "or_high": 687.76,
+    "or_low": 684.0,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "LLY",
+    "at": "10:30",
+    "price": 1337.49,
+    "or_high": 1336.0,
+    "or_low": 1320.0,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "MA",
+    "at": "10:30",
+    "price": 640.0,
+    "or_high": 639.33,
+    "or_low": 631.25,
+    "pct_over": 0.1
    }
   ],
-  "n_hits": 52,
+  "n_hits": 56,
   "entries": 2,
   "max_trades": 3
  },
@@ -2032,6 +2064,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797435000,
+   "et": "2026-12-16 10:30",
+   "kind": "busy",
+   "text": "4 more breakouts (HAL, IDXX, LLY, MA) not taken: already in META (one trade at a time)",
+   "symbols": [
+    "HAL",
+    "IDXX",
+    "LLY",
+    "MA"
+   ]
+  },
+  {
    "ts": 1797434700,
    "et": "2026-12-16 10:25",
    "kind": "busy",
@@ -3041,13 +3085,6 @@
     "RGTI",
     "RIOT"
    ]
-  },
-  {
-   "ts": 1796914200,
-   "et": "2026-12-10 09:50",
-   "kind": "fill",
-   "text": "BUY 10 AVGO filled at $342.65 (next bar's open $342.58 + slippage). Stop $332.63, target $352.47",
-   "symbol": "AVGO"
   }
  ],
  "equity": [
@@ -13355,6 +13392,11 @@
    "ts": 1797434880,
    "equity": 2318.97,
    "spy": 9101.8
+  },
+  {
+   "ts": 1797435194,
+   "equity": 2316.21,
+   "spy": 9094.69
   }
  ],
  "daily": [
@@ -13534,6 +13576,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797435194,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.0,
+   "errors": [],
+   "run_id": "49834105358",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797434880,
    "phase": "open",
@@ -13923,25 +13975,15 @@
    "errors": [],
    "run_id": "49626494816",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797362276,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 7.2,
-   "errors": [],
-   "run_id": "49625428834",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797434880,
+  "tick_at": 1797435194,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797434892,
-  "candidates": 31,
-  "charts_fetched": 33,
+  "yahoo_time": 1797435208,
+  "candidates": 26,
+  "charts_fetched": 28,
   "ok": true,
   "errors": [],
   "stale_data": false,
