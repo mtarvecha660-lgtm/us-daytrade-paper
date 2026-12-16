@@ -1569,7 +1569,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797437400,
+  "last_bar_end": 1797437700,
   "position": {
    "symbol": "PEP",
    "qty": 12,
@@ -1670,7 +1670,7 @@
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 75,
+  "triggers_seen": 76,
   "missed": [
    "CHTR",
    "CI",
@@ -1730,7 +1730,8 @@
    "WMT",
    "MDT",
    "SCHW",
-   "TOST"
+   "TOST",
+   "DOCU"
   ],
   "triggered": [
    "ABBV",
@@ -1807,7 +1808,8 @@
    "WMT",
    "MDT",
    "SCHW",
-   "TOST"
+   "TOST",
+   "DOCU"
   ],
   "hits": [
    {
@@ -2409,6 +2411,14 @@
     "or_high": 31.24,
     "or_low": 30.86,
     "pct_over": 0.19
+   },
+   {
+    "symbol": "DOCU",
+    "at": "11:15",
+    "price": 79.04,
+    "or_high": 79.04,
+    "or_low": 78.05,
+    "pct_over": 0.01
    }
   ]
  },
@@ -2416,8 +2426,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 688.739990234375,
-  "last_ts": 1797437400
+  "last": 689.3200073242188,
+  "last_ts": 1797437700
  },
  "seen_trades": 0,
  "daily": [
