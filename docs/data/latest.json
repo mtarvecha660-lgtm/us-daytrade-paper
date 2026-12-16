@@ -1,21 +1,21 @@
 {
- "updated": 1797433623,
- "updated_et": "2026-12-16 10:07 ET",
+ "updated": 1797433935,
+ "updated_et": "2026-12-16 10:12 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 635.88,
-  "equity": 2313.23,
-  "return": -0.768677,
+  "equity": 2312.9,
+  "return": -0.76871,
   "started": 1793559735
  },
  "spy": {
-  "value": 9073.24,
-  "return": -0.09267599999999998,
+  "value": 9102.06,
+  "return": -0.08979400000000004,
   "start_price": 759.47998046875,
-  "last": 689.3699951171875
+  "last": 691.5599975585938
  },
  "position": {
   "symbol": "ABBV",
@@ -220,9 +220,129 @@
     "or_high": 253.65,
     "or_low": 251.34,
     "pct_over": 0.2
+   },
+   {
+    "symbol": "AAPL",
+    "at": "10:10",
+    "price": 326.68,
+    "or_high": 326.65,
+    "or_low": 323.2,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "ADBE",
+    "at": "10:10",
+    "price": 197.46,
+    "or_high": 197.24,
+    "or_low": 194.89,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "BBY",
+    "at": "10:10",
+    "price": 91.82,
+    "or_high": 91.8,
+    "or_low": 89.94,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "CDNS",
+    "at": "10:10",
+    "price": 314.31,
+    "or_high": 312.89,
+    "or_low": 308.5,
+    "pct_over": 0.45
+   },
+   {
+    "symbol": "DELL",
+    "at": "10:10",
+    "price": 316.74,
+    "or_high": 316.73,
+    "or_low": 311.03,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "GILD",
+    "at": "10:10",
+    "price": 153.12,
+    "or_high": 153.0,
+    "or_low": 151.1,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "HPQ",
+    "at": "10:10",
+    "price": 27.73,
+    "or_high": 27.57,
+    "or_low": 27.27,
+    "pct_over": 0.58
+   },
+   {
+    "symbol": "LI",
+    "at": "10:10",
+    "price": 11.44,
+    "or_high": 11.44,
+    "or_low": 11.3,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "LRCX",
+    "at": "10:10",
+    "price": 185.61,
+    "or_high": 184.98,
+    "or_low": 180.76,
+    "pct_over": 0.34
+   },
+   {
+    "symbol": "PANW",
+    "at": "10:10",
+    "price": 457.33,
+    "or_high": 454.42,
+    "or_low": 445.45,
+    "pct_over": 0.64
+   },
+   {
+    "symbol": "PLTR",
+    "at": "10:10",
+    "price": 181.85,
+    "or_high": 181.53,
+    "or_low": 178.62,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "ROST",
+    "at": "10:10",
+    "price": 194.06,
+    "or_high": 193.6,
+    "or_low": 191.77,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "SNPS",
+    "at": "10:10",
+    "price": 458.73,
+    "or_high": 457.96,
+    "or_low": 452.8,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "TWLO",
+    "at": "10:10",
+    "price": 182.35,
+    "or_high": 181.35,
+    "or_low": 178.5,
+    "pct_over": 0.55
+   },
+   {
+    "symbol": "ZM",
+    "at": "10:10",
+    "price": 89.25,
+    "or_high": 88.82,
+    "or_low": 87.93,
+    "pct_over": 0.48
    }
   ],
-  "n_hits": 23,
+  "n_hits": 38,
   "entries": 1,
   "max_trades": 3
  },
@@ -1776,6 +1896,29 @@
  ],
  "decisions": [
   {
+   "ts": 1797433800,
+   "et": "2026-12-16 10:10",
+   "kind": "busy",
+   "text": "15 more breakouts (AAPL, ADBE, BBY, CDNS, DELL, GILD, HPQ, LI ...) not taken: already in ABBV (one trade at a time)",
+   "symbols": [
+    "AAPL",
+    "ADBE",
+    "BBY",
+    "CDNS",
+    "DELL",
+    "GILD",
+    "HPQ",
+    "LI",
+    "LRCX",
+    "PANW",
+    "PLTR",
+    "ROST",
+    "SNPS",
+    "TWLO",
+    "ZM"
+   ]
+  },
+  {
    "ts": 1797433500,
    "et": "2026-12-16 10:05",
    "kind": "busy",
@@ -2765,15 +2908,6 @@
    "text": "1 more breakout (NKE) not taken: already in AMD (one trade at a time)",
    "symbols": [
     "NKE"
-   ]
-  },
-  {
-   "ts": 1796838300,
-   "et": "2026-12-09 12:45",
-   "kind": "busy",
-   "text": "1 more breakout (HD) not taken: already in AMD (one trade at a time)",
-   "symbols": [
-    "HD"
    ]
   }
  ],
@@ -13062,6 +13196,11 @@
    "ts": 1797433623,
    "equity": 2313.23,
    "spy": 9073.24
+  },
+  {
+   "ts": 1797433935,
+   "equity": 2312.9,
+   "spy": 9102.06
   }
  ],
  "daily": [
@@ -13241,6 +13380,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797433935,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 19.5,
+   "errors": [],
+   "run_id": "49829427498",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797433623,
    "phase": "open",
@@ -13630,29 +13779,19 @@
    "errors": [],
    "run_id": "49622175560",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797361024,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 7.5,
-   "errors": [],
-   "run_id": "49621089208",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797433623,
+  "tick_at": 1797433935,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797433632,
-  "candidates": 16,
-  "charts_fetched": 18,
+  "yahoo_time": 1797433953,
+  "candidates": 46,
+  "charts_fetched": 48,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

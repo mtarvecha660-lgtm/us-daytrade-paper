@@ -1521,7 +1521,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-16",
-  "last_bar_end": 1797433500,
+  "last_bar_end": 1797433800,
   "position": {
    "symbol": "ABBV",
    "qty": 6,
@@ -1572,7 +1572,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 23,
+  "triggers_seen": 38,
   "missed": [
    "CHTR",
    "CI",
@@ -1589,7 +1589,22 @@
    "NEE",
    "REGN",
    "TGT",
-   "JNJ"
+   "JNJ",
+   "AAPL",
+   "ADBE",
+   "BBY",
+   "CDNS",
+   "DELL",
+   "GILD",
+   "HPQ",
+   "LI",
+   "LRCX",
+   "PANW",
+   "PLTR",
+   "ROST",
+   "SNPS",
+   "TWLO",
+   "ZM"
   ],
   "triggered": [
    "ABBV",
@@ -1614,7 +1629,22 @@
    "NEE",
    "REGN",
    "TGT",
-   "JNJ"
+   "JNJ",
+   "AAPL",
+   "ADBE",
+   "BBY",
+   "CDNS",
+   "DELL",
+   "GILD",
+   "HPQ",
+   "LI",
+   "LRCX",
+   "PANW",
+   "PLTR",
+   "ROST",
+   "SNPS",
+   "TWLO",
+   "ZM"
   ],
   "hits": [
    {
@@ -1800,6 +1830,126 @@
     "or_high": 253.65,
     "or_low": 251.34,
     "pct_over": 0.2
+   },
+   {
+    "symbol": "AAPL",
+    "at": "10:10",
+    "price": 326.68,
+    "or_high": 326.65,
+    "or_low": 323.2,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "ADBE",
+    "at": "10:10",
+    "price": 197.46,
+    "or_high": 197.24,
+    "or_low": 194.89,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "BBY",
+    "at": "10:10",
+    "price": 91.82,
+    "or_high": 91.8,
+    "or_low": 89.94,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "CDNS",
+    "at": "10:10",
+    "price": 314.31,
+    "or_high": 312.89,
+    "or_low": 308.5,
+    "pct_over": 0.45
+   },
+   {
+    "symbol": "DELL",
+    "at": "10:10",
+    "price": 316.74,
+    "or_high": 316.73,
+    "or_low": 311.03,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "GILD",
+    "at": "10:10",
+    "price": 153.12,
+    "or_high": 153.0,
+    "or_low": 151.1,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "HPQ",
+    "at": "10:10",
+    "price": 27.73,
+    "or_high": 27.57,
+    "or_low": 27.27,
+    "pct_over": 0.58
+   },
+   {
+    "symbol": "LI",
+    "at": "10:10",
+    "price": 11.44,
+    "or_high": 11.44,
+    "or_low": 11.3,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "LRCX",
+    "at": "10:10",
+    "price": 185.61,
+    "or_high": 184.98,
+    "or_low": 180.76,
+    "pct_over": 0.34
+   },
+   {
+    "symbol": "PANW",
+    "at": "10:10",
+    "price": 457.33,
+    "or_high": 454.42,
+    "or_low": 445.45,
+    "pct_over": 0.64
+   },
+   {
+    "symbol": "PLTR",
+    "at": "10:10",
+    "price": 181.85,
+    "or_high": 181.53,
+    "or_low": 178.62,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "ROST",
+    "at": "10:10",
+    "price": 194.06,
+    "or_high": 193.6,
+    "or_low": 191.77,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "SNPS",
+    "at": "10:10",
+    "price": 458.73,
+    "or_high": 457.96,
+    "or_low": 452.8,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "TWLO",
+    "at": "10:10",
+    "price": 182.35,
+    "or_high": 181.35,
+    "or_low": 178.5,
+    "pct_over": 0.55
+   },
+   {
+    "symbol": "ZM",
+    "at": "10:10",
+    "price": 89.25,
+    "or_high": 88.82,
+    "or_low": 87.93,
+    "pct_over": 0.48
    }
   ]
  },
@@ -1807,8 +1957,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 689.3699951171875,
-  "last_ts": 1797433500
+  "last": 691.5599975585938,
+  "last_ts": 1797433800
  },
  "seen_trades": 0,
  "daily": [
