@@ -1,21 +1,21 @@
 {
- "updated": 1797539349,
- "updated_et": "2026-12-17 15:29 ET",
+ "updated": 1797539660,
+ "updated_et": "2026-12-17 15:34 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 999.83,
-  "equity": 2287.91,
-  "return": -0.771209,
+  "equity": 2288.48,
+  "return": -0.7711520000000001,
   "started": 1793559735
  },
  "spy": {
-  "value": 9455.32,
-  "return": -0.05446800000000007,
+  "value": 9457.62,
+  "return": -0.0542379999999999,
   "start_price": 759.47998046875,
-  "last": 718.4000244140625
+  "last": 718.5750122070312
  },
  "position": {
   "symbol": "HUM",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "SE",
-    "at": "10:15",
-    "price": 72.21,
-    "or_high": 72.0,
-    "or_low": 70.81,
-    "pct_over": 0.29
-   },
    {
     "symbol": "TM",
     "at": "10:15",
@@ -516,9 +508,17 @@
     "or_high": 711.23,
     "or_low": 701.02,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "JNJ",
+    "at": "15:30",
+    "price": 253.12,
+    "or_high": 252.69,
+    "or_low": 250.31,
+    "pct_over": 0.17
    }
   ],
-  "n_hits": 184,
+  "n_hits": 185,
   "entries": 2,
   "max_trades": 3
  },
@@ -2168,6 +2168,15 @@
  ],
  "decisions": [
   {
+   "ts": 1797539400,
+   "et": "2026-12-17 15:30",
+   "kind": "busy",
+   "text": "1 more breakout (JNJ) not taken: already in HUM (one trade at a time)",
+   "symbols": [
+    "JNJ"
+   ]
+  },
+  {
    "ts": 1797539100,
    "et": "2026-12-17 15:25",
    "kind": "busy",
@@ -3148,18 +3157,6 @@
     "scanner": "KKR: the 12:40 bar closed at $86.08, above the 15-min opening range high $86.04 (range 84.75-86.04)",
     "exit": "plan: entry $86.08, stop $85.39 (opening-range midpoint), target $86.77 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on KKR: 20 shares, bound by your position cap (20 x 0.69 = $13.80 at the stop) (limits: max loss 144; position cap 20; max order 92; cash 24)"
-   }
-  },
-  {
-   "ts": 1797443100,
-   "et": "2026-12-16 12:45",
-   "kind": "skip",
-   "text": "MSFT triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "MSFT",
-   "why": {
-    "scanner": "MSFT: the 12:40 bar closed at $425.89, above the 15-min opening range high $425.61 (range 420.40-425.61)",
-    "exit": "plan: entry $425.89, stop $423.00 (opening-range midpoint), target $428.78 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on MSFT: 4 shares, bound by your position cap (4 x 2.89 = $11.56 at the stop) (limits: max loss 34; position cap 4; max order 18; cash 4)"
    }
   }
  ],
@@ -14133,6 +14130,11 @@
    "ts": 1797539349,
    "equity": 2287.91,
    "spy": 9455.32
+  },
+  {
+   "ts": 1797539660,
+   "equity": 2288.48,
+   "spy": 9457.62
   }
  ],
  "daily": [
@@ -14318,6 +14320,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797539660,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.1,
+   "errors": [],
+   "run_id": "50151440156",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797539349,
    "phase": "open",
@@ -14707,29 +14719,19 @@
    "errors": [],
    "run_id": "50110047653",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797527058,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.4,
-   "errors": [],
-   "run_id": "50108921098",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797539349,
+  "tick_at": 1797539660,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797539357,
-  "candidates": 22,
-  "charts_fetched": 24,
+  "yahoo_time": 1797539670,
+  "candidates": 26,
+  "charts_fetched": 28,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
