@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797519300,
+  "last_bar_end": 1797519600,
   "position": {
    "symbol": "NVDA",
    "qty": 12,
@@ -1644,7 +1644,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 64,
+  "triggers_seen": 88,
   "missed": [
    "APO",
    "AXP",
@@ -1666,7 +1666,31 @@
    "SO",
    "T",
    "UBER",
-   "YUM"
+   "YUM",
+   "AMGN",
+   "BX",
+   "CAT",
+   "DAL",
+   "DE",
+   "DG",
+   "F",
+   "GE",
+   "GME",
+   "IONQ",
+   "JPM",
+   "KKR",
+   "MA",
+   "MMM",
+   "MS",
+   "NOC",
+   "ORCL",
+   "REGN",
+   "SCHW",
+   "SLB",
+   "TMUS",
+   "TSM",
+   "V",
+   "VRTX"
   ],
   "triggered": [
    "ADI",
@@ -1732,7 +1756,31 @@
    "SO",
    "T",
    "UBER",
-   "YUM"
+   "YUM",
+   "AMGN",
+   "BX",
+   "CAT",
+   "DAL",
+   "DE",
+   "DG",
+   "F",
+   "GE",
+   "GME",
+   "IONQ",
+   "JPM",
+   "KKR",
+   "MA",
+   "MMM",
+   "MS",
+   "NOC",
+   "ORCL",
+   "REGN",
+   "SCHW",
+   "SLB",
+   "TMUS",
+   "TSM",
+   "V",
+   "VRTX"
   ],
   "hits": [
    {
@@ -2246,6 +2294,198 @@
     "or_high": 164.77,
     "or_low": 163.12,
     "pct_over": 0.13
+   },
+   {
+    "symbol": "AMGN",
+    "at": "10:00",
+    "price": 468.78,
+    "or_high": 467.52,
+    "or_low": 463.29,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "BX",
+    "at": "10:00",
+    "price": 111.25,
+    "or_high": 111.17,
+    "or_low": 109.22,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "CAT",
+    "at": "10:00",
+    "price": 563.81,
+    "or_high": 562.85,
+    "or_low": 558.0,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "DAL",
+    "at": "10:00",
+    "price": 79.43,
+    "or_high": 79.37,
+    "or_low": 78.74,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "DE",
+    "at": "10:00",
+    "price": 609.4,
+    "or_high": 605.76,
+    "or_low": 601.37,
+    "pct_over": 0.6
+   },
+   {
+    "symbol": "DG",
+    "at": "10:00",
+    "price": 138.84,
+    "or_high": 138.73,
+    "or_low": 136.5,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "F",
+    "at": "10:00",
+    "price": 11.6,
+    "or_high": 11.59,
+    "or_low": 11.37,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "GE",
+    "at": "10:00",
+    "price": 324.8,
+    "or_high": 324.0,
+    "or_low": 320.97,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "GME",
+    "at": "10:00",
+    "price": 21.57,
+    "or_high": 21.49,
+    "or_low": 20.78,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "IONQ",
+    "at": "10:00",
+    "price": 32.49,
+    "or_high": 32.49,
+    "or_low": 30.2,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "JPM",
+    "at": "10:00",
+    "price": 295.94,
+    "or_high": 295.9,
+    "or_low": 294.4,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "KKR",
+    "at": "10:00",
+    "price": 88.14,
+    "or_high": 88.07,
+    "or_low": 86.74,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "MA",
+    "at": "10:00",
+    "price": 643.16,
+    "or_high": 642.76,
+    "or_low": 637.92,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "MMM",
+    "at": "10:00",
+    "price": 179.27,
+    "or_high": 179.04,
+    "or_low": 177.09,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "MS",
+    "at": "10:00",
+    "price": 165.43,
+    "or_high": 165.0,
+    "or_low": 163.59,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "NOC",
+    "at": "10:00",
+    "price": 548.58,
+    "or_high": 547.88,
+    "or_low": 537.89,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "ORCL",
+    "at": "10:00",
+    "price": 119.1,
+    "or_high": 118.83,
+    "or_low": 116.49,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "REGN",
+    "at": "10:00",
+    "price": 1031.07,
+    "or_high": 1029.96,
+    "or_low": 1023.0,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "SCHW",
+    "at": "10:00",
+    "price": 91.05,
+    "or_high": 90.94,
+    "or_low": 90.02,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "SLB",
+    "at": "10:00",
+    "price": 42.85,
+    "or_high": 42.83,
+    "or_low": 42.18,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "TMUS",
+    "at": "10:00",
+    "price": 154.66,
+    "or_high": 154.58,
+    "or_low": 152.39,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "TSM",
+    "at": "10:00",
+    "price": 349.93,
+    "or_high": 349.51,
+    "or_low": 343.6,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "V",
+    "at": "10:00",
+    "price": 420.3,
+    "or_high": 419.88,
+    "or_low": 416.39,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "VRTX",
+    "at": "10:00",
+    "price": 518.91,
+    "or_high": 517.3,
+    "or_low": 512.55,
+    "pct_over": 0.31
    }
   ]
  },
@@ -2253,8 +2493,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 710.0700073242188,
-  "last_ts": 1797519300
+  "last": 710.8200073242188,
+  "last_ts": 1797519600
  },
  "seen_trades": 0,
  "daily": [
