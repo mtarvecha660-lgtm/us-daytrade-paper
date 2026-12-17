@@ -1617,7 +1617,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797537600,
+  "last_bar_end": 1797537900,
   "position": {
    "symbol": "HUM",
    "qty": 3,
@@ -3456,8 +3456,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 718.1699829101562,
-  "last_ts": 1797537600
+  "last": 718.344970703125,
+  "last_ts": 1797537900
  },
  "seen_trades": 0,
  "daily": [
