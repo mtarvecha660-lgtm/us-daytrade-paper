@@ -1617,7 +1617,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797529500,
+  "last_bar_end": 1797529800,
   "position": {
    "symbol": "HUM",
    "qty": 3,
@@ -1693,7 +1693,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 170,
+  "triggers_seen": 171,
   "missed": [
    "APO",
    "AXP",
@@ -1815,7 +1815,8 @@
    "ROST",
    "HD",
    "CHTR",
-   "NFLX"
+   "NFLX",
+   "ADBE"
   ],
   "triggered": [
    "ADI",
@@ -1987,7 +1988,8 @@
    "ROST",
    "HD",
    "CHTR",
-   "NFLX"
+   "NFLX",
+   "ADBE"
   ],
   "hits": [
    {
@@ -3349,6 +3351,14 @@
     "or_high": 60.09,
     "or_low": 59.43,
     "pct_over": 0.29
+   },
+   {
+    "symbol": "ADBE",
+    "at": "12:50",
+    "price": 202.79,
+    "or_high": 202.76,
+    "or_low": 200.23,
+    "pct_over": 0.01
    }
   ]
  },
@@ -3356,8 +3366,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 716.1400146484375,
-  "last_ts": 1797529500
+  "last": 716.8200073242188,
+  "last_ts": 1797529800
  },
  "seen_trades": 0,
  "daily": [
