@@ -1,21 +1,21 @@
 {
- "updated": 1797519719,
- "updated_et": "2026-12-17 10:01 ET",
+ "updated": 1797520031,
+ "updated_et": "2026-12-17 10:07 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 700.29,
-  "equity": 2304.49,
-  "return": -0.769551,
+  "equity": 2303.65,
+  "return": -0.769635,
   "started": 1793559735
  },
  "spy": {
-  "value": 9355.55,
-  "return": -0.06444500000000009,
+  "value": 9360.16,
+  "return": -0.06398400000000004,
   "start_price": 759.47998046875,
-  "last": 710.8200073242188
+  "last": 711.1699829101562
  },
  "position": {
   "symbol": "NVDA",
@@ -37,78 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "PLTR",
-    "at": "09:50",
-    "price": 189.9,
-    "or_high": 189.8,
-    "or_low": 186.75,
-    "pct_over": 0.06
-   },
-   {
-    "symbol": "PNC",
-    "at": "09:50",
-    "price": 194.06,
-    "or_high": 193.54,
-    "or_low": 192.62,
-    "pct_over": 0.27
-   },
-   {
-    "symbol": "PSX",
-    "at": "09:50",
-    "price": 239.19,
-    "or_high": 238.43,
-    "or_low": 234.13,
-    "pct_over": 0.32
-   },
-   {
-    "symbol": "SNAP",
-    "at": "09:50",
-    "price": 5.5,
-    "or_high": 5.48,
-    "or_low": 5.36,
-    "pct_over": 0.36
-   },
-   {
-    "symbol": "SNOW",
-    "at": "09:50",
-    "price": 288.53,
-    "or_high": 287.5,
-    "or_low": 282.48,
-    "pct_over": 0.36
-   },
-   {
-    "symbol": "TSLA",
-    "at": "09:50",
-    "price": 377.83,
-    "or_high": 376.08,
-    "or_low": 371.08,
-    "pct_over": 0.47
-   },
-   {
-    "symbol": "TXN",
-    "at": "09:50",
-    "price": 284.46,
-    "or_high": 284.3,
-    "or_low": 279.11,
-    "pct_over": 0.06
-   },
-   {
-    "symbol": "UNH",
-    "at": "09:50",
-    "price": 341.15,
-    "or_high": 341.14,
-    "or_low": 337.17,
-    "pct_over": 0.0
-   },
-   {
-    "symbol": "UPST",
-    "at": "09:50",
-    "price": 17.39,
-    "or_high": 17.22,
-    "or_low": 16.55,
-    "pct_over": 0.99
-   },
    {
     "symbol": "USB",
     "at": "09:50",
@@ -516,9 +444,81 @@
     "or_high": 517.3,
     "or_low": 512.55,
     "pct_over": 0.31
+   },
+   {
+    "symbol": "AAPL",
+    "at": "10:05",
+    "price": 327.38,
+    "or_high": 327.33,
+    "or_low": 324.96,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "HLT",
+    "at": "10:05",
+    "price": 352.59,
+    "or_high": 352.42,
+    "or_low": 348.57,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "LUV",
+    "at": "10:05",
+    "price": 40.95,
+    "or_high": 40.89,
+    "or_low": 40.6,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "MELI",
+    "at": "10:05",
+    "price": 1428.8,
+    "or_high": 1425.0,
+    "or_low": 1406.9,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "NXPI",
+    "at": "10:05",
+    "price": 265.61,
+    "or_high": 265.57,
+    "or_low": 258.73,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "RIOT",
+    "at": "10:05",
+    "price": 18.28,
+    "or_high": 18.16,
+    "or_low": 17.75,
+    "pct_over": 0.69
+   },
+   {
+    "symbol": "SBUX",
+    "at": "10:05",
+    "price": 102.29,
+    "or_high": 102.27,
+    "or_low": 100.11,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "SHOP",
+    "at": "10:05",
+    "price": 165.1,
+    "or_high": 164.58,
+    "or_low": 155.88,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "ZTS",
+    "at": "10:05",
+    "price": 77.22,
+    "or_high": 76.9,
+    "or_low": 75.5,
+    "pct_over": 0.42
    }
   ],
-  "n_hits": 88,
+  "n_hits": 97,
   "entries": 1,
   "max_trades": 3
  },
@@ -2144,6 +2144,23 @@
  ],
  "decisions": [
   {
+   "ts": 1797519900,
+   "et": "2026-12-17 10:05",
+   "kind": "busy",
+   "text": "9 more breakouts (AAPL, HLT, LUV, MELI, NXPI, RIOT, SBUX, SHOP ...) not taken: already in NVDA (one trade at a time)",
+   "symbols": [
+    "AAPL",
+    "HLT",
+    "LUV",
+    "MELI",
+    "NXPI",
+    "RIOT",
+    "SBUX",
+    "SHOP",
+    "ZTS"
+   ]
+  },
+  {
    "ts": 1797519600,
    "et": "2026-12-17 10:00",
    "kind": "busy",
@@ -3141,13 +3158,6 @@
     "PNC",
     "USB"
    ]
-  },
-  {
-   "ts": 1797434400,
-   "et": "2026-12-16 10:20",
-   "kind": "fill",
-   "text": "BUY 2 META filled at $676.92 (next bar's open $676.78 + slippage). Stop $669.02, target $684.14",
-   "symbol": "META"
   }
  ],
  "equity": [
@@ -13810,6 +13820,11 @@
    "ts": 1797519719,
    "equity": 2304.49,
    "spy": 9355.55
+  },
+  {
+   "ts": 1797520031,
+   "equity": 2303.65,
+   "spy": 9360.16
   }
  ],
  "daily": [
@@ -13995,6 +14010,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797520031,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 21.3,
+   "errors": [],
+   "run_id": "50084076041",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797519719,
    "phase": "open",
@@ -14384,29 +14409,19 @@
    "errors": [],
    "run_id": "49877187059",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797446840,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.3,
-   "errors": [],
-   "run_id": "49876103902",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797519719,
+  "tick_at": 1797520031,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797519741,
-  "candidates": 77,
-  "charts_fetched": 79,
+  "yahoo_time": 1797520051,
+  "candidates": 68,
+  "charts_fetched": 70,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.4,
+  "yahoo_lag_min": -0.3,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

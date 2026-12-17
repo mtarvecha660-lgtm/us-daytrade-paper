@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797519600,
+  "last_bar_end": 1797519900,
   "position": {
    "symbol": "NVDA",
    "qty": 12,
@@ -1644,7 +1644,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 88,
+  "triggers_seen": 97,
   "missed": [
    "APO",
    "AXP",
@@ -1690,7 +1690,16 @@
    "TMUS",
    "TSM",
    "V",
-   "VRTX"
+   "VRTX",
+   "AAPL",
+   "HLT",
+   "LUV",
+   "MELI",
+   "NXPI",
+   "RIOT",
+   "SBUX",
+   "SHOP",
+   "ZTS"
   ],
   "triggered": [
    "ADI",
@@ -1780,7 +1789,16 @@
    "TMUS",
    "TSM",
    "V",
-   "VRTX"
+   "VRTX",
+   "AAPL",
+   "HLT",
+   "LUV",
+   "MELI",
+   "NXPI",
+   "RIOT",
+   "SBUX",
+   "SHOP",
+   "ZTS"
   ],
   "hits": [
    {
@@ -2486,6 +2504,78 @@
     "or_high": 517.3,
     "or_low": 512.55,
     "pct_over": 0.31
+   },
+   {
+    "symbol": "AAPL",
+    "at": "10:05",
+    "price": 327.38,
+    "or_high": 327.33,
+    "or_low": 324.96,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "HLT",
+    "at": "10:05",
+    "price": 352.59,
+    "or_high": 352.42,
+    "or_low": 348.57,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "LUV",
+    "at": "10:05",
+    "price": 40.95,
+    "or_high": 40.89,
+    "or_low": 40.6,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "MELI",
+    "at": "10:05",
+    "price": 1428.8,
+    "or_high": 1425.0,
+    "or_low": 1406.9,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "NXPI",
+    "at": "10:05",
+    "price": 265.61,
+    "or_high": 265.57,
+    "or_low": 258.73,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "RIOT",
+    "at": "10:05",
+    "price": 18.28,
+    "or_high": 18.16,
+    "or_low": 17.75,
+    "pct_over": 0.69
+   },
+   {
+    "symbol": "SBUX",
+    "at": "10:05",
+    "price": 102.29,
+    "or_high": 102.27,
+    "or_low": 100.11,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "SHOP",
+    "at": "10:05",
+    "price": 165.1,
+    "or_high": 164.58,
+    "or_low": 155.88,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "ZTS",
+    "at": "10:05",
+    "price": 77.22,
+    "or_high": 76.9,
+    "or_low": 75.5,
+    "pct_over": 0.42
    }
   ]
  },
@@ -2493,8 +2583,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 710.8200073242188,
-  "last_ts": 1797519600
+  "last": 711.1699829101562,
+  "last_ts": 1797519900
  },
  "seen_trades": 0,
  "daily": [
