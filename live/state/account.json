@@ -1617,7 +1617,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797531900,
+  "last_bar_end": 1797532200,
   "position": {
    "symbol": "HUM",
    "qty": 3,
@@ -1693,7 +1693,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 173,
+  "triggers_seen": 176,
   "missed": [
    "APO",
    "AXP",
@@ -1818,7 +1818,10 @@
    "NFLX",
    "ADBE",
    "LRCX",
-   "CRM"
+   "CRM",
+   "LOW",
+   "NKE",
+   "STX"
   ],
   "triggered": [
    "ADI",
@@ -1993,7 +1996,10 @@
    "NFLX",
    "ADBE",
    "LRCX",
-   "CRM"
+   "CRM",
+   "LOW",
+   "NKE",
+   "STX"
   ],
   "hits": [
    {
@@ -3379,6 +3385,30 @@
     "or_high": 158.35,
     "or_low": 155.82,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "LOW",
+    "at": "13:30",
+    "price": 215.12,
+    "or_high": 215.1,
+    "or_low": 212.49,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "NKE",
+    "at": "13:30",
+    "price": 34.1,
+    "or_high": 34.1,
+    "or_low": 33.57,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "STX",
+    "at": "13:30",
+    "price": 624.48,
+    "or_high": 623.05,
+    "or_low": 604.37,
+    "pct_over": 0.23
    }
   ]
  },
@@ -3386,8 +3416,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 717.280517578125,
-  "last_ts": 1797531900
+  "last": 717.6699829101562,
+  "last_ts": 1797532200
  },
  "seen_trades": 0,
  "daily": [
