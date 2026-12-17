@@ -1,6 +1,6 @@
 {
- "updated": 1797518471,
- "updated_et": "2026-12-17 09:41 ET",
+ "updated": 1797518781,
+ "updated_et": "2026-12-17 09:46 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,10 +12,10 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9313.57,
-  "return": -0.06864300000000001,
+  "value": 9322.39,
+  "return": -0.06776100000000007,
   "start_price": 759.47998046875,
-  "last": 707.6300048828125
+  "last": 708.2999877929688
  },
  "position": null,
  "pending": null,
@@ -26,7 +26,7 @@
   "entries": 0,
   "max_trades": 3
  },
- "next_move": "The opening range is still forming (9:30-9:45 AM ET). Watching from the 9:50 bar close.",
+ "next_move": "Flat and watching 234 stocks for a 5-minute close above the opening-range high. 0 of 3 trades used today.",
  "stats": {
   "trades": 66,
   "wins": 30,
@@ -13230,6 +13230,11 @@
    "ts": 1797518471,
    "equity": 2315.93,
    "spy": 9313.57
+  },
+  {
+   "ts": 1797518781,
+   "equity": 2315.93,
+   "spy": 9322.39
   }
  ],
  "daily": [
@@ -13415,6 +13420,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797518781,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 5.3,
+   "errors": [],
+   "run_id": "50079662894",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797518471,
    "phase": "open",
@@ -13804,29 +13819,19 @@
    "errors": [],
    "run_id": "49872844338",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797445589,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.9,
-   "errors": [],
-   "run_id": "49871758157",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797518471,
+  "tick_at": 1797518781,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797518474,
+  "yahoo_time": 1797518783,
   "candidates": 2,
   "charts_fetched": 3,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.0,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
