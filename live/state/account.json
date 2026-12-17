@@ -1617,7 +1617,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797522600,
+  "last_bar_end": 1797523200,
   "position": {
    "symbol": "HUM",
    "qty": 3,
@@ -1693,7 +1693,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 151,
+  "triggers_seen": 152,
   "missed": [
    "APO",
    "AXP",
@@ -1796,7 +1796,8 @@
    "U",
    "DELL",
    "RDDT",
-   "XPEV"
+   "XPEV",
+   "BB"
   ],
   "triggered": [
    "ADI",
@@ -1949,7 +1950,8 @@
    "U",
    "DELL",
    "RDDT",
-   "XPEV"
+   "XPEV",
+   "BB"
   ],
   "hits": [
    {
@@ -3159,6 +3161,14 @@
     "or_high": 8.89,
     "or_low": 8.79,
     "pct_over": 0.0
+   },
+   {
+    "symbol": "BB",
+    "at": "10:55",
+    "price": 11.62,
+    "or_high": 11.6,
+    "or_low": 11.31,
+    "pct_over": 0.17
    }
   ]
  },
@@ -3166,8 +3176,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 712.77001953125,
-  "last_ts": 1797522600
+  "last": 712.1900024414062,
+  "last_ts": 1797523200
  },
  "seen_trades": 0,
  "daily": [
