@@ -1,21 +1,21 @@
 {
- "updated": 1797528622,
- "updated_et": "2026-12-17 12:30 ET",
+ "updated": 1797528935,
+ "updated_et": "2026-12-17 12:35 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 999.83,
-  "equity": 2289.27,
-  "return": -0.771073,
+  "equity": 2291.61,
+  "return": -0.770839,
   "started": 1793559735
  },
  "spy": {
-  "value": 9413.99,
-  "return": -0.058601000000000014,
+  "value": 9416.1,
+  "return": -0.05838999999999994,
   "start_price": 759.47998046875,
-  "last": 715.260009765625
+  "last": 715.4199829101562
  },
  "position": {
   "symbol": "HUM",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "MDB",
-    "at": "10:10",
-    "price": 270.11,
-    "or_high": 269.5,
-    "or_low": 263.33,
-    "pct_over": 0.23
-   },
    {
     "symbol": "MRNA",
     "at": "10:10",
@@ -516,9 +508,17 @@
     "or_high": 231.72,
     "or_low": 228.68,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "ROST",
+    "at": "12:30",
+    "price": 199.15,
+    "or_high": 199.04,
+    "or_low": 196.85,
+    "pct_over": 0.06
    }
   ],
-  "n_hits": 166,
+  "n_hits": 167,
   "entries": 2,
   "max_trades": 3
  },
@@ -2168,6 +2168,15 @@
  ],
  "decisions": [
   {
+   "ts": 1797528600,
+   "et": "2026-12-17 12:30",
+   "kind": "busy",
+   "text": "1 more breakout (ROST) not taken: already in HUM (one trade at a time)",
+   "symbols": [
+    "ROST"
+   ]
+  },
+  {
    "ts": 1797527700,
    "et": "2026-12-17 12:15",
    "kind": "busy",
@@ -3190,18 +3199,6 @@
     "scanner": "AXP: the 11:45 bar closed at $289.89, above the 15-min opening range high $289.50 (range 286.87-289.50)",
     "exit": "plan: entry $289.89, stop $288.18 (opening-range midpoint), target $291.60 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on AXP: 5 shares, bound by your position cap (5 x 1.71 = $8.55 at the stop) (limits: max loss 58; position cap 5; max order 27; cash 7)"
-   }
-  },
-  {
-   "ts": 1797439800,
-   "et": "2026-12-16 11:50",
-   "kind": "skip",
-   "text": "BKNG triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "BKNG",
-   "why": {
-    "scanner": "BKNG: the 11:45 bar closed at $147.33, above the 15-min opening range high $147.07 (range 144.86-147.07)",
-    "exit": "plan: entry $147.33, stop $145.96 (opening-range midpoint), target $148.70 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on BKNG: 11 shares, bound by your position cap (11 x 1.37 = $15.07 at the stop) (limits: max loss 72; position cap 11; max order 54; cash 14)"
    }
   }
  ],
@@ -14005,6 +14002,11 @@
    "ts": 1797528622,
    "equity": 2289.27,
    "spy": 9413.99
+  },
+  {
+   "ts": 1797528935,
+   "equity": 2291.61,
+   "spy": 9416.1
   }
  ],
  "daily": [
@@ -14190,6 +14192,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797528935,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 14.8,
+   "errors": [],
+   "run_id": "50115584559",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797528622,
    "phase": "open",
@@ -14579,23 +14591,13 @@
    "errors": [],
    "run_id": "49954457593",
    "event": "schedule"
-  },
-  {
-   "ts": 1797455770,
-   "phase": "after-close",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "49906811722",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797528622,
+  "tick_at": 1797528935,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797528635,
+  "yahoo_time": 1797528947,
   "candidates": 25,
   "charts_fetched": 27,
   "ok": true,
