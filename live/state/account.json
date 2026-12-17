@@ -1617,7 +1617,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797538800,
+  "last_bar_end": 1797539100,
   "position": {
    "symbol": "HUM",
    "qty": 3,
@@ -1693,7 +1693,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 183,
+  "triggers_seen": 184,
   "missed": [
    "APO",
    "AXP",
@@ -1828,7 +1828,8 @@
    "HPQ",
    "PANW",
    "RGTI",
-   "QBTS"
+   "QBTS",
+   "TMO"
   ],
   "triggered": [
    "ADI",
@@ -2013,7 +2014,8 @@
    "HPQ",
    "PANW",
    "RGTI",
-   "QBTS"
+   "QBTS",
+   "TMO"
   ],
   "hits": [
    {
@@ -3479,6 +3481,14 @@
     "or_high": 9.41,
     "or_low": 9.04,
     "pct_over": 0.27
+   },
+   {
+    "symbol": "TMO",
+    "at": "15:25",
+    "price": 711.88,
+    "or_high": 711.23,
+    "or_low": 701.02,
+    "pct_over": 0.09
    }
   ]
  },
@@ -3486,8 +3496,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 718.280029296875,
-  "last_ts": 1797538800
+  "last": 718.4000244140625,
+  "last_ts": 1797539100
  },
  "seen_trades": 0,
  "daily": [
