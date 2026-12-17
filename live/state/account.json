@@ -1,5 +1,5 @@
 {
- "cash": 2294.5282,
+ "cash": 999.8293,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1617,11 +1617,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797520800,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1797521100,
+  "position": {
    "symbol": "HUM",
    "qty": 3,
+   "entry_fill": 431.5663,
+   "entry_ts": 1797520800,
    "plan": {
     "symbol": "HUM",
     "side": "buy",
@@ -1633,7 +1634,8 @@
     "target": 438.55,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 431.4800109863281
    },
    "why": {
     "scanner": "HUM: the 10:15 bar closed at $431.28, above the 15-min opening range high $429.70 (range 418.32-429.70)",
@@ -1642,9 +1644,9 @@
     "risk": "trader-risk PASS: entry 431.28 (the plan's entry), stop 424.01, target 438.55: risk 7.27 a share; max loss $21.81 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $20.28 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1797520800,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1679,11 +1681,19 @@
     "kind": "entry",
     "max_loss": 21.81,
     "at": "2026-12-17T10:20:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-17",
+    "symbol": "HUM",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 3
    }
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 132,
+  "triggers_seen": 134,
   "missed": [
    "APO",
    "AXP",
@@ -1767,7 +1777,9 @@
    "QCOM",
    "RBLX",
    "SE",
-   "TM"
+   "TM",
+   "KO",
+   "PFE"
   ],
   "triggered": [
    "ADI",
@@ -1901,7 +1913,9 @@
    "HUM",
    "PYPL",
    "SNPS",
-   "TTD"
+   "TTD",
+   "KO",
+   "PFE"
   ],
   "hits": [
    {
@@ -2959,6 +2973,22 @@
     "or_high": 14.56,
     "or_low": 14.31,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "KO",
+    "at": "10:25",
+    "price": 92.86,
+    "or_high": 92.83,
+    "or_low": 91.8,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "PFE",
+    "at": "10:25",
+    "price": 25.69,
+    "or_high": 25.68,
+    "or_low": 25.46,
+    "pct_over": 0.05
    }
   ]
  },
@@ -2966,8 +2996,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 712.0800170898438,
-  "last_ts": 1797520800
+  "last": 711.6900024414062,
+  "last_ts": 1797521100
  },
  "seen_trades": 0,
  "daily": [
