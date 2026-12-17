@@ -1,21 +1,21 @@
 {
- "updated": 1797529251,
- "updated_et": "2026-12-17 12:40 ET",
+ "updated": 1797529570,
+ "updated_et": "2026-12-17 12:46 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 999.83,
-  "equity": 2293.14,
-  "return": -0.770686,
+  "equity": 2292.75,
+  "return": -0.770725,
   "started": 1793559735
  },
  "spy": {
-  "value": 9424.79,
-  "return": -0.05752099999999993,
+  "value": 9425.58,
+  "return": -0.05744199999999999,
   "start_price": 759.47998046875,
-  "last": 716.0800170898438
+  "last": 716.1400146484375
  },
  "position": {
   "symbol": "HUM",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "NCLH",
-    "at": "10:10",
-    "price": 17.93,
-    "or_high": 17.89,
-    "or_low": 17.72,
-    "pct_over": 0.22
-   },
-   {
-    "symbol": "ON",
-    "at": "10:10",
-    "price": 68.1,
-    "or_high": 67.89,
-    "or_low": 66.55,
-    "pct_over": 0.31
-   },
    {
     "symbol": "RIVN",
     "at": "10:10",
@@ -516,9 +500,25 @@
     "or_high": 327.76,
     "or_low": 323.23,
     "pct_over": 0.01
+   },
+   {
+    "symbol": "CHTR",
+    "at": "12:45",
+    "price": 173.62,
+    "or_high": 173.35,
+    "or_low": 169.53,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "NFLX",
+    "at": "12:45",
+    "price": 60.26,
+    "or_high": 60.09,
+    "or_low": 59.43,
+    "pct_over": 0.29
    }
   ],
-  "n_hits": 168,
+  "n_hits": 170,
   "entries": 2,
   "max_trades": 3
  },
@@ -2168,6 +2168,16 @@
  ],
  "decisions": [
   {
+   "ts": 1797529500,
+   "et": "2026-12-17 12:45",
+   "kind": "busy",
+   "text": "2 more breakouts (CHTR, NFLX) not taken: already in HUM (one trade at a time)",
+   "symbols": [
+    "CHTR",
+    "NFLX"
+   ]
+  },
+  {
    "ts": 1797528900,
    "et": "2026-12-17 12:35",
    "kind": "busy",
@@ -3184,18 +3194,6 @@
     "scanner": "AEP: the 11:45 bar closed at $121.96, above the 15-min opening range high $121.79 (range 121.20-121.79)",
     "exit": "plan: entry $121.96, stop $121.49 (opening-range midpoint), target $122.43 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on AEP: 14 shares, bound by your position cap (14 x 0.47 = $6.58 at the stop) (limits: max loss 212; position cap 14; max order 65; cash 17)"
-   }
-  },
-  {
-   "ts": 1797439800,
-   "et": "2026-12-16 11:50",
-   "kind": "skip",
-   "text": "CVNA triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "CVNA",
-   "why": {
-    "scanner": "CVNA: the 11:45 bar closed at $77.14, above the 15-min opening range high $76.94 (range 75.81-76.94)",
-    "exit": "plan: entry $77.14, stop $76.37 (opening-range midpoint), target $77.91 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on CVNA: 22 shares, bound by your position cap (22 x 0.77 = $16.94 at the stop) (limits: max loss 129; position cap 22; max order 103; cash 27)"
    }
   }
  ],
@@ -14009,6 +14007,11 @@
    "ts": 1797529251,
    "equity": 2293.14,
    "spy": 9424.79
+  },
+  {
+   "ts": 1797529570,
+   "equity": 2292.75,
+   "spy": 9425.58
   }
  ],
  "daily": [
@@ -14194,6 +14197,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797529570,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 11.2,
+   "errors": [],
+   "run_id": "50117701208",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797529251,
    "phase": "open",
@@ -14583,29 +14596,19 @@
    "errors": [],
    "run_id": "50067499512",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797495395,
-   "phase": "pre-open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "50008391992",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797529251,
+  "tick_at": 1797529570,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797529265,
-  "candidates": 28,
-  "charts_fetched": 30,
+  "yahoo_time": 1797529579,
+  "candidates": 27,
+  "charts_fetched": 29,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
