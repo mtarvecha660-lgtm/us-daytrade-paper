@@ -1617,7 +1617,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797523800,
+  "last_bar_end": 1797524100,
   "position": {
    "symbol": "HUM",
    "qty": 3,
@@ -1693,7 +1693,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 154,
+  "triggers_seen": 156,
   "missed": [
    "APO",
    "AXP",
@@ -1799,7 +1799,9 @@
    "XPEV",
    "BB",
    "WDC",
-   "TOST"
+   "TOST",
+   "BKNG",
+   "DLTR"
   ],
   "triggered": [
    "ADI",
@@ -1955,7 +1957,9 @@
    "XPEV",
    "BB",
    "WDC",
-   "TOST"
+   "TOST",
+   "BKNG",
+   "DLTR"
   ],
   "hits": [
    {
@@ -3189,6 +3193,22 @@
     "or_high": 32.25,
     "or_low": 31.44,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "BKNG",
+    "at": "11:15",
+    "price": 147.35,
+    "or_high": 147.31,
+    "or_low": 145.22,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "DLTR",
+    "at": "11:15",
+    "price": 146.64,
+    "or_high": 146.02,
+    "or_low": 143.68,
+    "pct_over": 0.42
    }
   ]
  },
@@ -3196,8 +3216,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 713.1599731445312,
-  "last_ts": 1797523800
+  "last": 713.760009765625,
+  "last_ts": 1797524100
  },
  "seen_trades": 0,
  "daily": [

@@ -1,21 +1,21 @@
 {
- "updated": 1797523919,
- "updated_et": "2026-12-17 11:11 ET",
+ "updated": 1797524233,
+ "updated_et": "2026-12-17 11:17 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 999.83,
-  "equity": 2289.36,
-  "return": -0.771064,
+  "equity": 2292.06,
+  "return": -0.770794,
   "started": 1793559735
  },
  "spy": {
-  "value": 9386.35,
-  "return": -0.061365,
+  "value": 9394.25,
+  "return": -0.060575000000000045,
   "start_price": 759.47998046875,
-  "last": 713.1599731445312
+  "last": 713.760009765625
  },
  "position": {
   "symbol": "HUM",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "SBUX",
-    "at": "10:05",
-    "price": 102.29,
-    "or_high": 102.27,
-    "or_low": 100.11,
-    "pct_over": 0.02
-   },
-   {
-    "symbol": "SHOP",
-    "at": "10:05",
-    "price": 165.1,
-    "or_high": 164.58,
-    "or_low": 155.88,
-    "pct_over": 0.31
-   },
    {
     "symbol": "ZTS",
     "at": "10:05",
@@ -516,9 +500,25 @@
     "or_high": 32.25,
     "or_low": 31.44,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "BKNG",
+    "at": "11:15",
+    "price": 147.35,
+    "or_high": 147.31,
+    "or_low": 145.22,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "DLTR",
+    "at": "11:15",
+    "price": 146.64,
+    "or_high": 146.02,
+    "or_low": 143.68,
+    "pct_over": 0.42
    }
   ],
-  "n_hits": 154,
+  "n_hits": 156,
   "entries": 2,
   "max_trades": 3
  },
@@ -2168,6 +2168,16 @@
  ],
  "decisions": [
   {
+   "ts": 1797524100,
+   "et": "2026-12-17 11:15",
+   "kind": "busy",
+   "text": "2 more breakouts (BKNG, DLTR) not taken: already in HUM (one trade at a time)",
+   "symbols": [
+    "BKNG",
+    "DLTR"
+   ]
+  },
+  {
    "ts": 1797523800,
    "et": "2026-12-17 11:10",
    "kind": "busy",
@@ -3198,15 +3208,6 @@
    "text": "1 more breakout (TTD) not taken: already in PEP (one trade at a time)",
    "symbols": [
     "TTD"
-   ]
-  },
-  {
-   "ts": 1797438300,
-   "et": "2026-12-16 11:25",
-   "kind": "busy",
-   "text": "1 more breakout (LULU) not taken: already in PEP (one trade at a time)",
-   "symbols": [
-    "LULU"
    ]
   }
  ],
@@ -13935,6 +13936,11 @@
    "ts": 1797523919,
    "equity": 2289.36,
    "spy": 9386.35
+  },
+  {
+   "ts": 1797524233,
+   "equity": 2292.06,
+   "spy": 9394.25
   }
  ],
  "daily": [
@@ -14120,6 +14126,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797524233,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.3,
+   "errors": [],
+   "run_id": "50098780956",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797523919,
    "phase": "open",
@@ -14509,25 +14525,15 @@
    "errors": [],
    "run_id": "49891508527",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797450948,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.5,
-   "errors": [],
-   "run_id": "49890419181",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797523919,
+  "tick_at": 1797524233,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797523932,
-  "candidates": 29,
-  "charts_fetched": 31,
+  "yahoo_time": 1797524247,
+  "candidates": 31,
+  "charts_fetched": 33,
   "ok": true,
   "errors": [],
   "stale_data": false,
