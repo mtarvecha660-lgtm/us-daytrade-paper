@@ -1617,7 +1617,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797536400,
+  "last_bar_end": 1797536700,
   "position": {
    "symbol": "HUM",
    "qty": 3,
@@ -1693,7 +1693,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 178,
+  "triggers_seen": 179,
   "missed": [
    "APO",
    "AXP",
@@ -1823,7 +1823,8 @@
    "NKE",
    "STX",
    "DASH",
-   "SEDG"
+   "SEDG",
+   "Z"
   ],
   "triggered": [
    "ADI",
@@ -2003,7 +2004,8 @@
    "NKE",
    "STX",
    "DASH",
-   "SEDG"
+   "SEDG",
+   "Z"
   ],
   "hits": [
    {
@@ -3429,6 +3431,14 @@
     "or_high": 19.64,
     "or_low": 19.21,
     "pct_over": 0.25
+   },
+   {
+    "symbol": "Z",
+    "at": "14:45",
+    "price": 27.44,
+    "or_high": 27.39,
+    "or_low": 26.9,
+    "pct_over": 0.19
    }
   ]
  },
@@ -3436,8 +3446,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 716.5999755859375,
-  "last_ts": 1797536400
+  "last": 717.3499755859375,
+  "last_ts": 1797536700
  },
  "seen_trades": 0,
  "daily": [
