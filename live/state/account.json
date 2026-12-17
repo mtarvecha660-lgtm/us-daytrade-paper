@@ -1617,7 +1617,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797521400,
+  "last_bar_end": 1797521700,
   "position": {
    "symbol": "HUM",
    "qty": 3,
@@ -1693,7 +1693,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 138,
+  "triggers_seen": 142,
   "missed": [
    "APO",
    "AXP",
@@ -1783,7 +1783,11 @@
    "BAC",
    "BMY",
    "HAL",
-   "MSFT"
+   "MSFT",
+   "EOG",
+   "JD",
+   "MCD",
+   "VZ"
   ],
   "triggered": [
    "ADI",
@@ -1923,7 +1927,11 @@
    "BAC",
    "BMY",
    "HAL",
-   "MSFT"
+   "MSFT",
+   "EOG",
+   "JD",
+   "MCD",
+   "VZ"
   ],
   "hits": [
    {
@@ -3029,6 +3037,38 @@
     "or_high": 437.02,
     "or_low": 431.2,
     "pct_over": 0.0
+   },
+   {
+    "symbol": "EOG",
+    "at": "10:35",
+    "price": 137.1,
+    "or_high": 136.85,
+    "or_low": 135.57,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "JD",
+    "at": "10:35",
+    "price": 26.42,
+    "or_high": 26.38,
+    "or_low": 26.22,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "MCD",
+    "at": "10:35",
+    "price": 278.03,
+    "or_high": 278.0,
+    "or_low": 274.8,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "VZ",
+    "at": "10:35",
+    "price": 47.9,
+    "or_high": 47.86,
+    "or_low": 47.43,
+    "pct_over": 0.07
    }
   ]
  },
@@ -3036,8 +3076,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 711.9332885742188,
-  "last_ts": 1797521400
+  "last": 711.719970703125,
+  "last_ts": 1797521700
  },
  "seen_trades": 0,
  "daily": [
