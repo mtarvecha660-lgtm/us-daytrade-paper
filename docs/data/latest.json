@@ -1,21 +1,21 @@
 {
- "updated": 1797531442,
- "updated_et": "2026-12-17 13:17 ET",
+ "updated": 1797531755,
+ "updated_et": "2026-12-17 13:22 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 999.83,
-  "equity": 2286.96,
-  "return": -0.771304,
+  "equity": 2284.55,
+  "return": -0.7715449999999999,
   "started": 1793559735
  },
  "spy": {
-  "value": 9437.68,
-  "return": -0.05623199999999995,
+  "value": 9441.66,
+  "return": -0.05583400000000005,
   "start_price": 759.47998046875,
-  "last": 717.0599975585938
+  "last": 717.3618774414062
  },
  "position": {
   "symbol": "HUM",
@@ -555,7 +555,7 @@
   "sortino": -3.0832098346349266,
   "days": 31
  },
- "intraday_max_drawdown": -0.7729368113892996,
+ "intraday_max_drawdown": -0.7731760907315495,
  "trades": [
   {
    "date": "2026-12-17",
@@ -14036,6 +14036,11 @@
    "ts": 1797531442,
    "equity": 2286.96,
    "spy": 9437.68
+  },
+  {
+   "ts": 1797531755,
+   "equity": 2284.55,
+   "spy": 9441.66
   }
  ],
  "daily": [
@@ -14221,6 +14226,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797531755,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 13.1,
+   "errors": [],
+   "run_id": "50125174271",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797531442,
    "phase": "open",
@@ -14610,29 +14625,19 @@
    "errors": [],
    "run_id": "50081820712",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797519092,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 45.6,
-   "errors": [],
-   "run_id": "50080746993",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797531442,
+  "tick_at": 1797531755,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797531451,
-  "candidates": 27,
-  "charts_fetched": 29,
+  "yahoo_time": 1797531767,
+  "candidates": 26,
+  "charts_fetched": 28,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
