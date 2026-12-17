@@ -1617,7 +1617,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797525600,
+  "last_bar_end": 1797525900,
   "position": {
    "symbol": "HUM",
    "qty": 3,
@@ -1693,7 +1693,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 161,
+  "triggers_seen": 163,
   "missed": [
    "APO",
    "AXP",
@@ -1806,7 +1806,9 @@
    "TER",
    "AMAT",
    "IBM",
-   "DXCM"
+   "DXCM",
+   "ISRG",
+   "PEP"
   ],
   "triggered": [
    "ADI",
@@ -1969,7 +1971,9 @@
    "TER",
    "AMAT",
    "IBM",
-   "DXCM"
+   "DXCM",
+   "ISRG",
+   "PEP"
   ],
   "hits": [
    {
@@ -3259,6 +3263,22 @@
     "or_high": 78.75,
     "or_low": 77.31,
     "pct_over": 0.18
+   },
+   {
+    "symbol": "ISRG",
+    "at": "11:45",
+    "price": 410.51,
+    "or_high": 410.3,
+    "or_low": 402.72,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "PEP",
+    "at": "11:45",
+    "price": 136.61,
+    "or_high": 136.58,
+    "or_low": 134.83,
+    "pct_over": 0.02
    }
   ]
  },
@@ -3266,8 +3286,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 714.7999877929688,
-  "last_ts": 1797525600
+  "last": 715.6300048828125,
+  "last_ts": 1797525900
  },
  "seen_trades": 0,
  "daily": [
