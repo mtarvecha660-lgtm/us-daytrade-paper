@@ -1617,7 +1617,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797525000,
+  "last_bar_end": 1797525300,
   "position": {
    "symbol": "HUM",
    "qty": 3,
@@ -1693,7 +1693,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 160,
+  "triggers_seen": 161,
   "missed": [
    "APO",
    "AXP",
@@ -1805,7 +1805,8 @@
    "SYK",
    "TER",
    "AMAT",
-   "IBM"
+   "IBM",
+   "DXCM"
   ],
   "triggered": [
    "ADI",
@@ -1967,7 +1968,8 @@
    "SYK",
    "TER",
    "AMAT",
-   "IBM"
+   "IBM",
+   "DXCM"
   ],
   "hits": [
    {
@@ -3249,6 +3251,14 @@
     "or_high": 270.05,
     "or_low": 265.56,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "DXCM",
+    "at": "11:35",
+    "price": 78.89,
+    "or_high": 78.75,
+    "or_low": 77.31,
+    "pct_over": 0.18
    }
   ]
  },
@@ -3256,8 +3266,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 714.4500122070312,
-  "last_ts": 1797525000
+  "last": 715.0999755859375,
+  "last_ts": 1797525300
  },
  "seen_trades": 0,
  "daily": [
