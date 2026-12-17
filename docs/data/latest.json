@@ -1,21 +1,21 @@
 {
- "updated": 1797524859,
- "updated_et": "2026-12-17 11:27 ET",
+ "updated": 1797525175,
+ "updated_et": "2026-12-17 11:32 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 999.83,
-  "equity": 2295.27,
-  "return": -0.770473,
+  "equity": 2299.83,
+  "return": -0.770017,
   "started": 1793559735
  },
  "spy": {
-  "value": 9399.05,
-  "return": -0.06009500000000012,
+  "value": 9403.33,
+  "return": -0.059667000000000026,
   "start_price": 759.47998046875,
-  "last": 714.125
+  "last": 714.4500122070312
  },
  "position": {
   "symbol": "HUM",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "C",
-    "at": "10:10",
-    "price": 107.19,
-    "or_high": 107.03,
-    "or_low": 106.21,
-    "pct_over": 0.15
-   },
-   {
-    "symbol": "CCL",
-    "at": "10:10",
-    "price": 28.92,
-    "or_high": 28.89,
-    "or_low": 28.61,
-    "pct_over": 0.11
-   },
    {
     "symbol": "ENPH",
     "at": "10:10",
@@ -516,9 +500,25 @@
     "or_high": 254.22,
     "or_low": 247.69,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "AMAT",
+    "at": "11:30",
+    "price": 325.04,
+    "or_high": 324.8,
+    "or_low": 318.15,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "IBM",
+    "at": "11:30",
+    "price": 270.1,
+    "or_high": 270.05,
+    "or_low": 265.56,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 158,
+  "n_hits": 160,
   "entries": 2,
   "max_trades": 3
  },
@@ -2168,6 +2168,16 @@
  ],
  "decisions": [
   {
+   "ts": 1797525000,
+   "et": "2026-12-17 11:30",
+   "kind": "busy",
+   "text": "2 more breakouts (AMAT, IBM) not taken: already in HUM (one trade at a time)",
+   "symbols": [
+    "AMAT",
+    "IBM"
+   ]
+  },
+  {
    "ts": 1797524400,
    "et": "2026-12-17 11:20",
    "kind": "busy",
@@ -3203,13 +3213,6 @@
     "exit": "plan: entry $328.66, stop $327.07 (opening-range midpoint), target $330.25 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on HD: 5 shares, bound by your position cap (5 x 1.59 = $7.95 at the stop) (limits: max loss 62; position cap 5; max order 24; cash 6)"
    }
-  },
-  {
-   "ts": 1797439500,
-   "et": "2026-12-16 11:45",
-   "kind": "exit",
-   "text": "SELL 12 PEP at $136.25: target $136.25 hit (1R). P&L $+7.83 (+1.00R)",
-   "symbol": "PEP"
   }
  ],
  "equity": [
@@ -13952,6 +13955,11 @@
    "ts": 1797524859,
    "equity": 2295.27,
    "spy": 9399.05
+  },
+  {
+   "ts": 1797525175,
+   "equity": 2299.83,
+   "spy": 9403.33
   }
  ],
  "daily": [
@@ -14137,6 +14145,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797525175,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.6,
+   "errors": [],
+   "run_id": "50102232588",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797524859,
    "phase": "open",
@@ -14526,25 +14544,15 @@
    "errors": [],
    "run_id": "49895147839",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797451986,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 8.8,
-   "errors": [],
-   "run_id": "49894034948",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797524859,
+  "tick_at": 1797525175,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797524870,
-  "candidates": 28,
-  "charts_fetched": 30,
+  "yahoo_time": 1797525185,
+  "candidates": 32,
+  "charts_fetched": 34,
   "ok": true,
   "errors": [],
   "stale_data": false,
