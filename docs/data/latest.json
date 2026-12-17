@@ -1,21 +1,21 @@
 {
- "updated": 1797521310,
- "updated_et": "2026-12-17 10:28 ET",
+ "updated": 1797521616,
+ "updated_et": "2026-12-17 10:33 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 999.83,
-  "equity": 2288.04,
-  "return": -0.771196,
+  "equity": 2291.54,
+  "return": -0.770846,
   "started": 1793559735
  },
  "spy": {
-  "value": 9367.01,
-  "return": -0.063299,
+  "value": 9370.21,
+  "return": -0.06297900000000012,
   "start_price": 759.47998046875,
-  "last": 711.6900024414062
+  "last": 711.9332885742188
  },
  "position": {
   "symbol": "HUM",
@@ -37,38 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "JPM",
-    "at": "10:00",
-    "price": 295.94,
-    "or_high": 295.9,
-    "or_low": 294.4,
-    "pct_over": 0.01
-   },
-   {
-    "symbol": "KKR",
-    "at": "10:00",
-    "price": 88.14,
-    "or_high": 88.07,
-    "or_low": 86.74,
-    "pct_over": 0.08
-   },
-   {
-    "symbol": "MA",
-    "at": "10:00",
-    "price": 643.16,
-    "or_high": 642.76,
-    "or_low": 637.92,
-    "pct_over": 0.06
-   },
-   {
-    "symbol": "MMM",
-    "at": "10:00",
-    "price": 179.27,
-    "or_high": 179.04,
-    "or_low": 177.09,
-    "pct_over": 0.13
-   },
    {
     "symbol": "MS",
     "at": "10:00",
@@ -516,9 +484,41 @@
     "or_high": 25.68,
     "or_low": 25.46,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "BAC",
+    "at": "10:30",
+    "price": 45.53,
+    "or_high": 45.43,
+    "or_low": 45.08,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "BMY",
+    "at": "10:30",
+    "price": 53.85,
+    "or_high": 53.71,
+    "or_low": 53.06,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "HAL",
+    "at": "10:30",
+    "price": 28.44,
+    "or_high": 28.41,
+    "or_low": 28.05,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "MSFT",
+    "at": "10:30",
+    "price": 437.03,
+    "or_high": 437.02,
+    "or_low": 431.2,
+    "pct_over": 0.0
    }
   ],
-  "n_hits": 134,
+  "n_hits": 138,
   "entries": 2,
   "max_trades": 3
  },
@@ -2168,6 +2168,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797521400,
+   "et": "2026-12-17 10:30",
+   "kind": "busy",
+   "text": "4 more breakouts (BAC, BMY, HAL, MSFT) not taken: already in HUM (one trade at a time)",
+   "symbols": [
+    "BAC",
+    "BMY",
+    "HAL",
+    "MSFT"
+   ]
+  },
+  {
    "ts": 1797521100,
    "et": "2026-12-17 10:25",
    "kind": "busy",
@@ -3191,16 +3203,6 @@
     "EBAY",
     "ETSY",
     "IBM"
-   ]
-  },
-  {
-   "ts": 1797435900,
-   "et": "2026-12-16 10:45",
-   "kind": "busy",
-   "text": "2 more breakouts (DXCM, HLT) not taken: already in PEP (one trade at a time)",
-   "symbols": [
-    "DXCM",
-    "HLT"
    ]
   }
  ],
@@ -13889,6 +13891,11 @@
    "ts": 1797521310,
    "equity": 2288.04,
    "spy": 9367.01
+  },
+  {
+   "ts": 1797521616,
+   "equity": 2291.54,
+   "spy": 9370.21
   }
  ],
  "daily": [
@@ -14074,6 +14081,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797521616,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.2,
+   "errors": [],
+   "run_id": "50089802223",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797521310,
    "phase": "open",
@@ -14463,25 +14480,15 @@
    "errors": [],
    "run_id": "49882725234",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797448421,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.4,
-   "errors": [],
-   "run_id": "49881610833",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797521310,
+  "tick_at": 1797521616,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797521321,
-  "candidates": 38,
-  "charts_fetched": 40,
+  "yahoo_time": 1797521631,
+  "candidates": 40,
+  "charts_fetched": 42,
   "ok": true,
   "errors": [],
   "stale_data": false,

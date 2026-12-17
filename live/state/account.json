@@ -1617,7 +1617,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797521100,
+  "last_bar_end": 1797521400,
   "position": {
    "symbol": "HUM",
    "qty": 3,
@@ -1693,7 +1693,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 134,
+  "triggers_seen": 138,
   "missed": [
    "APO",
    "AXP",
@@ -1779,7 +1779,11 @@
    "SE",
    "TM",
    "KO",
-   "PFE"
+   "PFE",
+   "BAC",
+   "BMY",
+   "HAL",
+   "MSFT"
   ],
   "triggered": [
    "ADI",
@@ -1915,7 +1919,11 @@
    "SNPS",
    "TTD",
    "KO",
-   "PFE"
+   "PFE",
+   "BAC",
+   "BMY",
+   "HAL",
+   "MSFT"
   ],
   "hits": [
    {
@@ -2989,6 +2997,38 @@
     "or_high": 25.68,
     "or_low": 25.46,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "BAC",
+    "at": "10:30",
+    "price": 45.53,
+    "or_high": 45.43,
+    "or_low": 45.08,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "BMY",
+    "at": "10:30",
+    "price": 53.85,
+    "or_high": 53.71,
+    "or_low": 53.06,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "HAL",
+    "at": "10:30",
+    "price": 28.44,
+    "or_high": 28.41,
+    "or_low": 28.05,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "MSFT",
+    "at": "10:30",
+    "price": 437.03,
+    "or_high": 437.02,
+    "or_low": 431.2,
+    "pct_over": 0.0
    }
   ]
  },
@@ -2996,8 +3036,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 711.6900024414062,
-  "last_ts": 1797521100
+  "last": 711.9332885742188,
+  "last_ts": 1797521400
  },
  "seen_trades": 0,
  "daily": [
