@@ -1,38 +1,23 @@
 {
- "updated": 1797540907,
- "updated_et": "2026-12-17 15:55 ET",
- "phase": "open",
+ "updated": 1797541232,
+ "updated_et": "2026-12-17 16:00 ET",
+ "phase": "after-close",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 999.83,
-  "equity": 2292.53,
-  "return": -0.770747,
+  "cash": 2288.85,
+  "equity": 2288.85,
+  "return": -0.771115,
   "started": 1793559735
  },
  "spy": {
-  "value": 9440.84,
-  "return": -0.055915999999999966,
+  "value": 9441.37,
+  "return": -0.055862999999999885,
   "start_price": 759.47998046875,
-  "last": 717.2999877929688
+  "last": 717.3400268554688
  },
- "position": {
-  "symbol": "HUM",
-  "qty": 3,
-  "entry": 431.5663,
-  "entry_et": "10:20",
-  "stop": 424.01,
-  "target": 438.55,
-  "last": null,
-  "why": {
-   "scanner": "HUM: the 10:15 bar closed at $431.28, above the 15-min opening range high $429.70 (range 418.32-429.70)",
-   "exit": "plan: entry $431.28, stop $424.01 (opening-range midpoint), target $438.55 (1R (one times the risk)), flat by 15:55 ET",
-   "budget": "opening-range breakout on HUM: 3 shares, bound by your position cap (3 x 7.27 = $21.81 at the stop) (limits: max loss 13; position cap 3; max order 18; cash 4)",
-   "risk": "trader-risk PASS: entry 431.28 (the plan's entry), stop 424.01, target 438.55: risk 7.27 a share; max loss $21.81 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $20.28 of $300 daily loss",
-   "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  }
- },
+ "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-17",
@@ -522,23 +507,23 @@
   "entries": 2,
   "max_trades": 3
  },
- "next_move": "Holding 3 HUM bought at $431.57. It sells at the stop $424.01, the target $438.55, or at 15:55 ET, whichever comes first.",
+ "next_move": "Market closed. Next open: Fri Dec 18, 9:30 AM ET (8:00 PM IST). At 9:45 AM ET each of the 234 stocks has its 15-minute opening range; from 9:50 the bot buys the first one whose 5-minute bar CLOSES above its range high (most traded first), stop at the range middle, target 1R, sold by 3:55 PM ET at the latest.",
  "stats": {
-  "trades": 67,
+  "trades": 68,
   "wins": 30,
-  "win_rate": 0.44776119402985076,
-  "avg_r": -0.10577611940298509,
-  "t_stat_r": -0.967035540147931,
-  "net_pnl": -747.16,
-  "profit_factor": 0.6759621472993954,
-  "expectancy_usd": -11.15,
+  "win_rate": 0.4411764705882353,
+  "avg_r": -0.10804411764705885,
+  "t_stat_r": -1.0024027647459746,
+  "net_pnl": -752.84,
+  "profit_factor": 0.6743010910852881,
+  "expectancy_usd": -11.07,
   "avg_win": 51.95,
-  "avg_loss": -62.32,
-  "costs_usd": 125.98,
+  "avg_loss": -60.83,
+  "costs_usd": 126.5,
   "exits": {
    "stop": 28,
    "target": 22,
-   "flat-by": 17
+   "flat-by": 18
   }
  },
  "curve": {
@@ -557,6 +542,30 @@
  },
  "intraday_max_drawdown": -0.7733329626654726,
  "trades": [
+  {
+   "date": "2026-12-17",
+   "symbol": "HUM",
+   "qty": 3,
+   "entry_et": "10:20",
+   "entry_fill": 431.5663,
+   "exit_et": "15:55",
+   "exit_fill": 429.6741,
+   "exit_reason": "flat by 15:55 ET (the skill's flat-by rule)",
+   "stop": 424.01,
+   "target": 438.55,
+   "pnl": -5.68,
+   "r": -0.26,
+   "risk_usd": 21.81,
+   "cost_usd": 0.52,
+   "why": {
+    "scanner": "HUM: the 10:15 bar closed at $431.28, above the 15-min opening range high $429.70 (range 418.32-429.70)",
+    "exit": "plan: entry $431.28, stop $424.01 (opening-range midpoint), target $438.55 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on HUM: 3 shares, bound by your position cap (3 x 7.27 = $21.81 at the stop) (limits: max loss 13; position cap 3; max order 18; cash 4)",
+    "risk": "trader-risk PASS: entry 431.28 (the plan's entry), stop 424.01, target 438.55: risk 7.27 a share; max loss $21.81 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $20.28 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "late": false
+  },
   {
    "date": "2026-12-17",
    "symbol": "NVDA",
@@ -2168,6 +2177,13 @@
  ],
  "decisions": [
   {
+   "ts": 1797540900,
+   "et": "2026-12-17 15:55",
+   "kind": "exit",
+   "text": "SELL 3 HUM at $429.67: flat by 15:55 ET (the skill's flat-by rule). P&L $-5.68 (-0.26R)",
+   "symbol": "HUM"
+  },
+  {
    "ts": 1797539400,
    "et": "2026-12-17 15:30",
    "kind": "busy",
@@ -3145,18 +3161,6 @@
     "scanner": "SONY: the 12:40 bar closed at $24.82, above the 15-min opening range high $24.80 (range 24.56-24.80)",
     "exit": "plan: entry $24.82, stop $24.68 (opening-range midpoint), target $24.96 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on SONY: 69 shares, bound by your position cap (69 x 0.14 = $9.66 at the stop) (limits: max loss 714; position cap 69; max order 322; cash 83)"
-   }
-  },
-  {
-   "ts": 1797443100,
-   "et": "2026-12-16 12:45",
-   "kind": "skip",
-   "text": "KKR triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "KKR",
-   "why": {
-    "scanner": "KKR: the 12:40 bar closed at $86.08, above the 15-min opening range high $86.04 (range 84.75-86.04)",
-    "exit": "plan: entry $86.08, stop $85.39 (opening-range midpoint), target $86.77 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on KKR: 20 shares, bound by your position cap (20 x 0.69 = $13.80 at the stop) (limits: max loss 144; position cap 20; max order 92; cash 24)"
    }
   }
  ],
@@ -14155,6 +14159,11 @@
    "ts": 1797540907,
    "equity": 2292.53,
    "spy": 9440.84
+  },
+  {
+   "ts": 1797541232,
+   "equity": 2288.85,
+   "spy": 9441.37
   }
  ],
  "daily": [
@@ -14340,6 +14349,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797541232,
+   "phase": "after-close",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.0,
+   "errors": [],
+   "run_id": "50156416467",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797540907,
    "phase": "open",
@@ -14729,29 +14748,19 @@
    "errors": [],
    "run_id": "50115584559",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797528622,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 14.4,
-   "errors": [],
-   "run_id": "50114481432",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797540907,
+  "tick_at": 1797541232,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797540910,
+  "yahoo_time": 1797541201,
   "candidates": 21,
   "charts_fetched": 23,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.1,
+  "yahoo_lag_min": null,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
