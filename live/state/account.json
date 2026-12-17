@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797520200,
+  "last_bar_end": 1797520500,
   "position": {
    "symbol": "NVDA",
    "qty": 12,
@@ -1644,7 +1644,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 116,
+  "triggers_seen": 126,
   "missed": [
    "APO",
    "AXP",
@@ -1718,7 +1718,17 @@
    "SWKS",
    "UAL",
    "UPS",
-   "WMT"
+   "WMT",
+   "COST",
+   "ELV",
+   "IDXX",
+   "KLAC",
+   "MU",
+   "PINS",
+   "QCOM",
+   "RBLX",
+   "SE",
+   "TM"
   ],
   "triggered": [
    "ADI",
@@ -1836,7 +1846,17 @@
    "SWKS",
    "UAL",
    "UPS",
-   "WMT"
+   "WMT",
+   "COST",
+   "ELV",
+   "IDXX",
+   "KLAC",
+   "MU",
+   "PINS",
+   "QCOM",
+   "RBLX",
+   "SE",
+   "TM"
   ],
   "hits": [
    {
@@ -2766,6 +2786,86 @@
     "or_high": 118.99,
     "or_low": 118.28,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "COST",
+    "at": "10:15",
+    "price": 1015.74,
+    "or_high": 1015.37,
+    "or_low": 1008.34,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "ELV",
+    "at": "10:15",
+    "price": 362.33,
+    "or_high": 359.96,
+    "or_low": 355.4,
+    "pct_over": 0.66
+   },
+   {
+    "symbol": "IDXX",
+    "at": "10:15",
+    "price": 697.82,
+    "or_high": 696.68,
+    "or_low": 693.13,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "KLAC",
+    "at": "10:15",
+    "price": 149.75,
+    "or_high": 149.68,
+    "or_low": 147.19,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "MU",
+    "at": "10:15",
+    "price": 830.39,
+    "or_high": 829.08,
+    "or_low": 811.67,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "PINS",
+    "at": "10:15",
+    "price": 19.39,
+    "or_high": 19.38,
+    "or_low": 19.02,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "QCOM",
+    "at": "10:15",
+    "price": 166.48,
+    "or_high": 166.01,
+    "or_low": 161.25,
+    "pct_over": 0.28
+   },
+   {
+    "symbol": "RBLX",
+    "at": "10:15",
+    "price": 71.46,
+    "or_high": 71.25,
+    "or_low": 69.74,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "SE",
+    "at": "10:15",
+    "price": 72.21,
+    "or_high": 72.0,
+    "or_low": 70.81,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "TM",
+    "at": "10:15",
+    "price": 202.58,
+    "or_high": 202.48,
+    "or_low": 201.29,
+    "pct_over": 0.05
    }
   ]
  },
@@ -2773,8 +2873,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 712.030029296875,
-  "last_ts": 1797520200
+  "last": 712.5999755859375,
+  "last_ts": 1797520500
  },
  "seen_trades": 0,
  "daily": [

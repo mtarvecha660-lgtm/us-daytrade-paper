@@ -1,21 +1,21 @@
 {
- "updated": 1797520350,
- "updated_et": "2026-12-17 10:12 ET",
+ "updated": 1797520672,
+ "updated_et": "2026-12-17 10:17 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 700.29,
-  "equity": 2305.33,
-  "return": -0.769467,
+  "equity": 2302.33,
+  "return": -0.769767,
   "started": 1793559735
  },
  "spy": {
-  "value": 9371.48,
-  "return": -0.06285200000000002,
+  "value": 9378.98,
+  "return": -0.06210199999999999,
   "start_price": 759.47998046875,
-  "last": 712.030029296875
+  "last": 712.5999755859375
  },
  "position": {
   "symbol": "NVDA",
@@ -37,86 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "MRVL",
-    "at": "09:55",
-    "price": 169.3,
-    "or_high": 168.08,
-    "or_low": 164.66,
-    "pct_over": 0.73
-   },
-   {
-    "symbol": "NEE",
-    "at": "09:55",
-    "price": 80.69,
-    "or_high": 80.47,
-    "or_low": 79.9,
-    "pct_over": 0.28
-   },
-   {
-    "symbol": "RTX",
-    "at": "09:55",
-    "price": 196.71,
-    "or_high": 196.65,
-    "or_low": 195.05,
-    "pct_over": 0.03
-   },
-   {
-    "symbol": "SMCI",
-    "at": "09:55",
-    "price": 24.59,
-    "or_high": 24.44,
-    "or_low": 23.84,
-    "pct_over": 0.63
-   },
-   {
-    "symbol": "SO",
-    "at": "09:55",
-    "price": 91.26,
-    "or_high": 91.11,
-    "or_low": 90.45,
-    "pct_over": 0.17
-   },
-   {
-    "symbol": "T",
-    "at": "09:55",
-    "price": 22.43,
-    "or_high": 22.42,
-    "or_low": 22.25,
-    "pct_over": 0.05
-   },
-   {
-    "symbol": "UBER",
-    "at": "09:55",
-    "price": 59.72,
-    "or_high": 59.57,
-    "or_low": 58.42,
-    "pct_over": 0.25
-   },
-   {
-    "symbol": "YUM",
-    "at": "09:55",
-    "price": 164.99,
-    "or_high": 164.77,
-    "or_low": 163.12,
-    "pct_over": 0.13
-   },
-   {
-    "symbol": "AMGN",
-    "at": "10:00",
-    "price": 468.78,
-    "or_high": 467.52,
-    "or_low": 463.29,
-    "pct_over": 0.27
-   },
-   {
-    "symbol": "BX",
-    "at": "10:00",
-    "price": 111.25,
-    "or_high": 111.17,
-    "or_low": 109.22,
-    "pct_over": 0.07
-   },
    {
     "symbol": "CAT",
     "at": "10:00",
@@ -516,9 +436,89 @@
     "or_high": 118.99,
     "or_low": 118.28,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "COST",
+    "at": "10:15",
+    "price": 1015.74,
+    "or_high": 1015.37,
+    "or_low": 1008.34,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "ELV",
+    "at": "10:15",
+    "price": 362.33,
+    "or_high": 359.96,
+    "or_low": 355.4,
+    "pct_over": 0.66
+   },
+   {
+    "symbol": "IDXX",
+    "at": "10:15",
+    "price": 697.82,
+    "or_high": 696.68,
+    "or_low": 693.13,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "KLAC",
+    "at": "10:15",
+    "price": 149.75,
+    "or_high": 149.68,
+    "or_low": 147.19,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "MU",
+    "at": "10:15",
+    "price": 830.39,
+    "or_high": 829.08,
+    "or_low": 811.67,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "PINS",
+    "at": "10:15",
+    "price": 19.39,
+    "or_high": 19.38,
+    "or_low": 19.02,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "QCOM",
+    "at": "10:15",
+    "price": 166.48,
+    "or_high": 166.01,
+    "or_low": 161.25,
+    "pct_over": 0.28
+   },
+   {
+    "symbol": "RBLX",
+    "at": "10:15",
+    "price": 71.46,
+    "or_high": 71.25,
+    "or_low": 69.74,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "SE",
+    "at": "10:15",
+    "price": 72.21,
+    "or_high": 72.0,
+    "or_low": 70.81,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "TM",
+    "at": "10:15",
+    "price": 202.58,
+    "or_high": 202.48,
+    "or_low": 201.29,
+    "pct_over": 0.05
    }
   ],
-  "n_hits": 116,
+  "n_hits": 126,
   "entries": 1,
   "max_trades": 3
  },
@@ -2144,6 +2144,24 @@
  ],
  "decisions": [
   {
+   "ts": 1797520500,
+   "et": "2026-12-17 10:15",
+   "kind": "busy",
+   "text": "10 more breakouts (COST, ELV, IDXX, KLAC, MU, PINS, QCOM, RBLX ...) not taken: already in NVDA (one trade at a time)",
+   "symbols": [
+    "COST",
+    "ELV",
+    "IDXX",
+    "KLAC",
+    "MU",
+    "PINS",
+    "QCOM",
+    "RBLX",
+    "SE",
+    "TM"
+   ]
+  },
+  {
    "ts": 1797520200,
    "et": "2026-12-17 10:10",
    "kind": "busy",
@@ -3159,18 +3177,6 @@
     "MPC",
     "PG",
     "QCOM"
-   ]
-  },
-  {
-   "ts": 1797435000,
-   "et": "2026-12-16 10:30",
-   "kind": "busy",
-   "text": "4 more breakouts (HAL, IDXX, LLY, MA) not taken: already in META (one trade at a time)",
-   "symbols": [
-    "HAL",
-    "IDXX",
-    "LLY",
-    "MA"
    ]
   }
  ],
@@ -13844,6 +13850,11 @@
    "ts": 1797520350,
    "equity": 2305.33,
    "spy": 9371.48
+  },
+  {
+   "ts": 1797520672,
+   "equity": 2302.33,
+   "spy": 9378.98
   }
  ],
  "daily": [
@@ -14029,6 +14040,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797520672,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 16.4,
+   "errors": [],
+   "run_id": "50086336945",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797520350,
    "phase": "open",
@@ -14418,29 +14439,19 @@
    "errors": [],
    "run_id": "49879383590",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797447469,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.4,
-   "errors": [],
-   "run_id": "49878277950",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797520350,
+  "tick_at": 1797520672,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797520367,
-  "candidates": 75,
-  "charts_fetched": 77,
+  "yahoo_time": 1797520687,
+  "candidates": 55,
+  "charts_fetched": 57,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.3,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
