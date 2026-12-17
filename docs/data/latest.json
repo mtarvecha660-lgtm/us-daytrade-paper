@@ -1,84 +1,42 @@
 {
- "updated": 1797519092,
- "updated_et": "2026-12-17 09:51 ET",
+ "updated": 1797519405,
+ "updated_et": "2026-12-17 09:56 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2315.93,
-  "equity": 2315.93,
-  "return": -0.7684070000000001,
+  "cash": 700.29,
+  "equity": 2312.73,
+  "return": -0.7687269999999999,
   "started": 1793559735
  },
  "spy": {
-  "value": 9344.63,
-  "return": -0.06553700000000007,
+  "value": 9345.68,
+  "return": -0.06543199999999993,
   "start_price": 759.47998046875,
-  "last": 709.989990234375
+  "last": 710.0700073242188
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "NVDA",
   "qty": 12,
-  "plan": {
-   "symbol": "NVDA",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-17",
-   "entry_time": "9:50 AM",
-   "entry": 134.57,
-   "stop": 132.88,
-   "target": 136.26,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 134.637,
+  "entry_et": "09:50",
+  "stop": 132.88,
+  "target": 136.26,
+  "last": null,
   "why": {
    "scanner": "NVDA: the 09:45 bar closed at $134.57, above the 15-min opening range high $134.20 (range 131.57-134.20)",
    "exit": "plan: entry $134.57, stop $132.88 (opening-range midpoint), target $136.26 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on NVDA: 12 shares, bound by your position cap (12 x 1.69 = $20.28 at the stop) (limits: max loss 59; position cap 12; max order 59; cash 15)",
    "risk": "trader-risk PASS: entry 134.57 (the latest price), stop 132.88, target 136.26: risk 1.69 a share; max loss $20.28 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1797519000,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "ADI",
-    "at": "09:50",
-    "price": 353.55,
-    "or_high": 353.45,
-    "or_low": 346.58,
-    "pct_over": 0.03
-   },
-   {
-    "symbol": "AEP",
-    "at": "09:50",
-    "price": 122.2,
-    "or_high": 122.16,
-    "or_low": 121.0,
-    "pct_over": 0.03
-   },
-   {
-    "symbol": "AFRM",
-    "at": "09:50",
-    "price": 67.75,
-    "or_high": 67.67,
-    "or_low": 66.75,
-    "pct_over": 0.12
-   },
-   {
-    "symbol": "AMD",
-    "at": "09:50",
-    "price": 485.43,
-    "or_high": 484.79,
-    "or_low": 471.96,
-    "pct_over": 0.13
-   },
    {
     "symbol": "AMZN",
     "at": "09:50",
@@ -390,13 +348,181 @@
     "or_high": 268.71,
     "or_low": 262.0,
     "pct_over": 0.29
+   },
+   {
+    "symbol": "APO",
+    "at": "09:55",
+    "price": 110.34,
+    "or_high": 110.1,
+    "or_low": 107.57,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "AXP",
+    "at": "09:55",
+    "price": 292.43,
+    "or_high": 292.35,
+    "or_low": 290.1,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "CDNS",
+    "at": "09:55",
+    "price": 319.02,
+    "or_high": 319.0,
+    "or_low": 312.47,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "CHWY",
+    "at": "09:55",
+    "price": 25.75,
+    "or_high": 25.74,
+    "or_low": 25.22,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "COF",
+    "at": "09:55",
+    "price": 165.81,
+    "or_high": 165.75,
+    "or_low": 164.77,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "CVNA",
+    "at": "09:55",
+    "price": 79.26,
+    "or_high": 78.8,
+    "or_low": 77.74,
+    "pct_over": 0.59
+   },
+   {
+    "symbol": "D",
+    "at": "09:55",
+    "price": 63.92,
+    "or_high": 63.8,
+    "or_low": 63.26,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "DIS",
+    "at": "09:55",
+    "price": 126.07,
+    "or_high": 125.75,
+    "or_low": 124.96,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "DUK",
+    "at": "09:55",
+    "price": 124.37,
+    "or_high": 124.06,
+    "or_low": 123.31,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "DUOL",
+    "at": "09:55",
+    "price": 169.83,
+    "or_high": 169.82,
+    "or_low": 165.17,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "LMT",
+    "at": "09:55",
+    "price": 578.73,
+    "or_high": 578.64,
+    "or_low": 573.01,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "MAR",
+    "at": "09:55",
+    "price": 397.32,
+    "or_high": 396.91,
+    "or_low": 392.23,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "MDT",
+    "at": "09:55",
+    "price": 94.48,
+    "or_high": 94.4,
+    "or_low": 93.27,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "MRVL",
+    "at": "09:55",
+    "price": 169.3,
+    "or_high": 168.08,
+    "or_low": 164.66,
+    "pct_over": 0.73
+   },
+   {
+    "symbol": "NEE",
+    "at": "09:55",
+    "price": 80.69,
+    "or_high": 80.47,
+    "or_low": 79.9,
+    "pct_over": 0.28
+   },
+   {
+    "symbol": "RTX",
+    "at": "09:55",
+    "price": 196.71,
+    "or_high": 196.65,
+    "or_low": 195.05,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "SMCI",
+    "at": "09:55",
+    "price": 24.59,
+    "or_high": 24.44,
+    "or_low": 23.84,
+    "pct_over": 0.63
+   },
+   {
+    "symbol": "SO",
+    "at": "09:55",
+    "price": 91.26,
+    "or_high": 91.11,
+    "or_low": 90.45,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "T",
+    "at": "09:55",
+    "price": 22.43,
+    "or_high": 22.42,
+    "or_low": 22.25,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "UBER",
+    "at": "09:55",
+    "price": 59.72,
+    "or_high": 59.57,
+    "or_low": 58.42,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "YUM",
+    "at": "09:55",
+    "price": 164.99,
+    "or_high": 164.77,
+    "or_low": 163.12,
+    "pct_over": 0.13
    }
   ],
-  "n_hits": 43,
+  "n_hits": 64,
   "entries": 1,
   "max_trades": 3
  },
- "next_move": "Buying 12 NVDA at the next bar's open (signal at 09:50 ET). Then: stop $132.88, target $136.26.",
+ "next_move": "Holding 12 NVDA bought at $134.64. It sells at the stop $132.88, the target $136.26, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 66,
   "wins": 30,
@@ -2018,6 +2144,42 @@
  ],
  "decisions": [
   {
+   "ts": 1797519300,
+   "et": "2026-12-17 09:55",
+   "kind": "busy",
+   "text": "21 more breakouts (APO, AXP, CDNS, CHWY, COF, CVNA, D, DIS ...) not taken: already in NVDA (one trade at a time)",
+   "symbols": [
+    "APO",
+    "AXP",
+    "CDNS",
+    "CHWY",
+    "COF",
+    "CVNA",
+    "D",
+    "DIS",
+    "DUK",
+    "DUOL",
+    "LMT",
+    "MAR",
+    "MDT",
+    "MRVL",
+    "NEE",
+    "RTX",
+    "SMCI",
+    "SO",
+    "T",
+    "UBER",
+    "YUM"
+   ]
+  },
+  {
+   "ts": 1797519000,
+   "et": "2026-12-17 09:50",
+   "kind": "fill",
+   "text": "BUY 12 NVDA filled at $134.64 (next bar's open $134.61 + slippage). Stop $132.88, target $136.26",
+   "symbol": "NVDA"
+  },
+  {
    "ts": 1797519000,
    "et": "2026-12-17 09:50",
    "kind": "order",
@@ -2974,24 +3136,6 @@
     "MAR",
     "GME",
     "W"
-   ]
-  },
-  {
-   "ts": 1797434400,
-   "et": "2026-12-16 10:20",
-   "kind": "exit",
-   "text": "SELL 6 ABBV at $281.38: target $281.38 hit (1R). P&L $+10.04 (+0.87R)",
-   "symbol": "ABBV"
-  },
-  {
-   "ts": 1797434100,
-   "et": "2026-12-16 10:15",
-   "kind": "busy",
-   "text": "3 more breakouts (COST, GS, PYPL) not taken: already in ABBV (one trade at a time)",
-   "symbols": [
-    "COST",
-    "GS",
-    "PYPL"
    ]
   }
  ],
@@ -13645,6 +13789,11 @@
    "ts": 1797519092,
    "equity": 2315.93,
    "spy": 9344.63
+  },
+  {
+   "ts": 1797519405,
+   "equity": 2312.73,
+   "spy": 9345.68
   }
  ],
  "daily": [
@@ -13830,6 +13979,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797519405,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 25.2,
+   "errors": [],
+   "run_id": "50081820712",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797519092,
    "phase": "open",
@@ -14219,29 +14378,19 @@
    "errors": [],
    "run_id": "49875021025",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797446218,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.1,
-   "errors": [],
-   "run_id": "49873943794",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797519092,
+  "tick_at": 1797519405,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797519135,
-  "candidates": 123,
-  "charts_fetched": 124,
+  "yahoo_time": 1797519429,
+  "candidates": 96,
+  "charts_fetched": 98,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.7,
+  "yahoo_lag_min": -0.4,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
