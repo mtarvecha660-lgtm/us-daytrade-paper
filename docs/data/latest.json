@@ -1,21 +1,21 @@
 {
- "updated": 1797536829,
- "updated_et": "2026-12-17 14:47 ET",
+ "updated": 1797537140,
+ "updated_et": "2026-12-17 14:52 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 999.83,
-  "equity": 2286.36,
-  "return": -0.7713639999999999,
+  "equity": 2288.37,
+  "return": -0.771163,
   "started": 1793559735
  },
  "spy": {
-  "value": 9441.5,
-  "return": -0.055849999999999955,
+  "value": 9441.24,
+  "return": -0.05587600000000004,
   "start_price": 759.47998046875,
-  "last": 717.3499755859375
+  "last": 717.3300170898438
  },
  "position": {
   "symbol": "HUM",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "KLAC",
-    "at": "10:15",
-    "price": 149.75,
-    "or_high": 149.68,
-    "or_low": 147.19,
-    "pct_over": 0.05
-   },
    {
     "symbol": "MU",
     "at": "10:15",
@@ -516,9 +508,17 @@
     "or_high": 27.39,
     "or_low": 26.9,
     "pct_over": 0.19
+   },
+   {
+    "symbol": "HPQ",
+    "at": "14:50",
+    "price": 29.14,
+    "or_high": 29.13,
+    "or_low": 28.45,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 179,
+  "n_hits": 180,
   "entries": 2,
   "max_trades": 3
  },
@@ -2168,6 +2168,15 @@
  ],
  "decisions": [
   {
+   "ts": 1797537000,
+   "et": "2026-12-17 14:50",
+   "kind": "busy",
+   "text": "1 more breakout (HPQ) not taken: already in HUM (one trade at a time)",
+   "symbols": [
+    "HPQ"
+   ]
+  },
+  {
    "ts": 1797536700,
    "et": "2026-12-17 14:45",
    "kind": "busy",
@@ -3163,18 +3172,6 @@
     "scanner": "ZTS: the 12:15 bar closed at $77.61, above the 15-min opening range high $77.56 (range 76.34-77.56)",
     "exit": "plan: entry $77.61, stop $76.95 (opening-range midpoint), target $78.27 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on ZTS: 22 shares, bound by your position cap (22 x 0.66 = $14.52 at the stop) (limits: max loss 151; position cap 22; max order 103; cash 26)"
-   }
-  },
-  {
-   "ts": 1797440700,
-   "et": "2026-12-16 12:05",
-   "kind": "skip",
-   "text": "BLK triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "BLK",
-   "why": {
-    "scanner": "BLK: the 12:00 bar closed at $1071.16, above the 15-min opening range high $1069.74 (range 1056.60-1069.74)",
-    "exit": "plan: entry $1071.16, stop $1063.17 (opening-range midpoint), target $1079.15 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on BLK: 1 shares, bound by your position cap (1 x 7.99 = $7.99 at the stop) (limits: max loss 12; position cap 1; max order 7; cash 1)"
    }
   }
  ],
@@ -14108,6 +14105,11 @@
    "ts": 1797536829,
    "equity": 2286.36,
    "spy": 9441.5
+  },
+  {
+   "ts": 1797537140,
+   "equity": 2288.37,
+   "spy": 9441.24
   }
  ],
  "daily": [
@@ -14293,6 +14295,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797537140,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.3,
+   "errors": [],
+   "run_id": "50143182958",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797536829,
    "phase": "open",
@@ -14682,29 +14694,19 @@
    "errors": [],
    "run_id": "50101085183",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797524546,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.2,
-   "errors": [],
-   "run_id": "50099926997",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797536829,
+  "tick_at": 1797537140,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797536839,
-  "candidates": 21,
-  "charts_fetched": 23,
+  "yahoo_time": 1797537147,
+  "candidates": 20,
+  "charts_fetched": 22,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
