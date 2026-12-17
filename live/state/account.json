@@ -1617,7 +1617,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797522000,
+  "last_bar_end": 1797522300,
   "position": {
    "symbol": "HUM",
    "qty": 3,
@@ -1693,7 +1693,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 142,
+  "triggers_seen": 148,
   "missed": [
    "APO",
    "AXP",
@@ -1787,7 +1787,13 @@
    "EOG",
    "JD",
    "MCD",
-   "VZ"
+   "VZ",
+   "CI",
+   "CMCSA",
+   "CVS",
+   "FSLR",
+   "RUN",
+   "U"
   ],
   "triggered": [
    "ADI",
@@ -1931,7 +1937,13 @@
    "EOG",
    "JD",
    "MCD",
-   "VZ"
+   "VZ",
+   "CI",
+   "CMCSA",
+   "CVS",
+   "FSLR",
+   "RUN",
+   "U"
   ],
   "hits": [
    {
@@ -3069,6 +3081,54 @@
     "or_high": 47.86,
     "or_low": 47.43,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "CI",
+    "at": "10:45",
+    "price": 251.49,
+    "or_high": 250.5,
+    "or_low": 246.26,
+    "pct_over": 0.4
+   },
+   {
+    "symbol": "CMCSA",
+    "at": "10:45",
+    "price": 25.4,
+    "or_high": 25.31,
+    "or_low": 25.02,
+    "pct_over": 0.36
+   },
+   {
+    "symbol": "CVS",
+    "at": "10:45",
+    "price": 77.02,
+    "or_high": 76.86,
+    "or_low": 76.2,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "FSLR",
+    "at": "10:45",
+    "price": 145.75,
+    "or_high": 145.67,
+    "or_low": 142.74,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "RUN",
+    "at": "10:45",
+    "price": 7.39,
+    "or_high": 7.34,
+    "or_low": 7.16,
+    "pct_over": 0.64
+   },
+   {
+    "symbol": "U",
+    "at": "10:45",
+    "price": 46.85,
+    "or_high": 46.84,
+    "or_low": 45.54,
+    "pct_over": 0.02
    }
   ]
  },
@@ -3076,8 +3136,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 711.5399780273438,
-  "last_ts": 1797522000
+  "last": 712.3300170898438,
+  "last_ts": 1797522300
  },
  "seen_trades": 0,
  "daily": [

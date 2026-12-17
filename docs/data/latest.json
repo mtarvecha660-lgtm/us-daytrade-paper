@@ -1,21 +1,21 @@
 {
- "updated": 1797522266,
- "updated_et": "2026-12-17 10:44 ET",
+ "updated": 1797522582,
+ "updated_et": "2026-12-17 10:49 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 999.83,
-  "equity": 2296.81,
-  "return": -0.770319,
+  "equity": 2295.99,
+  "return": -0.770401,
   "started": 1793559735
  },
  "spy": {
-  "value": 9365.03,
-  "return": -0.06349699999999991,
+  "value": 9375.43,
+  "return": -0.062456999999999985,
   "start_price": 759.47998046875,
-  "last": 711.5399780273438
+  "last": 712.3300170898438
  },
  "position": {
   "symbol": "HUM",
@@ -37,54 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "SCHW",
-    "at": "10:00",
-    "price": 91.05,
-    "or_high": 90.94,
-    "or_low": 90.02,
-    "pct_over": 0.12
-   },
-   {
-    "symbol": "SLB",
-    "at": "10:00",
-    "price": 42.85,
-    "or_high": 42.83,
-    "or_low": 42.18,
-    "pct_over": 0.05
-   },
-   {
-    "symbol": "TMUS",
-    "at": "10:00",
-    "price": 154.66,
-    "or_high": 154.58,
-    "or_low": 152.39,
-    "pct_over": 0.05
-   },
-   {
-    "symbol": "TSM",
-    "at": "10:00",
-    "price": 349.93,
-    "or_high": 349.51,
-    "or_low": 343.6,
-    "pct_over": 0.12
-   },
-   {
-    "symbol": "V",
-    "at": "10:00",
-    "price": 420.3,
-    "or_high": 419.88,
-    "or_low": 416.39,
-    "pct_over": 0.1
-   },
-   {
-    "symbol": "VRTX",
-    "at": "10:00",
-    "price": 518.91,
-    "or_high": 517.3,
-    "or_low": 512.55,
-    "pct_over": 0.31
-   },
    {
     "symbol": "AAPL",
     "at": "10:05",
@@ -516,9 +468,57 @@
     "or_high": 47.86,
     "or_low": 47.43,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "CI",
+    "at": "10:45",
+    "price": 251.49,
+    "or_high": 250.5,
+    "or_low": 246.26,
+    "pct_over": 0.4
+   },
+   {
+    "symbol": "CMCSA",
+    "at": "10:45",
+    "price": 25.4,
+    "or_high": 25.31,
+    "or_low": 25.02,
+    "pct_over": 0.36
+   },
+   {
+    "symbol": "CVS",
+    "at": "10:45",
+    "price": 77.02,
+    "or_high": 76.86,
+    "or_low": 76.2,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "FSLR",
+    "at": "10:45",
+    "price": 145.75,
+    "or_high": 145.67,
+    "or_low": 142.74,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "RUN",
+    "at": "10:45",
+    "price": 7.39,
+    "or_high": 7.34,
+    "or_low": 7.16,
+    "pct_over": 0.64
+   },
+   {
+    "symbol": "U",
+    "at": "10:45",
+    "price": 46.85,
+    "or_high": 46.84,
+    "or_low": 45.54,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 142,
+  "n_hits": 148,
   "entries": 2,
   "max_trades": 3
  },
@@ -2168,6 +2168,20 @@
  ],
  "decisions": [
   {
+   "ts": 1797522300,
+   "et": "2026-12-17 10:45",
+   "kind": "busy",
+   "text": "6 more breakouts (CI, CMCSA, CVS, FSLR, RUN, U) not taken: already in HUM (one trade at a time)",
+   "symbols": [
+    "CI",
+    "CMCSA",
+    "CVS",
+    "FSLR",
+    "RUN",
+    "U"
+   ]
+  },
+  {
    "ts": 1797521700,
    "et": "2026-12-17 10:35",
    "kind": "busy",
@@ -3195,15 +3209,6 @@
    "symbols": [
     "CCL",
     "WMT"
-   ]
-  },
-  {
-   "ts": 1797436500,
-   "et": "2026-12-16 10:55",
-   "kind": "busy",
-   "text": "1 more breakout (NKE) not taken: already in PEP (one trade at a time)",
-   "symbols": [
-    "NKE"
    ]
   }
  ],
@@ -13907,6 +13912,11 @@
    "ts": 1797522266,
    "equity": 2296.81,
    "spy": 9365.03
+  },
+  {
+   "ts": 1797522582,
+   "equity": 2295.99,
+   "spy": 9375.43
   }
  ],
  "daily": [
@@ -14092,6 +14102,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797522582,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 28.3,
+   "errors": [],
+   "run_id": "50093264343",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797522266,
    "phase": "open",
@@ -14481,29 +14501,19 @@
    "errors": [],
    "run_id": "49885998526",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797449359,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.8,
-   "errors": [],
-   "run_id": "49884917003",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797522266,
+  "tick_at": 1797522582,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797522278,
-  "candidates": 33,
-  "charts_fetched": 35,
+  "yahoo_time": 1797522606,
+  "candidates": 40,
+  "charts_fetched": 42,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.4,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
