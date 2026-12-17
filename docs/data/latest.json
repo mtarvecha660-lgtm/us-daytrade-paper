@@ -1,21 +1,21 @@
 {
- "updated": 1797523269,
- "updated_et": "2026-12-17 11:01 ET",
+ "updated": 1797523606,
+ "updated_et": "2026-12-17 11:06 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 999.83,
-  "equity": 2297.2,
-  "return": -0.7702800000000001,
+  "equity": 2293.32,
+  "return": -0.770668,
   "started": 1793559735
  },
  "spy": {
-  "value": 9373.59,
-  "return": -0.06264099999999995,
+  "value": 9379.64,
+  "return": -0.06203600000000009,
   "start_price": 759.47998046875,
-  "last": 712.1900024414062
+  "last": 712.6500244140625
  },
  "position": {
   "symbol": "HUM",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "NXPI",
-    "at": "10:05",
-    "price": 265.61,
-    "or_high": 265.57,
-    "or_low": 258.73,
-    "pct_over": 0.01
-   },
    {
     "symbol": "RIOT",
     "at": "10:05",
@@ -516,9 +508,17 @@
     "or_high": 11.6,
     "or_low": 11.31,
     "pct_over": 0.17
+   },
+   {
+    "symbol": "WDC",
+    "at": "11:05",
+    "price": 376.33,
+    "or_high": 375.99,
+    "or_low": 366.27,
+    "pct_over": 0.09
    }
   ],
-  "n_hits": 152,
+  "n_hits": 153,
   "entries": 2,
   "max_trades": 3
  },
@@ -2168,6 +2168,15 @@
  ],
  "decisions": [
   {
+   "ts": 1797523500,
+   "et": "2026-12-17 11:05",
+   "kind": "busy",
+   "text": "1 more breakout (WDC) not taken: already in HUM (one trade at a time)",
+   "symbols": [
+    "WDC"
+   ]
+  },
+  {
    "ts": 1797522900,
    "et": "2026-12-17 10:55",
    "kind": "busy",
@@ -3199,15 +3208,6 @@
    "symbols": [
     "MMM",
     "UPST"
-   ]
-  },
-  {
-   "ts": 1797437700,
-   "et": "2026-12-16 11:15",
-   "kind": "busy",
-   "text": "1 more breakout (DOCU) not taken: already in PEP (one trade at a time)",
-   "symbols": [
-    "DOCU"
    ]
   }
  ],
@@ -13926,6 +13926,11 @@
    "ts": 1797523269,
    "equity": 2297.2,
    "spy": 9373.59
+  },
+  {
+   "ts": 1797523606,
+   "equity": 2293.32,
+   "spy": 9379.64
   }
  ],
  "daily": [
@@ -14111,6 +14116,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797523606,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.9,
+   "errors": [],
+   "run_id": "50096179067",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797523269,
    "phase": "open",
@@ -14500,29 +14515,19 @@
    "errors": [],
    "run_id": "49889330272",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797450317,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.5,
-   "errors": [],
-   "run_id": "49888241791",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797523269,
+  "tick_at": 1797523606,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797523283,
-  "candidates": 34,
-  "charts_fetched": 36,
+  "yahoo_time": 1797523615,
+  "candidates": 29,
+  "charts_fetched": 31,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
