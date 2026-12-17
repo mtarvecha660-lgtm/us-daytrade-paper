@@ -1,21 +1,21 @@
 {
- "updated": 1797520031,
- "updated_et": "2026-12-17 10:07 ET",
+ "updated": 1797520350,
+ "updated_et": "2026-12-17 10:12 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 700.29,
-  "equity": 2303.65,
-  "return": -0.769635,
+  "equity": 2305.33,
+  "return": -0.769467,
   "started": 1793559735
  },
  "spy": {
-  "value": 9360.16,
-  "return": -0.06398400000000004,
+  "value": 9371.48,
+  "return": -0.06285200000000002,
   "start_price": 759.47998046875,
-  "last": 711.1699829101562
+  "last": 712.030029296875
  },
  "position": {
   "symbol": "NVDA",
@@ -37,158 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "USB",
-    "at": "09:50",
-    "price": 51.31,
-    "or_high": 51.19,
-    "or_low": 50.96,
-    "pct_over": 0.22
-   },
-   {
-    "symbol": "VLO",
-    "at": "09:50",
-    "price": 340.45,
-    "or_high": 339.59,
-    "or_low": 331.05,
-    "pct_over": 0.25
-   },
-   {
-    "symbol": "W",
-    "at": "09:50",
-    "price": 95.09,
-    "or_high": 94.51,
-    "or_low": 93.16,
-    "pct_over": 0.61
-   },
-   {
-    "symbol": "WFC",
-    "at": "09:50",
-    "price": 75.86,
-    "or_high": 75.7,
-    "or_low": 75.03,
-    "pct_over": 0.22
-   },
-   {
-    "symbol": "XOM",
-    "at": "09:50",
-    "price": 149.81,
-    "or_high": 149.48,
-    "or_low": 148.03,
-    "pct_over": 0.22
-   },
-   {
-    "symbol": "ZS",
-    "at": "09:50",
-    "price": 269.5,
-    "or_high": 268.71,
-    "or_low": 262.0,
-    "pct_over": 0.29
-   },
-   {
-    "symbol": "APO",
-    "at": "09:55",
-    "price": 110.34,
-    "or_high": 110.1,
-    "or_low": 107.57,
-    "pct_over": 0.22
-   },
-   {
-    "symbol": "AXP",
-    "at": "09:55",
-    "price": 292.43,
-    "or_high": 292.35,
-    "or_low": 290.1,
-    "pct_over": 0.03
-   },
-   {
-    "symbol": "CDNS",
-    "at": "09:55",
-    "price": 319.02,
-    "or_high": 319.0,
-    "or_low": 312.47,
-    "pct_over": 0.01
-   },
-   {
-    "symbol": "CHWY",
-    "at": "09:55",
-    "price": 25.75,
-    "or_high": 25.74,
-    "or_low": 25.22,
-    "pct_over": 0.02
-   },
-   {
-    "symbol": "COF",
-    "at": "09:55",
-    "price": 165.81,
-    "or_high": 165.75,
-    "or_low": 164.77,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "CVNA",
-    "at": "09:55",
-    "price": 79.26,
-    "or_high": 78.8,
-    "or_low": 77.74,
-    "pct_over": 0.59
-   },
-   {
-    "symbol": "D",
-    "at": "09:55",
-    "price": 63.92,
-    "or_high": 63.8,
-    "or_low": 63.26,
-    "pct_over": 0.19
-   },
-   {
-    "symbol": "DIS",
-    "at": "09:55",
-    "price": 126.07,
-    "or_high": 125.75,
-    "or_low": 124.96,
-    "pct_over": 0.25
-   },
-   {
-    "symbol": "DUK",
-    "at": "09:55",
-    "price": 124.37,
-    "or_high": 124.06,
-    "or_low": 123.31,
-    "pct_over": 0.25
-   },
-   {
-    "symbol": "DUOL",
-    "at": "09:55",
-    "price": 169.83,
-    "or_high": 169.82,
-    "or_low": 165.17,
-    "pct_over": 0.0
-   },
-   {
-    "symbol": "LMT",
-    "at": "09:55",
-    "price": 578.73,
-    "or_high": 578.64,
-    "or_low": 573.01,
-    "pct_over": 0.02
-   },
-   {
-    "symbol": "MAR",
-    "at": "09:55",
-    "price": 397.32,
-    "or_high": 396.91,
-    "or_low": 392.23,
-    "pct_over": 0.1
-   },
-   {
-    "symbol": "MDT",
-    "at": "09:55",
-    "price": 94.48,
-    "or_high": 94.4,
-    "or_low": 93.27,
-    "pct_over": 0.08
-   },
    {
     "symbol": "MRVL",
     "at": "09:55",
@@ -516,9 +364,161 @@
     "or_high": 76.9,
     "or_low": 75.5,
     "pct_over": 0.42
+   },
+   {
+    "symbol": "ANET",
+    "at": "10:10",
+    "price": 213.12,
+    "or_high": 212.84,
+    "or_low": 208.63,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "C",
+    "at": "10:10",
+    "price": 107.19,
+    "or_high": 107.03,
+    "or_low": 106.21,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "CCL",
+    "at": "10:10",
+    "price": 28.92,
+    "or_high": 28.89,
+    "or_low": 28.61,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "ENPH",
+    "at": "10:10",
+    "price": 21.06,
+    "or_high": 21.05,
+    "or_low": 20.76,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "GD",
+    "at": "10:10",
+    "price": 360.06,
+    "or_high": 359.95,
+    "or_low": 356.0,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "HON",
+    "at": "10:10",
+    "price": 218.4,
+    "or_high": 218.27,
+    "or_low": 215.0,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "LI",
+    "at": "10:10",
+    "price": 11.36,
+    "or_high": 11.35,
+    "or_low": 11.28,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "LULU",
+    "at": "10:10",
+    "price": 92.02,
+    "or_high": 91.63,
+    "or_low": 90.25,
+    "pct_over": 0.43
+   },
+   {
+    "symbol": "MCHP",
+    "at": "10:10",
+    "price": 61.99,
+    "or_high": 61.96,
+    "or_low": 60.62,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "MDB",
+    "at": "10:10",
+    "price": 270.11,
+    "or_high": 269.5,
+    "or_low": 263.33,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "MRNA",
+    "at": "10:10",
+    "price": 263.15,
+    "or_high": 262.03,
+    "or_low": 241.57,
+    "pct_over": 0.43
+   },
+   {
+    "symbol": "NCLH",
+    "at": "10:10",
+    "price": 17.93,
+    "or_high": 17.89,
+    "or_low": 17.72,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "ON",
+    "at": "10:10",
+    "price": 68.1,
+    "or_high": 67.89,
+    "or_low": 66.55,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "RIVN",
+    "at": "10:10",
+    "price": 12.08,
+    "or_high": 12.07,
+    "or_low": 11.73,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "SOFI",
+    "at": "10:10",
+    "price": 12.48,
+    "or_high": 12.46,
+    "or_low": 12.23,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "SWKS",
+    "at": "10:10",
+    "price": 81.0,
+    "or_high": 80.84,
+    "or_low": 79.65,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "UAL",
+    "at": "10:10",
+    "price": 105.04,
+    "or_high": 104.82,
+    "or_low": 103.8,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "UPS",
+    "at": "10:10",
+    "price": 109.84,
+    "or_high": 109.72,
+    "or_low": 107.93,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "WMT",
+    "at": "10:10",
+    "price": 119.1,
+    "or_high": 118.99,
+    "or_low": 118.28,
+    "pct_over": 0.09
    }
   ],
-  "n_hits": 97,
+  "n_hits": 116,
   "entries": 1,
   "max_trades": 3
  },
@@ -2144,6 +2144,33 @@
  ],
  "decisions": [
   {
+   "ts": 1797520200,
+   "et": "2026-12-17 10:10",
+   "kind": "busy",
+   "text": "19 more breakouts (ANET, C, CCL, ENPH, GD, HON, LI, LULU ...) not taken: already in NVDA (one trade at a time)",
+   "symbols": [
+    "ANET",
+    "C",
+    "CCL",
+    "ENPH",
+    "GD",
+    "HON",
+    "LI",
+    "LULU",
+    "MCHP",
+    "MDB",
+    "MRNA",
+    "NCLH",
+    "ON",
+    "RIVN",
+    "SOFI",
+    "SWKS",
+    "UAL",
+    "UPS",
+    "WMT"
+   ]
+  },
+  {
    "ts": 1797519900,
    "et": "2026-12-17 10:05",
    "kind": "busy",
@@ -3144,19 +3171,6 @@
     "IDXX",
     "LLY",
     "MA"
-   ]
-  },
-  {
-   "ts": 1797434700,
-   "et": "2026-12-16 10:25",
-   "kind": "busy",
-   "text": "5 more breakouts (BMY, BSX, EXPE, PNC, USB) not taken: already in META (one trade at a time)",
-   "symbols": [
-    "BMY",
-    "BSX",
-    "EXPE",
-    "PNC",
-    "USB"
    ]
   }
  ],
@@ -13825,6 +13839,11 @@
    "ts": 1797520031,
    "equity": 2303.65,
    "spy": 9360.16
+  },
+  {
+   "ts": 1797520350,
+   "equity": 2305.33,
+   "spy": 9371.48
   }
  ],
  "daily": [
@@ -14010,6 +14029,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797520350,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 20.5,
+   "errors": [],
+   "run_id": "50085191804",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797520031,
    "phase": "open",
@@ -14399,25 +14428,15 @@
    "errors": [],
    "run_id": "49878277950",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797447154,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 12.4,
-   "errors": [],
-   "run_id": "49877187059",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797520031,
+  "tick_at": 1797520350,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797520051,
-  "candidates": 68,
-  "charts_fetched": 70,
+  "yahoo_time": 1797520367,
+  "candidates": 75,
+  "charts_fetched": 77,
   "ok": true,
   "errors": [],
   "stale_data": false,

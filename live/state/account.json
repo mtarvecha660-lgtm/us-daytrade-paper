@@ -1593,7 +1593,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797519900,
+  "last_bar_end": 1797520200,
   "position": {
    "symbol": "NVDA",
    "qty": 12,
@@ -1644,7 +1644,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 97,
+  "triggers_seen": 116,
   "missed": [
    "APO",
    "AXP",
@@ -1699,7 +1699,26 @@
    "RIOT",
    "SBUX",
    "SHOP",
-   "ZTS"
+   "ZTS",
+   "ANET",
+   "C",
+   "CCL",
+   "ENPH",
+   "GD",
+   "HON",
+   "LI",
+   "LULU",
+   "MCHP",
+   "MDB",
+   "MRNA",
+   "NCLH",
+   "ON",
+   "RIVN",
+   "SOFI",
+   "SWKS",
+   "UAL",
+   "UPS",
+   "WMT"
   ],
   "triggered": [
    "ADI",
@@ -1798,7 +1817,26 @@
    "RIOT",
    "SBUX",
    "SHOP",
-   "ZTS"
+   "ZTS",
+   "ANET",
+   "C",
+   "CCL",
+   "ENPH",
+   "GD",
+   "HON",
+   "LI",
+   "LULU",
+   "MCHP",
+   "MDB",
+   "MRNA",
+   "NCLH",
+   "ON",
+   "RIVN",
+   "SOFI",
+   "SWKS",
+   "UAL",
+   "UPS",
+   "WMT"
   ],
   "hits": [
    {
@@ -2576,6 +2614,158 @@
     "or_high": 76.9,
     "or_low": 75.5,
     "pct_over": 0.42
+   },
+   {
+    "symbol": "ANET",
+    "at": "10:10",
+    "price": 213.12,
+    "or_high": 212.84,
+    "or_low": 208.63,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "C",
+    "at": "10:10",
+    "price": 107.19,
+    "or_high": 107.03,
+    "or_low": 106.21,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "CCL",
+    "at": "10:10",
+    "price": 28.92,
+    "or_high": 28.89,
+    "or_low": 28.61,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "ENPH",
+    "at": "10:10",
+    "price": 21.06,
+    "or_high": 21.05,
+    "or_low": 20.76,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "GD",
+    "at": "10:10",
+    "price": 360.06,
+    "or_high": 359.95,
+    "or_low": 356.0,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "HON",
+    "at": "10:10",
+    "price": 218.4,
+    "or_high": 218.27,
+    "or_low": 215.0,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "LI",
+    "at": "10:10",
+    "price": 11.36,
+    "or_high": 11.35,
+    "or_low": 11.28,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "LULU",
+    "at": "10:10",
+    "price": 92.02,
+    "or_high": 91.63,
+    "or_low": 90.25,
+    "pct_over": 0.43
+   },
+   {
+    "symbol": "MCHP",
+    "at": "10:10",
+    "price": 61.99,
+    "or_high": 61.96,
+    "or_low": 60.62,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "MDB",
+    "at": "10:10",
+    "price": 270.11,
+    "or_high": 269.5,
+    "or_low": 263.33,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "MRNA",
+    "at": "10:10",
+    "price": 263.15,
+    "or_high": 262.03,
+    "or_low": 241.57,
+    "pct_over": 0.43
+   },
+   {
+    "symbol": "NCLH",
+    "at": "10:10",
+    "price": 17.93,
+    "or_high": 17.89,
+    "or_low": 17.72,
+    "pct_over": 0.22
+   },
+   {
+    "symbol": "ON",
+    "at": "10:10",
+    "price": 68.1,
+    "or_high": 67.89,
+    "or_low": 66.55,
+    "pct_over": 0.31
+   },
+   {
+    "symbol": "RIVN",
+    "at": "10:10",
+    "price": 12.08,
+    "or_high": 12.07,
+    "or_low": 11.73,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "SOFI",
+    "at": "10:10",
+    "price": 12.48,
+    "or_high": 12.46,
+    "or_low": 12.23,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "SWKS",
+    "at": "10:10",
+    "price": 81.0,
+    "or_high": 80.84,
+    "or_low": 79.65,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "UAL",
+    "at": "10:10",
+    "price": 105.04,
+    "or_high": 104.82,
+    "or_low": 103.8,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "UPS",
+    "at": "10:10",
+    "price": 109.84,
+    "or_high": 109.72,
+    "or_low": 107.93,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "WMT",
+    "at": "10:10",
+    "price": 119.1,
+    "or_high": 118.99,
+    "or_low": 118.28,
+    "pct_over": 0.09
    }
   ]
  },
@@ -2583,8 +2773,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 711.1699829101562,
-  "last_ts": 1797519900
+  "last": 712.030029296875,
+  "last_ts": 1797520200
  },
  "seen_trades": 0,
  "daily": [
