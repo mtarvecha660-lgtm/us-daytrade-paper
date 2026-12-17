@@ -1,21 +1,21 @@
 {
- "updated": 1797538407,
- "updated_et": "2026-12-17 15:13 ET",
+ "updated": 1797538721,
+ "updated_et": "2026-12-17 15:18 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 999.83,
-  "equity": 2289.45,
-  "return": -0.771055,
+  "equity": 2288.58,
+  "return": -0.771142,
   "started": 1793559735
  },
  "spy": {
-  "value": 9450.58,
-  "return": -0.054942000000000046,
+  "value": 9454.27,
+  "return": -0.05457299999999998,
   "start_price": 759.47998046875,
-  "last": 718.0399780273438
+  "last": 718.3200073242188
  },
  "position": {
   "symbol": "HUM",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "PINS",
-    "at": "10:15",
-    "price": 19.39,
-    "or_high": 19.38,
-    "or_low": 19.02,
-    "pct_over": 0.03
-   },
    {
     "symbol": "QCOM",
     "at": "10:15",
@@ -516,9 +508,17 @@
     "or_high": 463.59,
     "or_low": 451.73,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "RGTI",
+    "at": "15:15",
+    "price": 11.32,
+    "or_high": 11.29,
+    "or_low": 10.76,
+    "pct_over": 0.26
    }
   ],
-  "n_hits": 181,
+  "n_hits": 182,
   "entries": 2,
   "max_trades": 3
  },
@@ -2168,6 +2168,15 @@
  ],
  "decisions": [
   {
+   "ts": 1797538500,
+   "et": "2026-12-17 15:15",
+   "kind": "busy",
+   "text": "1 more breakout (RGTI) not taken: already in HUM (one trade at a time)",
+   "symbols": [
+    "RGTI"
+   ]
+  },
+  {
    "ts": 1797538200,
    "et": "2026-12-17 15:10",
    "kind": "busy",
@@ -3157,18 +3166,6 @@
     "scanner": "NFLX: the 12:30 bar closed at $59.53, above the 15-min opening range high $59.30 (range 58.53-59.30)",
     "exit": "plan: entry $59.53, stop $58.91 (opening-range midpoint), target $60.15 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on NFLX: 29 shares, bound by your position cap (29 x 0.62 = $17.98 at the stop) (limits: max loss 161; position cap 29; max order 134; cash 35)"
-   }
-  },
-  {
-   "ts": 1797441900,
-   "et": "2026-12-16 12:25",
-   "kind": "skip",
-   "text": "UNH triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "UNH",
-   "why": {
-    "scanner": "UNH: the 12:20 bar closed at $341.88, above the 15-min opening range high $341.29 (range 325.25-341.29)",
-    "exit": "plan: entry $341.88, stop $333.27 (opening-range midpoint), target $350.49 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on UNH: 5 shares, bound by your position cap (5 x 8.61 = $43.05 at the stop) (limits: max loss 11; position cap 5; max order 23; cash 6)"
    }
   }
  ],
@@ -14127,6 +14124,11 @@
    "ts": 1797538407,
    "equity": 2289.45,
    "spy": 9450.58
+  },
+  {
+   "ts": 1797538721,
+   "equity": 2288.58,
+   "spy": 9454.27
   }
  ],
  "daily": [
@@ -14312,6 +14314,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797538721,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.5,
+   "errors": [],
+   "run_id": "50148392070",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797538407,
    "phase": "open",
@@ -14701,25 +14713,15 @@
    "errors": [],
    "run_id": "50106694422",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797526119,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 14.5,
-   "errors": [],
-   "run_id": "50105588146",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797538407,
+  "tick_at": 1797538721,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797538414,
-  "candidates": 24,
-  "charts_fetched": 26,
+  "yahoo_time": 1797538729,
+  "candidates": 25,
+  "charts_fetched": 27,
   "ok": true,
   "errors": [],
   "stale_data": false,
