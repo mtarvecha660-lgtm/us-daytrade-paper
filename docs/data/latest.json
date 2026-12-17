@@ -1,21 +1,21 @@
 {
- "updated": 1797538093,
- "updated_et": "2026-12-17 15:08 ET",
+ "updated": 1797538407,
+ "updated_et": "2026-12-17 15:13 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 999.83,
-  "equity": 2289.51,
-  "return": -0.771049,
+  "equity": 2289.45,
+  "return": -0.771055,
   "started": 1793559735
  },
  "spy": {
-  "value": 9454.6,
-  "return": -0.05453999999999992,
+  "value": 9450.58,
+  "return": -0.054942000000000046,
   "start_price": 759.47998046875,
-  "last": 718.344970703125
+  "last": 718.0399780273438
  },
  "position": {
   "symbol": "HUM",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "MU",
-    "at": "10:15",
-    "price": 830.39,
-    "or_high": 829.08,
-    "or_low": 811.67,
-    "pct_over": 0.16
-   },
    {
     "symbol": "PINS",
     "at": "10:15",
@@ -516,9 +508,17 @@
     "or_high": 29.13,
     "or_low": 28.45,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "PANW",
+    "at": "15:10",
+    "price": 463.84,
+    "or_high": 463.59,
+    "or_low": 451.73,
+    "pct_over": 0.05
    }
   ],
-  "n_hits": 180,
+  "n_hits": 181,
   "entries": 2,
   "max_trades": 3
  },
@@ -2168,6 +2168,15 @@
  ],
  "decisions": [
   {
+   "ts": 1797538200,
+   "et": "2026-12-17 15:10",
+   "kind": "busy",
+   "text": "1 more breakout (PANW) not taken: already in HUM (one trade at a time)",
+   "symbols": [
+    "PANW"
+   ]
+  },
+  {
    "ts": 1797537000,
    "et": "2026-12-17 14:50",
    "kind": "busy",
@@ -3160,18 +3169,6 @@
     "scanner": "UNH: the 12:20 bar closed at $341.88, above the 15-min opening range high $341.29 (range 325.25-341.29)",
     "exit": "plan: entry $341.88, stop $333.27 (opening-range midpoint), target $350.49 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on UNH: 5 shares, bound by your position cap (5 x 8.61 = $43.05 at the stop) (limits: max loss 11; position cap 5; max order 23; cash 6)"
-   }
-  },
-  {
-   "ts": 1797441600,
-   "et": "2026-12-16 12:20",
-   "kind": "skip",
-   "text": "ZTS triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "ZTS",
-   "why": {
-    "scanner": "ZTS: the 12:15 bar closed at $77.61, above the 15-min opening range high $77.56 (range 76.34-77.56)",
-    "exit": "plan: entry $77.61, stop $76.95 (opening-range midpoint), target $78.27 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on ZTS: 22 shares, bound by your position cap (22 x 0.66 = $14.52 at the stop) (limits: max loss 151; position cap 22; max order 103; cash 26)"
    }
   }
  ],
@@ -14125,6 +14122,11 @@
    "ts": 1797538093,
    "equity": 2289.51,
    "spy": 9454.6
+  },
+  {
+   "ts": 1797538407,
+   "equity": 2289.45,
+   "spy": 9450.58
   }
  ],
  "daily": [
@@ -14310,6 +14312,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797538407,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.5,
+   "errors": [],
+   "run_id": "50147357898",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797538093,
    "phase": "open",
@@ -14699,29 +14711,19 @@
    "errors": [],
    "run_id": "50105588146",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797525807,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.5,
-   "errors": [],
-   "run_id": "50104477706",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797538093,
+  "tick_at": 1797538407,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797538105,
-  "candidates": 25,
-  "charts_fetched": 27,
+  "yahoo_time": 1797538414,
+  "candidates": 24,
+  "charts_fetched": 26,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

@@ -1617,7 +1617,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797537900,
+  "last_bar_end": 1797538200,
   "position": {
    "symbol": "HUM",
    "qty": 3,
@@ -1693,7 +1693,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 180,
+  "triggers_seen": 181,
   "missed": [
    "APO",
    "AXP",
@@ -1825,7 +1825,8 @@
    "DASH",
    "SEDG",
    "Z",
-   "HPQ"
+   "HPQ",
+   "PANW"
   ],
   "triggered": [
    "ADI",
@@ -2007,7 +2008,8 @@
    "DASH",
    "SEDG",
    "Z",
-   "HPQ"
+   "HPQ",
+   "PANW"
   ],
   "hits": [
    {
@@ -3449,6 +3451,14 @@
     "or_high": 29.13,
     "or_low": 28.45,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "PANW",
+    "at": "15:10",
+    "price": 463.84,
+    "or_high": 463.59,
+    "or_low": 451.73,
+    "pct_over": 0.05
    }
   ]
  },
@@ -3456,8 +3466,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 718.344970703125,
-  "last_ts": 1797537900
+  "last": 718.0399780273438,
+  "last_ts": 1797538200
  },
  "seen_trades": 0,
  "daily": [
