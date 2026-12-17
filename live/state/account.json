@@ -1617,7 +1617,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-17",
-  "last_bar_end": 1797531600,
+  "last_bar_end": 1797531900,
   "position": {
    "symbol": "HUM",
    "qty": 3,
@@ -1693,7 +1693,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 172,
+  "triggers_seen": 173,
   "missed": [
    "APO",
    "AXP",
@@ -1817,7 +1817,8 @@
    "CHTR",
    "NFLX",
    "ADBE",
-   "LRCX"
+   "LRCX",
+   "CRM"
   ],
   "triggered": [
    "ADI",
@@ -1991,7 +1992,8 @@
    "CHTR",
    "NFLX",
    "ADBE",
-   "LRCX"
+   "LRCX",
+   "CRM"
   ],
   "hits": [
    {
@@ -3369,6 +3371,14 @@
     "or_high": 198.75,
     "or_low": 194.24,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "CRM",
+    "at": "13:25",
+    "price": 158.37,
+    "or_high": 158.35,
+    "or_low": 155.82,
+    "pct_over": 0.01
    }
   ]
  },
@@ -3376,8 +3386,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 717.3618774414062,
-  "last_ts": 1797531600
+  "last": 717.280517578125,
+  "last_ts": 1797531900
  },
  "seen_trades": 0,
  "daily": [

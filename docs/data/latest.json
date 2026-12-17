@@ -1,21 +1,21 @@
 {
- "updated": 1797531755,
- "updated_et": "2026-12-17 13:22 ET",
+ "updated": 1797532068,
+ "updated_et": "2026-12-17 13:27 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 999.83,
-  "equity": 2284.55,
-  "return": -0.7715449999999999,
+  "equity": 2285.25,
+  "return": -0.771475,
   "started": 1793559735
  },
  "spy": {
-  "value": 9441.66,
-  "return": -0.05583400000000005,
+  "value": 9440.59,
+  "return": -0.05594100000000002,
   "start_price": 759.47998046875,
-  "last": 717.3618774414062
+  "last": 717.280517578125
  },
  "position": {
   "symbol": "HUM",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-17",
   "hits": [
-   {
-    "symbol": "SWKS",
-    "at": "10:10",
-    "price": 81.0,
-    "or_high": 80.84,
-    "or_low": 79.65,
-    "pct_over": 0.2
-   },
    {
     "symbol": "UAL",
     "at": "10:10",
@@ -516,9 +508,17 @@
     "or_high": 198.75,
     "or_low": 194.24,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "CRM",
+    "at": "13:25",
+    "price": 158.37,
+    "or_high": 158.35,
+    "or_low": 155.82,
+    "pct_over": 0.01
    }
   ],
-  "n_hits": 172,
+  "n_hits": 173,
   "entries": 2,
   "max_trades": 3
  },
@@ -2168,6 +2168,15 @@
  ],
  "decisions": [
   {
+   "ts": 1797531900,
+   "et": "2026-12-17 13:25",
+   "kind": "busy",
+   "text": "1 more breakout (CRM) not taken: already in HUM (one trade at a time)",
+   "symbols": [
+    "CRM"
+   ]
+  },
+  {
    "ts": 1797530700,
    "et": "2026-12-17 13:05",
    "kind": "busy",
@@ -3176,18 +3185,6 @@
     "scanner": "GOOGL: the 11:50 bar closed at $263.58, above the 15-min opening range high $263.39 (range 260.37-263.39)",
     "exit": "plan: entry $263.58, stop $261.88 (opening-range midpoint), target $265.28 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on GOOGL: 6 shares, bound by your position cap (6 x 1.70 = $10.20 at the stop) (limits: max loss 58; position cap 6; max order 30; cash 7)"
-   }
-  },
-  {
-   "ts": 1797439800,
-   "et": "2026-12-16 11:50",
-   "kind": "skip",
-   "text": "PATH triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "PATH",
-   "why": {
-    "scanner": "PATH: the 11:45 bar closed at $9.09, above the 15-min opening range high $9.06 (range 8.95-9.06)",
-    "exit": "plan: entry $9.09, stop $9.00 (opening-range midpoint), target $9.18 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on PATH: 191 shares, bound by your position cap (191 x 0.09 = $17.19 at the stop) (limits: max loss 1111; position cap 191; max order 880; cash 229)"
    }
   }
  ],
@@ -14041,6 +14038,11 @@
    "ts": 1797531755,
    "equity": 2284.55,
    "spy": 9441.66
+  },
+  {
+   "ts": 1797532068,
+   "equity": 2285.25,
+   "spy": 9440.59
   }
  ],
  "daily": [
@@ -14226,6 +14228,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797532068,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 17.1,
+   "errors": [],
+   "run_id": "50126245943",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797531755,
    "phase": "open",
@@ -14615,25 +14627,15 @@
    "errors": [],
    "run_id": "50082925880",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797519405,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 25.2,
-   "errors": [],
-   "run_id": "50081820712",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797531755,
+  "tick_at": 1797532068,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797531767,
-  "candidates": 26,
-  "charts_fetched": 28,
+  "yahoo_time": 1797532082,
+  "candidates": 30,
+  "charts_fetched": 32,
   "ok": true,
   "errors": [],
   "stale_data": false,
