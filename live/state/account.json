@@ -1665,7 +1665,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797608400,
+  "last_bar_end": 1797608700,
   "position": {
    "symbol": "XOM",
    "qty": 11,
@@ -3166,8 +3166,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 722.1649780273438,
-  "last_ts": 1797608400
+  "last": 722.489990234375,
+  "last_ts": 1797608700
  },
  "seen_trades": 0,
  "daily": [
