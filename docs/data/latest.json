@@ -1,108 +1,42 @@
 {
- "updated": 1797606775,
- "updated_et": "2026-12-18 10:12 ET",
+ "updated": 1797607093,
+ "updated_et": "2026-12-18 10:18 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2280.37,
-  "equity": 2280.37,
-  "return": -0.771963,
+  "cash": 604.84,
+  "equity": 2279.04,
+  "return": -0.772096,
   "started": 1793559735
  },
  "spy": {
-  "value": 9461.24,
-  "return": -0.053876000000000035,
+  "value": 9465.06,
+  "return": -0.05349400000000004,
   "start_price": 759.47998046875,
-  "last": 718.8499755859375
+  "last": 719.1400146484375
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "XOM",
   "qty": 11,
-  "plan": {
-   "symbol": "XOM",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-18",
-   "entry_time": "10:10 AM",
-   "entry": 152.26,
-   "stop": 151.68,
-   "target": 152.84,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 152.3205,
+  "entry_et": "10:10",
+  "stop": 151.68,
+  "target": 152.84,
+  "last": null,
   "why": {
    "scanner": "XOM: the 10:05 bar closed at $152.26, above the 15-min opening range high $152.21 (range 151.16-152.21)",
    "exit": "plan: entry $152.26, stop $151.68 (opening-range midpoint), target $152.84 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on XOM: 11 shares, bound by your position cap (11 x 0.58 = $6.38 at the stop) (limits: max loss 172; position cap 11; max order 52; cash 13)",
    "risk": "trader-risk PASS: entry 152.26 (the plan's entry), stop 151.68, target 152.84: risk 0.58 a share; max loss $6.38 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $7.86 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1797606600,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "TOST",
-    "at": "09:50",
-    "price": 33.12,
-    "or_high": 32.86,
-    "or_low": 32.18,
-    "pct_over": 0.79
-   },
-   {
-    "symbol": "TSLA",
-    "at": "09:50",
-    "price": 391.29,
-    "or_high": 387.03,
-    "or_low": 374.59,
-    "pct_over": 1.1
-   },
-   {
-    "symbol": "TTD",
-    "at": "09:50",
-    "price": 15.13,
-    "or_high": 15.01,
-    "or_low": 14.61,
-    "pct_over": 0.8
-   },
-   {
-    "symbol": "U",
-    "at": "09:50",
-    "price": 49.05,
-    "or_high": 48.55,
-    "or_low": 47.1,
-    "pct_over": 1.03
-   },
-   {
-    "symbol": "UAL",
-    "at": "09:50",
-    "price": 106.12,
-    "or_high": 105.76,
-    "or_low": 104.48,
-    "pct_over": 0.34
-   },
-   {
-    "symbol": "V",
-    "at": "09:50",
-    "price": 428.29,
-    "or_high": 426.64,
-    "or_low": 424.45,
-    "pct_over": 0.38
-   },
-   {
-    "symbol": "YUM",
-    "at": "09:50",
-    "price": 165.66,
-    "or_high": 165.59,
-    "or_low": 163.9,
-    "pct_over": 0.04
-   },
    {
     "symbol": "Z",
     "at": "09:50",
@@ -526,13 +460,69 @@
     "or_high": 152.21,
     "or_low": 151.16,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "CI",
+    "at": "10:15",
+    "price": 255.07,
+    "or_high": 254.79,
+    "or_low": 253.29,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "CRWD",
+    "at": "10:15",
+    "price": 257.51,
+    "or_high": 257.13,
+    "or_low": 246.86,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "MMM",
+    "at": "10:15",
+    "price": 185.33,
+    "or_high": 185.0,
+    "or_low": 182.06,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "PANW",
+    "at": "10:15",
+    "price": 496.01,
+    "or_high": 495.44,
+    "or_low": 479.68,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "SCHW",
+    "at": "10:15",
+    "price": 92.73,
+    "or_high": 92.71,
+    "or_low": 92.25,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "SNOW",
+    "at": "10:15",
+    "price": 294.9,
+    "or_high": 294.4,
+    "or_low": 280.5,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "ZS",
+    "at": "10:15",
+    "price": 287.24,
+    "or_high": 286.77,
+    "or_low": 277.47,
+    "pct_over": 0.16
    }
   ],
-  "n_hits": 117,
+  "n_hits": 124,
   "entries": 2,
   "max_trades": 3
  },
- "next_move": "Buying 11 XOM at the next bar's open (signal at 10:10 ET). Then: stop $151.68, target $152.84.",
+ "next_move": "Holding 11 XOM bought at $152.32. It sells at the stop $151.68, the target $152.84, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 69,
   "wins": 30,
@@ -565,7 +555,7 @@
   "sortino": -1.8232822188709783,
   "days": 32
  },
- "intraday_max_drawdown": -0.7735911063542069,
+ "intraday_max_drawdown": -0.7737231567795979,
  "trades": [
   {
    "date": "2026-12-18",
@@ -2226,6 +2216,28 @@
  ],
  "decisions": [
   {
+   "ts": 1797606900,
+   "et": "2026-12-18 10:15",
+   "kind": "busy",
+   "text": "7 more breakouts (CI, CRWD, MMM, PANW, SCHW, SNOW, ZS) not taken: already in XOM (one trade at a time)",
+   "symbols": [
+    "CI",
+    "CRWD",
+    "MMM",
+    "PANW",
+    "SCHW",
+    "SNOW",
+    "ZS"
+   ]
+  },
+  {
+   "ts": 1797606600,
+   "et": "2026-12-18 10:10",
+   "kind": "fill",
+   "text": "BUY 11 XOM filled at $152.32 (next bar's open $152.29 + slippage). Stop $151.68, target $152.84",
+   "symbol": "XOM"
+  },
+  {
    "ts": 1797606600,
    "et": "2026-12-18 10:10",
    "kind": "order",
@@ -3287,30 +3299,6 @@
     "scanner": "C: the 13:35 bar closed at $105.03, above the 15-min opening range high $104.72 (range 103.86-104.72)",
     "exit": "plan: entry $105.03, stop $104.29 (opening-range midpoint), target $105.77 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on C: 16 shares, bound by your position cap (16 x 0.74 = $11.84 at the stop) (limits: max loss 135; position cap 16; max order 76; cash 19)"
-   }
-  },
-  {
-   "ts": 1797446400,
-   "et": "2026-12-16 13:40",
-   "kind": "skip",
-   "text": "ANET triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "ANET",
-   "why": {
-    "scanner": "ANET: the 13:35 bar closed at $201.82, above the 15-min opening range high $201.35 (range 196.56-201.35)",
-    "exit": "plan: entry $201.82, stop $198.95 (opening-range midpoint), target $204.69 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on ANET: 8 shares, bound by your position cap (8 x 2.87 = $22.96 at the stop) (limits: max loss 34; position cap 8; max order 39; cash 10)"
-   }
-  },
-  {
-   "ts": 1797446400,
-   "et": "2026-12-16 13:40",
-   "kind": "skip",
-   "text": "AMD triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "AMD",
-   "why": {
-    "scanner": "AMD: the 13:35 bar closed at $446.11, above the 15-min opening range high $445.78 (range 435.42-445.78)",
-    "exit": "plan: entry $446.11, stop $440.60 (opening-range midpoint), target $451.62 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on AMD: 3 shares, bound by your position cap (3 x 5.51 = $16.53 at the stop) (limits: max loss 18; position cap 3; max order 17; cash 4)"
    }
   }
  ],
@@ -14364,6 +14352,11 @@
    "ts": 1797606775,
    "equity": 2280.37,
    "spy": 9461.24
+  },
+  {
+   "ts": 1797607093,
+   "equity": 2279.04,
+   "spy": 9465.06
   }
  ],
  "daily": [
@@ -14555,6 +14548,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797607093,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 18.7,
+   "errors": [],
+   "run_id": "50324825903",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797606775,
    "phase": "open",
@@ -14944,25 +14947,15 @@
    "errors": [],
    "run_id": "50133685385",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797533983,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.0,
-   "errors": [],
-   "run_id": "50132609763",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797606775,
+  "tick_at": 1797607093,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797606792,
-  "candidates": 66,
-  "charts_fetched": 68,
+  "yahoo_time": 1797607110,
+  "candidates": 46,
+  "charts_fetched": 48,
   "ok": true,
   "errors": [],
   "stale_data": false,
