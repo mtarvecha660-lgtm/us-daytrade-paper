@@ -1,6 +1,6 @@
 {
- "updated": 1797618329,
- "updated_et": "2026-12-18 13:25 ET",
+ "updated": 1797618644,
+ "updated_et": "2026-12-18 13:30 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9556.8,
-  "return": -0.044320000000000026,
+  "value": 9553.51,
+  "return": -0.04464899999999994,
   "start_price": 759.47998046875,
-  "last": 726.1099853515625
+  "last": 725.8599853515625
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "TJX",
-    "at": "10:20",
-    "price": 140.62,
-    "or_high": 140.49,
-    "or_low": 138.9,
-    "pct_over": 0.1
-   },
    {
     "symbol": "COIN",
     "at": "10:25",
@@ -501,9 +493,17 @@
     "or_high": 108.8,
     "or_low": 100.95,
     "pct_over": 0.07
+   },
+   {
+    "symbol": "MU",
+    "at": "13:25",
+    "price": 807.52,
+    "or_high": 804.0,
+    "or_low": 786.44,
+    "pct_over": 0.44
    }
   ],
-  "n_hits": 191,
+  "n_hits": 192,
   "entries": 3,
   "max_trades": 3
  },
@@ -2249,6 +2249,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797618300,
+   "et": "2026-12-18 13:25",
+   "kind": "skip",
+   "text": "MU triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "MU",
+   "why": {
+    "scanner": "MU: the 13:20 bar closed at $807.52, above the 15-min opening range high $804.00 (range 786.44-804.00)",
+    "exit": "plan: entry $807.52, stop $795.22 (opening-range midpoint), target $819.82 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MU: 2 shares, bound by your position cap (2 x 12.30 = $24.60 at the stop) (limits: max loss 8; position cap 2; max order 9; cash 2)"
+   }
+  },
+  {
    "ts": 1797617100,
    "et": "2026-12-18 13:05",
    "kind": "skip",
@@ -3208,24 +3220,6 @@
    "kind": "exit",
    "text": "SELL 12 NVDA at $132.85: stop $132.88 hit. P&L $-21.40 (-1.05R)",
    "symbol": "NVDA"
-  },
-  {
-   "ts": 1797520500,
-   "et": "2026-12-17 10:15",
-   "kind": "busy",
-   "text": "10 more breakouts (COST, ELV, IDXX, KLAC, MU, PINS, QCOM, RBLX ...) not taken: already in NVDA (one trade at a time)",
-   "symbols": [
-    "COST",
-    "ELV",
-    "IDXX",
-    "KLAC",
-    "MU",
-    "PINS",
-    "QCOM",
-    "RBLX",
-    "SE",
-    "TM"
-   ]
   }
  ],
  "equity": [
@@ -14458,6 +14452,11 @@
    "ts": 1797618329,
    "equity": 2293.28,
    "spy": 9556.8
+  },
+  {
+   "ts": 1797618644,
+   "equity": 2293.28,
+   "spy": 9553.51
   }
  ],
  "daily": [
@@ -14649,6 +14648,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797618644,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 9.2,
+   "errors": [],
+   "run_id": "50361178527",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797618329,
    "phase": "open",
@@ -15038,25 +15047,15 @@
    "errors": [],
    "run_id": "50321764510",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797605823,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 19.5,
-   "errors": [],
-   "run_id": "50320816453",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797618329,
+  "tick_at": 1797618644,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797618336,
-  "candidates": 18,
-  "charts_fetched": 19,
+  "yahoo_time": 1797618651,
+  "candidates": 19,
+  "charts_fetched": 20,
   "ok": true,
   "errors": [],
   "stale_data": false,
