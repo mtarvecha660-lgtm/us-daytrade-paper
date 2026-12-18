@@ -1689,7 +1689,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797611400,
+  "last_bar_end": 1797611700,
   "position": {
    "symbol": "JPM",
    "qty": 5,
@@ -1790,7 +1790,7 @@
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 168,
+  "triggers_seen": 171,
   "missed": [
    "ABT",
    "APO",
@@ -1866,7 +1866,10 @@
    "ROST",
    "DG",
    "MCHP",
-   "NXPI"
+   "NXPI",
+   "ARM",
+   "NVDA",
+   "VRTX"
   ],
   "triggered": [
    "AAL",
@@ -2036,7 +2039,10 @@
    "ROST",
    "DG",
    "MCHP",
-   "NXPI"
+   "NXPI",
+   "ARM",
+   "NVDA",
+   "VRTX"
   ],
   "hits": [
    {
@@ -3382,6 +3388,30 @@
     "or_high": 272.16,
     "or_low": 267.8,
     "pct_over": 0.16
+   },
+   {
+    "symbol": "ARM",
+    "at": "11:35",
+    "price": 191.51,
+    "or_high": 191.28,
+    "or_low": 186.0,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "NVDA",
+    "at": "11:35",
+    "price": 137.91,
+    "or_high": 137.69,
+    "or_low": 135.3,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "VRTX",
+    "at": "11:35",
+    "price": 528.59,
+    "or_high": 528.35,
+    "or_low": 520.37,
+    "pct_over": 0.05
    }
   ]
  },
@@ -3389,8 +3419,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 726.1300048828125,
-  "last_ts": 1797611400
+  "last": 726.6500244140625,
+  "last_ts": 1797611700
  },
  "seen_trades": 0,
  "daily": [
