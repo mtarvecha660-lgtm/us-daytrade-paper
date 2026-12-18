@@ -1,5 +1,5 @@
 {
- "cash": 763.677,
+ "cash": 2293.277,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1683,32 +1683,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-18",
-  "last_bar_end": 1797611700,
-  "position": {
+  },
+  {
+   "date": "2026-12-18",
    "symbol": "JPM",
    "qty": 5,
+   "entry_et": "10:50",
    "entry_fill": 304.4809,
-   "entry_ts": 1797609000,
-   "plan": {
-    "symbol": "JPM",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-18",
-    "entry_time": "10:50 AM",
-    "entry": 304.39,
-    "stop": 302.86,
-    "target": 305.92,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 304.4200134277344
-   },
+   "exit_et": "11:40",
+   "exit_fill": 305.92,
+   "exit_reason": "target $305.92 hit (1R)",
+   "stop": 302.86,
+   "target": 305.92,
+   "pnl": 7.2,
+   "r": 0.941,
+   "risk_usd": 7.65,
+   "cost_usd": 0.3,
    "why": {
     "scanner": "JPM: the 10:45 bar closed at $304.39, above the 15-min opening range high $304.00 (range 301.72-304.00)",
     "exit": "plan: entry $304.39, stop $302.86 (opening-range midpoint), target $305.92 (1R (one times the risk)), flat by 15:55 ET",
@@ -1717,7 +1707,14 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  },
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-18",
+  "last_bar_end": 1797612000,
+  "position": null,
   "pending": null,
   "orders": [
    {
@@ -1786,11 +1783,19 @@
     "side": "buy",
     "kind": "entry",
     "qty": 5
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-18",
+    "symbol": "JPM",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 5
    }
   ],
   "entries": 3,
-  "skips": 0,
-  "triggers_seen": 171,
+  "skips": 2,
+  "triggers_seen": 173,
   "missed": [
    "ABT",
    "APO",
@@ -2042,7 +2047,9 @@
    "NXPI",
    "ARM",
    "NVDA",
-   "VRTX"
+   "VRTX",
+   "JNJ",
+   "ON"
   ],
   "hits": [
    {
@@ -3412,6 +3419,22 @@
     "or_high": 528.35,
     "or_low": 520.37,
     "pct_over": 0.05
+   },
+   {
+    "symbol": "JNJ",
+    "at": "11:40",
+    "price": 254.5,
+    "or_high": 254.4,
+    "or_low": 251.32,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "ON",
+    "at": "11:40",
+    "price": 70.61,
+    "or_high": 70.44,
+    "or_low": 69.28,
+    "pct_over": 0.24
    }
   ]
  },
@@ -3419,8 +3442,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 726.6500244140625,
-  "last_ts": 1797611700
+  "last": 726.8300170898438,
+  "last_ts": 1797612000
  },
  "seen_trades": 0,
  "daily": [
