@@ -1,5 +1,5 @@
 {
- "cash": 948.2134,
+ "cash": 2280.367,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1635,32 +1635,22 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
-  }
- ],
- "decisions": [],
- "equity": [],
- "day_state": {
-  "date": "2026-12-18",
-  "last_bar_end": 1797606300,
-  "position": {
+  },
+  {
+   "date": "2026-12-18",
    "symbol": "MSFT",
    "qty": 3,
+   "entry_et": "09:50",
    "entry_fill": 446.8794,
-   "entry_ts": 1797605400,
-   "plan": {
-    "symbol": "MSFT",
-    "side": "buy",
-    "setup": "orb",
-    "date": "2026-12-18",
-    "entry_time": "9:50 AM",
-    "entry": 446.76,
-    "stop": 444.14,
-    "target": 449.38,
-    "stop_label": "opening-range midpoint",
-    "target_label": "1R (one times the risk)",
-    "flat_by": "15:55",
-    "entry_ref": 446.7900085449219
-   },
+   "exit_et": "10:10",
+   "exit_fill": 444.0512,
+   "exit_reason": "stop $444.14 hit",
+   "stop": 444.14,
+   "target": 449.38,
+   "pnl": -8.48,
+   "r": -1.079,
+   "risk_usd": 7.86,
+   "cost_usd": 0.53,
    "why": {
     "scanner": "MSFT: the 09:45 bar closed at $446.76, above the 15-min opening range high $446.50 (range 441.78-446.50)",
     "exit": "plan: entry $446.76, stop $444.14 (opening-range midpoint), target $449.38 (1R (one times the risk)), flat by 15:55 ET",
@@ -1669,8 +1659,40 @@
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
    "late": false
+  }
+ ],
+ "decisions": [],
+ "equity": [],
+ "day_state": {
+  "date": "2026-12-18",
+  "last_bar_end": 1797606600,
+  "position": null,
+  "pending": {
+   "symbol": "XOM",
+   "qty": 11,
+   "plan": {
+    "symbol": "XOM",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-18",
+    "entry_time": "10:10 AM",
+    "entry": 152.26,
+    "stop": 151.68,
+    "target": 152.84,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "XOM: the 10:05 bar closed at $152.26, above the 15-min opening range high $152.21 (range 151.16-152.21)",
+    "exit": "plan: entry $152.26, stop $151.68 (opening-range midpoint), target $152.84 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on XOM: 11 shares, bound by your position cap (11 x 0.58 = $6.38 at the stop) (limits: max loss 172; position cap 11; max order 52; cash 13)",
+    "risk": "trader-risk PASS: entry 152.26 (the plan's entry), stop 151.68, target 152.84: risk 0.58 a share; max loss $6.38 (limit $100), reward:risk 1.00 (min 1); today before this: 1 of 3 trades, $7.86 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1797606600,
+   "late": false
   },
-  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1688,11 +1710,28 @@
     "side": "buy",
     "kind": "entry",
     "qty": 3
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-18",
+    "symbol": "MSFT",
+    "side": "sell",
+    "kind": "exit",
+    "qty": 3
+   },
+   {
+    "status": "placed",
+    "date": "2026-12-18",
+    "symbol": "XOM",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 6.38,
+    "at": "2026-12-18T10:10:00"
    }
   ],
-  "entries": 1,
+  "entries": 2,
   "skips": 0,
-  "triggers_seen": 96,
+  "triggers_seen": 117,
   "missed": [
    "ABT",
    "APO",
@@ -1821,7 +1860,28 @@
    "FANG",
    "OXY",
    "SPOT",
-   "VZ"
+   "VZ",
+   "ADBE",
+   "BAC",
+   "BSX",
+   "CLSK",
+   "CMG",
+   "GD",
+   "HAL",
+   "IONQ",
+   "KO",
+   "LYFT",
+   "MDT",
+   "NFLX",
+   "QBTS",
+   "RGTI",
+   "SBUX",
+   "SLB",
+   "UBER",
+   "USB",
+   "W",
+   "WFC",
+   "XOM"
   ],
   "hits": [
    {
@@ -2591,6 +2651,174 @@
     "or_high": 49.2,
     "or_low": 48.55,
     "pct_over": 0.17
+   },
+   {
+    "symbol": "ADBE",
+    "at": "10:10",
+    "price": 204.07,
+    "or_high": 203.94,
+    "or_low": 201.12,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "BAC",
+    "at": "10:10",
+    "price": 46.42,
+    "or_high": 46.42,
+    "or_low": 46.1,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "BSX",
+    "at": "10:10",
+    "price": 45.83,
+    "or_high": 45.78,
+    "or_low": 45.28,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "CLSK",
+    "at": "10:10",
+    "price": 5.24,
+    "or_high": 5.2,
+    "or_low": 4.94,
+    "pct_over": 0.67
+   },
+   {
+    "symbol": "CMG",
+    "at": "10:10",
+    "price": 35.23,
+    "or_high": 35.13,
+    "or_low": 34.52,
+    "pct_over": 0.28
+   },
+   {
+    "symbol": "GD",
+    "at": "10:10",
+    "price": 362.22,
+    "or_high": 362.08,
+    "or_low": 359.43,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "HAL",
+    "at": "10:10",
+    "price": 29.2,
+    "or_high": 29.17,
+    "or_low": 28.73,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "IONQ",
+    "at": "10:10",
+    "price": 35.49,
+    "or_high": 35.02,
+    "or_low": 32.0,
+    "pct_over": 1.34
+   },
+   {
+    "symbol": "KO",
+    "at": "10:10",
+    "price": 93.26,
+    "or_high": 93.25,
+    "or_low": 92.6,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "LYFT",
+    "at": "10:10",
+    "price": 14.68,
+    "or_high": 14.64,
+    "or_low": 14.51,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "MDT",
+    "at": "10:10",
+    "price": 93.67,
+    "or_high": 93.6,
+    "or_low": 92.89,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "NFLX",
+    "at": "10:10",
+    "price": 61.13,
+    "or_high": 61.1,
+    "or_low": 60.4,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "QBTS",
+    "at": "10:10",
+    "price": 10.21,
+    "or_high": 10.07,
+    "or_low": 9.08,
+    "pct_over": 1.46
+   },
+   {
+    "symbol": "RGTI",
+    "at": "10:10",
+    "price": 12.56,
+    "or_high": 12.11,
+    "or_low": 10.98,
+    "pct_over": 3.76
+   },
+   {
+    "symbol": "SBUX",
+    "at": "10:10",
+    "price": 104.47,
+    "or_high": 104.38,
+    "or_low": 102.89,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "SLB",
+    "at": "10:10",
+    "price": 44.11,
+    "or_high": 43.97,
+    "or_low": 43.48,
+    "pct_over": 0.32
+   },
+   {
+    "symbol": "UBER",
+    "at": "10:10",
+    "price": 59.53,
+    "or_high": 59.42,
+    "or_low": 58.72,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "USB",
+    "at": "10:10",
+    "price": 52.42,
+    "or_high": 52.35,
+    "or_low": 51.92,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "W",
+    "at": "10:10",
+    "price": 98.56,
+    "or_high": 98.27,
+    "or_low": 96.02,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "WFC",
+    "at": "10:10",
+    "price": 78.36,
+    "or_high": 78.22,
+    "or_low": 77.52,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "XOM",
+    "at": "10:10",
+    "price": 152.26,
+    "or_high": 152.21,
+    "or_low": 151.16,
+    "pct_over": 0.03
    }
   ]
  },
@@ -2598,8 +2826,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 718.0499877929688,
-  "last_ts": 1797606300
+  "last": 718.8499755859375,
+  "last_ts": 1797606600
  },
  "seen_trades": 0,
  "daily": [
