@@ -1,6 +1,6 @@
 {
- "updated": 1797615756,
- "updated_et": "2026-12-18 12:42 ET",
+ "updated": 1797616072,
+ "updated_et": "2026-12-18 12:47 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9569.3,
-  "return": -0.04307000000000005,
+  "value": 9564.17,
+  "return": -0.04358300000000004,
   "start_price": 759.47998046875,
-  "last": 727.0599975585938
+  "last": 726.6699829101562
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "CCL",
-    "at": "10:20",
-    "price": 31.24,
-    "or_high": 31.22,
-    "or_low": 29.96,
-    "pct_over": 0.05
-   },
    {
     "symbol": "CVX",
     "at": "10:20",
@@ -501,9 +493,17 @@
     "or_high": 19.96,
     "or_low": 19.65,
     "pct_over": 0.18
+   },
+   {
+    "symbol": "GME",
+    "at": "12:45",
+    "price": 21.36,
+    "or_high": 21.34,
+    "or_low": 21.07,
+    "pct_over": 0.09
    }
   ],
-  "n_hits": 187,
+  "n_hits": 188,
   "entries": 3,
   "max_trades": 3
  },
@@ -2249,6 +2249,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797615900,
+   "et": "2026-12-18 12:45",
+   "kind": "skip",
+   "text": "GME triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "GME",
+   "why": {
+    "scanner": "GME: the 12:40 bar closed at $21.36, above the 15-min opening range high $21.34 (range 21.07-21.34)",
+    "exit": "plan: entry $21.36, stop $21.20 (opening-range midpoint), target $21.52 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on GME: 80 shares, bound by your position cap (80 x 0.16 = $12.80 at the stop) (limits: max loss 625; position cap 80; max order 374; cash 96)"
+   }
+  },
+  {
    "ts": 1797615000,
    "et": "2026-12-18 12:30",
    "kind": "skip",
@@ -3253,35 +3265,6 @@
     "TSM",
     "V",
     "VRTX"
-   ]
-  },
-  {
-   "ts": 1797519300,
-   "et": "2026-12-17 09:55",
-   "kind": "busy",
-   "text": "21 more breakouts (APO, AXP, CDNS, CHWY, COF, CVNA, D, DIS ...) not taken: already in NVDA (one trade at a time)",
-   "symbols": [
-    "APO",
-    "AXP",
-    "CDNS",
-    "CHWY",
-    "COF",
-    "CVNA",
-    "D",
-    "DIS",
-    "DUK",
-    "DUOL",
-    "LMT",
-    "MAR",
-    "MDT",
-    "MRVL",
-    "NEE",
-    "RTX",
-    "SMCI",
-    "SO",
-    "T",
-    "UBER",
-    "YUM"
    ]
   }
  ],
@@ -14475,6 +14458,11 @@
    "ts": 1797615756,
    "equity": 2293.28,
    "spy": 9569.3
+  },
+  {
+   "ts": 1797616072,
+   "equity": 2293.28,
+   "spy": 9564.17
   }
  ],
  "daily": [
@@ -14666,6 +14654,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797616072,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 12.2,
+   "errors": [],
+   "run_id": "50353277707",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797615756,
    "phase": "open",
@@ -15055,23 +15053,13 @@
    "errors": [],
    "run_id": "50308199673",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797581803,
-   "phase": "pre-open",
-   "status": "ok",
-   "bars": 0,
-   "secs": 0.0,
-   "errors": [],
-   "run_id": "50255251781",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797615756,
+  "tick_at": 1797616072,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797615766,
+  "yahoo_time": 1797616082,
   "candidates": 25,
   "charts_fetched": 26,
   "ok": true,

@@ -1713,7 +1713,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797615600,
+  "last_bar_end": 1797615900,
   "position": null,
   "pending": null,
   "orders": [
@@ -1794,8 +1794,8 @@
    }
   ],
   "entries": 3,
-  "skips": 16,
-  "triggers_seen": 187,
+  "skips": 17,
+  "triggers_seen": 188,
   "missed": [
    "ABT",
    "APO",
@@ -2063,7 +2063,8 @@
    "HD",
    "AMAT",
    "SMCI",
-   "PINS"
+   "PINS",
+   "GME"
   ],
   "hits": [
    {
@@ -3561,6 +3562,14 @@
     "or_high": 19.96,
     "or_low": 19.65,
     "pct_over": 0.18
+   },
+   {
+    "symbol": "GME",
+    "at": "12:45",
+    "price": 21.36,
+    "or_high": 21.34,
+    "or_low": 21.07,
+    "pct_over": 0.09
    }
   ]
  },
@@ -3568,8 +3577,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 727.0599975585938,
-  "last_ts": 1797615600
+  "last": 726.6699829101562,
+  "last_ts": 1797615900
  },
  "seen_trades": 0,
  "daily": [
