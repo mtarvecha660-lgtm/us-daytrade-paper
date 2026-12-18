@@ -1,6 +1,6 @@
 {
- "updated": 1797613521,
- "updated_et": "2026-12-18 12:05 ET",
+ "updated": 1797613835,
+ "updated_et": "2026-12-18 12:10 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,32 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9573.13,
-  "return": -0.04268700000000003,
+  "value": 9582.99,
+  "return": -0.04170099999999999,
   "start_price": 759.47998046875,
-  "last": 727.3511962890625
+  "last": 728.0999755859375
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "AAPL",
-    "at": "10:20",
-    "price": 333.27,
-    "or_high": 332.82,
-    "or_low": 326.33,
-    "pct_over": 0.14
-   },
-   {
-    "symbol": "BABA",
-    "at": "10:20",
-    "price": 82.9,
-    "or_high": 82.79,
-    "or_low": 82.22,
-    "pct_over": 0.13
-   },
    {
     "symbol": "BIDU",
     "at": "10:20",
@@ -501,9 +485,25 @@
     "or_high": 334.14,
     "or_low": 329.66,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "AMAT",
+    "at": "12:05",
+    "price": 322.76,
+    "or_high": 321.61,
+    "or_low": 316.01,
+    "pct_over": 0.36
+   },
+   {
+    "symbol": "SMCI",
+    "at": "12:05",
+    "price": 25.63,
+    "or_high": 25.58,
+    "or_low": 24.92,
+    "pct_over": 0.18
    }
   ],
-  "n_hits": 184,
+  "n_hits": 186,
   "entries": 3,
   "max_trades": 3
  },
@@ -2249,6 +2249,30 @@
  ],
  "decisions": [
   {
+   "ts": 1797613500,
+   "et": "2026-12-18 12:05",
+   "kind": "skip",
+   "text": "SMCI triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "SMCI",
+   "why": {
+    "scanner": "SMCI: the 12:00 bar closed at $25.63, above the 15-min opening range high $25.58 (range 24.92-25.58)",
+    "exit": "plan: entry $25.63, stop $25.25 (opening-range midpoint), target $26.01 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on SMCI: 67 shares, bound by your position cap (67 x 0.38 = $25.46 at the stop) (limits: max loss 263; position cap 67; max order 312; cash 80)"
+   }
+  },
+  {
+   "ts": 1797613500,
+   "et": "2026-12-18 12:05",
+   "kind": "skip",
+   "text": "AMAT triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "AMAT",
+   "why": {
+    "scanner": "AMAT: the 12:00 bar closed at $322.76, above the 15-min opening range high $321.61 (range 316.01-321.61)",
+    "exit": "plan: entry $322.76, stop $318.81 (opening-range midpoint), target $326.71 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AMAT: 5 shares, bound by your position cap (5 x 3.95 = $19.75 at the stop) (limits: max loss 25; position cap 5; max order 24; cash 6)"
+   }
+  },
+  {
    "ts": 1797612900,
    "et": "2026-12-18 11:55",
    "kind": "skip",
@@ -3254,76 +3278,6 @@
    "kind": "fill",
    "text": "BUY 12 NVDA filled at $134.64 (next bar's open $134.61 + slippage). Stop $132.88, target $136.26",
    "symbol": "NVDA"
-  },
-  {
-   "ts": 1797519000,
-   "et": "2026-12-17 09:50",
-   "kind": "order",
-   "text": "BUY 12 NVDA at market (decided on the 09:50 close). opening-range breakout on NVDA: 12 shares, bound by your position cap (12 x 1.69 = $20.28 at the stop) (limits: max loss 59; position cap 12; max order 59; cash 15)",
-   "symbol": "NVDA",
-   "why": {
-    "scanner": "NVDA: the 09:45 bar closed at $134.57, above the 15-min opening range high $134.20 (range 131.57-134.20)",
-    "exit": "plan: entry $134.57, stop $132.88 (opening-range midpoint), target $136.26 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on NVDA: 12 shares, bound by your position cap (12 x 1.69 = $20.28 at the stop) (limits: max loss 59; position cap 12; max order 59; cash 15)",
-    "risk": "trader-risk PASS: entry 134.57 (the latest price), stop 132.88, target 136.26: risk 1.69 a share; max loss $20.28 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
-    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-   },
-   "others": [
-    "AMD",
-    "META",
-    "TSLA",
-    "AVGO",
-    "AMZN",
-    "GOOGL",
-    "INTC",
-    "CRWD",
-    "MSTR",
-    "PLTR",
-    "ASML",
-    "ARM",
-    "CSCO",
-    "HOOD",
-    "CVX",
-    "NET",
-    "PSX",
-    "TXN",
-    "COIN",
-    "BA",
-    "GS",
-    "UNH",
-    "WFC",
-    "XOM",
-    "SNOW",
-    "ADI",
-    "ZS",
-    "DDOG",
-    "COP",
-    "MPC",
-    "VLO",
-    "NU",
-    "GM",
-    "USB",
-    "FANG",
-    "PNC",
-    "AEP",
-    "SNAP",
-    "W",
-    "AFRM",
-    "LYFT",
-    "UPST"
-   ]
-  },
-  {
-   "ts": 1797453000,
-   "et": "2026-12-16 15:30",
-   "kind": "skip",
-   "text": "TSM triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "TSM",
-   "why": {
-    "scanner": "TSM: the 15:25 bar closed at $334.82, above the 15-min opening range high $334.58 (range 327.68-334.58)",
-    "exit": "plan: entry $334.82, stop $331.13 (opening-range midpoint), target $338.51 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on TSM: 5 shares, bound by your position cap (5 x 3.69 = $18.45 at the stop) (limits: max loss 27; position cap 5; max order 23; cash 6)"
-   }
   }
  ],
  "equity": [
@@ -14481,6 +14435,11 @@
    "ts": 1797613521,
    "equity": 2293.28,
    "spy": 9573.13
+  },
+  {
+   "ts": 1797613835,
+   "equity": 2293.28,
+   "spy": 9582.99
   }
  ],
  "daily": [
@@ -14672,6 +14631,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797613835,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.4,
+   "errors": [],
+   "run_id": "50346284098",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797613521,
    "phase": "open",
@@ -15061,29 +15030,19 @@
    "errors": [],
    "run_id": "50155437812",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797540597,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.3,
-   "errors": [],
-   "run_id": "50154440462",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797613521,
+  "tick_at": 1797613835,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797613532,
-  "candidates": 25,
-  "charts_fetched": 26,
+  "yahoo_time": 1797613843,
+  "candidates": 26,
+  "charts_fetched": 27,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
