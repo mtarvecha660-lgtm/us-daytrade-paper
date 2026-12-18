@@ -1,21 +1,21 @@
 {
- "updated": 1797610281,
- "updated_et": "2026-12-18 11:11 ET",
+ "updated": 1797610617,
+ "updated_et": "2026-12-18 11:16 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 763.68,
-  "equity": 2289.05,
-  "return": -0.771095,
+  "equity": 2289.67,
+  "return": -0.771033,
   "started": 1793559735
  },
  "spy": {
-  "value": 9547.98,
-  "return": -0.045202000000000075,
+  "value": 9551.27,
+  "return": -0.04487299999999994,
   "start_price": 759.47998046875,
-  "last": 725.4400024414062
+  "last": 725.6900024414062
  },
  "position": {
   "symbol": "JPM",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "MDT",
-    "at": "10:10",
-    "price": 93.67,
-    "or_high": 93.6,
-    "or_low": 92.89,
-    "pct_over": 0.07
-   },
-   {
-    "symbol": "NFLX",
-    "at": "10:10",
-    "price": 61.13,
-    "or_high": 61.1,
-    "or_low": 60.4,
-    "pct_over": 0.05
-   },
    {
     "symbol": "QBTS",
     "at": "10:10",
@@ -516,9 +500,25 @@
     "or_high": 142.95,
     "or_low": 141.51,
     "pct_over": 0.19
+   },
+   {
+    "symbol": "MCHP",
+    "at": "11:15",
+    "price": 63.51,
+    "or_high": 63.45,
+    "or_low": 62.34,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "NXPI",
+    "at": "11:15",
+    "price": 272.6,
+    "or_high": 272.16,
+    "or_low": 267.8,
+    "pct_over": 0.16
    }
   ],
-  "n_hits": 166,
+  "n_hits": 168,
   "entries": 3,
   "max_trades": 3
  },
@@ -2240,6 +2240,16 @@
  ],
  "decisions": [
   {
+   "ts": 1797610500,
+   "et": "2026-12-18 11:15",
+   "kind": "busy",
+   "text": "2 more breakouts (MCHP, NXPI) not taken: already in JPM (one trade at a time)",
+   "symbols": [
+    "MCHP",
+    "NXPI"
+   ]
+  },
+  {
    "ts": 1797610200,
    "et": "2026-12-18 11:10",
    "kind": "busy",
@@ -3310,18 +3320,6 @@
     "scanner": "HMC: the 13:45 bar closed at $33.40, above the 15-min opening range high $33.37 (range 33.00-33.37)",
     "exit": "plan: entry $33.40, stop $33.18 (opening-range midpoint), target $33.62 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on HMC: 52 shares, bound by your position cap (52 x 0.22 = $11.44 at the stop) (limits: max loss 454; position cap 52; max order 239; cash 62)"
-   }
-  },
-  {
-   "ts": 1797447000,
-   "et": "2026-12-16 13:50",
-   "kind": "skip",
-   "text": "LYFT triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "LYFT",
-   "why": {
-    "scanner": "LYFT: the 13:45 bar closed at $14.26, above the 15-min opening range high $14.20 (range 13.98-14.20)",
-    "exit": "plan: entry $14.26, stop $14.09 (opening-range midpoint), target $14.43 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on LYFT: 121 shares, bound by your position cap (121 x 0.17 = $20.57 at the stop) (limits: max loss 588; position cap 121; max order 561; cash 146)"
    }
   }
  ],
@@ -14430,6 +14428,11 @@
    "ts": 1797610281,
    "equity": 2289.05,
    "spy": 9547.98
+  },
+  {
+   "ts": 1797610617,
+   "equity": 2289.67,
+   "spy": 9551.27
   }
  ],
  "daily": [
@@ -14621,6 +14624,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797610617,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 11.0,
+   "errors": [],
+   "run_id": "50335983491",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797610281,
    "phase": "open",
@@ -15010,29 +15023,19 @@
    "errors": [],
    "run_id": "50145247075",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797537458,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.5,
-   "errors": [],
-   "run_id": "50144200231",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797610281,
+  "tick_at": 1797610617,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797610292,
-  "candidates": 27,
-  "charts_fetched": 29,
+  "yahoo_time": 1797610626,
+  "candidates": 29,
+  "charts_fetched": 31,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
