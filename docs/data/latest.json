@@ -1,21 +1,21 @@
 {
- "updated": 1797609644,
- "updated_et": "2026-12-18 11:00 ET",
+ "updated": 1797609962,
+ "updated_et": "2026-12-18 11:06 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 763.68,
-  "equity": 2285.7,
-  "return": -0.7714300000000001,
+  "equity": 2286.12,
+  "return": -0.771388,
   "started": 1793559735
  },
  "spy": {
-  "value": 9528.17,
-  "return": -0.047182999999999975,
+  "value": 9535.34,
+  "return": -0.04646600000000001,
   "start_price": 759.47998046875,
-  "last": 723.9349975585938
+  "last": 724.47998046875
  },
  "position": {
   "symbol": "JPM",
@@ -37,70 +37,6 @@
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "BAC",
-    "at": "10:10",
-    "price": 46.42,
-    "or_high": 46.42,
-    "or_low": 46.1,
-    "pct_over": 0.01
-   },
-   {
-    "symbol": "BSX",
-    "at": "10:10",
-    "price": 45.83,
-    "or_high": 45.78,
-    "or_low": 45.28,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "CLSK",
-    "at": "10:10",
-    "price": 5.24,
-    "or_high": 5.2,
-    "or_low": 4.94,
-    "pct_over": 0.67
-   },
-   {
-    "symbol": "CMG",
-    "at": "10:10",
-    "price": 35.23,
-    "or_high": 35.13,
-    "or_low": 34.52,
-    "pct_over": 0.28
-   },
-   {
-    "symbol": "GD",
-    "at": "10:10",
-    "price": 362.22,
-    "or_high": 362.08,
-    "or_low": 359.43,
-    "pct_over": 0.04
-   },
-   {
-    "symbol": "HAL",
-    "at": "10:10",
-    "price": 29.2,
-    "or_high": 29.17,
-    "or_low": 28.73,
-    "pct_over": 0.14
-   },
-   {
-    "symbol": "IONQ",
-    "at": "10:10",
-    "price": 35.49,
-    "or_high": 35.02,
-    "or_low": 32.0,
-    "pct_over": 1.34
-   },
-   {
-    "symbol": "KO",
-    "at": "10:10",
-    "price": 93.26,
-    "or_high": 93.25,
-    "or_low": 92.6,
-    "pct_over": 0.01
-   },
    {
     "symbol": "LYFT",
     "at": "10:10",
@@ -516,9 +452,73 @@
     "or_high": 125.55,
     "or_low": 124.89,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "ABBV",
+    "at": "11:00",
+    "price": 286.53,
+    "or_high": 286.46,
+    "or_low": 282.6,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "COF",
+    "at": "11:00",
+    "price": 171.53,
+    "or_high": 171.05,
+    "or_low": 169.6,
+    "pct_over": 0.28
+   },
+   {
+    "symbol": "GILD",
+    "at": "11:00",
+    "price": 155.91,
+    "or_high": 155.88,
+    "or_low": 153.16,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "MAR",
+    "at": "11:00",
+    "price": 402.58,
+    "or_high": 401.5,
+    "or_low": 396.23,
+    "pct_over": 0.27
+   },
+   {
+    "symbol": "QCOM",
+    "at": "11:00",
+    "price": 167.04,
+    "or_high": 166.93,
+    "or_low": 164.27,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "SO",
+    "at": "11:00",
+    "price": 92.19,
+    "or_high": 92.13,
+    "or_low": 91.55,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "REGN",
+    "at": "11:05",
+    "price": 1029.0,
+    "or_high": 1028.48,
+    "or_low": 1012.29,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "ROST",
+    "at": "11:05",
+    "price": 200.14,
+    "or_high": 199.87,
+    "or_low": 197.22,
+    "pct_over": 0.14
    }
   ],
-  "n_hits": 157,
+  "n_hits": 165,
   "entries": 3,
   "max_trades": 3
  },
@@ -2240,6 +2240,30 @@
  ],
  "decisions": [
   {
+   "ts": 1797609900,
+   "et": "2026-12-18 11:05",
+   "kind": "busy",
+   "text": "2 more breakouts (REGN, ROST) not taken: already in JPM (one trade at a time)",
+   "symbols": [
+    "REGN",
+    "ROST"
+   ]
+  },
+  {
+   "ts": 1797609600,
+   "et": "2026-12-18 11:00",
+   "kind": "busy",
+   "text": "6 more breakouts (ABBV, COF, GILD, MAR, QCOM, SO) not taken: already in JPM (one trade at a time)",
+   "symbols": [
+    "ABBV",
+    "COF",
+    "GILD",
+    "MAR",
+    "QCOM",
+    "SO"
+   ]
+  },
+  {
    "ts": 1797609300,
    "et": "2026-12-18 10:55",
    "kind": "busy",
@@ -3301,30 +3325,6 @@
     "scanner": "AFRM: the 13:45 bar closed at $65.60, above the 15-min opening range high $65.23 (range 64.00-65.23)",
     "exit": "plan: entry $65.60, stop $64.61 (opening-range midpoint), target $66.59 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on AFRM: 26 shares, bound by your position cap (26 x 0.99 = $25.74 at the stop) (limits: max loss 101; position cap 26; max order 121; cash 31)"
-   }
-  },
-  {
-   "ts": 1797447000,
-   "et": "2026-12-16 13:50",
-   "kind": "skip",
-   "text": "RIVN triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "RIVN",
-   "why": {
-    "scanner": "RIVN: the 13:45 bar closed at $11.89, above the 15-min opening range high $11.84 (range 11.60-11.84)",
-    "exit": "plan: entry $11.89, stop $11.72 (opening-range midpoint), target $12.06 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on RIVN: 146 shares, bound by your position cap (146 x 0.17 = $24.82 at the stop) (limits: max loss 588; position cap 146; max order 672; cash 175)"
-   }
-  },
-  {
-   "ts": 1797447000,
-   "et": "2026-12-16 13:50",
-   "kind": "skip",
-   "text": "UPS triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "UPS",
-   "why": {
-    "scanner": "UPS: the 13:45 bar closed at $108.07, above the 15-min opening range high $107.95 (range 107.00-107.95)",
-    "exit": "plan: entry $108.07, stop $107.47 (opening-range midpoint), target $108.67 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on UPS: 16 shares, bound by your position cap (16 x 0.60 = $9.60 at the stop) (limits: max loss 166; position cap 16; max order 74; cash 19)"
    }
   }
  ],
@@ -14423,6 +14423,11 @@
    "ts": 1797609644,
    "equity": 2285.7,
    "spy": 9528.17
+  },
+  {
+   "ts": 1797609962,
+   "equity": 2286.12,
+   "spy": 9535.34
   }
  ],
  "daily": [
@@ -14614,6 +14619,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797609962,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 16.5,
+   "errors": [],
+   "run_id": "50333951626",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797609644,
    "phase": "open",
@@ -15003,25 +15018,15 @@
    "errors": [],
    "run_id": "50143182958",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797536829,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.7,
-   "errors": [],
-   "run_id": "50142168568",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797609644,
+  "tick_at": 1797609962,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797609656,
-  "candidates": 30,
-  "charts_fetched": 32,
+  "yahoo_time": 1797609977,
+  "candidates": 35,
+  "charts_fetched": 37,
   "ok": true,
   "errors": [],
   "stale_data": false,
