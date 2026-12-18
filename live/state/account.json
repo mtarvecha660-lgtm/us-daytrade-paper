@@ -1689,7 +1689,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797609900,
+  "last_bar_end": 1797610200,
   "position": {
    "symbol": "JPM",
    "qty": 5,
@@ -1790,7 +1790,7 @@
   ],
   "entries": 3,
   "skips": 0,
-  "triggers_seen": 165,
+  "triggers_seen": 166,
   "missed": [
    "ABT",
    "APO",
@@ -1863,7 +1863,8 @@
    "QCOM",
    "SO",
    "REGN",
-   "ROST"
+   "ROST",
+   "DG"
   ],
   "triggered": [
    "AAL",
@@ -2030,7 +2031,8 @@
    "QCOM",
    "SO",
    "REGN",
-   "ROST"
+   "ROST",
+   "DG"
   ],
   "hits": [
    {
@@ -3352,6 +3354,14 @@
     "or_high": 199.87,
     "or_low": 197.22,
     "pct_over": 0.14
+   },
+   {
+    "symbol": "DG",
+    "at": "11:10",
+    "price": 143.21,
+    "or_high": 142.95,
+    "or_low": 141.51,
+    "pct_over": 0.19
    }
   ]
  },
@@ -3359,8 +3369,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 724.47998046875,
-  "last_ts": 1797609900
+  "last": 725.4400024414062,
+  "last_ts": 1797610200
  },
  "seen_trades": 0,
  "daily": [

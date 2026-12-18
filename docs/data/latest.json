@@ -1,21 +1,21 @@
 {
- "updated": 1797609962,
- "updated_et": "2026-12-18 11:06 ET",
+ "updated": 1797610281,
+ "updated_et": "2026-12-18 11:11 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 763.68,
-  "equity": 2286.12,
-  "return": -0.771388,
+  "equity": 2289.05,
+  "return": -0.771095,
   "started": 1793559735
  },
  "spy": {
-  "value": 9535.34,
-  "return": -0.04646600000000001,
+  "value": 9547.98,
+  "return": -0.045202000000000075,
   "start_price": 759.47998046875,
-  "last": 724.47998046875
+  "last": 725.4400024414062
  },
  "position": {
   "symbol": "JPM",
@@ -37,14 +37,6 @@
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "LYFT",
-    "at": "10:10",
-    "price": 14.68,
-    "or_high": 14.64,
-    "or_low": 14.51,
-    "pct_over": 0.27
-   },
    {
     "symbol": "MDT",
     "at": "10:10",
@@ -516,9 +508,17 @@
     "or_high": 199.87,
     "or_low": 197.22,
     "pct_over": 0.14
+   },
+   {
+    "symbol": "DG",
+    "at": "11:10",
+    "price": 143.21,
+    "or_high": 142.95,
+    "or_low": 141.51,
+    "pct_over": 0.19
    }
   ],
-  "n_hits": 165,
+  "n_hits": 166,
   "entries": 3,
   "max_trades": 3
  },
@@ -2240,6 +2240,15 @@
  ],
  "decisions": [
   {
+   "ts": 1797610200,
+   "et": "2026-12-18 11:10",
+   "kind": "busy",
+   "text": "1 more breakout (DG) not taken: already in JPM (one trade at a time)",
+   "symbols": [
+    "DG"
+   ]
+  },
+  {
    "ts": 1797609900,
    "et": "2026-12-18 11:05",
    "kind": "busy",
@@ -3313,18 +3322,6 @@
     "scanner": "LYFT: the 13:45 bar closed at $14.26, above the 15-min opening range high $14.20 (range 13.98-14.20)",
     "exit": "plan: entry $14.26, stop $14.09 (opening-range midpoint), target $14.43 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on LYFT: 121 shares, bound by your position cap (121 x 0.17 = $20.57 at the stop) (limits: max loss 588; position cap 121; max order 561; cash 146)"
-   }
-  },
-  {
-   "ts": 1797447000,
-   "et": "2026-12-16 13:50",
-   "kind": "skip",
-   "text": "AFRM triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "AFRM",
-   "why": {
-    "scanner": "AFRM: the 13:45 bar closed at $65.60, above the 15-min opening range high $65.23 (range 64.00-65.23)",
-    "exit": "plan: entry $65.60, stop $64.61 (opening-range midpoint), target $66.59 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on AFRM: 26 shares, bound by your position cap (26 x 0.99 = $25.74 at the stop) (limits: max loss 101; position cap 26; max order 121; cash 31)"
    }
   }
  ],
@@ -14428,6 +14425,11 @@
    "ts": 1797609962,
    "equity": 2286.12,
    "spy": 9535.34
+  },
+  {
+   "ts": 1797610281,
+   "equity": 2289.05,
+   "spy": 9547.98
   }
  ],
  "daily": [
@@ -14619,6 +14621,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797610281,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.2,
+   "errors": [],
+   "run_id": "50334946733",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797609962,
    "phase": "open",
@@ -15008,25 +15020,15 @@
    "errors": [],
    "run_id": "50144200231",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797537140,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.3,
-   "errors": [],
-   "run_id": "50143182958",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797609962,
+  "tick_at": 1797610281,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797609977,
-  "candidates": 35,
-  "charts_fetched": 37,
+  "yahoo_time": 1797610292,
+  "candidates": 27,
+  "charts_fetched": 29,
   "ok": true,
   "errors": [],
   "stale_data": false,
