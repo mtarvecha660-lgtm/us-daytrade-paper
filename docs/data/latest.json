@@ -1,21 +1,21 @@
 {
- "updated": 1797607727,
- "updated_et": "2026-12-18 10:28 ET",
+ "updated": 1797608043,
+ "updated_et": "2026-12-18 10:34 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 604.84,
-  "equity": 2280.58,
-  "return": -0.771942,
+  "equity": 2279.75,
+  "return": -0.772025,
   "started": 1793559735
  },
  "spy": {
-  "value": 9492.04,
-  "return": -0.05079599999999995,
+  "value": 9496.39,
+  "return": -0.0503610000000001,
   "start_price": 759.47998046875,
-  "last": 721.1900024414062
+  "last": 721.52001953125
  },
  "position": {
   "symbol": "XOM",
@@ -37,22 +37,6 @@
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "XPEV",
-    "at": "09:55",
-    "price": 9.05,
-    "or_high": 9.04,
-    "or_low": 8.78,
-    "pct_over": 0.05
-   },
-   {
-    "symbol": "ZTS",
-    "at": "09:55",
-    "price": 79.89,
-    "or_high": 79.42,
-    "or_low": 78.75,
-    "pct_over": 0.59
-   },
    {
     "symbol": "DVN",
     "at": "10:00",
@@ -516,9 +500,25 @@
     "or_high": 713.4,
     "or_low": 706.4,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "HON",
+    "at": "10:30",
+    "price": 223.97,
+    "or_high": 223.69,
+    "or_low": 220.41,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "UPS",
+    "at": "10:30",
+    "price": 110.34,
+    "or_high": 110.32,
+    "or_low": 109.61,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 142,
+  "n_hits": 144,
   "entries": 2,
   "max_trades": 3
  },
@@ -2216,6 +2216,16 @@
  ],
  "decisions": [
   {
+   "ts": 1797607800,
+   "et": "2026-12-18 10:30",
+   "kind": "busy",
+   "text": "2 more breakouts (HON, UPS) not taken: already in XOM (one trade at a time)",
+   "symbols": [
+    "HON",
+    "UPS"
+   ]
+  },
+  {
    "ts": 1797607500,
    "et": "2026-12-18 10:25",
    "kind": "busy",
@@ -3297,18 +3307,6 @@
     "scanner": "CVX: the 13:45 bar closed at $192.88, above the 15-min opening range high $192.86 (range 191.30-192.86)",
     "exit": "plan: entry $192.88, stop $192.08 (opening-range midpoint), target $193.68 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on CVX: 9 shares, bound by your position cap (9 x 0.80 = $7.20 at the stop) (limits: max loss 125; position cap 9; max order 41; cash 10)"
-   }
-  },
-  {
-   "ts": 1797447000,
-   "et": "2026-12-16 13:50",
-   "kind": "skip",
-   "text": "JPM triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "JPM",
-   "why": {
-    "scanner": "JPM: the 13:45 bar closed at $291.44, above the 15-min opening range high $290.77 (range 288.09-290.77)",
-    "exit": "plan: entry $291.44, stop $289.43 (opening-range midpoint), target $293.45 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on JPM: 5 shares, bound by your position cap (5 x 2.01 = $10.05 at the stop) (limits: max loss 49; position cap 5; max order 27; cash 7)"
    }
   }
  ],
@@ -14377,6 +14375,11 @@
    "ts": 1797607727,
    "equity": 2280.58,
    "spy": 9492.04
+  },
+  {
+   "ts": 1797608043,
+   "equity": 2279.75,
+   "spy": 9496.39
   }
  ],
  "daily": [
@@ -14568,6 +14571,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797608043,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 17.4,
+   "errors": [],
+   "run_id": "50327865063",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797607727,
    "phase": "open",
@@ -14957,29 +14970,19 @@
    "errors": [],
    "run_id": "50136843905",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797534916,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.7,
-   "errors": [],
-   "run_id": "50135785144",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797607727,
+  "tick_at": 1797608043,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797607744,
-  "candidates": 41,
-  "charts_fetched": 43,
+  "yahoo_time": 1797608058,
+  "candidates": 31,
+  "charts_fetched": 33,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.3,
+  "yahoo_lag_min": -0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {

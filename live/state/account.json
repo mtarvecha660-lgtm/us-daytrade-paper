@@ -1665,7 +1665,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797607500,
+  "last_bar_end": 1797607800,
   "position": {
    "symbol": "XOM",
    "qty": 11,
@@ -1741,7 +1741,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 142,
+  "triggers_seen": 144,
   "missed": [
    "ABT",
    "APO",
@@ -1797,7 +1797,9 @@
    "HPQ",
    "MDB",
    "META",
-   "TMO"
+   "TMO",
+   "HON",
+   "UPS"
   ],
   "triggered": [
    "AAL",
@@ -1941,7 +1943,9 @@
    "HPQ",
    "MDB",
    "META",
-   "TMO"
+   "TMO",
+   "HON",
+   "UPS"
   ],
   "hits": [
    {
@@ -3079,6 +3083,22 @@
     "or_high": 713.4,
     "or_low": 706.4,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "HON",
+    "at": "10:30",
+    "price": 223.97,
+    "or_high": 223.69,
+    "or_low": 220.41,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "UPS",
+    "at": "10:30",
+    "price": 110.34,
+    "or_high": 110.32,
+    "or_low": 109.61,
+    "pct_over": 0.02
    }
   ]
  },
@@ -3086,8 +3106,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 721.1900024414062,
-  "last_ts": 1797607500
+  "last": 721.52001953125,
+  "last_ts": 1797607800
  },
  "seen_trades": 0,
  "daily": [
