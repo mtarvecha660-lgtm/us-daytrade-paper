@@ -1,5 +1,5 @@
 {
- "cash": 2288.8516,
+ "cash": 948.2134,
  "start_cash": 10000.0,
  "started": 1793559735,
  "day": null,
@@ -1641,11 +1641,12 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797605400,
-  "position": null,
-  "pending": {
+  "last_bar_end": 1797605700,
+  "position": {
    "symbol": "MSFT",
    "qty": 3,
+   "entry_fill": 446.8794,
+   "entry_ts": 1797605400,
    "plan": {
     "symbol": "MSFT",
     "side": "buy",
@@ -1657,7 +1658,8 @@
     "target": 449.38,
     "stop_label": "opening-range midpoint",
     "target_label": "1R (one times the risk)",
-    "flat_by": "15:55"
+    "flat_by": "15:55",
+    "entry_ref": 446.7900085449219
    },
    "why": {
     "scanner": "MSFT: the 09:45 bar closed at $446.76, above the 15-min opening range high $446.50 (range 441.78-446.50)",
@@ -1666,9 +1668,9 @@
     "risk": "trader-risk PASS: entry 446.76 (the latest price), stop 444.14, target 449.38: risk 2.62 a share; max loss $7.86 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
     "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
    },
-   "decided_ts": 1797605400,
    "late": false
   },
+  "pending": null,
   "orders": [
    {
     "status": "placed",
@@ -1678,12 +1680,39 @@
     "kind": "entry",
     "max_loss": 7.86,
     "at": "2026-12-18T09:50:00"
+   },
+   {
+    "status": "filled",
+    "date": "2026-12-18",
+    "symbol": "MSFT",
+    "side": "buy",
+    "kind": "entry",
+    "qty": 3
    }
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 66,
-  "missed": [],
+  "triggers_seen": 84,
+  "missed": [
+   "ABT",
+   "APO",
+   "BIIB",
+   "CHWY",
+   "DPZ",
+   "ENPH",
+   "IDXX",
+   "LMT",
+   "LOW",
+   "NOC",
+   "PEP",
+   "PSX",
+   "RKT",
+   "SE",
+   "UPST",
+   "VLO",
+   "XPEV",
+   "ZTS"
+  ],
   "triggered": [
    "AAL",
    "ABNB",
@@ -1750,7 +1779,25 @@
    "V",
    "YUM",
    "Z",
-   "ZM"
+   "ZM",
+   "ABT",
+   "APO",
+   "BIIB",
+   "CHWY",
+   "DPZ",
+   "ENPH",
+   "IDXX",
+   "LMT",
+   "LOW",
+   "NOC",
+   "PEP",
+   "PSX",
+   "RKT",
+   "SE",
+   "UPST",
+   "VLO",
+   "XPEV",
+   "ZTS"
   ],
   "hits": [
    {
@@ -2280,6 +2327,150 @@
     "or_high": 89.7,
     "or_low": 88.0,
     "pct_over": 0.04
+   },
+   {
+    "symbol": "ABT",
+    "at": "09:55",
+    "price": 104.47,
+    "or_high": 104.27,
+    "or_low": 103.2,
+    "pct_over": 0.19
+   },
+   {
+    "symbol": "APO",
+    "at": "09:55",
+    "price": 114.83,
+    "or_high": 114.7,
+    "or_low": 113.49,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "BIIB",
+    "at": "09:55",
+    "price": 299.89,
+    "or_high": 299.61,
+    "or_low": 295.65,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "CHWY",
+    "at": "09:55",
+    "price": 26.45,
+    "or_high": 26.39,
+    "or_low": 25.76,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "DPZ",
+    "at": "09:55",
+    "price": 369.44,
+    "or_high": 369.09,
+    "or_low": 364.0,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "ENPH",
+    "at": "09:55",
+    "price": 21.62,
+    "or_high": 21.57,
+    "or_low": 21.04,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "IDXX",
+    "at": "09:55",
+    "price": 711.3,
+    "or_high": 710.82,
+    "or_low": 704.47,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "LMT",
+    "at": "09:55",
+    "price": 588.56,
+    "or_high": 587.59,
+    "or_low": 583.55,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "LOW",
+    "at": "09:55",
+    "price": 217.5,
+    "or_high": 217.15,
+    "or_low": 215.79,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "NOC",
+    "at": "09:55",
+    "price": 549.59,
+    "or_high": 548.97,
+    "or_low": 546.09,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "PEP",
+    "at": "09:55",
+    "price": 138.53,
+    "or_high": 138.51,
+    "or_low": 137.24,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "PSX",
+    "at": "09:55",
+    "price": 246.64,
+    "or_high": 246.25,
+    "or_low": 242.58,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "RKT",
+    "at": "09:55",
+    "price": 15.33,
+    "or_high": 15.3,
+    "or_low": 15.1,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "SE",
+    "at": "09:55",
+    "price": 71.94,
+    "or_high": 71.86,
+    "or_low": 70.81,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "UPST",
+    "at": "09:55",
+    "price": 17.83,
+    "or_high": 17.8,
+    "or_low": 17.19,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "VLO",
+    "at": "09:55",
+    "price": 356.81,
+    "or_high": 355.73,
+    "or_low": 350.61,
+    "pct_over": 0.3
+   },
+   {
+    "symbol": "XPEV",
+    "at": "09:55",
+    "price": 9.05,
+    "or_high": 9.04,
+    "or_low": 8.78,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "ZTS",
+    "at": "09:55",
+    "price": 79.89,
+    "or_high": 79.42,
+    "or_low": 78.75,
+    "pct_over": 0.59
    }
   ]
  },
@@ -2287,8 +2478,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 718.6400146484375,
-  "last_ts": 1797605400
+  "last": 718.6900024414062,
+  "last_ts": 1797605700
  },
  "seen_trades": 0,
  "daily": [
