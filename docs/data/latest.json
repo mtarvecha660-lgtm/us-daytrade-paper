@@ -1,21 +1,21 @@
 {
- "updated": 1797606142,
- "updated_et": "2026-12-18 10:02 ET",
+ "updated": 1797606457,
+ "updated_et": "2026-12-18 10:07 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 948.21,
-  "equity": 2283.85,
-  "return": -0.7716149999999999,
+  "equity": 2282.47,
+  "return": -0.771753,
   "started": 1793559735
  },
  "spy": {
-  "value": 9451.31,
-  "return": -0.05486900000000006,
+  "value": 9450.71,
+  "return": -0.05492900000000012,
   "start_price": 759.47998046875,
-  "last": 718.094970703125
+  "last": 718.0499877929688
  },
  "position": {
   "symbol": "MSFT",
@@ -37,70 +37,6 @@
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "ISRG",
-    "at": "09:50",
-    "price": 413.68,
-    "or_high": 413.36,
-    "or_low": 409.37,
-    "pct_over": 0.08
-   },
-   {
-    "symbol": "KKR",
-    "at": "09:50",
-    "price": 90.86,
-    "or_high": 90.78,
-    "or_low": 89.85,
-    "pct_over": 0.09
-   },
-   {
-    "symbol": "LI",
-    "at": "09:50",
-    "price": 11.41,
-    "or_high": 11.4,
-    "or_low": 11.23,
-    "pct_over": 0.09
-   },
-   {
-    "symbol": "LUV",
-    "at": "09:50",
-    "price": 42.12,
-    "or_high": 41.92,
-    "or_low": 41.11,
-    "pct_over": 0.49
-   },
-   {
-    "symbol": "MA",
-    "at": "09:50",
-    "price": 653.96,
-    "or_high": 652.25,
-    "or_low": 648.01,
-    "pct_over": 0.26
-   },
-   {
-    "symbol": "MELI",
-    "at": "09:50",
-    "price": 1448.27,
-    "or_high": 1448.24,
-    "or_low": 1436.0,
-    "pct_over": 0.0
-   },
-   {
-    "symbol": "MPC",
-    "at": "09:50",
-    "price": 362.54,
-    "or_high": 362.28,
-    "or_low": 355.0,
-    "pct_over": 0.07
-   },
-   {
-    "symbol": "MSFT",
-    "at": "09:50",
-    "price": 446.76,
-    "or_high": 446.5,
-    "or_low": 441.78,
-    "pct_over": 0.06
-   },
    {
     "symbol": "NCLH",
     "at": "09:50",
@@ -516,9 +452,73 @@
     "or_high": 86.29,
     "or_low": 85.55,
     "pct_over": 0.08
+   },
+   {
+    "symbol": "AMZN",
+    "at": "10:05",
+    "price": 262.24,
+    "or_high": 261.92,
+    "or_low": 258.89,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "BMY",
+    "at": "10:05",
+    "price": 54.35,
+    "or_high": 54.33,
+    "or_low": 53.85,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "COP",
+    "at": "10:05",
+    "price": 128.6,
+    "or_high": 128.5,
+    "or_low": 127.52,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "COST",
+    "at": "10:05",
+    "price": 1029.52,
+    "or_high": 1027.68,
+    "or_low": 1020.33,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "FANG",
+    "at": "10:05",
+    "price": 168.28,
+    "or_high": 168.01,
+    "or_low": 167.05,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "OXY",
+    "at": "10:05",
+    "price": 49.76,
+    "or_high": 49.69,
+    "or_low": 49.4,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "SPOT",
+    "at": "10:05",
+    "price": 586.3,
+    "or_high": 584.97,
+    "or_low": 578.04,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "VZ",
+    "at": "10:05",
+    "price": 49.28,
+    "or_high": 49.2,
+    "or_low": 48.55,
+    "pct_over": 0.17
    }
   ],
-  "n_hits": 88,
+  "n_hits": 96,
   "entries": 1,
   "max_trades": 3
  },
@@ -555,7 +555,7 @@
   "sortino": -1.8232822188709783,
   "days": 32
  },
- "intraday_max_drawdown": -0.7733329626654726,
+ "intraday_max_drawdown": -0.7733826056825369,
  "trades": [
   {
    "date": "2026-12-17",
@@ -2192,6 +2192,22 @@
  ],
  "decisions": [
   {
+   "ts": 1797606300,
+   "et": "2026-12-18 10:05",
+   "kind": "busy",
+   "text": "8 more breakouts (AMZN, BMY, COP, COST, FANG, OXY, SPOT, VZ) not taken: already in MSFT (one trade at a time)",
+   "symbols": [
+    "AMZN",
+    "BMY",
+    "COP",
+    "COST",
+    "FANG",
+    "OXY",
+    "SPOT",
+    "VZ"
+   ]
+  },
+  {
    "ts": 1797606000,
    "et": "2026-12-18 10:00",
    "kind": "busy",
@@ -3242,18 +3258,6 @@
     "scanner": "DG: the 13:05 bar closed at $138.20, above the 15-min opening range high $138.12 (range 135.32-138.12)",
     "exit": "plan: entry $138.20, stop $136.72 (opening-range midpoint), target $139.68 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on DG: 12 shares, bound by your position cap (12 x 1.48 = $17.76 at the stop) (limits: max loss 67; position cap 12; max order 57; cash 15)"
-   }
-  },
-  {
-   "ts": 1797443700,
-   "et": "2026-12-16 12:55",
-   "kind": "skip",
-   "text": "SEDG triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "SEDG",
-   "why": {
-    "scanner": "SEDG: the 12:50 bar closed at $18.69, above the 15-min opening range high $18.60 (range 18.22-18.60)",
-    "exit": "plan: entry $18.69, stop $18.41 (opening-range midpoint), target $18.97 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on SEDG: 92 shares, bound by your position cap (92 x 0.28 = $25.76 at the stop) (limits: max loss 357; position cap 92; max order 428; cash 111)"
    }
   }
  ],
@@ -14297,6 +14301,11 @@
    "ts": 1797606142,
    "equity": 2283.85,
    "spy": 9451.31
+  },
+  {
+   "ts": 1797606457,
+   "equity": 2282.47,
+   "spy": 9450.71
   }
  ],
  "daily": [
@@ -14488,6 +14497,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797606457,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.5,
+   "errors": [],
+   "run_id": "50322808553",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797606142,
    "phase": "open",
@@ -14877,25 +14896,15 @@
    "errors": [],
    "run_id": "50131601546",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797533359,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 13.1,
-   "errors": [],
-   "run_id": "50130539176",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797606142,
+  "tick_at": 1797606457,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797606154,
-  "candidates": 46,
-  "charts_fetched": 48,
+  "yahoo_time": 1797606471,
+  "candidates": 48,
+  "charts_fetched": 50,
   "ok": true,
   "errors": [],
   "stale_data": false,

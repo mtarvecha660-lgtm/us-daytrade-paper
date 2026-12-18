@@ -1091,3 +1091,4 @@
 {"ts": 1797605400, "et": "2026-12-18 09:50", "kind": "fill", "text": "BUY 3 MSFT filled at $446.88 (next bar's open $446.79 + slippage). Stop $444.14, target $449.38", "symbol": "MSFT"}
 {"ts": 1797605700, "et": "2026-12-18 09:55", "kind": "busy", "text": "18 more breakouts (ABT, APO, BIIB, CHWY, DPZ, ENPH, IDXX, LMT ...) not taken: already in MSFT (one trade at a time)", "symbols": ["ABT", "APO", "BIIB", "CHWY", "DPZ", "ENPH", "IDXX", "LMT", "LOW", "NOC", "PEP", "PSX", "RKT", "SE", "UPST", "VLO", "XPEV", "ZTS"]}
 {"ts": 1797606000, "et": "2026-12-18 10:00", "kind": "busy", "text": "4 more breakouts (DVN, EOG, EXPE, PDD) not taken: already in MSFT (one trade at a time)", "symbols": ["DVN", "EOG", "EXPE", "PDD"]}
+{"ts": 1797606300, "et": "2026-12-18 10:05", "kind": "busy", "text": "8 more breakouts (AMZN, BMY, COP, COST, FANG, OXY, SPOT, VZ) not taken: already in MSFT (one trade at a time)", "symbols": ["AMZN", "BMY", "COP", "COST", "FANG", "OXY", "SPOT", "VZ"]}
