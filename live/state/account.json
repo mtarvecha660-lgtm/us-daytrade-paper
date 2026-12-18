@@ -1665,7 +1665,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797607800,
+  "last_bar_end": 1797608100,
   "position": {
    "symbol": "XOM",
    "qty": 11,
@@ -1741,7 +1741,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 144,
+  "triggers_seen": 148,
   "missed": [
    "ABT",
    "APO",
@@ -1799,7 +1799,11 @@
    "META",
    "TMO",
    "HON",
-   "UPS"
+   "UPS",
+   "DLTR",
+   "ELV",
+   "HLT",
+   "WMT"
   ],
   "triggered": [
    "AAL",
@@ -1945,7 +1949,11 @@
    "META",
    "TMO",
    "HON",
-   "UPS"
+   "UPS",
+   "DLTR",
+   "ELV",
+   "HLT",
+   "WMT"
   ],
   "hits": [
    {
@@ -3099,6 +3107,38 @@
     "or_high": 110.32,
     "or_low": 109.61,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "DLTR",
+    "at": "10:35",
+    "price": 149.98,
+    "or_high": 149.97,
+    "or_low": 148.01,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "ELV",
+    "at": "10:35",
+    "price": 371.77,
+    "or_high": 371.58,
+    "or_low": 366.18,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "HLT",
+    "at": "10:35",
+    "price": 353.26,
+    "or_high": 353.18,
+    "or_low": 350.37,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "WMT",
+    "at": "10:35",
+    "price": 121.71,
+    "or_high": 121.68,
+    "or_low": 120.38,
+    "pct_over": 0.02
    }
   ]
  },
@@ -3106,8 +3146,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 721.52001953125,
-  "last_ts": 1797607800
+  "last": 720.47998046875,
+  "last_ts": 1797608100
  },
  "seen_trades": 0,
  "daily": [

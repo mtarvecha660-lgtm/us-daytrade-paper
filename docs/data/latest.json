@@ -1,21 +1,21 @@
 {
- "updated": 1797608043,
- "updated_et": "2026-12-18 10:34 ET",
+ "updated": 1797608374,
+ "updated_et": "2026-12-18 10:39 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 604.84,
-  "equity": 2279.75,
-  "return": -0.772025,
+  "equity": 2280.58,
+  "return": -0.771942,
   "started": 1793559735
  },
  "spy": {
-  "value": 9496.39,
-  "return": -0.0503610000000001,
+  "value": 9482.7,
+  "return": -0.05172999999999994,
   "start_price": 759.47998046875,
-  "last": 721.52001953125
+  "last": 720.47998046875
  },
  "position": {
   "symbol": "XOM",
@@ -37,38 +37,6 @@
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "DVN",
-    "at": "10:00",
-    "price": 40.53,
-    "or_high": 40.49,
-    "or_low": 39.98,
-    "pct_over": 0.09
-   },
-   {
-    "symbol": "EOG",
-    "at": "10:00",
-    "price": 140.02,
-    "or_high": 139.91,
-    "or_low": 138.81,
-    "pct_over": 0.08
-   },
-   {
-    "symbol": "EXPE",
-    "at": "10:00",
-    "price": 235.82,
-    "or_high": 235.68,
-    "or_low": 232.43,
-    "pct_over": 0.06
-   },
-   {
-    "symbol": "PDD",
-    "at": "10:00",
-    "price": 86.36,
-    "or_high": 86.29,
-    "or_low": 85.55,
-    "pct_over": 0.08
-   },
    {
     "symbol": "AMZN",
     "at": "10:05",
@@ -516,9 +484,41 @@
     "or_high": 110.32,
     "or_low": 109.61,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "DLTR",
+    "at": "10:35",
+    "price": 149.98,
+    "or_high": 149.97,
+    "or_low": 148.01,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "ELV",
+    "at": "10:35",
+    "price": 371.77,
+    "or_high": 371.58,
+    "or_low": 366.18,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "HLT",
+    "at": "10:35",
+    "price": 353.26,
+    "or_high": 353.18,
+    "or_low": 350.37,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "WMT",
+    "at": "10:35",
+    "price": 121.71,
+    "or_high": 121.68,
+    "or_low": 120.38,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 144,
+  "n_hits": 148,
   "entries": 2,
   "max_trades": 3
  },
@@ -2216,6 +2216,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797608100,
+   "et": "2026-12-18 10:35",
+   "kind": "busy",
+   "text": "4 more breakouts (DLTR, ELV, HLT, WMT) not taken: already in XOM (one trade at a time)",
+   "symbols": [
+    "DLTR",
+    "ELV",
+    "HLT",
+    "WMT"
+   ]
+  },
+  {
    "ts": 1797607800,
    "et": "2026-12-18 10:30",
    "kind": "busy",
@@ -3295,18 +3307,6 @@
     "scanner": "MS: the 13:45 bar closed at $160.88, above the 15-min opening range high $160.56 (range 158.71-160.56)",
     "exit": "plan: entry $160.88, stop $159.63 (opening-range midpoint), target $162.13 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on MS: 10 shares, bound by your position cap (10 x 1.25 = $12.50 at the stop) (limits: max loss 80; position cap 10; max order 49; cash 12)"
-   }
-  },
-  {
-   "ts": 1797447000,
-   "et": "2026-12-16 13:50",
-   "kind": "skip",
-   "text": "CVX triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "CVX",
-   "why": {
-    "scanner": "CVX: the 13:45 bar closed at $192.88, above the 15-min opening range high $192.86 (range 191.30-192.86)",
-    "exit": "plan: entry $192.88, stop $192.08 (opening-range midpoint), target $193.68 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on CVX: 9 shares, bound by your position cap (9 x 0.80 = $7.20 at the stop) (limits: max loss 125; position cap 9; max order 41; cash 10)"
    }
   }
  ],
@@ -14380,6 +14380,11 @@
    "ts": 1797608043,
    "equity": 2279.75,
    "spy": 9496.39
+  },
+  {
+   "ts": 1797608374,
+   "equity": 2280.58,
+   "spy": 9482.7
   }
  ],
  "daily": [
@@ -14571,6 +14576,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797608374,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.5,
+   "errors": [],
+   "run_id": "50328865465",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797608043,
    "phase": "open",
@@ -14960,29 +14975,19 @@
    "errors": [],
    "run_id": "50137912877",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797535238,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.5,
-   "errors": [],
-   "run_id": "50136843905",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797608043,
+  "tick_at": 1797608374,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797608058,
-  "candidates": 31,
-  "charts_fetched": 33,
+  "yahoo_time": 1797608382,
+  "candidates": 28,
+  "charts_fetched": 30,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
