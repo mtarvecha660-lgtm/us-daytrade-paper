@@ -1665,7 +1665,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797608100,
+  "last_bar_end": 1797608400,
   "position": {
    "symbol": "XOM",
    "qty": 11,
@@ -1741,7 +1741,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 148,
+  "triggers_seen": 150,
   "missed": [
    "ABT",
    "APO",
@@ -1803,7 +1803,9 @@
    "DLTR",
    "ELV",
    "HLT",
-   "WMT"
+   "WMT",
+   "RBLX",
+   "TXN"
   ],
   "triggered": [
    "AAL",
@@ -1953,7 +1955,9 @@
    "DLTR",
    "ELV",
    "HLT",
-   "WMT"
+   "WMT",
+   "RBLX",
+   "TXN"
   ],
   "hits": [
    {
@@ -3139,6 +3143,22 @@
     "or_high": 121.68,
     "or_low": 120.38,
     "pct_over": 0.02
+   },
+   {
+    "symbol": "RBLX",
+    "at": "10:40",
+    "price": 71.93,
+    "or_high": 71.78,
+    "or_low": 70.4,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "TXN",
+    "at": "10:40",
+    "price": 290.14,
+    "or_high": 289.33,
+    "or_low": 284.25,
+    "pct_over": 0.28
    }
   ]
  },
@@ -3146,8 +3166,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 720.47998046875,
-  "last_ts": 1797608100
+  "last": 722.1649780273438,
+  "last_ts": 1797608400
  },
  "seen_trades": 0,
  "daily": [
