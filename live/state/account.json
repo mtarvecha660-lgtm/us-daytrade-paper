@@ -1713,7 +1713,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797616800,
+  "last_bar_end": 1797617100,
   "position": null,
   "pending": null,
   "orders": [
@@ -1794,8 +1794,8 @@
    }
   ],
   "entries": 3,
-  "skips": 17,
-  "triggers_seen": 188,
+  "skips": 20,
+  "triggers_seen": 191,
   "missed": [
    "ABT",
    "APO",
@@ -2064,7 +2064,10 @@
    "AMAT",
    "SMCI",
    "PINS",
-   "GME"
+   "GME",
+   "CHPT",
+   "MRNA",
+   "RDDT"
   ],
   "hits": [
    {
@@ -3570,6 +3573,30 @@
     "or_high": 21.34,
     "or_low": 21.07,
     "pct_over": 0.09
+   },
+   {
+    "symbol": "CHPT",
+    "at": "13:05",
+    "price": 10.93,
+    "or_high": 10.84,
+    "or_low": 10.16,
+    "pct_over": 0.83
+   },
+   {
+    "symbol": "MRNA",
+    "at": "13:05",
+    "price": 245.93,
+    "or_high": 245.63,
+    "or_low": 226.3,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "RDDT",
+    "at": "13:05",
+    "price": 108.88,
+    "or_high": 108.8,
+    "or_low": 100.95,
+    "pct_over": 0.07
    }
   ]
  },
@@ -3577,8 +3604,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 725.7000122070312,
-  "last_ts": 1797616800
+  "last": 726.1099853515625,
+  "last_ts": 1797617100
  },
  "seen_trades": 0,
  "daily": [
