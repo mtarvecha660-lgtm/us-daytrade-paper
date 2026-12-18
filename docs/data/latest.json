@@ -1,7 +1,7 @@
 {
- "updated": 1797603921,
- "updated_et": "2026-12-18 09:25 ET",
- "phase": "pre-open",
+ "updated": 1797604238,
+ "updated_et": "2026-12-18 09:30 ET",
+ "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
@@ -20,13 +20,13 @@
  "position": null,
  "pending": null,
  "today": {
-  "date": null,
+  "date": "2026-12-18",
   "hits": [],
   "n_hits": 0,
   "entries": 0,
   "max_trades": 3
  },
- "next_move": "Market closed. Next open: Fri Dec 18, 9:30 AM ET (8:00 PM IST). At 9:45 AM ET each of the 234 stocks has its 15-minute opening range; from 9:50 the bot buys the first one whose 5-minute bar CLOSES above its range high (most traded first), stop at the range middle, target 1R, sold by 3:55 PM ET at the latest.",
+ "next_move": "The opening range is still forming (9:30-9:45 AM ET). Watching from the 9:50 bar close.",
  "stats": {
   "trades": 68,
   "wins": 30,
@@ -13688,6 +13688,11 @@
    "ts": 1797541545,
    "equity": 2288.85,
    "spy": 9463.88
+  },
+  {
+   "ts": 1797604238,
+   "equity": 2288.85,
+   "spy": 9463.88
   }
  ],
  "daily": [
@@ -13879,6 +13884,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797604238,
+   "phase": "open",
+   "status": "ok",
+   "bars": 0,
+   "secs": 5.0,
+   "errors": [],
+   "run_id": "50315958077",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797603921,
    "phase": "pre-open",
@@ -14268,27 +14283,19 @@
    "errors": [],
    "run_id": "50124113433",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797531129,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.1,
-   "errors": [],
-   "run_id": "50122995786",
-   "event": "schedule"
   }
  ],
  "health": {
-  "tick_at": 1797603921,
-  "data_ok": null,
-  "data_failed": 0,
-  "yahoo_time": null,
+  "tick_at": 1797604238,
+  "data_ok": 233,
+  "data_failed": 1,
+  "yahoo_time": 1797604226,
+  "candidates": 0,
+  "charts_fetched": 1,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": null,
+  "yahoo_lag_min": 0.2,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
