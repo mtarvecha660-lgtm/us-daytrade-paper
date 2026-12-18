@@ -1,6 +1,6 @@
 {
- "updated": 1797618644,
- "updated_et": "2026-12-18 13:30 ET",
+ "updated": 1797618960,
+ "updated_et": "2026-12-18 13:36 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9553.51,
-  "return": -0.04464899999999994,
+  "value": 9561.4,
+  "return": -0.04386000000000001,
   "start_price": 759.47998046875,
-  "last": 725.8599853515625
+  "last": 726.4600219726562
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "COIN",
-    "at": "10:25",
-    "price": 92.99,
-    "or_high": 92.78,
-    "or_low": 89.82,
-    "pct_over": 0.23
-   },
    {
     "symbol": "DHR",
     "at": "10:25",
@@ -501,9 +493,17 @@
     "or_high": 804.0,
     "or_low": 786.44,
     "pct_over": 0.44
+   },
+   {
+    "symbol": "LRCX",
+    "at": "13:30",
+    "price": 196.43,
+    "or_high": 196.38,
+    "or_low": 192.51,
+    "pct_over": 0.02
    }
   ],
-  "n_hits": 192,
+  "n_hits": 193,
   "entries": 3,
   "max_trades": 3
  },
@@ -2249,6 +2249,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797618600,
+   "et": "2026-12-18 13:30",
+   "kind": "skip",
+   "text": "LRCX triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "LRCX",
+   "why": {
+    "scanner": "LRCX: the 13:25 bar closed at $196.43, above the 15-min opening range high $196.38 (range 192.51-196.38)",
+    "exit": "plan: entry $196.43, stop $194.44 (opening-range midpoint), target $198.42 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on LRCX: 8 shares, bound by your position cap (8 x 1.99 = $15.92 at the stop) (limits: max loss 50; position cap 8; max order 40; cash 10)"
+   }
+  },
+  {
    "ts": 1797618300,
    "et": "2026-12-18 13:25",
    "kind": "skip",
@@ -3213,13 +3225,6 @@
     "TTD",
     "CHPT"
    ]
-  },
-  {
-   "ts": 1797520800,
-   "et": "2026-12-17 10:20",
-   "kind": "exit",
-   "text": "SELL 12 NVDA at $132.85: stop $132.88 hit. P&L $-21.40 (-1.05R)",
-   "symbol": "NVDA"
   }
  ],
  "equity": [
@@ -14457,6 +14462,11 @@
    "ts": 1797618644,
    "equity": 2293.28,
    "spy": 9553.51
+  },
+  {
+   "ts": 1797618960,
+   "equity": 2293.28,
+   "spy": 9561.4
   }
  ],
  "daily": [
@@ -14648,6 +14658,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797618960,
+   "phase": "open",
+   "status": "ok",
+   "bars": 2,
+   "secs": 12.0,
+   "errors": [],
+   "run_id": "50362155869",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797618644,
    "phase": "open",
@@ -15037,25 +15057,15 @@
    "errors": [],
    "run_id": "50322808553",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797606142,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 14.5,
-   "errors": [],
-   "run_id": "50321764510",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797618644,
+  "tick_at": 1797618960,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797618651,
-  "candidates": 19,
-  "charts_fetched": 20,
+  "yahoo_time": 1797618969,
+  "candidates": 22,
+  "charts_fetched": 23,
   "ok": true,
   "errors": [],
   "stale_data": false,

@@ -1713,7 +1713,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797618300,
+  "last_bar_end": 1797618900,
   "position": null,
   "pending": null,
   "orders": [
@@ -1794,8 +1794,8 @@
    }
   ],
   "entries": 3,
-  "skips": 21,
-  "triggers_seen": 192,
+  "skips": 22,
+  "triggers_seen": 193,
   "missed": [
    "ABT",
    "APO",
@@ -2068,7 +2068,8 @@
    "CHPT",
    "MRNA",
    "RDDT",
-   "MU"
+   "MU",
+   "LRCX"
   ],
   "hits": [
    {
@@ -3606,6 +3607,14 @@
     "or_high": 804.0,
     "or_low": 786.44,
     "pct_over": 0.44
+   },
+   {
+    "symbol": "LRCX",
+    "at": "13:30",
+    "price": 196.43,
+    "or_high": 196.38,
+    "or_low": 192.51,
+    "pct_over": 0.02
    }
   ]
  },
@@ -3613,8 +3622,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 725.8599853515625,
-  "last_ts": 1797618300
+  "last": 726.4600219726562,
+  "last_ts": 1797618900
  },
  "seen_trades": 0,
  "daily": [
