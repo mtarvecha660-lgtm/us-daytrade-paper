@@ -1641,7 +1641,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797605700,
+  "last_bar_end": 1797606000,
   "position": {
    "symbol": "MSFT",
    "qty": 3,
@@ -1692,7 +1692,7 @@
   ],
   "entries": 1,
   "skips": 0,
-  "triggers_seen": 84,
+  "triggers_seen": 88,
   "missed": [
    "ABT",
    "APO",
@@ -1711,7 +1711,11 @@
    "UPST",
    "VLO",
    "XPEV",
-   "ZTS"
+   "ZTS",
+   "DVN",
+   "EOG",
+   "EXPE",
+   "PDD"
   ],
   "triggered": [
    "AAL",
@@ -1797,7 +1801,11 @@
    "UPST",
    "VLO",
    "XPEV",
-   "ZTS"
+   "ZTS",
+   "DVN",
+   "EOG",
+   "EXPE",
+   "PDD"
   ],
   "hits": [
    {
@@ -2471,6 +2479,38 @@
     "or_high": 79.42,
     "or_low": 78.75,
     "pct_over": 0.59
+   },
+   {
+    "symbol": "DVN",
+    "at": "10:00",
+    "price": 40.53,
+    "or_high": 40.49,
+    "or_low": 39.98,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "EOG",
+    "at": "10:00",
+    "price": 140.02,
+    "or_high": 139.91,
+    "or_low": 138.81,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "EXPE",
+    "at": "10:00",
+    "price": 235.82,
+    "or_high": 235.68,
+    "or_low": 232.43,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "PDD",
+    "at": "10:00",
+    "price": 86.36,
+    "or_high": 86.29,
+    "or_low": 85.55,
+    "pct_over": 0.08
    }
   ]
  },
@@ -2478,8 +2518,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 718.6900024414062,
-  "last_ts": 1797605700
+  "last": 718.094970703125,
+  "last_ts": 1797606000
  },
  "seen_trades": 0,
  "daily": [
