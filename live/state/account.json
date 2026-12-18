@@ -1665,7 +1665,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797607200,
+  "last_bar_end": 1797607500,
   "position": {
    "symbol": "XOM",
    "qty": 11,
@@ -1741,7 +1741,7 @@
   ],
   "entries": 2,
   "skips": 0,
-  "triggers_seen": 132,
+  "triggers_seen": 142,
   "missed": [
    "ABT",
    "APO",
@@ -1787,7 +1787,17 @@
    "CVX",
    "HOOD",
    "JD",
-   "TJX"
+   "TJX",
+   "COIN",
+   "DHR",
+   "DOCU",
+   "DXCM",
+   "EBAY",
+   "GOOGL",
+   "HPQ",
+   "MDB",
+   "META",
+   "TMO"
   ],
   "triggered": [
    "AAL",
@@ -1921,7 +1931,17 @@
    "CVX",
    "HOOD",
    "JD",
-   "TJX"
+   "TJX",
+   "COIN",
+   "DHR",
+   "DOCU",
+   "DXCM",
+   "EBAY",
+   "GOOGL",
+   "HPQ",
+   "MDB",
+   "META",
+   "TMO"
   ],
   "hits": [
    {
@@ -2979,6 +2999,86 @@
     "or_high": 140.49,
     "or_low": 138.9,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "COIN",
+    "at": "10:25",
+    "price": 92.99,
+    "or_high": 92.78,
+    "or_low": 89.82,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "DHR",
+    "at": "10:25",
+    "price": 235.16,
+    "or_high": 234.93,
+    "or_low": 232.35,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "DOCU",
+    "at": "10:25",
+    "price": 80.24,
+    "or_high": 80.15,
+    "or_low": 78.3,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "DXCM",
+    "at": "10:25",
+    "price": 80.14,
+    "or_high": 79.96,
+    "or_low": 78.95,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "EBAY",
+    "at": "10:25",
+    "price": 100.01,
+    "or_high": 100.0,
+    "or_low": 99.37,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "GOOGL",
+    "at": "10:25",
+    "price": 279.68,
+    "or_high": 279.51,
+    "or_low": 276.03,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "HPQ",
+    "at": "10:25",
+    "price": 29.47,
+    "or_high": 29.44,
+    "or_low": 29.02,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "MDB",
+    "at": "10:25",
+    "price": 274.92,
+    "or_high": 274.77,
+    "or_low": 269.0,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "META",
+    "at": "10:25",
+    "price": 715.55,
+    "or_high": 714.96,
+    "or_low": 706.7,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "TMO",
+    "at": "10:25",
+    "price": 713.63,
+    "or_high": 713.4,
+    "or_low": 706.4,
+    "pct_over": 0.03
    }
   ]
  },
@@ -2986,8 +3086,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 719.6799926757812,
-  "last_ts": 1797607200
+  "last": 721.1900024414062,
+  "last_ts": 1797607500
  },
  "seen_trades": 0,
  "daily": [

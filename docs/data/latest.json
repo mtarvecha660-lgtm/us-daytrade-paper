@@ -1,21 +1,21 @@
 {
- "updated": 1797607409,
- "updated_et": "2026-12-18 10:23 ET",
+ "updated": 1797607727,
+ "updated_et": "2026-12-18 10:28 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
   "cash": 604.84,
-  "equity": 2281.24,
-  "return": -0.771876,
+  "equity": 2280.58,
+  "return": -0.771942,
   "started": 1793559735
  },
  "spy": {
-  "value": 9472.17,
-  "return": -0.052783000000000024,
+  "value": 9492.04,
+  "return": -0.05079599999999995,
   "start_price": 759.47998046875,
-  "last": 719.6799926757812
+  "last": 721.1900024414062
  },
  "position": {
   "symbol": "XOM",
@@ -37,86 +37,6 @@
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "IDXX",
-    "at": "09:55",
-    "price": 711.3,
-    "or_high": 710.82,
-    "or_low": 704.47,
-    "pct_over": 0.07
-   },
-   {
-    "symbol": "LMT",
-    "at": "09:55",
-    "price": 588.56,
-    "or_high": 587.59,
-    "or_low": 583.55,
-    "pct_over": 0.17
-   },
-   {
-    "symbol": "LOW",
-    "at": "09:55",
-    "price": 217.5,
-    "or_high": 217.15,
-    "or_low": 215.79,
-    "pct_over": 0.16
-   },
-   {
-    "symbol": "NOC",
-    "at": "09:55",
-    "price": 549.59,
-    "or_high": 548.97,
-    "or_low": 546.09,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "PEP",
-    "at": "09:55",
-    "price": 138.53,
-    "or_high": 138.51,
-    "or_low": 137.24,
-    "pct_over": 0.01
-   },
-   {
-    "symbol": "PSX",
-    "at": "09:55",
-    "price": 246.64,
-    "or_high": 246.25,
-    "or_low": 242.58,
-    "pct_over": 0.16
-   },
-   {
-    "symbol": "RKT",
-    "at": "09:55",
-    "price": 15.33,
-    "or_high": 15.3,
-    "or_low": 15.1,
-    "pct_over": 0.2
-   },
-   {
-    "symbol": "SE",
-    "at": "09:55",
-    "price": 71.94,
-    "or_high": 71.86,
-    "or_low": 70.81,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "UPST",
-    "at": "09:55",
-    "price": 17.83,
-    "or_high": 17.8,
-    "or_low": 17.19,
-    "pct_over": 0.17
-   },
-   {
-    "symbol": "VLO",
-    "at": "09:55",
-    "price": 356.81,
-    "or_high": 355.73,
-    "or_low": 350.61,
-    "pct_over": 0.3
-   },
    {
     "symbol": "XPEV",
     "at": "09:55",
@@ -516,9 +436,89 @@
     "or_high": 140.49,
     "or_low": 138.9,
     "pct_over": 0.1
+   },
+   {
+    "symbol": "COIN",
+    "at": "10:25",
+    "price": 92.99,
+    "or_high": 92.78,
+    "or_low": 89.82,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "DHR",
+    "at": "10:25",
+    "price": 235.16,
+    "or_high": 234.93,
+    "or_low": 232.35,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "DOCU",
+    "at": "10:25",
+    "price": 80.24,
+    "or_high": 80.15,
+    "or_low": 78.3,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "DXCM",
+    "at": "10:25",
+    "price": 80.14,
+    "or_high": 79.96,
+    "or_low": 78.95,
+    "pct_over": 0.23
+   },
+   {
+    "symbol": "EBAY",
+    "at": "10:25",
+    "price": 100.01,
+    "or_high": 100.0,
+    "or_low": 99.37,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "GOOGL",
+    "at": "10:25",
+    "price": 279.68,
+    "or_high": 279.51,
+    "or_low": 276.03,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "HPQ",
+    "at": "10:25",
+    "price": 29.47,
+    "or_high": 29.44,
+    "or_low": 29.02,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "MDB",
+    "at": "10:25",
+    "price": 274.92,
+    "or_high": 274.77,
+    "or_low": 269.0,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "META",
+    "at": "10:25",
+    "price": 715.55,
+    "or_high": 714.96,
+    "or_low": 706.7,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "TMO",
+    "at": "10:25",
+    "price": 713.63,
+    "or_high": 713.4,
+    "or_low": 706.4,
+    "pct_over": 0.03
    }
   ],
-  "n_hits": 132,
+  "n_hits": 142,
   "entries": 2,
   "max_trades": 3
  },
@@ -2216,6 +2216,24 @@
  ],
  "decisions": [
   {
+   "ts": 1797607500,
+   "et": "2026-12-18 10:25",
+   "kind": "busy",
+   "text": "10 more breakouts (COIN, DHR, DOCU, DXCM, EBAY, GOOGL, HPQ, MDB ...) not taken: already in XOM (one trade at a time)",
+   "symbols": [
+    "COIN",
+    "DHR",
+    "DOCU",
+    "DXCM",
+    "EBAY",
+    "GOOGL",
+    "HPQ",
+    "MDB",
+    "META",
+    "TMO"
+   ]
+  },
+  {
    "ts": 1797607200,
    "et": "2026-12-18 10:20",
    "kind": "busy",
@@ -3291,18 +3309,6 @@
     "scanner": "JPM: the 13:45 bar closed at $291.44, above the 15-min opening range high $290.77 (range 288.09-290.77)",
     "exit": "plan: entry $291.44, stop $289.43 (opening-range midpoint), target $293.45 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on JPM: 5 shares, bound by your position cap (5 x 2.01 = $10.05 at the stop) (limits: max loss 49; position cap 5; max order 27; cash 7)"
-   }
-  },
-  {
-   "ts": 1797447000,
-   "et": "2026-12-16 13:50",
-   "kind": "skip",
-   "text": "AMZN triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "AMZN",
-   "why": {
-    "scanner": "AMZN: the 13:45 bar closed at $249.72, above the 15-min opening range high $249.71 (range 246.88-249.71)",
-    "exit": "plan: entry $249.72, stop $248.29 (opening-range midpoint), target $251.15 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on AMZN: 6 shares, bound by your position cap (6 x 1.43 = $8.58 at the stop) (limits: max loss 69; position cap 6; max order 32; cash 8)"
    }
   }
  ],
@@ -14366,6 +14372,11 @@
    "ts": 1797607409,
    "equity": 2281.24,
    "spy": 9472.17
+  },
+  {
+   "ts": 1797607727,
+   "equity": 2280.58,
+   "spy": 9492.04
   }
  ],
  "daily": [
@@ -14557,6 +14568,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797607727,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 19.9,
+   "errors": [],
+   "run_id": "50326835154",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797607409,
    "phase": "open",
@@ -14946,23 +14967,13 @@
    "errors": [],
    "run_id": "50135785144",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797534605,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 10.6,
-   "errors": [],
-   "run_id": "50134739117",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797607409,
+  "tick_at": 1797607727,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797607428,
+  "yahoo_time": 1797607744,
   "candidates": 41,
   "charts_fetched": 43,
   "ok": true,
