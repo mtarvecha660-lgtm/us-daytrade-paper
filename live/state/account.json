@@ -1713,7 +1713,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797612600,
+  "last_bar_end": 1797612900,
   "position": null,
   "pending": null,
   "orders": [
@@ -1794,8 +1794,8 @@
    }
   ],
   "entries": 3,
-  "skips": 11,
-  "triggers_seen": 182,
+  "skips": 13,
+  "triggers_seen": 184,
   "missed": [
    "ABT",
    "APO",
@@ -2058,7 +2058,9 @@
    "HUM",
    "INTC",
    "KLAC",
-   "TSM"
+   "TSM",
+   "ANET",
+   "HD"
   ],
   "hits": [
    {
@@ -3516,6 +3518,22 @@
     "or_high": 354.61,
     "or_low": 351.47,
     "pct_over": 0.03
+   },
+   {
+    "symbol": "ANET",
+    "at": "11:55",
+    "price": 226.0,
+    "or_high": 225.68,
+    "or_low": 217.41,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "HD",
+    "at": "11:55",
+    "price": 334.2,
+    "or_high": 334.14,
+    "or_low": 329.66,
+    "pct_over": 0.02
    }
   ]
  },
@@ -3523,8 +3541,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 727.9328002929688,
-  "last_ts": 1797612600
+  "last": 727.9400024414062,
+  "last_ts": 1797612900
  },
  "seen_trades": 0,
  "daily": [
