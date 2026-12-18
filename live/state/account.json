@@ -1713,7 +1713,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797612000,
+  "last_bar_end": 1797612300,
   "position": null,
   "pending": null,
   "orders": [
@@ -1794,8 +1794,8 @@
    }
   ],
   "entries": 3,
-  "skips": 2,
-  "triggers_seen": 173,
+  "skips": 5,
+  "triggers_seen": 176,
   "missed": [
    "ABT",
    "APO",
@@ -2049,7 +2049,10 @@
    "NVDA",
    "VRTX",
    "JNJ",
-   "ON"
+   "ON",
+   "AEP",
+   "AVGO",
+   "MS"
   ],
   "hits": [
    {
@@ -3435,6 +3438,30 @@
     "or_high": 70.44,
     "or_low": 69.28,
     "pct_over": 0.24
+   },
+   {
+    "symbol": "AEP",
+    "at": "11:45",
+    "price": 124.23,
+    "or_high": 124.14,
+    "or_low": 122.74,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "AVGO",
+    "at": "11:45",
+    "price": 390.87,
+    "or_high": 390.65,
+    "or_low": 381.96,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "MS",
+    "at": "11:45",
+    "price": 169.91,
+    "or_high": 169.67,
+    "or_low": 167.72,
+    "pct_over": 0.14
    }
   ]
  },
@@ -3442,8 +3469,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 726.8300170898438,
-  "last_ts": 1797612000
+  "last": 727.3699951171875,
+  "last_ts": 1797612300
  },
  "seen_trades": 0,
  "daily": [
