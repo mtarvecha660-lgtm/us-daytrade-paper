@@ -1,60 +1,42 @@
 {
- "updated": 1797609326,
- "updated_et": "2026-12-18 10:55 ET",
+ "updated": 1797609644,
+ "updated_et": "2026-12-18 11:00 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
  "account": {
   "start": 10000,
-  "cash": 2286.08,
-  "equity": 2286.08,
-  "return": -0.771392,
+  "cash": 763.68,
+  "equity": 2285.7,
+  "return": -0.7714300000000001,
   "started": 1793559735
  },
  "spy": {
-  "value": 9523.7,
-  "return": -0.04762999999999995,
+  "value": 9528.17,
+  "return": -0.047182999999999975,
   "start_price": 759.47998046875,
-  "last": 723.594970703125
+  "last": 723.9349975585938
  },
- "position": null,
- "pending": {
+ "position": {
   "symbol": "JPM",
   "qty": 5,
-  "plan": {
-   "symbol": "JPM",
-   "side": "buy",
-   "setup": "orb",
-   "date": "2026-12-18",
-   "entry_time": "10:50 AM",
-   "entry": 304.39,
-   "stop": 302.86,
-   "target": 305.92,
-   "stop_label": "opening-range midpoint",
-   "target_label": "1R (one times the risk)",
-   "flat_by": "15:55"
-  },
+  "entry": 304.4809,
+  "entry_et": "10:50",
+  "stop": 302.86,
+  "target": 305.92,
+  "last": null,
   "why": {
    "scanner": "JPM: the 10:45 bar closed at $304.39, above the 15-min opening range high $304.00 (range 301.72-304.00)",
    "exit": "plan: entry $304.39, stop $302.86 (opening-range midpoint), target $305.92 (1R (one times the risk)), flat by 15:55 ET",
    "budget": "opening-range breakout on JPM: 5 shares, bound by your position cap (5 x 1.53 = $7.65 at the stop) (limits: max loss 65; position cap 5; max order 26; cash 6)",
    "risk": "trader-risk PASS: entry 304.39 (the latest price), stop 302.86, target 305.92: risk 1.53 a share; max loss $7.65 (limit $100), reward:risk 1.00 (min 1); today before this: 2 of 3 trades, $14.24 of $300 daily loss",
    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
-  },
-  "decided_ts": 1797609000,
-  "late": false
+  }
  },
+ "pending": null,
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "ADBE",
-    "at": "10:10",
-    "price": 204.07,
-    "or_high": 203.94,
-    "or_low": 201.12,
-    "pct_over": 0.06
-   },
    {
     "symbol": "BAC",
     "at": "10:10",
@@ -526,13 +508,21 @@
     "or_high": 57.29,
     "or_low": 55.38,
     "pct_over": 0.16
+   },
+   {
+    "symbol": "DUK",
+    "at": "10:55",
+    "price": 125.59,
+    "or_high": 125.55,
+    "or_low": 124.89,
+    "pct_over": 0.03
    }
   ],
-  "n_hits": 156,
+  "n_hits": 157,
   "entries": 3,
   "max_trades": 3
  },
- "next_move": "Buying 5 JPM at the next bar's open (signal at 10:50 ET). Then: stop $302.86, target $305.92.",
+ "next_move": "Holding 5 JPM bought at $304.48. It sells at the stop $302.86, the target $305.92, or at 15:55 ET, whichever comes first.",
  "stats": {
   "trades": 70,
   "wins": 31,
@@ -2250,6 +2240,22 @@
  ],
  "decisions": [
   {
+   "ts": 1797609300,
+   "et": "2026-12-18 10:55",
+   "kind": "busy",
+   "text": "1 more breakout (DUK) not taken: already in JPM (one trade at a time)",
+   "symbols": [
+    "DUK"
+   ]
+  },
+  {
+   "ts": 1797609000,
+   "et": "2026-12-18 10:50",
+   "kind": "fill",
+   "text": "BUY 5 JPM filled at $304.48 (next bar's open $304.42 + slippage). Stop $302.86, target $305.92",
+   "symbol": "JPM"
+  },
+  {
    "ts": 1797609000,
    "et": "2026-12-18 10:50",
    "kind": "order",
@@ -3319,30 +3325,6 @@
     "scanner": "UPS: the 13:45 bar closed at $108.07, above the 15-min opening range high $107.95 (range 107.00-107.95)",
     "exit": "plan: entry $108.07, stop $107.47 (opening-range midpoint), target $108.67 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on UPS: 16 shares, bound by your position cap (16 x 0.60 = $9.60 at the stop) (limits: max loss 166; position cap 16; max order 74; cash 19)"
-   }
-  },
-  {
-   "ts": 1797447000,
-   "et": "2026-12-16 13:50",
-   "kind": "skip",
-   "text": "ON triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "ON",
-   "why": {
-    "scanner": "ON: the 13:45 bar closed at $64.99, above the 15-min opening range high $64.46 (range 63.65-64.46)",
-    "exit": "plan: entry $64.99, stop $64.05 (opening-range midpoint), target $65.93 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on ON: 26 shares, bound by your position cap (26 x 0.94 = $24.44 at the stop) (limits: max loss 106; position cap 26; max order 123; cash 32)"
-   }
-  },
-  {
-   "ts": 1797447000,
-   "et": "2026-12-16 13:50",
-   "kind": "skip",
-   "text": "APO triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "APO",
-   "why": {
-    "scanner": "APO: the 13:45 bar closed at $106.64, above the 15-min opening range high $106.26 (range 104.65-106.26)",
-    "exit": "plan: entry $106.64, stop $105.45 (opening-range midpoint), target $107.83 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on APO: 16 shares, bound by your position cap (16 x 1.19 = $19.04 at the stop) (limits: max loss 84; position cap 16; max order 75; cash 19)"
    }
   }
  ],
@@ -14436,6 +14418,11 @@
    "ts": 1797609326,
    "equity": 2286.08,
    "spy": 9523.7
+  },
+  {
+   "ts": 1797609644,
+   "equity": 2285.7,
+   "spy": 9528.17
   }
  ],
  "daily": [
@@ -14627,6 +14614,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797609644,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 14.5,
+   "errors": [],
+   "run_id": "50332924269",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797609326,
    "phase": "open",
@@ -15016,25 +15013,15 @@
    "errors": [],
    "run_id": "50142168568",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797536514,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 9.6,
-   "errors": [],
-   "run_id": "50141052707",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797609326,
+  "tick_at": 1797609644,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797609339,
-  "candidates": 37,
-  "charts_fetched": 39,
+  "yahoo_time": 1797609656,
+  "candidates": 30,
+  "charts_fetched": 32,
   "ok": true,
   "errors": [],
   "stale_data": false,
