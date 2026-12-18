@@ -1641,21 +1641,654 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797605100,
+  "last_bar_end": 1797605400,
   "position": null,
-  "pending": null,
-  "orders": [],
-  "entries": 0,
+  "pending": {
+   "symbol": "MSFT",
+   "qty": 3,
+   "plan": {
+    "symbol": "MSFT",
+    "side": "buy",
+    "setup": "orb",
+    "date": "2026-12-18",
+    "entry_time": "9:50 AM",
+    "entry": 446.76,
+    "stop": 444.14,
+    "target": 449.38,
+    "stop_label": "opening-range midpoint",
+    "target_label": "1R (one times the risk)",
+    "flat_by": "15:55"
+   },
+   "why": {
+    "scanner": "MSFT: the 09:45 bar closed at $446.76, above the 15-min opening range high $446.50 (range 441.78-446.50)",
+    "exit": "plan: entry $446.76, stop $444.14 (opening-range midpoint), target $449.38 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on MSFT: 3 shares, bound by your position cap (3 x 2.62 = $7.86 at the stop) (limits: max loss 38; position cap 3; max order 17; cash 4)",
+    "risk": "trader-risk PASS: entry 446.76 (the latest price), stop 444.14, target 449.38: risk 2.62 a share; max loss $7.86 (limit $100), reward:risk 1.00 (min 1); today before this: 0 of 3 trades, $0 of $300 daily loss",
+    "approval": "auto-approved on paper (the skill waits for a human yes here; this bot says yes to every PASS)"
+   },
+   "decided_ts": 1797605400,
+   "late": false
+  },
+  "orders": [
+   {
+    "status": "placed",
+    "date": "2026-12-18",
+    "symbol": "MSFT",
+    "side": "buy",
+    "kind": "entry",
+    "max_loss": 7.86,
+    "at": "2026-12-18T09:50:00"
+   }
+  ],
+  "entries": 1,
   "skips": 0,
-  "triggers_seen": 0,
-  "missed": []
+  "triggers_seen": 66,
+  "missed": [],
+  "triggered": [
+   "AAL",
+   "ABNB",
+   "AFRM",
+   "APP",
+   "BB",
+   "BBY",
+   "BKNG",
+   "BLK",
+   "BX",
+   "C",
+   "CDNS",
+   "CHTR",
+   "CMCSA",
+   "CPNG",
+   "CSCO",
+   "CVNA",
+   "D",
+   "DAL",
+   "DE",
+   "DIS",
+   "DUOL",
+   "ETSY",
+   "F",
+   "FSLR",
+   "GE",
+   "GM",
+   "HMC",
+   "IBM",
+   "ISRG",
+   "KKR",
+   "LI",
+   "LUV",
+   "MA",
+   "MELI",
+   "MPC",
+   "MSFT",
+   "NCLH",
+   "NEE",
+   "NU",
+   "PG",
+   "PLTR",
+   "PYPL",
+   "RCL",
+   "RIOT",
+   "RIVN",
+   "RTX",
+   "RUN",
+   "SEDG",
+   "SHOP",
+   "SNAP",
+   "SNPS",
+   "SOFI",
+   "SONY",
+   "SWKS",
+   "T",
+   "TGT",
+   "TMUS",
+   "TOST",
+   "TSLA",
+   "TTD",
+   "U",
+   "UAL",
+   "V",
+   "YUM",
+   "Z",
+   "ZM"
+  ],
+  "hits": [
+   {
+    "symbol": "AAL",
+    "at": "09:50",
+    "price": 12.26,
+    "or_high": 12.16,
+    "or_low": 11.97,
+    "pct_over": 0.74
+   },
+   {
+    "symbol": "ABNB",
+    "at": "09:50",
+    "price": 184.23,
+    "or_high": 183.55,
+    "or_low": 181.14,
+    "pct_over": 0.37
+   },
+   {
+    "symbol": "AFRM",
+    "at": "09:50",
+    "price": 69.97,
+    "or_high": 69.7,
+    "or_low": 68.25,
+    "pct_over": 0.39
+   },
+   {
+    "symbol": "APP",
+    "at": "09:50",
+    "price": 475.4,
+    "or_high": 469.3,
+    "or_low": 447.73,
+    "pct_over": 1.3
+   },
+   {
+    "symbol": "BB",
+    "at": "09:50",
+    "price": 13.5,
+    "or_high": 13.32,
+    "or_low": 11.24,
+    "pct_over": 1.31
+   },
+   {
+    "symbol": "BBY",
+    "at": "09:50",
+    "price": 95.21,
+    "or_high": 94.97,
+    "or_low": 93.88,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "BKNG",
+    "at": "09:50",
+    "price": 150.21,
+    "or_high": 150.07,
+    "or_low": 148.09,
+    "pct_over": 0.1
+   },
+   {
+    "symbol": "BLK",
+    "at": "09:50",
+    "price": 1101.33,
+    "or_high": 1098.69,
+    "or_low": 1091.75,
+    "pct_over": 0.24
+   },
+   {
+    "symbol": "BX",
+    "at": "09:50",
+    "price": 113.93,
+    "or_high": 113.73,
+    "or_low": 112.29,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "C",
+    "at": "09:50",
+    "price": 110.05,
+    "or_high": 109.82,
+    "or_low": 108.79,
+    "pct_over": 0.21
+   },
+   {
+    "symbol": "CDNS",
+    "at": "09:50",
+    "price": 328.17,
+    "or_high": 327.11,
+    "or_low": 320.0,
+    "pct_over": 0.33
+   },
+   {
+    "symbol": "CHTR",
+    "at": "09:50",
+    "price": 178.17,
+    "or_high": 177.5,
+    "or_low": 173.45,
+    "pct_over": 0.38
+   },
+   {
+    "symbol": "CMCSA",
+    "at": "09:50",
+    "price": 26.0,
+    "or_high": 25.97,
+    "or_low": 25.54,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "CPNG",
+    "at": "09:50",
+    "price": 17.82,
+    "or_high": 17.71,
+    "or_low": 17.43,
+    "pct_over": 0.59
+   },
+   {
+    "symbol": "CSCO",
+    "at": "09:50",
+    "price": 129.79,
+    "or_high": 129.46,
+    "or_low": 125.68,
+    "pct_over": 0.25
+   },
+   {
+    "symbol": "CVNA",
+    "at": "09:50",
+    "price": 79.21,
+    "or_high": 78.56,
+    "or_low": 77.54,
+    "pct_over": 0.83
+   },
+   {
+    "symbol": "D",
+    "at": "09:50",
+    "price": 65.0,
+    "or_high": 64.91,
+    "or_low": 64.45,
+    "pct_over": 0.14
+   },
+   {
+    "symbol": "DAL",
+    "at": "09:50",
+    "price": 80.88,
+    "or_high": 80.48,
+    "or_low": 79.7,
+    "pct_over": 0.5
+   },
+   {
+    "symbol": "DE",
+    "at": "09:50",
+    "price": 620.49,
+    "or_high": 618.9,
+    "or_low": 614.72,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "DIS",
+    "at": "09:50",
+    "price": 127.07,
+    "or_high": 127.01,
+    "or_low": 125.57,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "DUOL",
+    "at": "09:50",
+    "price": 175.94,
+    "or_high": 175.59,
+    "or_low": 172.71,
+    "pct_over": 0.2
+   },
+   {
+    "symbol": "ETSY",
+    "at": "09:50",
+    "price": 74.43,
+    "or_high": 74.31,
+    "or_low": 72.6,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "F",
+    "at": "09:50",
+    "price": 11.7,
+    "or_high": 11.69,
+    "or_low": 11.57,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "FSLR",
+    "at": "09:50",
+    "price": 148.35,
+    "or_high": 148.27,
+    "or_low": 145.77,
+    "pct_over": 0.05
+   },
+   {
+    "symbol": "GE",
+    "at": "09:50",
+    "price": 334.67,
+    "or_high": 333.4,
+    "or_low": 330.99,
+    "pct_over": 0.38
+   },
+   {
+    "symbol": "GM",
+    "at": "09:50",
+    "price": 85.53,
+    "or_high": 84.74,
+    "or_low": 82.14,
+    "pct_over": 0.93
+   },
+   {
+    "symbol": "HMC",
+    "at": "09:50",
+    "price": 33.29,
+    "or_high": 33.2,
+    "or_low": 32.9,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "IBM",
+    "at": "09:50",
+    "price": 276.78,
+    "or_high": 276.69,
+    "or_low": 273.81,
+    "pct_over": 0.03
+   },
+   {
+    "symbol": "ISRG",
+    "at": "09:50",
+    "price": 413.68,
+    "or_high": 413.36,
+    "or_low": 409.37,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "KKR",
+    "at": "09:50",
+    "price": 90.86,
+    "or_high": 90.78,
+    "or_low": 89.85,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "LI",
+    "at": "09:50",
+    "price": 11.41,
+    "or_high": 11.4,
+    "or_low": 11.23,
+    "pct_over": 0.09
+   },
+   {
+    "symbol": "LUV",
+    "at": "09:50",
+    "price": 42.12,
+    "or_high": 41.92,
+    "or_low": 41.11,
+    "pct_over": 0.49
+   },
+   {
+    "symbol": "MA",
+    "at": "09:50",
+    "price": 653.96,
+    "or_high": 652.25,
+    "or_low": 648.01,
+    "pct_over": 0.26
+   },
+   {
+    "symbol": "MELI",
+    "at": "09:50",
+    "price": 1448.27,
+    "or_high": 1448.24,
+    "or_low": 1436.0,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "MPC",
+    "at": "09:50",
+    "price": 362.54,
+    "or_high": 362.28,
+    "or_low": 355.0,
+    "pct_over": 0.07
+   },
+   {
+    "symbol": "MSFT",
+    "at": "09:50",
+    "price": 446.76,
+    "or_high": 446.5,
+    "or_low": 441.78,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "NCLH",
+    "at": "09:50",
+    "price": 19.07,
+    "or_high": 18.94,
+    "or_low": 18.42,
+    "pct_over": 0.69
+   },
+   {
+    "symbol": "NEE",
+    "at": "09:50",
+    "price": 81.75,
+    "or_high": 81.72,
+    "or_low": 81.01,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "NU",
+    "at": "09:50",
+    "price": 12.66,
+    "or_high": 12.65,
+    "or_low": 12.52,
+    "pct_over": 0.08
+   },
+   {
+    "symbol": "PG",
+    "at": "09:50",
+    "price": 172.9,
+    "or_high": 172.9,
+    "or_low": 171.74,
+    "pct_over": 0.0
+   },
+   {
+    "symbol": "PLTR",
+    "at": "09:50",
+    "price": 202.11,
+    "or_high": 201.25,
+    "or_low": 194.15,
+    "pct_over": 0.43
+   },
+   {
+    "symbol": "PYPL",
+    "at": "09:50",
+    "price": 54.64,
+    "or_high": 54.55,
+    "or_low": 54.21,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "RCL",
+    "at": "09:50",
+    "price": 318.17,
+    "or_high": 317.1,
+    "or_low": 308.2,
+    "pct_over": 0.34
+   },
+   {
+    "symbol": "RIOT",
+    "at": "09:50",
+    "price": 17.78,
+    "or_high": 17.75,
+    "or_low": 17.08,
+    "pct_over": 0.17
+   },
+   {
+    "symbol": "RIVN",
+    "at": "09:50",
+    "price": 12.11,
+    "or_high": 11.98,
+    "or_low": 11.67,
+    "pct_over": 1.13
+   },
+   {
+    "symbol": "RTX",
+    "at": "09:50",
+    "price": 198.71,
+    "or_high": 198.68,
+    "or_low": 197.21,
+    "pct_over": 0.01
+   },
+   {
+    "symbol": "RUN",
+    "at": "09:50",
+    "price": 7.93,
+    "or_high": 7.85,
+    "or_low": 7.53,
+    "pct_over": 1.02
+   },
+   {
+    "symbol": "SEDG",
+    "at": "09:50",
+    "price": 20.2,
+    "or_high": 20.09,
+    "or_low": 19.5,
+    "pct_over": 0.55
+   },
+   {
+    "symbol": "SHOP",
+    "at": "09:50",
+    "price": 170.84,
+    "or_high": 170.23,
+    "or_low": 161.0,
+    "pct_over": 0.36
+   },
+   {
+    "symbol": "SNAP",
+    "at": "09:50",
+    "price": 5.64,
+    "or_high": 5.63,
+    "or_low": 5.51,
+    "pct_over": 0.18
+   },
+   {
+    "symbol": "SNPS",
+    "at": "09:50",
+    "price": 482.85,
+    "or_high": 481.13,
+    "or_low": 472.33,
+    "pct_over": 0.36
+   },
+   {
+    "symbol": "SOFI",
+    "at": "09:50",
+    "price": 12.76,
+    "or_high": 12.74,
+    "or_low": 12.36,
+    "pct_over": 0.12
+   },
+   {
+    "symbol": "SONY",
+    "at": "09:50",
+    "price": 25.38,
+    "or_high": 25.38,
+    "or_low": 25.24,
+    "pct_over": 0.02
+   },
+   {
+    "symbol": "SWKS",
+    "at": "09:50",
+    "price": 78.99,
+    "or_high": 78.76,
+    "or_low": 77.5,
+    "pct_over": 0.29
+   },
+   {
+    "symbol": "T",
+    "at": "09:50",
+    "price": 23.14,
+    "or_high": 23.1,
+    "or_low": 22.8,
+    "pct_over": 0.15
+   },
+   {
+    "symbol": "TGT",
+    "at": "09:50",
+    "price": 165.99,
+    "or_high": 165.78,
+    "or_low": 163.58,
+    "pct_over": 0.13
+   },
+   {
+    "symbol": "TMUS",
+    "at": "09:50",
+    "price": 161.66,
+    "or_high": 161.59,
+    "or_low": 158.89,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "TOST",
+    "at": "09:50",
+    "price": 33.12,
+    "or_high": 32.86,
+    "or_low": 32.18,
+    "pct_over": 0.79
+   },
+   {
+    "symbol": "TSLA",
+    "at": "09:50",
+    "price": 391.29,
+    "or_high": 387.03,
+    "or_low": 374.59,
+    "pct_over": 1.1
+   },
+   {
+    "symbol": "TTD",
+    "at": "09:50",
+    "price": 15.13,
+    "or_high": 15.01,
+    "or_low": 14.61,
+    "pct_over": 0.8
+   },
+   {
+    "symbol": "U",
+    "at": "09:50",
+    "price": 49.05,
+    "or_high": 48.55,
+    "or_low": 47.1,
+    "pct_over": 1.03
+   },
+   {
+    "symbol": "UAL",
+    "at": "09:50",
+    "price": 106.12,
+    "or_high": 105.76,
+    "or_low": 104.48,
+    "pct_over": 0.34
+   },
+   {
+    "symbol": "V",
+    "at": "09:50",
+    "price": 428.29,
+    "or_high": 426.64,
+    "or_low": 424.45,
+    "pct_over": 0.38
+   },
+   {
+    "symbol": "YUM",
+    "at": "09:50",
+    "price": 165.66,
+    "or_high": 165.59,
+    "or_low": 163.9,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "Z",
+    "at": "09:50",
+    "price": 27.36,
+    "or_high": 27.33,
+    "or_low": 27.11,
+    "pct_over": 0.11
+   },
+   {
+    "symbol": "ZM",
+    "at": "09:50",
+    "price": 89.74,
+    "or_high": 89.7,
+    "or_low": 88.0,
+    "pct_over": 0.04
+   }
+  ]
  },
  "spy": {
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 718.1300048828125,
-  "last_ts": 1797605100
+  "last": 718.6400146484375,
+  "last_ts": 1797605400
  },
  "seen_trades": 0,
  "daily": [
