@@ -1713,7 +1713,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797612300,
+  "last_bar_end": 1797612600,
   "position": null,
   "pending": null,
   "orders": [
@@ -1794,8 +1794,8 @@
    }
   ],
   "entries": 3,
-  "skips": 5,
-  "triggers_seen": 176,
+  "skips": 11,
+  "triggers_seen": 182,
   "missed": [
    "ABT",
    "APO",
@@ -2052,7 +2052,13 @@
    "ON",
    "AEP",
    "AVGO",
-   "MS"
+   "MS",
+   "AMD",
+   "CVS",
+   "HUM",
+   "INTC",
+   "KLAC",
+   "TSM"
   ],
   "hits": [
    {
@@ -3462,6 +3468,54 @@
     "or_high": 169.67,
     "or_low": 167.72,
     "pct_over": 0.14
+   },
+   {
+    "symbol": "AMD",
+    "at": "11:50",
+    "price": 508.62,
+    "or_high": 506.5,
+    "or_low": 498.32,
+    "pct_over": 0.42
+   },
+   {
+    "symbol": "CVS",
+    "at": "11:50",
+    "price": 78.86,
+    "or_high": 78.83,
+    "or_low": 78.13,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "HUM",
+    "at": "11:50",
+    "price": 432.2,
+    "or_high": 431.0,
+    "or_low": 425.06,
+    "pct_over": 0.28
+   },
+   {
+    "symbol": "INTC",
+    "at": "11:50",
+    "price": 57.69,
+    "or_high": 57.66,
+    "or_low": 56.88,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "KLAC",
+    "at": "11:50",
+    "price": 151.68,
+    "or_high": 151.43,
+    "or_low": 148.85,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "TSM",
+    "at": "11:50",
+    "price": 354.71,
+    "or_high": 354.61,
+    "or_low": 351.47,
+    "pct_over": 0.03
    }
   ]
  },
@@ -3469,8 +3523,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 727.3699951171875,
-  "last_ts": 1797612300
+  "last": 727.9328002929688,
+  "last_ts": 1797612600
  },
  "seen_trades": 0,
  "daily": [

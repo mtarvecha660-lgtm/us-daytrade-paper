@@ -1,6 +1,6 @@
 {
- "updated": 1797612572,
- "updated_et": "2026-12-18 11:49 ET",
+ "updated": 1797612889,
+ "updated_et": "2026-12-18 11:54 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,64 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9573.38,
-  "return": -0.04266200000000009,
+  "value": 9580.79,
+  "return": -0.041920999999999875,
   "start_price": 759.47998046875,
-  "last": 727.3699951171875
+  "last": 727.9328002929688
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "XOM",
-    "at": "10:10",
-    "price": 152.26,
-    "or_high": 152.21,
-    "or_low": 151.16,
-    "pct_over": 0.03
-   },
-   {
-    "symbol": "CI",
-    "at": "10:15",
-    "price": 255.07,
-    "or_high": 254.79,
-    "or_low": 253.29,
-    "pct_over": 0.11
-   },
-   {
-    "symbol": "CRWD",
-    "at": "10:15",
-    "price": 257.51,
-    "or_high": 257.13,
-    "or_low": 246.86,
-    "pct_over": 0.15
-   },
-   {
-    "symbol": "MMM",
-    "at": "10:15",
-    "price": 185.33,
-    "or_high": 185.0,
-    "or_low": 182.06,
-    "pct_over": 0.18
-   },
-   {
-    "symbol": "PANW",
-    "at": "10:15",
-    "price": 496.01,
-    "or_high": 495.44,
-    "or_low": 479.68,
-    "pct_over": 0.12
-   },
-   {
-    "symbol": "SCHW",
-    "at": "10:15",
-    "price": 92.73,
-    "or_high": 92.71,
-    "or_low": 92.25,
-    "pct_over": 0.02
-   },
    {
     "symbol": "SNOW",
     "at": "10:15",
@@ -501,9 +453,57 @@
     "or_high": 169.67,
     "or_low": 167.72,
     "pct_over": 0.14
+   },
+   {
+    "symbol": "AMD",
+    "at": "11:50",
+    "price": 508.62,
+    "or_high": 506.5,
+    "or_low": 498.32,
+    "pct_over": 0.42
+   },
+   {
+    "symbol": "CVS",
+    "at": "11:50",
+    "price": 78.86,
+    "or_high": 78.83,
+    "or_low": 78.13,
+    "pct_over": 0.04
+   },
+   {
+    "symbol": "HUM",
+    "at": "11:50",
+    "price": 432.2,
+    "or_high": 431.0,
+    "or_low": 425.06,
+    "pct_over": 0.28
+   },
+   {
+    "symbol": "INTC",
+    "at": "11:50",
+    "price": 57.69,
+    "or_high": 57.66,
+    "or_low": 56.88,
+    "pct_over": 0.06
+   },
+   {
+    "symbol": "KLAC",
+    "at": "11:50",
+    "price": 151.68,
+    "or_high": 151.43,
+    "or_low": 148.85,
+    "pct_over": 0.16
+   },
+   {
+    "symbol": "TSM",
+    "at": "11:50",
+    "price": 354.71,
+    "or_high": 354.61,
+    "or_low": 351.47,
+    "pct_over": 0.03
    }
   ],
-  "n_hits": 176,
+  "n_hits": 182,
   "entries": 3,
   "max_trades": 3
  },
@@ -2249,6 +2249,78 @@
  ],
  "decisions": [
   {
+   "ts": 1797612600,
+   "et": "2026-12-18 11:50",
+   "kind": "skip",
+   "text": "HUM triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "HUM",
+   "why": {
+    "scanner": "HUM: the 11:45 bar closed at $432.20, above the 15-min opening range high $431.00 (range 425.06-431.00)",
+    "exit": "plan: entry $432.20, stop $428.03 (opening-range midpoint), target $436.37 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on HUM: 3 shares, bound by your position cap (3 x 4.17 = $12.51 at the stop) (limits: max loss 23; position cap 3; max order 18; cash 4)"
+   }
+  },
+  {
+   "ts": 1797612600,
+   "et": "2026-12-18 11:50",
+   "kind": "skip",
+   "text": "CVS triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "CVS",
+   "why": {
+    "scanner": "CVS: the 11:45 bar closed at $78.86, above the 15-min opening range high $78.83 (range 78.13-78.83)",
+    "exit": "plan: entry $78.86, stop $78.48 (opening-range midpoint), target $79.24 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on CVS: 21 shares, bound by your position cap (21 x 0.38 = $7.98 at the stop) (limits: max loss 263; position cap 21; max order 101; cash 26)"
+   }
+  },
+  {
+   "ts": 1797612600,
+   "et": "2026-12-18 11:50",
+   "kind": "skip",
+   "text": "KLAC triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "KLAC",
+   "why": {
+    "scanner": "KLAC: the 11:45 bar closed at $151.68, above the 15-min opening range high $151.43 (range 148.85-151.43)",
+    "exit": "plan: entry $151.68, stop $150.14 (opening-range midpoint), target $153.22 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on KLAC: 11 shares, bound by your position cap (11 x 1.54 = $16.94 at the stop) (limits: max loss 64; position cap 11; max order 52; cash 13)"
+   }
+  },
+  {
+   "ts": 1797612600,
+   "et": "2026-12-18 11:50",
+   "kind": "skip",
+   "text": "TSM triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "TSM",
+   "why": {
+    "scanner": "TSM: the 11:45 bar closed at $354.71, above the 15-min opening range high $354.61 (range 351.47-354.61)",
+    "exit": "plan: entry $354.71, stop $353.04 (opening-range midpoint), target $356.38 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on TSM: 4 shares, bound by your position cap (4 x 1.67 = $6.68 at the stop) (limits: max loss 59; position cap 4; max order 22; cash 5)"
+   }
+  },
+  {
+   "ts": 1797612600,
+   "et": "2026-12-18 11:50",
+   "kind": "skip",
+   "text": "INTC triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "INTC",
+   "why": {
+    "scanner": "INTC: the 11:45 bar closed at $57.69, above the 15-min opening range high $57.66 (range 56.88-57.66)",
+    "exit": "plan: entry $57.69, stop $57.27 (opening-range midpoint), target $58.11 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on INTC: 29 shares, bound by your position cap (29 x 0.42 = $12.18 at the stop) (limits: max loss 238; position cap 29; max order 138; cash 35)"
+   }
+  },
+  {
+   "ts": 1797612600,
+   "et": "2026-12-18 11:50",
+   "kind": "skip",
+   "text": "AMD triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "AMD",
+   "why": {
+    "scanner": "AMD: the 11:45 bar closed at $508.62, above the 15-min opening range high $506.50 (range 498.32-506.50)",
+    "exit": "plan: entry $508.62, stop $502.41 (opening-range midpoint), target $514.83 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on AMD: 3 shares, bound by your position cap (3 x 6.21 = $18.63 at the stop) (limits: max loss 16; position cap 3; max order 15; cash 4)"
+   }
+  },
+  {
    "ts": 1797612300,
    "et": "2026-12-18 11:45",
    "kind": "skip",
@@ -3251,78 +3323,6 @@
     "scanner": "VZ: the 15:20 bar closed at $47.75, above the 15-min opening range high $47.74 (range 47.25-47.74)",
     "exit": "plan: entry $47.75, stop $47.49 (opening-range midpoint), target $48.01 (1R (one times the risk)), flat by 15:55 ET",
     "budget": "opening-range breakout on VZ: 36 shares, bound by your position cap (36 x 0.26 = $9.36 at the stop) (limits: max loss 384; position cap 36; max order 167; cash 43)"
-   }
-  },
-  {
-   "ts": 1797452400,
-   "et": "2026-12-16 15:20",
-   "kind": "skip",
-   "text": "COP triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "COP",
-   "why": {
-    "scanner": "COP: the 15:15 bar closed at $123.73, above the 15-min opening range high $123.64 (range 122.27-123.64)",
-    "exit": "plan: entry $123.73, stop $122.95 (opening-range midpoint), target $124.51 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on COP: 14 shares, bound by your position cap (14 x 0.78 = $10.92 at the stop) (limits: max loss 128; position cap 14; max order 64; cash 16)"
-   }
-  },
-  {
-   "ts": 1797452100,
-   "et": "2026-12-16 15:15",
-   "kind": "skip",
-   "text": "T triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "T",
-   "why": {
-    "scanner": "T: the 15:10 bar closed at $22.33, above the 15-min opening range high $22.32 (range 22.05-22.32)",
-    "exit": "plan: entry $22.33, stop $22.18 (opening-range midpoint), target $22.48 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on T: 77 shares, bound by your position cap (77 x 0.15 = $11.55 at the stop) (limits: max loss 666; position cap 77; max order 358; cash 93)"
-   }
-  },
-  {
-   "ts": 1797451500,
-   "et": "2026-12-16 15:05",
-   "kind": "skip",
-   "text": "TER triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "TER",
-   "why": {
-    "scanner": "TER: the 15:00 bar closed at $238.13, above the 15-min opening range high $237.44 (range 232.01-237.44)",
-    "exit": "plan: entry $238.13, stop $234.72 (opening-range midpoint), target $241.54 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on TER: 7 shares, bound by your position cap (7 x 3.41 = $23.87 at the stop) (limits: max loss 29; position cap 7; max order 33; cash 8)"
-   }
-  },
-  {
-   "ts": 1797451500,
-   "et": "2026-12-16 15:05",
-   "kind": "skip",
-   "text": "MRVL triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "MRVL",
-   "why": {
-    "scanner": "MRVL: the 15:00 bar closed at $159.40, above the 15-min opening range high $159.00 (range 155.25-159.00)",
-    "exit": "plan: entry $159.40, stop $157.12 (opening-range midpoint), target $161.68 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on MRVL: 10 shares, bound by your position cap (10 x 2.28 = $22.80 at the stop) (limits: max loss 43; position cap 10; max order 50; cash 13)"
-   }
-  },
-  {
-   "ts": 1797451200,
-   "et": "2026-12-16 15:00",
-   "kind": "skip",
-   "text": "RUN triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "RUN",
-   "why": {
-    "scanner": "RUN: the 14:55 bar closed at $7.18, above the 15-min opening range high $7.18 (range 6.99-7.18)",
-    "exit": "plan: entry $7.18, stop $7.08 (opening-range midpoint), target $7.28 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on RUN: 241 shares, bound by your position cap (241 x 0.10 = $24.10 at the stop) (limits: max loss 1000; position cap 241; max order 1114; cash 290)"
-   }
-  },
-  {
-   "ts": 1797451200,
-   "et": "2026-12-16 15:00",
-   "kind": "skip",
-   "text": "WDC triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
-   "symbol": "WDC",
-   "why": {
-    "scanner": "WDC: the 14:55 bar closed at $345.48, above the 15-min opening range high $344.86 (range 330.30-344.86)",
-    "exit": "plan: entry $345.48, stop $337.58 (opening-range midpoint), target $353.38 (1R (one times the risk)), flat by 15:55 ET",
-    "budget": "opening-range breakout on WDC: 5 shares, bound by your position cap (5 x 7.90 = $39.50 at the stop) (limits: max loss 12; position cap 5; max order 23; cash 6)"
    }
   }
  ],
@@ -14466,6 +14466,11 @@
    "ts": 1797612572,
    "equity": 2293.28,
    "spy": 9573.38
+  },
+  {
+   "ts": 1797612889,
+   "equity": 2293.28,
+   "spy": 9580.79
   }
  ],
  "daily": [
@@ -14657,6 +14662,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797612889,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 15.7,
+   "errors": [],
+   "run_id": "50343285203",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797612572,
    "phase": "open",
@@ -15046,25 +15061,15 @@
    "errors": [],
    "run_id": "50152449372",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797539660,
-   "phase": "open",
-   "status": "ok",
-   "bars": 1,
-   "secs": 11.1,
-   "errors": [],
-   "run_id": "50151440156",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797612572,
+  "tick_at": 1797612889,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797612583,
-  "candidates": 30,
-  "charts_fetched": 31,
+  "yahoo_time": 1797612903,
+  "candidates": 31,
+  "charts_fetched": 32,
   "ok": true,
   "errors": [],
   "stale_data": false,
