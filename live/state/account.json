@@ -1713,7 +1713,7 @@
  "equity": [],
  "day_state": {
   "date": "2026-12-18",
-  "last_bar_end": 1797614700,
+  "last_bar_end": 1797615000,
   "position": null,
   "pending": null,
   "orders": [
@@ -1794,8 +1794,8 @@
    }
   ],
   "entries": 3,
-  "skips": 15,
-  "triggers_seen": 186,
+  "skips": 16,
+  "triggers_seen": 187,
   "missed": [
    "ABT",
    "APO",
@@ -2062,7 +2062,8 @@
    "ANET",
    "HD",
    "AMAT",
-   "SMCI"
+   "SMCI",
+   "PINS"
   ],
   "hits": [
    {
@@ -3552,6 +3553,14 @@
     "or_high": 25.58,
     "or_low": 24.92,
     "pct_over": 0.18
+   },
+   {
+    "symbol": "PINS",
+    "at": "12:30",
+    "price": 20.0,
+    "or_high": 19.96,
+    "or_low": 19.65,
+    "pct_over": 0.18
    }
   ]
  },
@@ -3559,8 +3568,8 @@
   "shares": 13.16427074745018,
   "start_ts": 1793629800,
   "start_price": 759.47998046875,
-  "last": 728.22998046875,
-  "last_ts": 1797614700
+  "last": 727.97998046875,
+  "last_ts": 1797615000
  },
  "seen_trades": 0,
  "daily": [

@@ -1,6 +1,6 @@
 {
- "updated": 1797614790,
- "updated_et": "2026-12-18 12:26 ET",
+ "updated": 1797615107,
+ "updated_et": "2026-12-18 12:31 ET",
  "phase": "open",
  "paper": true,
  "version": "orb-v1",
@@ -12,24 +12,16 @@
   "started": 1793559735
  },
  "spy": {
-  "value": 9584.7,
-  "return": -0.041529999999999956,
+  "value": 9581.41,
+  "return": -0.04185899999999998,
   "start_price": 759.47998046875,
-  "last": 728.22998046875
+  "last": 727.97998046875
  },
  "position": null,
  "pending": null,
  "today": {
   "date": "2026-12-18",
   "hits": [
-   {
-    "symbol": "BIDU",
-    "at": "10:20",
-    "price": 61.45,
-    "or_high": 61.35,
-    "or_low": 60.96,
-    "pct_over": 0.17
-   },
    {
     "symbol": "CCL",
     "at": "10:20",
@@ -501,9 +493,17 @@
     "or_high": 25.58,
     "or_low": 24.92,
     "pct_over": 0.18
+   },
+   {
+    "symbol": "PINS",
+    "at": "12:30",
+    "price": 20.0,
+    "or_high": 19.96,
+    "or_low": 19.65,
+    "pct_over": 0.18
    }
   ],
-  "n_hits": 186,
+  "n_hits": 187,
   "entries": 3,
   "max_trades": 3
  },
@@ -2249,6 +2249,18 @@
  ],
  "decisions": [
   {
+   "ts": 1797615000,
+   "et": "2026-12-18 12:30",
+   "kind": "skip",
+   "text": "PINS triggered but skipped. trader-risk BLOCK: trades: 3 entries placed today plus 0 passed earlier in this batch, your limit is 3 a day",
+   "symbol": "PINS",
+   "why": {
+    "scanner": "PINS: the 12:25 bar closed at $20.00, above the 15-min opening range high $19.96 (range 19.65-19.96)",
+    "exit": "plan: entry $20.00, stop $19.80 (opening-range midpoint), target $20.20 (1R (one times the risk)), flat by 15:55 ET",
+    "budget": "opening-range breakout on PINS: 85 shares, bound by your position cap (85 x 0.20 = $17 at the stop) (limits: max loss 500; position cap 85; max order 400; cash 103)"
+   }
+  },
+  {
    "ts": 1797613500,
    "et": "2026-12-18 12:05",
    "kind": "skip",
@@ -3271,13 +3283,6 @@
     "UBER",
     "YUM"
    ]
-  },
-  {
-   "ts": 1797519000,
-   "et": "2026-12-17 09:50",
-   "kind": "fill",
-   "text": "BUY 12 NVDA filled at $134.64 (next bar's open $134.61 + slippage). Stop $132.88, target $136.26",
-   "symbol": "NVDA"
   }
  ],
  "equity": [
@@ -14455,6 +14460,11 @@
    "ts": 1797614790,
    "equity": 2293.28,
    "spy": 9584.7
+  },
+  {
+   "ts": 1797615107,
+   "equity": 2293.28,
+   "spy": 9581.41
   }
  ],
  "daily": [
@@ -14646,6 +14656,16 @@
   }
  ],
  "runs": [
+  {
+   "ts": 1797615107,
+   "phase": "open",
+   "status": "ok",
+   "bars": 1,
+   "secs": 10.8,
+   "errors": [],
+   "run_id": "50350288454",
+   "event": "workflow_dispatch"
+  },
   {
    "ts": 1797614790,
    "phase": "open",
@@ -15035,29 +15055,19 @@
    "errors": [],
    "run_id": "50159527392",
    "event": "workflow_dispatch"
-  },
-  {
-   "ts": 1797541858,
-   "phase": "after-close",
-   "status": "ok",
-   "bars": 0,
-   "secs": 5.4,
-   "errors": [],
-   "run_id": "50158510680",
-   "event": "workflow_dispatch"
   }
  ],
  "health": {
-  "tick_at": 1797614790,
+  "tick_at": 1797615107,
   "data_ok": 233,
   "data_failed": 1,
-  "yahoo_time": 1797614801,
-  "candidates": 26,
-  "charts_fetched": 27,
+  "yahoo_time": 1797615115,
+  "candidates": 25,
+  "charts_fetched": 26,
   "ok": true,
   "errors": [],
   "stale_data": false,
-  "yahoo_lag_min": -0.2,
+  "yahoo_lag_min": -0.1,
   "note": "Yahoo's free 5-minute bars; the bot only uses bars that closed at least a minute ago, so decisions run 1-6 minutes behind the market, plus however late GitHub starts the run."
  },
  "config": {
